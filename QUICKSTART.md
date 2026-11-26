@@ -1,115 +1,383 @@
-# OpenCrate 1.2.5 — Quick start
+# OpenCrate 1.5.4 — Quick Start
 
-## First launch in 1.2.5
+Welcome to OpenCrate!
 
-A short six-step welcome guide appears the first time OpenCrate starts. Choose **Skip guide** at any time or complete the guide to prevent it appearing on future launches. Replay it once from Settings → Help & Guidance.
+OpenCrate is a Windows software discovery, installation, update and maintenance manager. It brings a curated software catalogue, installation planning, installed-app management and practical Windows tools into one desktop application.
 
-## Requirements
+## 1. Requirements
 
-For end users, Windows 10 or Windows 11 (64-bit) is required. The published installer includes the application runtime; Node.js and npm are not needed. WinGet / Microsoft App Installer is used for supported package installation and update features and is included with supported Windows versions, but may need updating from Microsoft Store.
+For end users:
 
-For developers running from source, install Node.js 22 or newer and npm.
+- Windows 10 or Windows 11 (64-bit).
+- WinGet / Microsoft App Installer for supported application installation and update features.
+- An internet connection for downloading applications and checking releases.
 
-WinRAR is available as a publisher download. It is trialware: RARLAB requires a licence after the 40-day trial. The WinRAR companion panel links to official toolbar themes, the theme-creation guide, language files and RARLAB utilities.
+The published OpenCrate installer includes the application runtime. Node.js and npm are not required to install or run the published application.
 
-Explore tools includes a separate **Browser plugins** category for curated extensions. These open the publisher or official store page for you to review and install; they do not enter the Windows app-install queue. Installed Apps also has a **Companion picks** tab, which lists suggestions only for catalogue apps detected in your installed-software scan.
+If WinGet is unavailable or outdated, update Microsoft App Installer through the Microsoft Store.
 
-## Emulation, Android and VR tools
+## 2. Install OpenCrate
 
-Explore Tools now has separate **Emulators & Android** and **VR & Mixed Reality** categories. Emulator entries open the official project download pages; OpenCrate does not distribute console BIOS, firmware, keys or game files. Android game platforms differ: Google Play Games on PC and GameLoop focus on supported game catalogues, while BlueStacks, LDPlayer, MuMuPlayer, MEmu Play and NoxPlayer provide broader Android environments. Eden adds an experimental Nintendo Switch 1 option; xemu and Xenia cover the original Xbox and Xbox 360, respectively. Android Studio includes a separate developer-focused virtual device emulator. VR desktop apps such as SideQuest, Meta Quest Link, Virtual Desktop Streamer and ALVR have headset-specific setup requirements. Some VR titles/utilities are paid separately through Steam or the headset store.
+Visit the official GitHub Releases page:
 
-App cards add or remove items when clicked anywhere outside their buttons or companion-pick area. Browser plugin cards and Free & Open Library cards open their official source pages. You can still select and copy text; settings switch cards also respond when clicking their descriptive text.
+https://github.com/Vasilakious/OpenCrate/releases/latest
 
-## Install OpenCrate
+Choose one of the Windows x64 installers:
 
-1. Download the `OpenCrate-1.2.5-x64.exe` from the GitHub Releases page.
-2. Double-click the EXE. The one-click installer installs OpenCrate for the current Windows user and adds Start Menu and desktop shortcuts.
-3. Alternatively, use the `.msi` package when Windows Installer is preferred.
-4. Launch OpenCrate from the desktop or Start Menu.
+- **EXE:** Recommended one-click installer for the current Windows user.
+- **MSI:** Alternative Windows Installer package.
 
-The current GitHub repository must first contain the source and at least one published release before the release downloads can appear there.
+For version 1.5.4, the expected filenames are:
 
-## Run from source
+- `OpenCrate-1.5.4-x64.exe`
+- `OpenCrate-1.5.4-x64.msi`
 
-1. Extract the source ZIP to a writable folder.
-2. Double-click `INSTALL-DEPENDENCIES.bat` and let it finish.
-3. Double-click `START-OPENCRATE.bat`.
+### Installation steps
 
-## Appearance choices
+1. Download your preferred installer.
+2. Double-click the downloaded file.
+3. Follow the installer.
+4. Launch OpenCrate from the Start Menu or desktop shortcut.
 
-- Themes: Dark (original), Light, Midnight/OLED.
-- Interface scale: 85%–135%.
-- Text size: Small, Default, Large.
-- Navigation density: Compact, Comfortable, Spacious.
-- Core interface labels: English, Greek, Spanish. Catalog descriptions and publisher content may still be English.
+The current installers are not code-signed. Windows may display an unknown-publisher or SmartScreen warning. Only download OpenCrate from the official repository.
 
+You do not need to extract the source ZIP or install Node.js when using a published installer.
 
-## Windows Tune-up
-Open **Windows tune-up** to review optional per-user Windows preferences and inbox-app removals. If Windows protects the Widgets taskbar registry setting, OpenCrate opens Taskbar Settings and asks you to switch Widgets off there; it does not bypass Windows protection. Registry preferences keep a backup of the previous value and can be undone in OpenCrate. App removals affect only the current Windows user and are not automatically reversible; reinstall Store apps from Microsoft Store if you need one again. Avoid removing apps or changing settings you rely on.
+## 3. First launch and welcome guide
 
-## Updates and restart warnings
+OpenCrate includes a nine-step welcome guide covering the main parts of the application.
 
-By default, OpenCrate asks before each package update and lets you skip the current app or cancel the queue. To avoid repeated Yes/No prompts, open Settings and enable **Accept update restart risk and skip per-app prompts**. OpenCrate will still ask once before starting an update batch, then process the approved apps without per-app prompts. This setting is off by default. OpenCrate uses WinGet interactive mode and does not pass `--allow-reboot`, but **cannot guarantee that every third-party installer will avoid or block a restart. Save your work before updates.**
+You can launch or replay the guide from **About OpenCrate**.
 
-## Cancel an installer
+Take a few minutes to explore the interface before starting an installation.
 
-Use **Cancel process** in the installation output drawer (or **Cancel queue** in the per-app update prompt). OpenCrate stops the WinGet process tree on a best-effort basis. A cancellation during installation can leave partial changes; check the app before retrying.
+## 4. Explore the software catalogue
 
-## Version rollback
+Open **Explore** to browse the available applications.
 
-After an update, OpenCrate records the detected old and new versions. If WinGet still provides the previous version and that installer supports downgrade, an action such as **Revert to x.y.z** appears in Installed apps. This is a best-effort reinstall, not a guaranteed rollback or backup. App data may not be backward-compatible.
+You can:
 
-## Check for OpenCrate releases
+- Search the catalogue.
+- Filter by several categories simultaneously.
+- Review application descriptions, tags and publisher information.
+- Explore recommended companion applications.
+- Add supported applications to your installation plan.
 
-In Settings, select **Check for Updates**. OpenCrate checks the fixed `Vasilakious/OpenCrate` repository for beta and stable releases. When a newer version exists, it opens the release page so you can review notes and download the installer. It does not yet install OpenCrate updates automatically. The repository must contain a published release for this check to succeed.
+Some catalogue entries use WinGet for installation. Others open their official publisher or store pages for you to review and continue separately.
 
-## Build a Windows installer
+### Categories and browser plugins
 
-From PowerShell in the project folder:
+The catalogue includes software categories covering utilities, productivity, privacy, security, drivers, emulation, Android, VR and more.
+
+The separate **Browser plugins** category contains curated extensions. These open their official publisher or browser-store pages. They do not enter the normal Windows application installation queue.
+
+OpenCrate does not distribute console BIOS, firmware, encryption keys or game files.
+
+## 5. Installation plans
+
+When you select a supported application, it can be added to your installation plan.
+
+Use the plan to:
+
+1. Collect applications you want to install.
+2. Review your selections.
+3. Remove individual selections when necessary.
+4. Start the installation queue.
+5. Follow the output and completion results.
+
+The plan supports multiple applications and can be managed across all four interface layouts.
+
+The Dock, Rail and Gallery layouts also provide alternative ways to view and manage your selections.
+
+The **Remove all** action includes Undo.
+
+During installation, use **Cancel process** in the output drawer when you need to stop an operation. OpenCrate stops the WinGet process tree on a best-effort basis. Cancellation during installation can leave partial changes, so check the application before retrying.
+
+When a completed installation batch finishes, OpenCrate can play a notification chime and show a Windows notification. Both options can be configured in Settings.
+
+## 6. Installed applications
+
+Open **Installed Apps** to scan and manage software detected on your computer.
+
+There are four sections:
+
+### Apps
+
+View detected applications and available management actions.
+
+Supported WinGet packages can offer installation-related actions such as update, repair and uninstall.
+
+Some manually installed applications are detected through the Windows uninstall registry. Their available actions depend on their registered uninstall information.
+
+### Updates
+
+Review available application updates.
+
+You can choose which applications to update instead of automatically updating everything.
+
+Save your work before starting an update batch. Third-party installers may request a restart, and OpenCrate cannot guarantee that every publisher's installer will avoid restarting Windows.
+
+### Companion picks
+
+Discover additional applications recommended for software already detected on your PC.
+
+These are suggestions, not automatically installed applications.
+
+### Installation history
+
+Review previous installation and update activity.
+
+OpenCrate records supported application actions and their results so you can keep track of changes.
+
+## 7. Companion picks
+
+Open an application's **Explore companion picks** panel to find related applications, extensions and integrations.
+
+Select the items you want:
+
+- Supported desktop applications can be added to your installation plan.
+- Browser extensions and integrations open their respective publisher or store pages.
+- Stremio add-ons open their relevant pages in Stremio or the provider's website.
+
+Extensions and integrations still require confirmation in their own applications.
+
+## 8. Windows Tune-up
+
+Open **Windows Tune-up** for Windows cleanup, optional settings and system customization.
+
+The section is divided into three tabs.
+
+### Clean up & free space
+
+Scan supported locations to see how much temporary data can be reclaimed.
+
+Depending on the selected cleanup options, supported locations include:
+
+- Your temporary files folder.
+- Windows temporary files.
+- Prefetch.
+- Recycle Bin.
+- Thumbnail and icon caches.
+- Windows Update cache.
+- Delivery Optimization files.
+
+Review the results and select only the locations you want to clean.
+
+Files in use and recently touched temporary files are skipped where applicable. OpenCrate does not follow symbolic links or junctions during cleanup.
+
+Some cleanup operations require administrator approval.
+
+### Optional settings & apps
+
+Review optional Windows settings and application-management options.
+
+Read each description and warning before applying changes.
+
+Some app removals affect only the current Windows user and are not automatically reversible. Applications removed from Windows can generally be reinstalled through Microsoft Store when available.
+
+### Customize preferences
+
+Manage supported Windows preferences directly from OpenCrate.
+
+Available options cover areas such as:
+
+- Display and theme.
+- Files and system behavior.
+- Start menu and taskbar.
+- Input and application preferences.
+- DNS providers.
+- Multiplane overlay compatibility.
+- Ultimate Performance power plan.
+
+The preference switches show the current supported Windows setting and allow you to change it.
+
+### Windows tweaks and Undo
+
+Windows system tweaks are organized into Essential and Advanced groups.
+
+OpenCrate saves previous values for supported reversible changes before applying them. Use Undo where available to restore saved settings.
+
+A restore point is created first when running the supported Windows tweak workflow.
+
+Administrator-level operations in a batch share a single Windows approval prompt where possible.
+
+Some changes require a restart. Read the warnings before applying them.
+
+### Automatic cleanup
+
+Open Settings → Automatic cleanup to choose:
+
+- Off
+- Weekly
+- Monthly
+
+Automatic cleanup is Off by default.
+
+When enabled, OpenCrate clears only selected safe locations that do not require administrator approval, such as your temporary files folder and thumbnail cache. It runs when OpenCrate is opened and the selected interval has passed.
+
+It does not automatically clean the registry or administrator-level locations.
+
+### Registry cleaning
+
+OpenCrate does not include its own registry-deletion engine.
+
+Instead, it includes BleachBit in the software catalogue and provides a guide explaining how to approach registry cleaning more safely.
+
+## 9. Appearance and personalization
+
+Open Settings → Appearance to customize the application.
+
+OpenCrate provides four layouts:
+
+- **Classic:** Traditional navigation, catalogue cards and installation plan panel.
+- **Dock:** Full-width catalogue with a floating installation dock.
+- **Rail:** Compact navigation and a dense application list.
+- **Gallery:** Category-focused navigation with large showcase tiles.
+
+You can also configure:
+
+- Dark, Light and Midnight/OLED themes.
+- Interface scale.
+- Small, Default or Large text.
+- Compact, Comfortable or Spacious navigation.
+- English, Greek and Spanish interface languages.
+
+Some appearance changes are drafts until you select **Save changes**.
+
+If you leave Settings with unsaved changes, OpenCrate asks whether to save and leave, discard changes, or stay on the page.
+
+## 10. Keyboard shortcuts and notifications
+
+Open Settings to configure application preferences.
+
+Keyboard shortcuts can be rebound. **Ctrl + F** is the default search shortcut.
+
+You can also toggle in-app pop-up messages and configure task-completion sounds and Windows notifications.
+
+## 11. Update OpenCrate itself
+
+To check for a newer OpenCrate version:
+
+1. Open Settings.
+2. Select **Check for Updates**.
+3. Open the published GitHub release when a newer version is available.
+4. Review the release notes.
+5. Download and run the appropriate installer.
+
+OpenCrate checks the fixed GitHub repository:
+
+https://github.com/Vasilakious/OpenCrate
+
+**Important:** OpenCrate's own update process is currently manual. It directs you to the release page and does not silently download or replace the running application.
+
+You can also visit the releases page directly:
+
+https://github.com/Vasilakious/OpenCrate/releases
+
+## 12. Health checks and maintenance
+
+Open Settings → Maintenance → Run health check to review application files, catalogue data, interface controls and required Windows components.
+
+Health-check results can be expanded or collapsed.
+
+Use the available repair actions when an issue is detected.
+
+If project files are missing or their integrity checks fail, use a fresh copy of the official source or release package rather than manually deleting files.
+
+Some publisher download checks may be blocked by a publisher website or CDN. Review the reported URL and proceed only when you trust the source.
+
+## 13. Uninstall OpenCrate
+
+Open Settings → Maintenance → Uninstall OpenCrate.
+
+Review the available choices carefully.
+
+You can choose whether to retain preferences for a future installation and whether to remove the identified program folder.
+
+OpenCrate only removes a program folder when its identity checks pass. Custom or renamed folders may require manual removal.
+
+Third-party applications installed using OpenCrate and their custom installation destinations are not automatically removed when OpenCrate itself is uninstalled.
+
+## 14. Troubleshooting
+
+### WinGet is unavailable or the catalogue installation fails
+
+Update Microsoft App Installer through Microsoft Store, then restart OpenCrate and try again.
+
+### An application installation fails
+
+Check the installation output for the reported error. Some publishers change their download links, installer requirements or package availability.
+
+Confirm the application's official download page before trying another installation method.
+
+### A Windows Tune-up operation fails
+
+Review the reported error and administrator requirements.
+
+For supported reversible changes, use the available Undo or restore action before repeating the operation.
+
+### OpenCrate reports missing or modified source files
+
+Run the health check and review its results.
+
+For a damaged source installation, obtain a fresh copy from the official repository.
+
+### Windows requests a restart
+
+Some third-party installers can request or initiate a restart. Save your work before starting application installation and update batches.
+
+## 15. Run OpenCrate from source (developers)
+
+Running from source is intended for developers and contributors, not normal end users.
+
+Requirements:
+
+- Windows 10 or Windows 11, 64-bit.
+- Node.js 22 or newer.
+- npm.
+
+Clone the repository:
+
+```powershell
+git clone https://github.com/Vasilakious/OpenCrate.git
+cd OpenCrate
+```
+
+Install the dependencies:
+
+```powershell
+npm ci
+```
+
+Start OpenCrate:
+
+```powershell
+npm start
+```
+
+Build both Windows installers:
 
 ```powershell
 npm run dist:win
 ```
 
-The EXE and MSI installers are generated in `dist`. The EXE uses a one-click current-user install; the MSI is an alternate installer. Both are unsigned until a code-signing certificate is configured, so Windows may show an unknown-publisher warning.
+The EXE and MSI installers are generated in the `dist` directory.
 
+## 16. Help and support
 
-## Update progress
-During Update all and update-history batches, the progress bar reports how many apps have been processed (including skipped or failed apps). Network and disk throughput metrics are not displayed.
+For installation problems or questions, open the OpenCrate Community Discord:
 
+https://discord.gg/N3aQmxWYVr
 
-### Companion picks
-Open a catalog card's **Explore companion picks** panel. Check desktop apps and choose **Add selected apps** to append them to your install plan. Check extensions, integrations or Stremio add-ons and choose **Open selected links** to continue in the selected browser, Stremio or the provider site. Browser extensions and Stremio add-ons still require confirmation in their own applications. The **Browser plugins** category lists curated add-ons separately from Windows software; OpenCrate opens their publisher pages but does not silently install them. In Installed Apps → **Companion picks**, OpenCrate shows recommendations only for apps matched in the installed-software scan. A completed install batch clears the plan automatically; a cancelled batch keeps only items that were not yet processed.
+When reporting an issue, include:
 
+- Your OpenCrate version.
+- Your Windows version.
+- The exact error message.
+- Relevant installation logs, when available.
 
-## Repair or uninstall
+Do not post passwords, license keys, private files or personal information.
 
-Open Settings → Maintenance → Run health check to validate release checksums, the app/catalog data, interface controls and required Windows components. Use Repair dependencies to reopen the bundled repair script if npm/Electron dependencies need reinstalling. For missing or checksum-mismatched project files, extract a fresh release ZIP. Publisher checks can be blocked by a site or CDN; choose Open anyway only when you trust the publisher URL.
+---
 
-To uninstall, open Settings → Maintenance → Uninstall OpenCrate. Choose whether to keep only your preferences for a future redownload and whether to remove the identified program folder. OpenCrate only removes a program folder when its identity checks pass; renamed/custom folders may need manual removal. Only select program-folder removal when it contains no personal files you need. Windows auto-start is disabled. Third-party apps installed from OpenCrate and any custom destinations remain untouched.
-
-
-## End-user installation (beta)
-
-Download the published `OpenCrate-1.2.5-...-x64.exe` and double-click it. Follow the installer pages; it installs for the current Windows user and creates Start Menu and desktop shortcuts. The `.msi` is an alternative for Windows Installer workflows. Do not extract the source ZIP or install Node.js when using a published installer.
-
-## Saving appearance changes
-
-Theme, interface scale, text size, navigation density and language are drafts until you choose **Save changes**. If you navigate away while changes are pending, OpenCrate asks whether to save and leave, discard and leave, or stay on Settings.
-
-
-## Help and support
-
-For installation problems, open the OpenCrate Community Discord from the app or visit https://discord.gg/N3aQmxWYVr. Include the exact error message and, when available, `OpenCrate-install.log`. Do not post passwords, license keys, private files or personal information.
-
-
-## Remove an installed application
-
-Open **Installed Apps**, scan the inventory, then choose **Uninstall** beside a package with a WinGet ID. Review the confirmation and the publisher's interactive uninstaller. Some applications leave preferences or user data behind. Apps that WinGet cannot identify with a package ID do not receive an OpenCrate uninstall action.
-
-
-## Windows Tune-up and Installed Apps reliability (1.2.5)
-
-Reversible tune-up actions save the old registry values to OpenCrate's data file before making changes. When Windows blocks a setting such as the Widgets taskbar value, OpenCrate opens the Windows Taskbar Settings page instead of trying to bypass the protection. If a tune-up operation reports a partial failure, use the available **Restore saved values** action before trying it again.
-
-Installed Apps uses WinGet plus the Windows uninstall registry. If an older WinGet client rejects an optional argument, OpenCrate retries the inventory command with progressively simpler options. Updating App Installer from Microsoft Store is recommended if the scan continues to fail.
+**OpenCrate 1.5.4 — Discover, install and maintain your Windows software in one place.**
