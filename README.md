@@ -247,7 +247,7 @@ The project uses electron-builder to package the application.
 | [Catalogue sources](CATALOG-SOURCES.md) | Software catalogue references |
 | [Release guide](RELEASE-GUIDE.md) | Windows release and publishing process |
 | [Windows reliability tests](WINDOWS-RELIABILITY-TESTS.md) | Reliability testing notes |
-| [License](LICENSE) | OPENCRATE PROPRIETARY FREEWARE LICENSE |
+| [License](LICENSE) | OpenCrate Proprietary Freeware License |
 
 ## Contributing and feedback
 
