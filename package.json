@@ -8,8 +8,8 @@
   "scripts": {
     "start": "electron .",
     "dist:win": "npm run dist:win:nsis && npm run dist:win:msi",
-    "dist:win:nsis": "electron-builder --win nsis --x64",
-    "dist:win:msi": "electron-builder --win msi --x64"
+    "dist:win:nsis": "electron-builder --win nsis --x64 --publish never",
+    "dist:win:msi": "electron-builder --win msi --x64 --publish never"
   },
   "devDependencies": {
     "electron": "^45.0.0",
