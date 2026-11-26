@@ -1,17 +1,150 @@
-MIT License
+OPENCRATE PROPRIETARY FREEWARE LICENSE
+Draft version 1.0 — for legal review
+Proposed scope: OpenCrate v1.5.5 and later releases only
 
-Copyright (c) 2026 OpenCrate contributors
+Copyright © 2026 Vasilakious. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IMPORTANT SCOPE NOTE
+This draft is intended to apply only to OpenCrate versions first distributed
+under this license. OpenCrate v1.5.4 and earlier releases that were already
+distributed under the MIT License remain subject to the MIT License terms
+that accompanied those releases. Nothing in this draft purports to revoke
+permissions already granted under an earlier license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. DEFINITIONS
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+"OpenCrate" means the official, unmodified OpenCrate application, including
+its executable files, installer packages, original documentation, and other
+materials identified by the copyright holder as part of the OpenCrate
+product. Third-party components are excluded to the extent they are governed
+by separate third-party license terms.
+
+"Organization" means a company, public body, non-profit, or other legal
+entity, and the employees or contractors authorized to use software on that
+entity's behalf.
+
+"Official Distribution" means a copy made available directly by the
+copyright holder through the official OpenCrate GitHub repository or another
+channel expressly identified by the copyright holder.
+
+2. FREE LICENSE TO USE
+
+Subject to this License, the copyright holder grants you a limited,
+worldwide, non-exclusive, non-transferable, non-sublicensable, royalty-free
+right to download from an Official Distribution, install, execute, and use
+an unmodified copy of OpenCrate:
+
+(a) for personal use; or
+(b) for the internal business or operational purposes of an Organization.
+
+An Organization may deploy OpenCrate internally to computers that it owns
+or manages, and may permit its employees and authorized contractors to use
+those installations solely on the Organization's behalf. No per-user,
+per-device, subscription, or commercial-use fee is required for these
+permitted internal uses.
+
+You may make copies strictly necessary to download, install, execute, and
+maintain the permitted installations, and reasonable backup copies, subject
+to applicable mandatory law and the restrictions in this License.
+
+3. NO EXTERNAL REDISTRIBUTION OR RESALE
+
+Except for the internal deployment expressly permitted in Section 2, you may
+not, without the copyright holder's prior written permission:
+
+(a) sell, resell, rent, lease, sublicense, or commercially distribute
+    OpenCrate;
+(b) redistribute, publish, mirror, host, upload, transfer, or otherwise
+    make copies of OpenCrate available to people or organizations outside
+the Organization permitted to use it internally;
+(c) bundle OpenCrate with another product, service, operating-system image,
+    device, or commercial offering;
+(d) charge a fee for access to, installation of, or support of OpenCrate as
+    a standalone product; or
+(e) remove or obscure copyright, ownership, or license notices.
+
+You may share a link to an Official Distribution so that another person can
+obtain their own copy directly from the copyright holder. Sharing the
+installer file itself outside the permitted internal deployment described
+in Section 2 is not permitted by this License.
+
+4. NO MODIFICATION OR DERIVATIVE DISTRIBUTION
+
+Except to the extent an activity is permitted by non-waivable applicable law,
+you may not:
+
+(a) modify, adapt, translate, or create derivative works of OpenCrate;
+(b) patch, alter, repackage, or publish modified builds of OpenCrate;
+(c) incorporate OpenCrate's proprietary code into another product or project;
+or
+(d) distribute a modified, forked, or derivative version of OpenCrate.
+
+Nothing in this License is intended to restrict rights that applicable law
+makes non-waivable. Where applicable, this includes legally protected acts
+such as making a necessary backup copy, observing, studying or testing the
+program while performing permitted acts, and limited decompilation required
+to achieve interoperability under the conditions established by law.
+
+5. OWNERSHIP AND TRADEMARKS
+
+OpenCrate and its original code, design, interface, documentation, branding,
+and other original materials remain the property of their respective
+copyright holder(s). This License grants only the limited rights expressly
+stated above. It does not grant any right to use the OpenCrate name, logo,
+trademarks, or other brand assets except as reasonably necessary to identify
+the unmodified official application.
+
+6. THIRD-PARTY COMPONENTS
+
+OpenCrate may include or use third-party software, libraries, fonts, icons,
+artwork, or other materials. Those components are not relicensed by this
+License where their own license terms apply. Their respective notices and
+license terms are provided in THIRD-PARTY-NOTICES.md or with the relevant
+component. If a third-party license grants rights that differ from this
+License, that third-party license governs that component to the extent of
+the conflict.
+
+7. PUBLIC REPOSITORY HOSTING
+
+The source repository may be hosted publicly on GitHub. Access to public
+repository content is also subject to GitHub's Terms of Service. In
+particular, GitHub's terms permit other GitHub users to view and fork public
+repositories through GitHub's service. This paragraph acknowledges those
+platform terms; it does not grant any additional permission to use,
+redistribute, modify, or sell OpenCrate outside rights provided by the
+applicable platform terms and this License.
+
+8. TERMINATION
+
+The rights granted by this License terminate automatically if you materially
+breach its terms. Upon termination, you must stop using OpenCrate and delete
+copies you are not otherwise legally entitled to retain. Termination does not
+remove rights or remedies that cannot lawfully be excluded.
+
+9. DISCLAIMER AND LIABILITY
+
+To the maximum extent permitted by applicable law, OpenCrate is provided
+"AS IS" and without warranties, express or implied, including warranties of
+merchantability, fitness for a particular purpose, and non-infringement.
+Nothing in this License excludes or limits liability or consumer rights that
+cannot lawfully be excluded or limited.
+
+10. GENERAL
+
+If any provision of this License is held unenforceable, the remaining
+provisions remain in effect to the extent permitted by law. Any permission
+beyond the rights expressly granted in this License must be obtained in
+writing from the copyright holder.
+
+GOVERNING LAW AND JURISDICTION
+To be completed following legal review. The final choice must account for
+mandatory laws and consumer protections applicable to each licensee.
+
+PERMISSIONS CONTACT
+To be completed by the copyright holder before publication.
+
+--- END OF DRAFT ---
+
+This is a discussion draft, not legal advice and not a final reviewed license.
+It should be reviewed by a lawyer familiar with software copyright, contract
+terms, and applicable EU/member-state law before use in a public release.
