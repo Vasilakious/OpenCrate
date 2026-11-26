@@ -1,0 +1,304 @@
+## 1.5.4 — Scrollable dock plan, keyboard shortcuts, pop-up toggle, refreshed guide
+
+- **Dock layout plan:**
+  - The plan row is wider and scrolls left and right. A slim scrollbar in the app's colours sits along the bottom of the list, and the mouse wheel scrolls it sideways.
+  - Soft fades show when more apps are off either edge, and every app's × can be reached.
+  - The real cause: a base style hid the plan's scrollbar, so the apps pushed past the edge were unreachable.
+  - **Remove all / Undo** now has its own centred segment between the counter and the install button.
+- **No more icon flicker.** When you add or remove an app, OpenCrate reuses the icon it already loaded instead of restarting the favicon lookup that briefly showed the letter placeholder. Icons that couldn't be found aren't requested again on every redraw.
+- **Pop-up messages toggle** (Settings → Interface) for the bottom-right messages such as "Firefox added to your plan". When it's off, warnings and errors still appear.
+- **Customisable keyboard shortcuts** (Settings → Interface).
+  - Defaults:
+    - **Ctrl+F** search (was Ctrl+K)
+    - **Ctrl+1–4** for Explore, Windows tune-up, Free & open library and Guides
+    - **Ctrl+,** Settings
+    - **Ctrl+B** show/hide the installation plan
+    - **Ctrl+Enter** choose install options
+  - Click a shortcut and press a new combination. Backspace turns it off, and **Reset to defaults** restores all of them.
+  - Clashes and combinations that would block normal typing are refused.
+- **Welcome guide refreshed** (9 steps). It now covers search, the installation plan, the three Windows tune-up tabs (highlighted together) and the new Interface settings. The tune-up step previously pointed at a list that could be hidden behind another tab, so nothing was highlighted. The **Watch the guide** button moved to **About OpenCrate**.
+- **Taskbar icon fixed.** The window now carries OpenCrate's icon explicitly. When run from source, Windows previously showed Electron's icon or a blank one. The .ico also includes classic bitmap frames for every small size.
+- **Administrator note.** Customize preferences now says when OpenCrate itself is running as administrator. In that case admin changes, such as long file paths, apply without a Windows prompt.
+- About OpenCrate now shows the real version number (it was stuck at 1.5.1).
+
+## 1.5.3 — Tidier Settings, installation plan "Remove all", quieter app launches
+
+- **Health check results can be collapsed.** Results now appear in a panel below the card with a **Show details / Hide details** button, so Settings doesn't stay stretched after a check.
+  - If every check passed, the list starts collapsed.
+  - If something needs attention, it opens with the failing checks listed first.
+- **Settings buttons are centred.** "Run health check" and "Repair dependencies" now line up vertically with the card's title and description. Button labels are centred and stay on one line, including **Move data…**, which no longer wraps onto two lines.
+- **Installation plan.** "Install plan" is now called **Installation plan** in all layouts.
+  - A new **Remove all** button empties the plan in one click.
+  - For eight seconds afterwards, the same button turns into **Undo**.
+- **Quieter Discord launch.** Opening the community Discord, or a Stremio add-on link, now starts the app through Windows Explorer instead of as a child of OpenCrate. Previously Discord attached to OpenCrate's console window and printed its own startup messages there ("Quitting secondary instance", "Unable to move the cache: Access is denied", GPU cache errors), which looked like OpenCrate errors. They were harmless, and they no longer appear.
+
+## 1.5.2 — Admin changes fixed, tune-up tabs, light-mode polish
+
+- **Fixed: admin-level changes did nothing.** Two bugs:
+  - **No administrator prompt appeared.** OpenCrate passed the whole tweak script to Windows on the command line. With several tweaks selected, that exceeded Windows' 32,767-character command-line limit, so PowerShell never started and no prompt was shown.
+    - Scripts now go to a private temporary file. A short launcher checks the file's SHA-256 fingerprint before running it, so the file can't be swapped in the meantime. The file is deleted afterwards.
+    - You'll now see **one** Windows administrator prompt per batch, or none if OpenCrate is already running as administrator.
+    - The Clean up admin locations (Windows Temp, Prefetch, update caches) had the same bug and are fixed too.
+  - **Switches wouldn't change, even when running as administrator.** Windows PowerShell 5.1 handled the list of settings as a single item, so reading and writing preferences silently failed. Fixed for preferences, tweaks and Undo.
+- **Windows tune-up tabs.** Clean up & free space, Optional settings & apps, and Customize preferences are now tabs at the top, styled like the Installed tabs, so there's no more scrolling to the bottom.
+  - The Clean up tab shows how much space it found, and the Optional settings tab shows how many tweaks are applied.
+  - The arrow keys move between tabs.
+- **Light mode:**
+  - App icons that publishers draw on a solid black square (Battle.net, Blender, and others detected automatically) are repainted so the black becomes white and the logo keeps its colours.
+  - The **O** in the logo is now white.
+
+## 1.5.1 — WinUtil-style tweaks, live preferences, DNS & power plans
+
+- **WinUtil-style Windows tweaks.** Modelled on the open-source (MIT) WinUtil project, Windows tune-up now has an engine for system-level changes: machine policies, service start types and Windows commands. Before the first change, every value, registry key and service setting is saved, and **Undo** restores them exactly. All admin-level changes in a batch share **one** administrator prompt, and current-user parts run without elevation.
+  - **Essential:**
+    - Create a restore point (always runs first)
+    - Activity History off, Consumer features off, Telemetry reduced to minimum (DiagTrack and Error Reporting services disabled, Defender untouched)
+    - Location tracking off, Delivery Optimization peer sharing off, Prevent device companion apps, WPBT off
+    - End Task on right-click, Hibernation off, WinSxS component cleanup
+  - **Advanced (caution):**
+    - Background apps off, Storage Sense off, Reserved storage off, Visual effects for best performance, Hardware clock as UTC
+    - Classic right-click menu, Hide Home and Gallery, Notification center off
+    - Teredo off, Prefer IPv4 / Disable IPv6 (mutually exclusive), Edge and Brave debloat via policies
+    - Windows AI (Copilot, Recall, Notepad AI) off
+  - **Recommended selections: Minimal / Standard** presets. Tweaks are split into Essential and Advanced sections with admin, risk and "restart needed" labels.
+- **Customize preferences.** 24 live switches that show how Windows is set right now and change it immediately:
+  - Display & theme: dark theme, BSoD details, sign-in blur, detailed sign-in messages, lock screen, scrollbars
+  - Files & system: file extensions, hidden files, long paths, Game Mode, Num Lock at startup, S3 sleep / Modern Standby network
+  - Start & taskbar: Bing in Start, Start recommendations, Settings home, centred taskbar, search icon, Task View, battery percentage
+  - Input & apps: mouse acceleration, Sticky Keys shortcut, window snapping, new Outlook
+  - Also: **DNS provider** picker (Cloudflare, Google, Quad9, OpenDNS, AdGuard, filtering variants, or automatic), **multiplane overlay** (enabled / compatibility / off), and the **Ultimate Performance** power plan (add or remove).
+- **O&O ShutUp10++** added to the catalog (privacy).
+- Light theme: off switches now use a light track, and checkboxes are white when off and green when on (instead of the system's grey/black box).
+- Fixed: the tune-up summary line and two other texts with quotation marks were not translated in Greek and Spanish.
+- **Not included from WinUtil, on purpose:**
+  - BitLocker disable: decrypts the drive and removes protection.
+  - Adobe URL block list: blocks Adobe's licensing servers.
+  - Microsoft Edge removal: breaks WebView2-based parts of Windows.
+  - "Set services to manual": a blanket change to about 100 services, too broad to undo safely.
+  - Previous Start menu layout: no longer works on current Windows.
+  - RDP unsigned-file warning removal: removes a security warning.
+  - Razer and Logitech folder-permission blocks.
+  - Defender sample-submission change.
+  - OneDrive can be removed from Explore → Installed, and temp files from Clean up & free space.
+
+## 1.5.0 — multi-select categories, cleanup tools, driver & registry guidance
+
+- **Multi-select categories.** Category chips in Explore now toggle, so you can filter the catalog by several categories at once (a check mark shows which are active). "All tools" and "Installed" stay exclusive, and the search box filters within whatever you have selected.
+- **Clean up & free space** (new, at the top of Windows tune-up). Scan to see how much is reclaimable in each safe, well-understood location, then clean only the ones you tick:
+  - %TEMP%, the Windows Temp folder, Prefetch, Recycle Bin, the thumbnail/icon cache, the Windows Update cache and Delivery Optimization files.
+  - Files in use and temporary files touched in the last few minutes are skipped; symbolic links and junctions are never followed; nothing outside the named folders is touched.
+  - Locations that need administrator rights are marked and ask for a single Windows approval; the rest run with no prompt.
+- **Automatic cleanup** (Settings → Automatic cleanup: Off / Weekly / Monthly, default Off). On the chosen schedule, OpenCrate quietly clears only the safe locations that need no admin approval (your %TEMP% folder and the thumbnail cache) when you open the app and the interval has passed. It never clears the registry or admin-level locations automatically.
+- **Registry cleaning.** After researching the real risks, OpenCrate does not ship its own registry deleter — an untested cleaner can break Windows for little benefit. Instead it adds **BleachBit** (open-source, cleans only well-understood entries and writes a restore file first) to the catalog, and a new guide, *Clean your registry safely*, that walks through backing up and using a vetted tool.
+- **Driver updates.** Added **Snappy Driver Installer Origin** (open-source, adware-free) to the Drivers & components category alongside the existing NVIDIA, AMD and Intel tools, plus a guide, *Update your drivers without the junk*, that puts Windows Update and the manufacturer tools first.
+- **Windows 11 on unsupported hardware.** A new guide covers the TPM 2.0 / Secure Boot / CPU bypass (the MoSetup upgrade key, Rufus media, and the Setup-time LabConfig keys) with Microsoft's caveats. It is a guide, not an automation, because it needs system-level changes OpenCrate will not make for you.
+- Greek and Spanish translations cover all of the above.
+
+## 1.4.1 — light theme buttons, dock remove button, centred arrows
+
+- **Light theme:** green buttons (Choose install options, Scan again, Save changes, Start installation and every other primary button) now use white text, with a darker green on hover. The ✦ icon on the companion picks bar is white on its green tile as well.
+- **Dock layout:** the red × that removes an app from the dock now sits fully on top of the icons instead of being cut off by the edge of the dock. Same fix for the collapsed basket in Gallery.
+- **Companion picks:** the arrow that flips when you open or close the menu is now drawn as a shape instead of a text character, so it spins in place around its own centre. Same for the Quick profiles arrow.
+
+## 1.4.0 — layouts, completion alerts, light theme fixes
+
+- **Four layouts to choose from** (Settings → Appearance → Layout, saved like the other appearance options). Everything works the same in every layout; only the arrangement changes.
+  - **Classic** (default): the existing sidebar, card grid and install plan column.
+  - **Dock:** navigation runs across the top and the catalog uses the full width. The install plan becomes a floating dock along the bottom, where picks bundle up as app icons (hover to spread them out, × to remove). The top bar switches to icons when the labels don't fit.
+  - **Rail:** a slim icon rail (hover for names), apps in a dense one-row-per-app list that adapts to narrow space, and a compact install plan column.
+  - **Gallery:** categories listed down the left, large showcase tiles, and a floating install basket bottom-right that shows your picks as icons and expands into the full list.
+  - In Dock, Rail and Gallery, quick profiles open from a Quick profiles button.
+- **Completion alerts:** when a queue of installs or updates finishes, OpenCrate plays a short chime and shows a Windows notification with the results (click it to return to OpenCrate; the taskbar button flashes if the app is in the background). Both can be turned off in Settings → When tasks finish. Both are on by default. Turning the chime on plays a preview. Nothing plays when you cancel a queue yourself.
+- **Light theme fixes:**
+  - Search bars are no longer dark.
+  - Category count pills, tune-up pills and checkboxes now use the light palette.
+  - Outline buttons (How it works, Check for updates, Select all, Cancel, Skip guide and others) no longer look disabled.
+  - Faint text is readable again: tune-up and install-location warnings, the About version details, the guide placeholder, "Strength" notes, tags and library badges.
+  - Notifications inside the app are light in light mode.
+- Clicking the Installed category again when it is already selected returns to All tools.
+
+## 1.3.2 — Installed tabs: updates you choose, companion picks and history
+
+- **Installed now has four tabs:** Apps, Updates, Companion picks and Installation history. All four stay inside the Installed category in Explore, and each tab shows a count.
+- **Companion picks are back** for the apps detected on this PC, with the same add-to-plan and open-links actions as before.
+- **Installation history is back** in its own tab, with group rename, update, repair, uninstall and delete.
+- **Review updates before installing anything.** The Updates tab lists every app with a newer version, showing the installed and available versions side by side. Nothing is updated until you choose. Tick the apps you want (or click a row), then use **Update selected**, or update a single app with its own Update button. Select all and Clear selection are there for convenience. The confirmation lists exactly which apps and versions will change. The old "Update all available" button is replaced by **Review updates**, which opens this tab. The Updates tab is marked with a dot when updates are waiting.
+- The search box under the categories filters whichever Installed tab is open: apps, updates, companion picks or history.
+- Fixed: the companion picks and updates lists now use each app's catalog name and icon.
+
+## 1.3.1 — full translation, one Installed section, one search
+
+- **Full Greek and Spanish translation.** Every part of the interface is translated: navigation, Explore and the catalog (descriptions, notices, tags, companion picks), Windows tune-up, guides, the free library, Settings, About, dialogs, the welcome tour, status and error messages. Product, publisher and brand names stay in their original form. Translations ship with the app (`src/locales/`), so they work offline, apply instantly and send nothing to an online translation service. Switching language takes effect immediately and switching back restores the original English exactly. The raw activity-console log stays in English, because it shows WinGet and PowerShell output verbatim.
+- **One Installed section.** "Installed apps" is gone from the sidebar. Installed is a highlighted category in Explore that shows installed apps as cards (catalog apps and other detected programs), with Scan again, Check for updates and Update all, plus installation history below the cards.
+- **One search box** under the categories searches apps, publishers, tags, companion picks and installation history in every category, including Installed.
+- **Scan in progress:** a highlighted banner under the search box and a pulsing pill in the top bar show while OpenCrate is scanning, so installed states are not mistaken for final.
+- **Console:** minimizing moves the console straight down to the bottom of the window, keeping its horizontal position; restoring opens it upward from there.
+- "Cancel process" is now "Cancel". "Not managed by WinGet" is centred beside its Remove button. The About page's "Stay connected" button labels are centred.
+- Developer note: `tools/i18n/` holds the scripts that extract interface strings and build the locale files. See `tools/i18n/README.md` to update a translation or add a language.
+
+## 1.3.0 — unified Explore and Installed apps
+
+- Installed apps are now part of Explore. A highlighted **Installed** category, placed first in the category row, lists everything detected on this PC with the same scan, update, repair, uninstall, companion-pick and history tools. The sidebar's Installed apps entry opens this category.
+- OpenCrate scans the PC when it starts. Catalog apps that are already installed show their version and **Repair**, **Update** and **Remove** buttons on the card instead of being added to the install plan. Installed apps are left out when a profile or companion picks are added, and are removed from the plan if a scan finds them.
+- The whole card adds or removes an app from the plan; the separate Add to plan button is gone. Cards in the plan are highlighted.
+- The X on the install plan now hides the panel completely so the workspace uses the full width; an Install plan button in the top bar brings it back.
+- The card grid fits as many columns as the window allows (two on narrow windows, four or more on wide ones). Card footers line up, long text wraps instead of overflowing, and companion lists scroll inside the card.
+- Simpler layout: a compact Explore header replaces the large banner, page titles are plain one-line headings, and the editor's starter strip, the "Curated, not crowded" sidebar note and category icons were removed.
+- Settings: the Save changes bar is now at the top of the page and stays visible while scrolling.
+
+## 1.2.6 maintenance (included in 1.3.0)
+
+- Uninstalling OpenCrate now uses Windows Installer for MSI installs and the bundled uninstaller for EXE installs, confirms the cleanup has started before closing, shows its result on top of other windows and writes `%TEMP%\OpenCrate-uninstall.log`.
+- Activity console: can be turned off in Settings (a compact progress bar is shown instead), minimized, and dragged anywhere on screen. Windows tune-up uses the same console.
+- Fixed the layout drifting off-screen at interface scales below 100%.
+- The installed-app list, updates and history refresh automatically after uninstall, repair, update or revert.
+- uBlock Origin links to its official project page.
+- Security, stability and performance fixes: IPC sender checks, navigation locked to OpenCrate's own page, single-instance lock, corrupt-data backup, bounded install log, crash-safe process handling and cleanup of stale temporary downloads.
+
+## 1.2.5 — version-aware uninstall and resilient repair
+
+- Inspect installed versions before Repair and Uninstall. Single-version uninstall passes `--version`; the explicit all-versions action passes `--all-versions`, rescans the package and attempts exact-version cleanup if WinGet leaves side-by-side entries behind. OpenCrate stops if a publisher uninstaller reports user cancellation instead of launching further uninstallers.
+- Mark history entries uninstalled only after the WinGet inventory confirms that no matching version remains, or when a stored exact version has been removed. New install-history rows keep the detected package version and package source.
+- Repair targets the selected exact version. If the normal publisher repair fails, OpenCrate verifies that same version is still available and attempts a forced reinstall to restore missing files and the registered uninstaller. It never silently substitutes the latest version.
+- Recreate a missing recorded per-app destination only when the version-to-folder mapping is unambiguous; avoid reusing one recorded path for several installed versions, never pass an ambiguous saved path from the renderer, and reject drive-root/Windows-directory recovery paths.
+- Keep qBittorrent 5.3.1 recovery behind its SHA-256 and detached PGP signature checks. Add regression tests for side-by-side uninstall remnants, exact-version repair, and safe path selection.
+
+# Changelog
+
+## 1.2.3 — installed scan repair, searchable history and per-app group destinations
+
+- Restored the missing WinGet table parser used by installed and update scans; parsing uses header column offsets rather than whitespace splitting.
+- Added confirmed deletion of an installation-history group without uninstalling or modifying installed software.
+- Added search to Installed software and Installation history.
+- Grouped installs now target a separate subfolder per application inside each selected group directory (for example `E:\GroupA\Firefox` and `E:\GroupA\OBS Studio`).
+- Added consistent hover lift/highlight styling to library, tune-up, settings and folder cards.
+- Reviewed app relocation: OpenCrate does not offer a safe universal move operation for existing desktop apps. The existing UI explains the supported Windows Store and publisher-specific alternatives; no risky folder move is added.
+
+## 1.2.3 — emulation, Android and VR catalogue; whole-card interactions
+
+- Added dedicated **Emulators & Android** and **VR & Mixed Reality** categories. Existing RetroArch, Dolphin, PCSX2 and PPSSPP entries now sit in the emulation category rather than general Gaming & modding.
+- Added xemu (original Xbox), Xenia (Xbox 360), RPCS3 (PS3), Cemu (Wii U), Azahar (3DS), melonDS (DS), Vita3K (PS Vita), DuckStation (PS1) and Eden (Nintendo Switch 1). These are publisher/project downloads; OpenCrate does not distribute game images, BIOS, firmware or keys.
+- Added BlueStacks 5, Google Play Games on PC, LDPlayer, MuMuPlayer, GameLoop, MEmu Play and NoxPlayer as Android gaming options. Google Play Games and GameLoop are clearly described as curated/game-focused platforms rather than general-purpose Android device emulators. Added Google’s Android Studio Emulator as a separate developer/testing option.
+- Added SteamVR, Meta Quest Link, SideQuest, Virtual Desktop Streamer, ALVR, Meta VR Developer Hub, OpenVR Advanced Settings, fpsVR, XSOverlay, LIV and VRChat Creator Companion. Paid Steam/Quest app purchases and headset-side installs are called out separately from their Windows desktop components.
+- Changed the Windows Tune-up navigation and walkthrough/apply icons to a tools symbol, distinct from stars and gears.
+- Explore Tools app cards now respond across their full surface: normal clicks add/remove from the plan, browser-plugin cards open the project page, and nested buttons/companion controls keep their own action. Keyboard activation is supported, and text selection remains available.
+- Free & Open Library cards now open their source when the card body is clicked; the source button remains as an explicit action. Text selection and nested controls are preserved.
+- Settings cards that contain switches now toggle when their descriptive surface is clicked, while switch controls and text selection behave normally. Windows Tune-up keeps full-card selection behavior and preserves the separate Undo button.
+
+## 1.2.1 — folder-group installs, WinRAR and Windows tune-up polish
+
+- Fixed the protected Widgets taskbar fallback: Windows Settings is opened for the manual change, the raw PowerShell `UnauthorizedAccessException` is not shown as an app error, and no registry protection is bypassed.
+- Rebuilt grouped installation as a folder-first assignment workflow. Users create and name a folder under a selected parent, assign currently unassigned WinGet apps, add another folder as required and cannot start until all eligible apps have exactly one created destination.
+- Added monotonically named GroupA…GroupZ, GroupAA… directories, collision checks, custom folder naming and safe in-session renaming. Removing a group releases app assignments but leaves the empty directory on disk.
+- Added WinRAR as a publisher-download catalogue option with RARLAB companion links for themes, custom-theme authoring, localized builds and official utilities; user-contributed binary add-ons are explicitly treated as potentially outdated.
+- Fixed destructive Uninstall group hover text to remain red and removed the walkthrough popup's horizontal scrollbar while allowing the dialog to size naturally to each step's content.
+
+## 1.2.0 — verified downloads, browser plugin catalogue and installed companions
+
+- qBittorrent 5.3.1 now requires the expected installer SHA-256, expected detached-signature SHA-256 and a valid OpenPGP signature verified against the pinned primary-key fingerprint `D8F3DA77AAC6741053599C136E4A2D025B7CC9A2` before launching. The older v3.3.4-only key is not trusted for current releases.
+- Added 30 curated browser plugins in a separate Browser plugins category. Entries open publisher/project pages for user review and are not install-queue items.
+- Added 12 practical daily-use desktop apps, with checked WinGet IDs for Flow Launcher, EarTrumpet, Ditto, LocalSend and Obsidian; the rest use publisher links until their package IDs are confirmed.
+- Added Installed Apps → Companion picks, filtered to catalogue apps that match the detected installed inventory.
+- Completed installation plans now clear automatically. Cancelling a partially processed plan removes completed items while keeping the unfinished remainder.
+
+## 1.1.5 — PowerShell reliability and installed-app scan compatibility
+
+- Suppress PowerShell progress/verbose diagnostic streams, force UTF-8 output without a BOM and keep stdout/stderr separate so CLIXML progress records cannot corrupt JSON parsing.
+- Changed reversible Windows Tune-up actions to a two-phase flow: capture and persist exact prior registry values (including value kind) before making any registry writes; make Undo available whenever a recovery backup exists.
+- Restore original registry value kinds during Undo and verify successful operations instead of reporting success based on an unparsed output string.
+- Handle Windows protection blocking the Widgets taskbar registry write without attempting to bypass UCPD/registry protections; open Windows Taskbar Settings and clearly report that manual action is required.
+- Decode WinGet HRESULT exit codes and progressively retry Installed Apps scanning without optional switches (first `--include-unknown`, then `--disable-interactivity`) when an older App Installer version rejects them.
+- Use a marker-framed PowerShell JSON protocol for uninstall-registry inventory to avoid mixing diagnostic output with data.
+
+
+## 1.1.4 — Windows tune-up expansion and scaled guide layout
+- Expanded Windows Tune-up with additional opt-in current-user inbox-app removals for Copilot, new Outlook for Windows and 3D Viewer.
+- Improved welcome-tour spotlight/dialog positioning across interface zoom levels and viewport sizes; narrowed the first spotlight to one category chip.
+- Improved Local Data path spacing and added DOAB, OpenStax and Europeana as legal book/learning discovery resources.
+
+- Added nine reversible current-user Windows preferences for Spotlight content, Settings suggestions, welcome promotions, third-party recommendations, File Explorer query suggestions/recent items/sync notices, and taskbar controls. Each saves the previous registry state and can be undone from the tune-up card.
+- Added optional current-user removals for Phone Link, Windows Maps, the Microsoft 365 app hub and the legacy Mixed Reality Portal. These are not automatically reversible; they are only removed when present for the current Windows user.
+- Kept Windows Update, Microsoft Defender, Windows Firewall, Security Center and core Windows services outside the debloat actions.
+- Fixed welcome-tour geometry at non-100% interface scales by compensating for the body's CSS zoom when placing the spotlight, scrolling targets and positioning the dialog. Full-width targets now get a centered dialog instead of pushing it to the far edge. Added viewport/resize reflow.
+- Added visible spacing and a separate block treatment between the Local Data path and its explanatory status sentence.
+- Expanded the Free & Open Library with DOAB, OpenStax and Europeana entries as legal academic/open-access and cultural-heritage book discovery sources. Z-Library is not linked because public U.S. Department of Justice filings describe it as an e-book piracy website offering copyrighted works without authorization; the catalog points users to legal alternatives instead.
+
+## 1.1.3 — scan fix, group removal and security picks
+
+- Fixed the installed-app scan crash by initializing the registry-uninstaller cache before any scan or uninstall request.
+- Added a confirmed, interactive **Uninstall group** action to Installation History. It uninstalls only recorded, currently installed WinGet packages, updates their history status, and supports cancellation; publisher-download entries are not falsely treated as managed packages.
+- Replaced the star-like icon in the “Curated, not crowded” sidebar note with a shield and the Windows tune-up navigation icon with a gear.
+- Added Bitdefender Total Security and ESET HOME Security Essential as publisher-download antivirus choices, with subscription and notification caveats.
+
+## 1.1.2 — package reliability and inventory maintenance
+
+- Added a qBittorrent 5.3.1 direct SourceForge download path for the exact current WinGet manifest URL and SHA-256, with redirect restrictions, byte/percentage progress, hash verification, cancellation and interactive installer launch. The same verified path is used for qBittorrent 5.3.1 updates; later versions use WinGet until their manifest is reviewed.
+- Added an installer-URL preflight for WinGet installs and updates. Definitive 404/410/server errors stop before download and offer the publisher page; HEAD-blocked or timed-out checks are logged as inconclusive and WinGet is allowed to continue.
+- Added a shared download-phase inactivity watchdog for WinGet installs, updates and rollbacks, plus clearer SourceForge host detection from the actual installer URL rather than the publisher homepage.
+- Audited current package manifests: WinSCP 6.5.5 and CrystalDiskInfo 9.8.0 also use SourceForge; 7-Zip 25.01 uses 7-zip.org, and MPC-BE's installer uses GitHub Releases. Added a package-download reliability audit document.
+- Rebuilt Installed Apps inventory using WinGet plus the Windows uninstall registry, including package IDs discovered through the update list. Registry-only apps can launch a safely identified MSI/EXE uninstaller; unsafe or unavailable commands open Windows Installed Apps instead.
+- Merged Installed Apps and installation history into one workspace with internal tabs, and retained update availability in the installed inventory.
+- Added a verified OpenCrate local-data move with SHA-256 copy verification, an old-folder backup and restart activation. The in-app uninstaller also cleans tracked OpenCrate-owned backup folders.
+- Added a warning when opening companion links without the required browser/app; extension store links open in the default browser and Stremio picks direct users to install Stremio first.
+- Added a clear warning that moving existing Win32 application folders manually can break their shortcuts, services, updates and uninstall records. OpenCrate does not attempt an unsafe universal app-folder move.
+
+## 1.1.1 — usability and maintenance fixes
+
+- Fixed the installation confirmation appearing behind the installation-options window; the options window now closes while confirmation is shown and returns if the user cancels.
+- Added an Uninstall action to Installed Apps. It uses WinGet's registered uninstaller in interactive mode and requires confirmation.
+- Removed network and disk throughput metrics from the UI and code; the app-count progress indicator remains.
+- Reworked the welcome tour into a side-positioned guide with a green spotlight around the active section. The tour scrolls the active workspace to its target and repositions on window resize.
+
+
+## 1.1.0 — A clearer first run
+
+- Added a brief six-step welcome tour shown automatically on first launch. Users can skip it at any point; completing or skipping stores a persistent completion flag so it does not appear on every startup.
+- Added a one-time replay button under Settings → Help & Guidance. Replaying the tour does not turn it into a startup-every-time setting.
+- Made Explore companion picks a prominent button-like call to action on catalog cards, with a clear count of available options and a supporting description.
+- Changed the window layout to a fixed-height app shell: the sidebar and install-plan panel remain in place, while only the active workspace section scrolls. The right-side plan and sidebar scrollbars are hidden.
+
+## 1.0.0 BETA
+
+- Appearance preferences (theme, scale, text size, density and language) are now staged and only applied after Save changes.
+- Navigating away from Settings with pending appearance changes asks users to Save & leave, Leave without saving, or Stay here.
+- GitHub release checks are hardcoded to `Vasilakious/OpenCrate` and include prereleases, with semantic-version comparison for beta tags.
+- Community Discord is hardcoded to `https://discord.gg/N3aQmxWYVr`; the app tries the Discord desktop protocol, then the web invite, with a copy-link fallback.
+- Added Windows x64 NSIS EXE and MSI installer targets with desktop and Start Menu shortcuts. The EXE is a one-click per-user installer; the MSI is a per-user Windows Installer wizard. Both preserve the user data directory on ordinary installer removal.
+- Added a Windows GitHub Actions release workflow to build installers and attach them to tagged prereleases or stable releases according to the tag.
+
+## 0.5.0 — Maintenance, icons, books & system components
+
+- Added an OpenCrate uninstall workflow that removes app-owned per-user data, Chromium session/cache data and logs; optional preservation keeps only interface, language, consent and saved-link preferences for a future redownload. Windows auto-start is disabled because the old program path is removed. Program-folder removal is guarded by an app-root identity check and runs after the app exits; a final Windows dialog reports success or a cleanup failure. Other applications installed from OpenCrate and user-selected install folders are intentionally left untouched. Previously applied Windows tune-up changes are not automatically reversed; reversible registry changes should be undone from Windows tune-up before uninstall if restoration is desired, and removed inbox apps must be reinstalled separately.
+- Added an OpenCrate health check: validates release SHA-256 manifest coverage, runtime/package files, and (in source mode) launchers, dependency-repair scripts and icon assets; checks JavaScript syntax, catalog uniqueness and recommendation targets, package metadata, local data access, WinGet and the Electron runtime. Corrupted local settings are backed up before defaults are restored.
+- Added a dependency repair script that reinstalls npm dependencies and the Electron runtime without removing user data. Program-file checksum failures require extracting a fresh release; they are not silently overwritten.
+- App cards try several publisher-hosted favicon/logo paths over HTTPS and fall back to the existing letter mark when no usable icon is exposed. GitHub-hosted projects may display GitHub's favicon.
+- Added publisher/WinGet source checks and clearer failures when a package disappears, is renamed/deprecated or the source is unreachable. Selected HEAD-blocked responses are retried with a minimal GET, and failed installs/updates offer the publisher page as a fallback.
+- Added Books & reading tools: Thorium Reader, FBReader, KOReader, Koodo Reader and Kindle for PC; expanded legal/public-domain book and audiobook sources. Z-Library is not included because it is identified by U.S. authorities as an ebook piracy site.
+- Added MediaInfo, LAV Filters, FFmpeg, Visual C++ runtime, .NET Desktop Runtime, legacy DirectX, OpenAL Soft and official GPU driver utility links. Corrected the MKV/AC3 guidance: MKV is a container; VLC includes its own decoders, while LAV Filters are an optional DirectShow component. AC3Filter is marked legacy (last listed release 2013).
+- Added Vencord as an advanced Discord customization option with an explicit Discord Terms of Service and compatibility warning.
+- Added a Community Discord button and settings field for the server invite. The button tries the desktop Discord protocol first, then the web invite, and copies the link if both fail.
+
+## Earlier releases
+
+See the README and previous release notes bundled with the earlier source ZIPs for 0.3.x and 0.4.0 changes.
+
+
+## 1.0.0 BETA - Windows installer build hotfix
+
+- Removed unsupported `win.publisherName` from the electron-builder v26 Windows options.
+- Pinned electron-builder to 26.18.1.
+- Split the EXE and MSI builds into explicit x64 target commands.
+- Added a narrowly version-pinned npm install-script approval for `electron-winstaller@5.4.0`.
+- Improved build-script output checks and troubleshooting guidance.
+
+## 1.1.2 — 2026-11-25
+- Added a download-phase inactivity watchdog for WinGet installers, upgrades and rollbacks; stalled downloads now fail with an actionable message instead of hanging indefinitely.
+- Added a qBittorrent 5.3.1 direct SourceForge downloader using the exact WinGet manifest URL and SHA-256, with visible progress, redirect restrictions, hash verification, cancellation and interactive installer launch. The same verified path is used for qBittorrent 5.3.1 updates.
+- Added a live installer-URL preflight for WinGet installs and updates: definitive 404/410/server errors stop before install and offer the publisher page; HEAD-blocked or timed-out checks are logged as inconclusive and WinGet is allowed to continue.
+- Added SourceForge host detection in WinGet package metadata and a visible note for known slow SourceForge download routes.
+- Hardened WinGet table parsing for ANSI output, BOMs, case variations and changing column spacing.
+- Added Windows uninstall-registry inventory fallback and merged package IDs from the independent upgrade list so Installed Apps is populated even when WinGet's full-list output format changes.
+- Added verified local-data relocation to a user-selected folder, with a retained old-folder backup and restart to activate the new path. The in-app uninstaller tracks and removes OpenCrate-owned backup folders as well as the active data folder.
+- Added preflight warnings when browser extensions or app-specific companion links are opened before the host app is detected.
+- Combined Installed Apps and installation history into one workspace with internal tabs.
+- Kept third-party application files untouched when relocating OpenCrate's own data.

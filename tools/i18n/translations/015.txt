@@ -1,0 +1,97 @@
+1804¦Περιβάλλον με έμφαση στα παιχνίδια και υποστηριζόμενο κατάλογο, όχι πλήρης γενικός εξομοιωτής συσκευής Android. Ελέγξτε την τρέχουσα συμβατότητα κάθε παιχνιδιού και τους όρους του εκδότη.¦Un entorno centrado en juegos con un catálogo compatible, no un emulador completo de dispositivo Android. Revisa la compatibilidad actual de cada juego y las condiciones del editor.
+1805¦¦
+1806¦Εξομοιωτής Android¦Emulador de Android
+1807¦Εξομοιωτής Android για Windows με αντιστοίχιση πληκτρολογίου, υποστήριξη πολλαπλών instances και επιλογές για παιχνίδια και εφαρμογές κινητού στον υπολογιστή.¦Emulador de Android para Windows con asignación de teclado, varias instancias y opciones para ejecutar juegos y aplicaciones móviles en el escritorio.
+1808¦Ευέλικτη διαμόρφωση πολλαπλών instances για ξεχωριστά παιχνίδια ή λογαριασμούς.¦Configuración flexible de varias instancias para juegos o cuentas separados.
+1809¦Ο εκδότης δηλώνει ότι το δωρεάν λογισμικό μπορεί να περιέχει διαφημίσεις. Ελέγξτε τις επιλογές του προγράμματος εγκατάστασης και τις ρυθμίσεις ιδιωτικότητας πριν συνεχίσετε.¦El editor indica que el software gratuito puede contener anuncios. Revisa las opciones del instalador y la configuración de privacidad antes de continuar.
+1810¦πολλαπλές instances¦varias instancias
+1811¦Εξομοιωτής Android για Windows για παιχνίδια και εφαρμογές, με χειρισμό πληκτρολογίου/gamepad, μακροεντολές και πολλαπλές instances Android.¦Emulador de Android para Windows para juegos y aplicaciones, con controles de teclado y mando, macros y varias instancias de Android.
+1812¦Ένα εναλλακτικό περιβάλλον παιχνιδιών Android με πολλαπλές instances και αντιστοίχιση χειρισμού.¦Un entorno alternativo de juegos Android con varias instancias y asignación de controles.
+1813¦Χρησιμοποιήστε μόνο τον τομέα του εκδότη που εμφανίζεται εδώ. Οι οδηγίες εγκατάστασης του εκδότη αναφέρουν ότι μπορεί να εμφανιστούν προαιρετικές προσφορές· απορρίψτε ό,τι δεν θέλετε. Μην απενεργοποιείτε λειτουργίες ασφαλείας των Windows για να λειτουργήσει ένας εξομοιωτής.¦Usa solo el dominio del editor que se muestra aquí. Su guía de instalación indica que pueden aparecer ofertas opcionales; rechaza lo que no quieras. No desactives funciones de seguridad de Windows para que funcione un emulador.
+1814¦αντιστοίχιση πληκτρολογίου¦asignación de teclado
+1815¦Εργαλεία ανάπτυξης Android¦Kit de desarrollo de Android
+1816¦Το επίσημο περιβάλλον ανάπτυξης Android της Google περιλαμβάνει το Android Emulator για δημιουργία εικονικών συσκευών Android και δοκιμή εφαρμογών σε διάφορα προφίλ συσκευών και επίπεδα API.¦El entorno oficial de desarrollo de Android de Google incluye Android Emulator para crear dispositivos Android virtuales y probar aplicaciones con distintos perfiles de dispositivo y niveles de API.
+1817¦Ταιριάζει σε ανάπτυξη, δοκιμές και εντοπισμό σφαλμάτων εφαρμογών, όχι σε απλό παιχνίδι κινητού.¦Más adecuado para desarrollar, probar y depurar aplicaciones que para jugar de forma casual.
+1818¦Για προγραμματιστές και απαιτητικό σε πόρους. Η Google προτείνει 16 GB RAM για άνετη χρήση του Android Emulator· εγκαταστήστε εικόνες εικονικών συσκευών μέσω του SDK Manager του Android Studio.¦Orientado a desarrolladores y exigente en recursos. Google recomienda 16 GB de RAM para usar Android Emulator con comodidad; instala las imágenes de dispositivos virtuales desde el SDK Manager de Android Studio.
+1819¦¦
+1820¦δοκιμές¦pruebas
+1821¦εικονική συσκευή¦dispositivo virtual
+1822¦Αποδοτικό εργαλείο αποκλεισμού περιεχομένου με λίστες φίλτρων και ρυθμίσεις ανά ιστότοπο. Το πλήρες uBlock Origin ταιριάζει καλύτερα στο Firefox· οι χρήστες Chrome πρέπει να επιλέξουν το uBlock Origin Lite.¦Bloqueador de contenido eficiente con listas de filtros y controles por sitio. El uBlock Origin completo encaja mejor con Firefox; quien use Chrome debería elegir uBlock Origin Lite.
+1823¦αποκλεισμός¦bloqueo
+1824¦Αποκλεισμός περιεχομένου¦Bloqueador de contenido
+1825¦Η έκδοση Manifest V3 του uBlock Origin για τρέχοντα προγράμματα περιήγησης Chromium. Χρησιμοποιεί το εγγενές δηλωτικό φιλτράρισμα του προγράμματος περιήγησης· ελέγξτε τη λειτουργία φιλτραρίσματος και τα δικαιώματα μετά την εγκατάσταση.¦La versión Manifest V3 de uBlock Origin para los navegadores Chromium actuales. Usa el filtrado declarativo nativo del navegador; revisa su modo de filtrado y sus permisos tras instalarlo.
+1826¦Για το Firefox, το πλήρες uBlock Origin παραμένει η πιο ικανή προεπιλογή. Χρησιμοποιήστε το Lite όπου το πρόγραμμα περιήγησης απαιτεί Manifest V3· επαληθεύστε ότι ο εκδότης είναι ο Raymond Hill (gorhill) στο επίσημο κατάστημα.¦En Firefox, el uBlock Origin completo sigue siendo la opción más capaz. Usa Lite cuando el navegador exija Manifest V3; comprueba que el editor sea Raymond Hill (gorhill) en la tienda oficial.
+1827¦¦
+1828¦ιχνηλάτες¦rastreadores
+1829¦Εναλλακτικό φίλτρο διαφημίσεων και ιχνηλατών. Επιλέξτε ένα κύριο εργαλείο αποκλεισμού αντί να συνδυάζετε πολλά.¦Filtro alternativo de anuncios y rastreadores. Elige un bloqueador principal en lugar de acumular varios.
+1830¦Τμήματα παράλειψης από την κοινότητα για χορηγικά μηνύματα, εισαγωγές και άλλα μέρη βίντεο YouTube.¦Segmentos para saltar enviados por la comunidad: patrocinios, intros y otras partes de vídeos de YouTube.
+1831¦¦
+1832¦Δημιουργεί ρυθμιζόμενα σκούρα θέματα για ιστοτόπους· ορισμένες σελίδες μπορεί να χρειάζονται ρύθμιση ανά ιστότοπο.¦Crea temas oscuros ajustables para sitios web; algunas páginas pueden necesitar ajustes por sitio.
+1833¦εμφάνιση¦apariencia
+1834¦Εφαρμόζει αυτόματα τις αποθηκευμένες επιλογές σε υποστηριζόμενα παράθυρα συγκατάθεσης cookies. Ελέγξτε τις επιλογές και τα δικαιώματα ιστοτόπων.¦Aplica automáticamente las opciones guardadas en los avisos de consentimiento de cookies compatibles. Revisa las opciones y los permisos del sitio.
+1835¦¦
+1836¦Προσθέτει χειριστήρια αναπαραγωγής, ταχύτητα, προεπιλογές ποιότητας και ρυθμίσεις εμφάνισης για το YouTube.¦Añade controles del reproductor, velocidad de reproducción, calidad predeterminada y ajustes de apariencia para YouTube.
+1837¦Ενσωμάτωση διαχειριστή κωδικών στο πρόγραμμα περιήγησης. Επιβεβαιώστε τον εκδότη και συνδέστε τη με τον λογαριασμό Bitwarden ή τον δικό σας διακομιστή.¦Integración del gestor de contraseñas en el navegador. Confirma el editor y vincúlala con tu cuenta de Bitwarden o tu servidor autoalojado.
+1838¦λογαριασμοί¦cuentas
+1839¦Μαθαίνει να αποκλείει ιχνηλάτες τρίτων με βάση την παρατηρούμενη συμπεριφορά. Αποφύγετε τη χρήση πολλών εργαλείων αποκλεισμού χωρίς λόγο.¦Aprende a bloquear rastreadores de terceros según su comportamiento. Evita usar varios bloqueadores sin motivo.
+1840¦παρακολούθηση¦rastreo
+1841¦Βοήθεια γραμματικής και ορθογραφίας σε υποστηριζόμενους ιστοτόπους και πεδία κειμένου· ορισμένοι προχωρημένοι έλεγχοι χρησιμοποιούν online υπηρεσία.¦Ayuda con gramática y ortografía en sitios web y campos de texto compatibles; algunas comprobaciones avanzadas usan un servicio en línea.
+1842¦γραφή¦escritura
+1843¦Αποθηκεύστε μια ιστοσελίδα και τους πόρους της σε ένα αρχείο HTML για ανάγνωση εκτός σύνδεσης ή αρχειοθέτηση.¦Guarda una página web y sus recursos en un solo archivo HTML para leerla sin conexión o archivarla.
+1844¦Εμφανίζει εκτιμήσεις της κοινότητας για τα dislikes· τα δεδομένα δεν είναι επίσημη μέτρηση του YouTube και μπορεί να είναι ελλιπή.¦Muestra el número de «no me gusta» estimado por la comunidad; no es una métrica oficial de YouTube y puede estar incompleto.
+1845¦Προσθέτει συντομεύσεις πληκτρολογίου και χειριστήρια στην οθόνη για αλλαγή ταχύτητας αναπαραγωγής βίντεο HTML5.¦Añade atajos de teclado y controles en pantalla para cambiar la velocidad de reproducción de vídeos HTML5.
+1846¦Διαχωρίστε cookies και συνδέσεις σε ονομασμένα containers για να κρατάτε χωριστά εργασία, αγορές και προσωπικές συνεδρίες.¦Separa cookies e inicios de sesión en contenedores con nombre para mantener aparte el trabajo, las compras y lo personal.
+1847¦οργάνωση¦organización
+1848¦Καταγράψτε βιβλιογραφικές αναφορές και έγγραφα web σε μια ερευνητική βιβλιοθήκη Zotero.¦Guarda referencias bibliográficas y documentos web en una biblioteca de investigación de Zotero.
+1849¦παραπομπές¦citas
+1850¦Συνδέει υποστηριζόμενα προγράμματα περιήγησης με τον διαχειριστή κωδικών KeePassXC για αυτόματη συμπλήρωση. Απαιτεί το KeePassXC και ρητή έγκριση της ενσωμάτωσης.¦Conecta los navegadores compatibles con el gestor de contraseñas KeePassXC para autocompletar credenciales. Requiere KeePassXC y aprobar explícitamente la integración con el navegador.
+1851¦Αποθηκεύστε, προσθέστε ετικέτες και αναζητήστε σελιδοδείκτες σε όλες τις συσκευές με συλλογές και προεπισκοπήσεις. Οι προαιρετικές λειτουργίες cloud απαιτούν λογαριασμό.¦Guarda, etiqueta y busca marcadores en todos tus dispositivos con colecciones y vistas previas de páginas. Las funciones en la nube opcionales requieren una cuenta.
+1852¦σελιδοδείκτες¦marcadores
+1853¦Μετατρέψτε ένα γεμάτο παράθυρο σε λίστα καρτελών που μπορείτε να επαναφέρετε αργότερα. Ελέγξτε τις ρυθμίσεις συγχρονισμού και δεδομένων.¦Convierte una ventana llena de pestañas en una lista que puedes restaurar después. Revisa sus ajustes de sincronización y datos.
+1854¦μνήμη¦memoria
+1855¦Αποθηκεύστε, διαχειριστείτε και επαναφέρετε συνεδρίες καρτελών, με προγραμματισμένα αντίγραφα και επιλογές εξαγωγής.¦Guarda, gestiona y restaura sesiones de pestañas, con copias programadas y opciones de exportación.
+1856¦Διαχειριστής userscripts για προχωρημένη προσαρμογή του προγράμματος περιήγησης. Εγκαθιστάτε σενάρια μόνο από πηγές που εμπιστεύεστε και ελέγξτε σε τι έχουν πρόσβαση.¦Gestor de userscripts para personalizar el navegador a fondo. Instala solo scripts de fuentes de confianza y revisa a qué pueden acceder.
+1857¦¦
+1858¦Εφαρμόστε προσαρμοσμένα στυλ CSS σε ιστοτόπους. Τα στυλ χρήστη επηρεάζουν την εμφάνιση των σελίδων και ίσως χρειάζονται συντήρηση.¦Aplica estilos CSS personalizados a sitios web. Los estilos de usuario cambian el aspecto de las páginas y pueden necesitar mantenimiento.
+1859¦Προσαρμόσιμη σελίδα νέας καρτέλας με ρολόγια, φόντα, widgets και προαιρετικές ενσωματώσεις.¦Página de nueva pestaña personalizable con relojes, fondos, widgets e integraciones opcionales.
+1860¦νέα καρτέλα¦nueva pestaña
+1861¦Ευέλικτα χρονικά όρια και προγράμματα αποκλεισμού ιστοτόπων για λιγότερους περισπασμούς. Ρυθμίστε τους κανόνες προσεκτικά ώστε να μην κλειδωθείτε έξω από απαραίτητους ιστοτόπους.¦Límites de tiempo y horarios de bloqueo flexibles para reducir distracciones. Configura las reglas con cuidado para no bloquearte el acceso a sitios esenciales.
+1862¦συγκέντρωση¦concentración
+1863¦ευεξία¦bienestar
+1864¦Λεπτομερής έλεγχος σεναρίων και ενεργού περιεχομένου για προχωρημένους χρήστες· ο αποκλεισμός σεναρίων μπορεί να χαλάσει λειτουργίες ιστοτόπων μέχρι να ρυθμιστεί.¦Control detallado de scripts y contenido activo para usuarios avanzados; bloquear scripts puede romper funciones de los sitios hasta que lo configures.
+1865¦Αφαιρεί γνωστές παραμέτρους παρακολούθησης από τις διευθύνσεις καθώς περιηγείστε και αντιγράφετε συνδέσμους.¦Elimina de las URL los parámetros de rastreo conocidos mientras navegas y copias enlaces.
+1866¦σύνδεσμοι¦enlaces
+1867¦Αφαιρεί αυτόματα τα cookies από κλειστές καρτέλες με βάση ρυθμιζόμενους κανόνες· προσθέστε εξαιρέσεις για ιστοτόπους όπου θέλετε να μένετε συνδεδεμένοι.¦Elimina automáticamente las cookies de las pestañas cerradas según reglas configurables; añade excepciones para los sitios en los que quieras seguir con la sesión iniciada.
+1868¦Εμφανίζει τις καρτέλες σε κάθετο δέντρο που συμπτύσσεται, χρήσιμο για έρευνα με σχετικές σελίδες.¦Muestra las pestañas en un árbol vertical plegable, útil para sesiones de investigación con páginas relacionadas.
+1869¦Πλοήγηση με πληκτρολόγιο και χειρισμός του προγράμματος περιήγησης εμπνευσμένα από το Vim. Ορισμένοι χρήστες ίσως προτιμούν την πλοήγηση με ποντίκι.¦Navegación por teclado y controles del navegador inspirados en Vim. Algunas personas pueden preferir navegar con el ratón.
+1870¦πληκτρολόγιο¦teclado
+1871¦Αναστέλλει ανενεργές καρτέλες για να μειώσει τη χρήση μνήμης· ορίστε εξαιρέσεις για καρτέλες που εκτελούν σημαντικές εργασίες στο παρασκήνιο.¦Suspende las pestañas inactivas para reducir el uso de memoria; configura excepciones para pestañas con tareas importantes en segundo plano.
+1872¦Ανάγνωση κειμένου σε ομιλία για ιστοσελίδες, χρήσιμη για διόρθωση κειμένων και ακρόαση μεγάλων άρθρων.¦Lector de texto a voz para páginas web, útil para revisar textos y escuchar artículos largos.
+1873¦κείμενο σε ομιλία¦texto a voz
+1874¦Το Firefox χρησιμοποιεί το uBlock Origin· τα προγράμματα περιήγησης Chromium οδηγούνται στην καταχώριση Manifest V3 του uBlock Origin Lite.¦Firefox usa uBlock Origin; los navegadores Chromium se dirigen a la ficha Manifest V3 de uBlock Origin Lite.
+1875¦ΕΠΕΚΤΑΣΗ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ¦EXTENSIÓN DEL NAVEGADOR
+1876¦Εναλλακτική επέκταση για φιλτράρισμα διαφημίσεων και ιχνηλατών. Ελέγξτε τις ρυθμίσεις φίλτρων και ιδιωτικότητας μετά την εγκατάσταση.¦Extensión alternativa para filtrar anuncios y rastreadores. Revisa los ajustes de filtros y privacidad tras instalarla.
+1877¦Παραλείψεις από την κοινότητα για χορηγικά τμήματα, εισαγωγές και άλλα τμήματα που υποβάλλουν οι χρήστες στο YouTube.¦Saltos colaborativos de patrocinios, intros y otros segmentos enviados por usuarios en YouTube.
+1878¦Δημιουργεί ρυθμιζόμενα σκούρα θέματα για ιστοτόπους.¦Crea temas oscuros configurables para sitios web.
+1879¦Εφαρμόζει αυτόματα επιλογές ιδιωτικότητας σε υποστηριζόμενα παράθυρα συγκατάθεσης cookies· ελέγξτε τις επιλογές και τα δικαιώματά του.¦Aplica automáticamente opciones de privacidad en los avisos de cookies compatibles; revisa sus opciones y permisos.
+1880¦Επιπλέον χειριστήρια αναπαραγωγής, ταχύτητα, προεπιλογές ποιότητας και επιλογές εμφάνισης.¦Controles extra del reproductor, velocidad de reproducción, calidad predeterminada y opciones de apariencia.
+1881¦Ενσωμάτωση διαχειριστή κωδικών στο πρόγραμμα περιήγησης. Εγκαταστήστε μόνο από την επίσημη καταχώριση στο κατάστημα και επαληθεύστε τον εκδότη.¦Integración del gestor de contraseñas en el navegador. Instálala solo desde la ficha oficial de la tienda y comprueba el editor.
+1882¦Επέκταση ιδιωτικότητας του EFF που μαθαίνει να αποκλείει ιχνηλάτες τρίτων.¦Extensión de privacidad de la EFF que aprende a bloquear rastreadores de terceros.
+1883¦Βοήθεια γραμματικής και ορθογραφίας σε υποστηριζόμενους ιστοτόπους και πεδία κειμένου.¦Ayuda con gramática y ortografía en sitios web y campos de texto compatibles.
+1884¦Αποθηκεύστε μια πλήρη ιστοσελίδα ως ένα αρχείο HTML για αναφορά εκτός σύνδεσης.¦Guarda una página web completa como un solo archivo HTML para consultarla sin conexión.
+1885¦Επικάλυψη με εκτιμήσεις της κοινότητας για τα dislikes του YouTube· τα δεδομένα τρίτων μπορεί να είναι ελλιπή.¦Superposición con el número estimado de «no me gusta» en YouTube; los datos de terceros pueden estar incompletos.
+1886¦Συντομεύσεις πληκτρολογίου και χειριστήρια στην οθόνη για την ταχύτητα αναπαραγωγής βίντεο HTML5.¦Atajos de teclado y controles en pantalla para la velocidad de reproducción de vídeos HTML5.
+1887¦Διαχωρίστε συνδέσεις ιστοτόπων και cookies σε containers του Firefox. Μόνο για Firefox.¦Separa los inicios de sesión y las cookies en contenedores de Firefox. Solo para Firefox.
+1888¦Αποθηκεύστε αναφορές και έγγραφα web στο Zotero με ένα κλικ.¦Guarda referencias y documentos web en Zotero con un clic.
+1889¦Ένα χρήσιμο συνοδευτικό στην ίδια ροή εργασίας.¦Un complemento útil en el mismo flujo de trabajo.
+1890¦Χειρίζεται συμπιεσμένα αρχεία που συναντάτε συχνά κατά την εγκατάσταση και τη διαχείριση αρχείων.¦Gestiona los archivos comprimidos habituales al instalar programas y organizar archivos.
+1891¦Τροποποίηση του προγράμματος από την κοινότητα με υποστήριξη πρόσθετων/θεμάτων. Παραβιάζει τους όρους του Discord για τροποποίηση προγράμματος· χρησιμοποιήστε τη με δική σας ευθύνη.¦Modificación del cliente creada por la comunidad con soporte de complementos y temas. Infringe las condiciones de Discord sobre modificar el cliente; úsala bajo tu responsabilidad.
+1892¦ΓΙΑ ΠΡΟΧΩΡΗΜΕΝΟΥΣ · ΚΙΝΔΥΝΟΣ ΟΡΩΝ ΧΡΗΣΗΣ¦AVANZADO · RIESGO PARA LAS CONDICIONES
+1893¦Επίσημες οδηγίες του έργου για χρήση στο πρόγραμμα περιήγησης. Οι λειτουργίες web διαφέρουν από την έκδοση υπολογιστή.¦Instrucciones oficiales del proyecto para usarlo en el navegador. Las funciones web difieren de la versión de escritorio.
+1894¦Διαχειριστής userscripts που απαιτείται για ορισμένες προσαρμογές· ελέγξτε κάθε σενάριο ξεχωριστά.¦Gestor de userscripts necesario para algunas personalizaciones del navegador; revisa cada script por separado.
+1895¦ΕΡΓΑΛΕΙΟ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ¦HERRAMIENTA DEL NAVEGADOR
+1896¦Μετατρέψτε προσωπικά πολυμέσα για άλλες συσκευές.¦Convierte tu contenido multimedia para otros dispositivos.
+1897¦Εξετάστε και κάντε remux αρχεία MKV.¦Inspecciona y remultiplexa archivos MKV.
+1898¦Δημιουργήστε και συγχρονίστε υπότιτλους.¦Crea y sincroniza subtítulos.
+1899¦Εναλλακτικό ελαφρύ πρόγραμμα αναπαραγωγής.¦Reproductor ligero alternativo.
+1900¦Κέντρο πολυμέσων με επίσημο κατάλογο και πρόσθετα υποτίτλων.¦Centro multimedia con catálogo oficial y complementos de subtítulos.

@@ -1,0 +1,41 @@
+2564¦Ενότητες εγκατεστημένων¦Secciones de instaladas
+2565¦¦
+2566¦Εφαρμογές¦Aplicaciones
+2567¦Ενημερώσεις¦Actualizaciones
+2568¦Συνοδευτικές επιλογές¦Recomendaciones complementarias
+2569¦Διαθέσιμες ενημερώσεις¦Actualizaciones disponibles
+2570¦Ελέγξτε για ενημερώσεις για να δείτε ποιες εφαρμογές έχουν νεότερη έκδοση.¦Busca actualizaciones para ver qué aplicaciones tienen una versión más reciente.
+2571¦Έλεγχος για ενημερώσεις ↻¦Buscar actualizaciones ↻
+2572¦Ενημέρωση επιλεγμένων¦Actualizar seleccionadas
+2573¦Τίποτα δεν ενημερώνεται μέχρι να το επιλέξετε. Τσεκάρετε τις εφαρμογές που θέλετε και πατήστε Ενημέρωση επιλεγμένων ή ενημερώστε μία εφαρμογή με το δικό της κουμπί Ενημέρωση. Τα προγράμματα εγκατάστασης των εκδοτών μπορεί και πάλι να ζητήσουν επανεκκίνηση των Windows.¦No se actualiza nada hasta que tú lo elijas. Marca las aplicaciones que quieras y usa Actualizar seleccionadas, o actualiza una sola con su propio botón Actualizar. Los instaladores de los editores pueden pedir igualmente reiniciar Windows.
+2574¦Συνοδευτικές επιλογές για τις εγκατεστημένες εφαρμογές σας¦Recomendaciones complementarias para tus aplicaciones instaladas
+2575¦Εμφανίζονται μόνο για εφαρμογές που εντοπίστηκαν σε αυτόν τον υπολογιστή. Τα εργαλεία υπολογιστή μπορούν να προστεθούν στο σχέδιο εγκατάστασης· οι επεκτάσεις και οι ενσωματώσεις ανοίγουν τις επίσημες σελίδες τους.¦Solo aparecen para aplicaciones detectadas en este PC. Las herramientas de escritorio se pueden añadir a tu plan de instalación; las extensiones e integraciones abren sus páginas oficiales.
+2576¦Σαρώστε τις εγκατεστημένες εφαρμογές για να ανακαλύψετε συνοδευτικές επιλογές.¦Analiza las aplicaciones instaladas para descubrir recomendaciones complementarias.
+2577¦Έλεγχος ενημερώσεων ({0})¦Revisar actualizaciones ({0})
+2578¦Αναζήτηση νεότερων εκδόσεων στο WinGet…¦Buscando versiones más recientes en WinGet…
+2579¦{0} εφαρμογές έχουν διαθέσιμη ενημέρωση. Επιλέξτε ποιες θα ενημερωθούν.¦{0} aplicaciones tienen una actualización disponible. Elige cuáles actualizar.
+2580¦Όλες οι εφαρμογές που διαχειρίζεται το WinGet είναι ενημερωμένες.¦Todas las aplicaciones gestionadas por WinGet están al día.
+2581¦Ενημέρωση επιλεγμένων ({0})¦Actualizar seleccionadas ({0})
+2582¦Έλεγχος για ενημερώσεις…¦Buscando actualizaciones…
+2583¦Δεν υπάρχουν διαθέσιμες ενημερώσεις. Όλα όσα διαχειρίζεται το WinGet είναι ενημερωμένα.¦No hay actualizaciones disponibles. Todo lo que gestiona WinGet está al día.
+2584¦Δεν έχει γίνει έλεγχος ακόμη. Πατήστε Έλεγχος για ενημερώσεις.¦Todavía no se han buscado actualizaciones. Usa Buscar actualizaciones.
+2585¦Καμία ενημέρωση δεν ταιριάζει με την αναζήτησή σας.¦Ninguna actualización coincide con tu búsqueda.
+2586¦Νεότερη έκδοση¦Versión más reciente
+2587¦νεότερη έκδοση¦versión más reciente
+2588¦Ενημέρωση {0} επιλεγμένων εφαρμογών;¦¿Actualizar {0} aplicaciones seleccionadas?
+2591¦Έλεγχος μία προς μία¦Revisar una por una
+2592¦Το OpenCrate εμφανίζει συνοδευτικές επιλογές μόνο για εφαρμογές που βρίσκει σε αυτόν τον υπολογιστή.¦OpenCrate solo muestra recomendaciones complementarias para aplicaciones que encuentra en este PC.
+2593¦Σαρώστε πρώτα το εγκατεστημένο λογισμικό¦Analiza primero el software instalado
+2594¦Σάρωση εγκατεστημένων εφαρμογών ↻¦Analizar aplicaciones instaladas ↻
+2595¦Καμία εγκατεστημένη εφαρμογή ή συνοδευτική επιλογή δεν ταιριάζει με την αναζήτησή σας.¦Ninguna aplicación instalada ni recomendación coincide con tu búsqueda.
+2596¦Καμία από τις εφαρμογές αυτού του υπολογιστή δεν έχει ακόμη συνοδευτικές επιλογές.¦Ninguna de las aplicaciones de este PC tiene recomendaciones complementarias todavía.
+2597¦{0} εγκατεστημένες εφαρμογές με συνοδευτικές επιλογές¦{0} aplicaciones instaladas con recomendaciones complementarias
+2598¦Επιλέξτε συνοδευτικά εργαλεία υπολογιστή για να τα προσθέσετε στο σχέδιο εγκατάστασης ή ανοίξτε τις επίσημες σελίδες για επεκτάσεις και ενσωματώσεις.¦Selecciona complementos de escritorio para añadirlos a tu plan de instalación, o abre las páginas oficiales de extensiones e integraciones.
+2599¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{2}¦INSTALADA{2}
+2600¦{3} ΕΠΙΛΟΓΕΣ¦{3} OPCIONES
+2601¦Η επισημασμένη κατηγορία «Εγκατεστημένα» δείχνει το λογισμικό που εντοπίστηκε σε αυτόν τον υπολογιστή. Οι καρτέλες της δείχνουν τις εφαρμογές σας, τις διαθέσιμες ενημερώσεις (επιλέγετε ποιες θα εγκατασταθούν), συνοδευτικές επιλογές για τις εφαρμογές σας και το ιστορικό εγκαταστάσεων.¦La categoría destacada Instaladas muestra el software detectado en este PC. Sus pestañas muestran tus aplicaciones, las actualizaciones disponibles (eliges cuáles instalar), recomendaciones complementarias para tus aplicaciones y tu historial de instalación.
+2603¦¦
+2604¦¦
+2605¦Η αποθηκευμένη συγκατάθεσή σας για κίνδυνο επανεκκίνησης είναι ενεργή, οπότε το OpenCrate θα ενημερώσει αυτές τις εφαρμογές τη μία μετά την άλλη χωρίς να ρωτήσει ξανά.\n\nΕφαρμογές για ενημέρωση:\n{0}\n\n{1}¦Tu consentimiento guardado sobre el riesgo de reinicio está activado, así que OpenCrate actualizará estas aplicaciones una tras otra sin volver a preguntar.\n\nAplicaciones que se actualizarán:\n{0}\n\n{1}
+2606¦Το OpenCrate θα σας ρωτήσει πριν από κάθε ενημέρωση, ώστε να μπορείτε ακόμη να παραλείψετε όποια θέλετε.\n\nΕφαρμογές για ενημέρωση:\n{0}\n\n{1}¦OpenCrate te preguntará antes de cada actualización, así que aún puedes omitir cualquiera de ellas.\n\nAplicaciones que se actualizarán:\n{0}\n\n{1}
+2607¦¦

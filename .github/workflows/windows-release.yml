@@ -1,0 +1,47 @@
+name: Build OpenCrate Windows installers
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Install Electron runtime
+        run: npx install-electron --no
+      - name: Build NSIS EXE installer
+        run: npm run dist:win:nsis
+      - name: Build MSI installer
+        run: npm run dist:win:msi
+      - name: Publish GitHub prerelease assets
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          generate_release_notes: true
+          files: |
+            dist/*.exe
+            dist/*.msi
+
+      - name: Retain installers for manual workflow runs
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenCrate-Windows-Installers
+          path: |
+            dist/*.exe
+            dist/*.msi

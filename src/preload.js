@@ -1,0 +1,71 @@
+const { contextBridge, ipcRenderer } = require('electron');
+
+contextBridge.exposeInMainWorld('opencrate', {
+  getCatalog: () => ipcRenderer.invoke('catalog:get'),
+  checkAppSource: (appId) => ipcRenderer.invoke('app:check-source', appId),
+  repairOpenCrate: () => ipcRenderer.invoke('app:repair'),
+  repairDependencies: () => ipcRenderer.invoke('app:repair-dependencies'),
+  uninstallOpenCrate: (options) => ipcRenderer.invoke('app:uninstall', options),
+  openCommunityInvite: () => ipcRenderer.invoke('community:open'),
+  copyCommunityInvite: () => ipcRenderer.invoke('community:copy'),
+  getSystemStatus: () => ipcRenderer.invoke('system:status'),
+  pickDirectory: (options) => ipcRenderer.invoke('dialog:pick-directory', options),
+  createInstallFolder: (payload) => ipcRenderer.invoke('install-folder:create', payload),
+  renameInstallFolder: (payload) => ipcRenderer.invoke('install-folder:rename', payload),
+  installApp: (payload) => ipcRenderer.invoke('installer:run', payload),
+  scanInstalled: () => ipcRenderer.invoke('installed:scan'),
+  scanUpdates: () => ipcRenderer.invoke('updates:scan'),
+  uninstallRegistryApp: (payload) => ipcRenderer.invoke('installed:uninstall-registry', payload),
+  openAppsSettings: () => ipcRenderer.invoke('system:open-apps-settings'),
+  getHistory: () => ipcRenderer.invoke('history:get'),
+  renameHistoryGroup: (payload) => ipcRenderer.invoke('history:rename', payload),
+  deleteHistoryGroup: (payload) => ipcRenderer.invoke('history:delete', payload),
+  groupAction: (payload) => ipcRenderer.invoke('history:group-action', payload),
+  packageAction: (payload) => ipcRenderer.invoke('package:action', payload),
+  getPackageVersions: (payload) => ipcRenderer.invoke('package:versions', payload),
+  rollbackPackage: (payload) => ipcRenderer.invoke('package:rollback', payload),
+  cancelOperation: (payload) => ipcRenderer.invoke('process:cancel', payload),
+  finishOperation: (payload) => ipcRenderer.invoke('process:finish', payload),
+  getSettings: () => ipcRenderer.invoke('settings:get'),
+  moveLocalData: () => ipcRenderer.invoke('settings:move-data'),
+  restartApp: () => ipcRenderer.invoke('app:restart'),
+  saveSettings: (payload) => ipcRenderer.invoke('settings:save', payload),
+  completeWelcomeGuide: () => ipcRenderer.invoke('settings:complete-welcome-guide'),
+  checkAppUpdate: () => ipcRenderer.invoke('app:check-update'),
+  setStartupUpdateCheck: (enabled) => ipcRenderer.invoke('settings:set-startup', enabled),
+  setUpdateRestartConsent: (enabled) => ipcRenderer.invoke('settings:set-update-restart-consent', enabled),
+  setConsolePreferences: (payload) => ipcRenderer.invoke('settings:set-console', payload),
+  setCompletionAlerts: (payload) => ipcRenderer.invoke('settings:set-completion-alerts', payload),
+  setShortcuts: (payload) => ipcRenderer.invoke('settings:set-shortcuts', payload),
+  notifyComplete: (payload) => ipcRenderer.invoke('app:notify-complete', payload),
+  getCleanup: () => ipcRenderer.invoke('cleanup:get'),
+  scanCleanup: (payload) => ipcRenderer.invoke('cleanup:scan', payload),
+  runCleanup: (payload) => ipcRenderer.invoke('cleanup:run', payload),
+  setAutoCleanup: (payload) => ipcRenderer.invoke('settings:set-auto-cleanup', payload),
+  markAutoCleanupRun: () => ipcRenderer.invoke('cleanup:mark-auto-run'),
+  applySystemTweaks: (payload) => ipcRenderer.invoke('tweaks:apply-system', payload),
+  getPreferences: () => ipcRenderer.invoke('prefs:get'),
+  setPreference: (payload) => ipcRenderer.invoke('prefs:set', payload),
+  setMultiplaneOverlay: (payload) => ipcRenderer.invoke('system:set-mpo', payload),
+  getDns: () => ipcRenderer.invoke('system:get-dns'),
+  setDns: (payload) => ipcRenderer.invoke('system:set-dns', payload),
+  getPowerPlan: () => ipcRenderer.invoke('system:get-power-plan'),
+  setPowerPlan: (payload) => ipcRenderer.invoke('system:power-plan', payload),
+  isStartupLaunch: () => ipcRenderer.invoke('app:is-startup-launch'),
+  getDebloat: () => ipcRenderer.invoke('debloat:get'),
+  applyDebloat: (payload) => ipcRenderer.invoke('debloat:apply', payload),
+  undoDebloat: (payload) => ipcRenderer.invoke('debloat:undo', payload),
+  openExternal: (url) => ipcRenderer.invoke('external:open', url),
+  openBrowserUrl: (payload) => ipcRenderer.invoke('browser:open-url', payload),
+  installStremioAddon: (manifest) => ipcRenderer.invoke('stremio:install-official-addon', manifest),
+  onInstallLog: (callback) => {
+    const listener = (_event, payload) => callback(payload);
+    ipcRenderer.on('installer:log', listener);
+    return () => ipcRenderer.removeListener('installer:log', listener);
+  },
+  onPackageActionLog: (callback) => {
+    const listener = (_event, payload) => callback(payload);
+    ipcRenderer.on('package-action:log', listener);
+    return () => ipcRenderer.removeListener('package-action:log', listener);
+  }
+});

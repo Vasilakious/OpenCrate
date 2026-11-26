@@ -1,0 +1,114 @@
+666¦Το WinGet δεν μπόρεσε να αναλύσει τη λίστα εγκατεστημένων εκδόσεων. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές ή ενημερώστε το App Installer.¦WinGet no pudo interpretar el inventario de versiones instaladas. Vuelve a analizar las aplicaciones instaladas o actualiza App Installer.
+667¦¦
+668¦Η απάντηση του GitHub ξεπέρασε τα 2 MB.¦La respuesta de GitHub superó los 2 MB.
+669¦Το GitHub επέστρεψε HTTP {0}.¦GitHub devolvió HTTP {0}.
+670¦Το GitHub δεν βρήκε δημόσιο αποθετήριο ή δημοσιευμένες εκδόσεις στη ρυθμισμένη διεύθυνση. Ελέγξτε ότι το αποθετήριο είναι δημόσιο και ότι έχει δημοσιευτεί τουλάχιστον μία έκδοση.¦GitHub no encontró un repositorio público ni versiones publicadas en la dirección configurada. Comprueba que el repositorio sea público y que haya al menos una versión publicada.
+671¦Το GitHub επέστρεψε απρόσμενη απάντηση για τη λίστα εκδόσεων.¦GitHub devolvió una respuesta inesperada de la lista de versiones.
+672¦Δεν έχει βρεθεί ακόμη δημοσιευμένη έκδοση με σημασιολογική αρίθμηση. Μόλις δημοσιευτεί έκδοση στο GitHub, ο Έλεγχος για ενημερώσεις θα την εντοπίσει.¦Todavía no se ha encontrado ninguna versión publicada con numeración semántica. Cuando se publique una versión en GitHub, Buscar actualizaciones la detectará.
+673¦Το GitHub επέστρεψε μη αναγνώσιμη απάντηση έκδοσης.¦GitHub devolvió una respuesta de versión ilegible.
+674¦Ο έλεγχος ενημερώσεων στο GitHub έληξε λόγω χρόνου.¦La búsqueda de actualizaciones en GitHub superó el tiempo de espera.
+675¦Το WinGet απέρριψε μια επιλογή γραμμής εντολών (0x8A150002: μη έγκυρα ορίσματα). Ενημερώστε το App Installer ή αφήστε το OpenCrate να δοκιμάσει ξανά με συμβατές επιλογές.¦WinGet rechazó una opción de la línea de comandos (0x8A150002: argumentos no válidos). Actualiza App Installer o deja que OpenCrate lo intente de nuevo con opciones compatibles.
+676¦Το WinGet αναφέρει ότι οι ρυθμισμένες πηγές του δεν είναι έγκυρες (0x8A15000B). Επισκευάστε ή επαναφέρετε τις πηγές του WinGet και σαρώστε ξανά.¦WinGet indica que sus orígenes configurados no son válidos (0x8A15000B). Repara o restablece los orígenes de WinGet y vuelve a analizar.
+677¦Το WinGet αναφέρει ότι το τοπικό ευρετήριο πακέτων του είναι κατεστραμμένο (0x8A15000A). Ενημερώστε το App Installer και επισκευάστε το ευρετήριο πηγών του WinGet.¦WinGet indica que su índice local de paquetes está dañado (0x8A15000A). Actualiza App Installer y repara el índice de orígenes de WinGet.
+678¦Η διεργασία τερμάτισε με κωδικό {0}{1}.¦El proceso terminó con el código {0}{1}.
+679¦Ο εκδότης έχει απενεργοποιήσει την απεγκατάσταση.¦El editor ha desactivado la desinstalación.
+680¦Δεν υπάρχει καταχωρισμένη εντολή απεγκατάστασης.¦No hay ningún comando de desinstalación registrado.
+681¦Η καταχωρισμένη εντολή απεγκατάστασης δεν είναι υποστηριζόμενο εκτελέσιμο αρχείο.¦El comando de desinstalación registrado no es un ejecutable compatible.
+682¦Η καταχωρισμένη διαδρομή απεγκατάστασης δεν είναι απόλυτη.¦La ruta registrada del desinstalador no es absoluta.
+683¦Η καταχωρισμένη εντολή χρησιμοποιεί κεντρικό υπολογιστή σεναρίων ή διερμηνέα εντολών.¦El comando registrado usa un intérprete de scripts o de comandos.
+684¦Η καταχωρισμένη διαδρομή απεγκατάστασης δεν είναι αρχείο.¦La ruta registrada del desinstalador no es un archivo.
+685¦Το καταχωρισμένο αρχείο απεγκατάστασης λείπει.¦Falta el archivo del desinstalador registrado.
+686¦Το καταχωρισμένο πρόγραμμα απεγκατάστασης βρίσκεται μέσα στον φάκελο των Windows.¦El desinstalador registrado apunta a la carpeta de Windows.
+687¦Το καταχωρισμένο εκτελέσιμο δεν ήταν δυνατό να συσχετιστεί με ασφάλεια με τον φάκελο εγκατάστασης της εφαρμογής.¦No se pudo asociar con seguridad el ejecutable registrado con la carpeta de instalación de la aplicación.
+688¦Η σάρωση του μητρώου απεγκατάστασης των Windows απέτυχε.¦Falló el análisis del registro de desinstalación de Windows.
+689¦Η λίστα ενημερώσεων του WinGet απέτυχε. Ενημερώστε το App Installer και δοκιμάστε ξανά.¦Falló el inventario de actualizaciones de WinGet. Actualiza App Installer e inténtalo de nuevo.
+690¦Μητρώο Windows¦Registro de Windows
+691¦Η εναλλακτική σάρωση μητρώου των Windows δεν ήταν διαθέσιμη.¦El análisis alternativo del registro de Windows no estaba disponible.
+692¦Η λίστα του WinGet απέτυχε.¦Falló el inventario de WinGet.
+693¦Το WinGet ολοκληρώθηκε αλλά δεν επέστρεψε αναγνώσιμες εγγραφές εγκατεστημένων εφαρμογών.¦WinGet terminó, pero no devolvió registros legibles de aplicaciones instaladas.
+694¦{0} {1} Ενημερώστε το App Installer και δοκιμάστε ξανά τη σάρωση.¦{0} {1} Actualiza App Installer y vuelve a analizar.
+695¦Η εναλλακτική σάρωση μητρώου των Windows απέτυχε.¦Falló el análisis alternativo del registro de Windows.
+696¦Βρέθηκαν {0} εγκατεστημένες εφαρμογές (αντιστοιχίσεις WinGet και μητρώο απεγκατάστασης Windows).{1}{2}{3}¦Se encontraron {0} aplicaciones instaladas (coincidencias de WinGet y registro de desinstalación de Windows).{1}{2}{3}
+697¦ Χρησιμοποιήθηκε εντολή συμβατότητας επειδή αυτή η έκδοση του WinGet απέρριψε μία από τις προαιρετικές επιλογές λίστας.¦ Se usó un comando de compatibilidad porque esta versión de WinGet rechazó una de las opciones opcionales de lista.
+698¦ Το WinGet δεν μπόρεσε να δώσει την πλήρη λίστα πακέτων· ορισμένες εγγραφές μόνο από το μητρώο ίσως δεν έχουν ενέργειες ενημέρωσης ή επισκευής WinGet.¦ WinGet no pudo proporcionar la lista completa de paquetes; algunas entradas solo del registro pueden no tener acciones de actualización o reparación de WinGet.
+699¦ Εναλλακτική σάρωση μητρώου: {0}¦ Análisis alternativo del registro: {0}
+700¦{0} ενημερώσεις διαθέσιμες σύμφωνα με το WinGet.¦{0} actualizaciones disponibles según WinGet.
+701¦Μη έγκυρη διεύθυνση εκδότη.¦URL del editor no válida.
+702¦Ελέγχονται μόνο σελίδες εκδοτών με HTTPS.¦Solo se comprueban páginas de editores con HTTPS.
+703¦Ο εκδότης επέστρεψε μη έγκυρη ανακατεύθυνση.¦El editor devolvió una redirección no válida.
+704¦Ο εκδότης/CDN επέστρεψε HTTP {0}· οι αυτόματοι έλεγχοι μπορεί να μπλοκάρονται ή να περιορίζονται.¦El editor o la CDN devolvió HTTP {0}; puede que las comprobaciones automáticas estén bloqueadas o limitadas.
+705¦Η σελίδα του εκδότη επέστρεψε HTTP {0}.¦La página del editor devolvió HTTP {0}.
+706¦Το αίτημα έληξε λόγω χρόνου.¦La solicitud superó el tiempo de espera.
+707¦Το αίτημα δικτύου απέτυχε.¦Falló la solicitud de red.
+708¦Άγνωστη καταχώριση καταλόγου.¦Entrada de catálogo desconocida.
+709¦Αυτό το στοιχείο χρησιμοποιεί λήψη από τον εκδότη αντί για WinGet.¦Este elemento usa una descarga del editor en lugar de WinGet.
+710¦Το πακέτο WinGet είναι αυτή τη στιγμή διαθέσιμο.¦El paquete de WinGet se puede encontrar actualmente.
+711¦Το WinGet δεν μπόρεσε να επαληθεύσει αυτό το πακέτο. Μπορεί να είναι εκτός σύνδεσης, μετονομασμένο, καταργημένο ή μη διαθέσιμο στην τρέχουσα πηγή. {0}¦WinGet no pudo verificar este paquete. Puede que no esté disponible, haya cambiado de nombre, esté obsoleto o no exista en el origen actual. {0}
+712¦Μανιφέστο ακεραιότητας¦Manifiesto de integridad
+713¦Το μανιφέστο SHA-256 υπάρχει και είναι αναγνώσιμο.¦El manifiesto SHA-256 existe y se puede leer.
+714¦Λείπει ή δεν είναι αναγνώσιμο: {0}¦Falta o no se puede leer: {0}
+715¦Μορφή μανιφέστου ακεραιότητας¦Formato del manifiesto de integridad
+716¦Μανιφέστο SHA-256 για το OpenCrate {0}.¦Manifiesto SHA-256 de OpenCrate {0}.
+717¦Η έκδοση, ο αλγόριθμος ή η λίστα αρχείων του μανιφέστου δεν είναι έγκυρα. Αποσυμπιέστε ένα νέο ZIP έκδοσης.¦La versión, el algoritmo o la lista de archivos del manifiesto no son válidos. Extrae un ZIP nuevo de la versión.
+718¦Κάλυψη ακεραιότητας¦Cobertura de integridad
+719¦Αρχεία που δεν καλύπτονται από το μανιφέστο: {0}.¦Archivos no incluidos en el manifiesto: {0}.
+720¦{0} αρχεία εκτέλεσης{1} καλύπτονται από ελέγχους SHA-256.¦{0} archivos de ejecución{1} están cubiertos por comprobaciones SHA-256.
+721¦ και {0} βοηθητικά αρχεία πηγαίου κώδικα¦ y {0} archivos auxiliares del código fuente
+722¦Το αρχείο λείπει.¦Falta el archivo.
+723¦Η διαδρομή του μανιφέστου βγαίνει εκτός του φακέλου του OpenCrate και απορρίφθηκε.¦La ruta del manifiesto sale de la carpeta del proyecto OpenCrate y se rechazó.
+724¦Το άθροισμα ελέγχου του αρχείου ταιριάζει με το μανιφέστο της έκδοσης.¦La suma de comprobación del archivo coincide con el manifiesto de la versión.
+725¦Το άθροισμα ελέγχου του αρχείου διαφέρει από το μανιφέστο της έκδοσης· αποσυμπιέστε ένα νέο ZIP έκδοσης.¦La suma de comprobación del archivo no coincide con el manifiesto; extrae un ZIP nuevo de la versión.
+726¦Δεν ήταν δυνατή η ανάγνωση του αρχείου: {0}¦No se pudo leer el archivo: {0}
+727¦Σύνταξη JavaScript · {0}¦Sintaxis de JavaScript · {0}
+728¦Αναλύθηκε επιτυχώς.¦Analizado correctamente.
+729¦Δεδομένα καταλόγου¦Datos del catálogo
+730¦{0} εφαρμογές · {1} πρόσθετα προγράμματος περιήγησης · {2} μοναδικά αναγνωριστικά · {3} μη έγκυρες κατηγορίες εφαρμογών · {4} μη έγκυρες διευθύνσεις εφαρμογών · {5} μη έγκυρες εγγραφές πρόσθετων · {6} κατηγορία πρόσθετων που λείπει · {7} χαλασμένοι στόχοι συνοδευτικών · {8} άγνωστοι κάτοχοι προτάσεων · {9} μη έγκυροι πόροι.¦{0} aplicaciones · {1} complementos del navegador · {2} identificadores únicos · {3} categorías de aplicación no válidas · {4} URL de aplicación no válidas · {5} entradas de complementos no válidas · {6} categoría de complementos que falta · {7} destinos de complementos rotos · {8} propietarios de recomendaciones desconocidos · {9} recursos no válidos.
+731¦Σύνδεση περιβάλλοντος¦Conexiones de la interfaz
+732¦{0} διπλότυπα αναγνωριστικά HTML · {1} απαιτούμενα στοιχεία ελέγχου λείπουν{2}.¦{0} identificadores HTML duplicados · faltan {1} controles necesarios{2}.
+733¦Μεταδεδομένα πακέτου¦Metadatos del paquete
+734¦Έργο {0} v{1} · εκτελείται η εφαρμογή Electron v{2}.¦Proyecto {0} v{1} · aplicación de Electron en ejecución v{2}.
+735¦Φάκελος τοπικών δεδομένων¦Carpeta de datos locales
+736¦Το OpenCrate μπορεί να διαβάσει και να γράψει στον φάκελο δεδομένων χρήστη του.¦OpenCrate puede leer y escribir en su carpeta de datos de usuario.
+737¦Αρχείο τοπικών ρυθμίσεων¦Archivo de ajustes locales
+738¦Οι κατεστραμμένες ρυθμίσεις αποθηκεύτηκαν ως αντίγραφο και δημιουργήθηκε νέο αρχείο με προεπιλογές.¦Los ajustes dañados se respaldaron y se creó un almacén limpio con valores predeterminados.
+739¦Δεν ήταν δυνατή η επισκευή των τοπικών ρυθμίσεων: {0}¦No se pudieron reparar los ajustes locales: {0}
+740¦Το αρχείο ρυθμίσεων φορτώθηκε επιτυχώς.¦El archivo de ajustes se cargó correctamente.
+741¦Το WinGet {0} είναι διαθέσιμο.¦WinGet {0} está disponible.
+742¦Το WinGet δεν είναι διαθέσιμο. Εγκαταστήστε ή επισκευάστε το Microsoft App Installer από το Microsoft Store.¦WinGet no está disponible. Instala o repara Microsoft App Installer desde Microsoft Store.
+743¦Υποστήριξη Windows¦Compatibilidad con Windows
+744¦Οι λειτουργίες εγκατάστασης του OpenCrate απαιτούν Windows· εντοπίστηκε {0}.¦Las funciones de instalación de OpenCrate requieren Windows; se detectó {0}.
+745¦Εκκινητής πηγαίου κώδικα & αρχεία¦Lanzador del código fuente y recursos
+746¦Υπάρχουν {0} αρχεία εκκίνησης, επισκευής και εικονιδίων.¦Están presentes {0} archivos de inicio, reparación e iconos.
+747¦Περιβάλλον Electron¦Entorno de Electron
+748¦Το τοπικό περιβάλλον Electron υπάρχει.¦El entorno local de Electron está presente.
+749¦Το περιβάλλον Electron λείπει. Εκτελέστε το INSTALL-DEPENDENCIES.bat ή την Επισκευή εξαρτήσεων.¦Falta el entorno de Electron. Ejecuta INSTALL-DEPENDENCIES.bat o Reparar dependencias.
+750¦Εκτελείται το ενσωματωμένο περιβάλλον {0}.¦Se está ejecutando el entorno integrado {0}.
+751¦Και οι {0} έλεγχοι πέρασαν.¦Se superaron las {0} comprobaciones.
+752¦{0} από {1} ελέγχους χρειάζονται προσοχή. Δείτε τις λεπτομέρειες παρακάτω.¦{0} de {1} comprobaciones requieren atención. Consulta los detalles a continuación.
+753¦Αυτή η έκδοση περιλαμβάνει ήδη το περιβάλλον Electron. Χρησιμοποιήστε ξανά το επίσημο πρόγραμμα εγκατάστασης του OpenCrate για να επισκευάσετε κατεστραμμένα αρχεία.¦Esta versión empaquetada ya incluye su entorno de Electron. Vuelve a usar el instalador oficial de OpenCrate para reparar archivos dañados.
+754¦Το ενσωματωμένο σενάριο επισκευής εξαρτήσεων λείπει. Αποσυμπιέστε μια νέα έκδοση του OpenCrate.¦Falta el script incluido de reparación de dependencias. Extrae una versión nueva de OpenCrate.
+755¦Το πρόγραμμα απεγκατάστασης του OpenCrate υποστηρίζει προς το παρόν μόνο Windows.¦Por ahora, el desinstalador de OpenCrate solo funciona en Windows.
+756¦Περιμένετε να ολοκληρωθούν οι ενεργές εγκαταστάσεις ή ενημερώσεις πριν απεγκαταστήσετε το OpenCrate.¦Espera a que terminen las instalaciones o actualizaciones activas antes de desinstalar OpenCrate.
+757¦Το OpenCrate δεν μπόρεσε να εντοπίσει με ασφάλεια τον φάκελο δεδομένων χρήστη του. Δεν αφαιρέθηκαν αρχεία.¦OpenCrate no pudo identificar con seguridad su carpeta de datos de usuario. No se eliminó ningún archivo.
+758¦Το OpenCrate δεν μπόρεσε να εντοπίσει με ασφάλεια τον φάκελο του προγράμματός του. Δεν αφαιρέθηκαν αρχεία. Απεγκαταστήστε το από Ρυθμίσεις Windows > Εφαρμογές ή επιλέξτε καθαρισμό μόνο δεδομένων.¦OpenCrate no pudo identificar con seguridad su carpeta de programa. No se eliminó ningún archivo. Desinstálalo desde Configuración de Windows > Aplicaciones o elige limpiar solo los datos.
+759¦Δεν ήταν δυνατή η προετοιμασία της απεγκατάστασης: {0}¦No se pudo preparar el desinstalador: {0}
+760¦Τα Windows δεν εκκίνησαν το σενάριο καθαρισμού του OpenCrate. Το PowerShell μπορεί να μπλοκάρεται από πολιτική ή λογισμικό ασφαλείας. Δεν αφαιρέθηκε τίποτα. Μπορείτε να απεγκαταστήσετε το OpenCrate από Ρυθμίσεις Windows > Εφαρμογές > Εγκατεστημένες εφαρμογές.¦Windows no inició el script de limpieza de OpenCrate. Puede que una directiva o un software de seguridad bloquee PowerShell. No se eliminó nada. Puedes desinstalar OpenCrate desde Configuración de Windows > Aplicaciones > Aplicaciones instaladas.
+761¦Δεν ήταν δυνατή η εκκίνηση της απεγκατάστασης: {0}¦No se pudo iniciar el desinstalador: {0}
+762¦Η απεγκατάσταση εκτελείται. Το OpenCrate θα κλείσει τώρα· ένα μήνυμα των Windows θα επιβεβαιώσει την ολοκλήρωση του καθαρισμού.¦El desinstalador se está ejecutando. OpenCrate se cerrará ahora; un mensaje de Windows confirmará cuando termine la limpieza.
+763¦Ολοκληρώστε τις ενεργές εγκαταστάσεις ή ενημερώσεις πριν μετακινήσετε τα δεδομένα του OpenCrate.¦Termina las instalaciones o actualizaciones activas antes de mover los datos de OpenCrate.
+764¦Επιλέξτε γονικό φάκελο για τα δεδομένα του OpenCrate¦Elige una carpeta principal para los datos de OpenCrate
+765¦Η μετακίνηση δεδομένων ακυρώθηκε.¦Movimiento de datos cancelado.
+766¦Δεν ήταν δυνατή η πρόσβαση στον επιλεγμένο φάκελο: {0}. Ο αρχικός φάκελος δεδομένων δεν άλλαξε.¦No se pudo acceder a la carpeta seleccionada: {0}. Tu carpeta de datos original no ha cambiado.
+767¦Επιλέξτε ξεχωριστό φάκελο προορισμού, όχι τον τρέχοντα φάκελο του OpenCrate ή κάποιον γονικό/θυγατρικό του.¦Elige una carpeta de destino distinta, no la carpeta actual de OpenCrate ni una de sus carpetas superiores o inferiores.
+768¦Αυτός ο προορισμός είναι προστατευμένη θέση των Windows ή δεδομένων εφαρμογών. Επιλέξτε έναν κανονικό φάκελο δεδομένων.¦Ese destino es una ubicación protegida de Windows o de datos de aplicaciones. Elige una carpeta de datos normal.
+769¦Ο προορισμός OpenCrate υπάρχει ήδη και δεν είναι κανονικός φάκελος. Επιλέξτε άλλον γονικό φάκελο.¦El destino OpenCrate ya existe y no es una carpeta normal. Elige otra carpeta principal.
+770¦Ο προορισμός περιέχει ήδη αρχεία. Επιλέξτε κενό γονικό φάκελο ή άλλη θέση· το OpenCrate δεν θα αντικαταστήσει υπάρχοντα δεδομένα.¦El destino ya contiene archivos. Elige una carpeta principal vacía u otra ubicación; OpenCrate no sobrescribirá datos existentes.
+771¦¦
+772¦¦
+773¦Η επαλήθευση απέτυχε για {0}¦Falló la verificación de {0}
+774¦Τα δεδομένα του OpenCrate αντιγράφηκαν και επαληθεύτηκαν. Επανεκκινήστε το OpenCrate για να ενεργοποιηθεί η νέα θέση. Ο προηγούμενος φάκελος διατηρείται ως αντίγραφο μέχρι να επιβεβαιώσετε ότι η νέα θέση λειτουργεί.¦Tus datos de OpenCrate se copiaron y verificaron. Reinicia OpenCrate para activar la nueva ubicación. La carpeta anterior se conserva como copia hasta que confirmes que la nueva funciona.
+775¦Δεν ήταν δυνατή η μετακίνηση των δεδομένων του OpenCrate: {0}. Ο αρχικός φάκελος δεδομένων δεν άλλαξε.¦No se pudieron mover los datos de OpenCrate: {0}. Tu carpeta de datos original no ha cambiado.
+776¦Άνοιγμα της εφαρμογής Discord για υπολογιστή…¦Abriendo la aplicación de escritorio de Discord…
+777¦Άνοιγμα της πρόσκλησης της κοινότητας στο πρόγραμμα περιήγησης…¦Abriendo la invitación de la comunidad en tu navegador…
+778¦Δεν ήταν δυνατό να ανοίξει το Discord. Ο σύνδεσμος πρόσκλησης αντιγράφηκε στο πρόχειρο.¦No se pudo abrir Discord. El enlace de invitación se copió en el portapapeles.
+779¦Η πρόσκληση Discord αντιγράφηκε στο πρόχειρο.¦Invitación de Discord copiada en el portapapeles.

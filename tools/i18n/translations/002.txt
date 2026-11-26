@@ -1,0 +1,147 @@
+150¦Άκυρο¦Cancelar
+151¦Συνέχεια¦Continuar
+152¦Μη αποθηκευμένες αλλαγές εμφάνισης¦Cambios de apariencia sin guardar
+153¦Αλλάξατε μία ή περισσότερες ρυθμίσεις εμφάνισης. Αποθηκεύστε τες για να εφαρμοστούν, φύγετε χωρίς αποθήκευση για να απορριφθούν ή μείνετε εδώ για να συνεχίσετε την επεξεργασία.¦Has cambiado uno o más ajustes de apariencia. Guárdalos para aplicarlos, sal sin guardar para descartarlos o quédate aquí para seguir editando.
+154¦Παραμονή εδώ¦Quedarme aquí
+155¦Έξοδος χωρίς αποθήκευση¦Salir sin guardar
+156¦Αποθήκευση & έξοδος¦Guardar y salir
+157¦ΠΡΟΟΡΙΣΜΟΙ ΕΓΚΑΤΑΣΤΑΣΗΣ¦DESTINOS DE INSTALACIÓN
+158¦Πού να εγκατασταθούν αυτές οι εφαρμογές;¦¿Dónde deben instalarse estas aplicaciones?
+159¦Επιλέξτε στρατηγική θέσης για αυτήν την ομάδα εγκατάστασης.¦Elige una estrategia de ubicación para este grupo de instalación.
+160¦Όνομα ομάδας εγκατάστασης¦Nombre del grupo de instalación
+161¦Προεπιλεγμένη θέση κάθε εφαρμογής¦Usar la ubicación predeterminada de cada aplicación
+162¦Συνιστάται. Το πρόγραμμα εγκατάστασης του εκδότη αποφασίζει πού ανήκει η εφαρμογή.¦Recomendado. El instalador del editor decide dónde va la aplicación.
+163¦Δημιουργία ομαδοποιημένων φακέλων¦Crear carpetas agrupadas
+164¦Δημιουργήστε GroupA, GroupB κ.ο.κ. σε θέσεις της επιλογής σας και αντιστοιχίστε κάθε εφαρμογή σε ακριβώς μία ομάδα. Κάθε εφαρμογή παίρνει δικό της υποφάκελο μέσα στην ομάδα.¦Crea GroupA, GroupB, etc. en las ubicaciones que elijas y asigna cada aplicación a un único grupo. Cada aplicación tiene su propia subcarpeta dentro del grupo.
+165¦Επιλογή θέσης για κάθε εφαρμογή¦Elegir una ubicación para cada aplicación
+166¦Διαλέξτε διαφορετικό προορισμό για κάθε επιλεγμένη εφαρμογή.¦Elige un destino distinto para cada aplicación seleccionada.
+167¦Δημιουργήστε πρώτα έναν φάκελο και μετά επιλέξτε ποιες μη αντιστοιχισμένες εφαρμογές WinGet ανήκουν σε αυτόν. Προσθέστε κι άλλον φάκελο για τις υπόλοιπες μέχρι να αντιστοιχιστούν όλες. Μπορείτε να μετονομάσετε έναν φάκελο οποιαδήποτε στιγμή πριν από την εγκατάσταση.¦Crea primero una carpeta y luego elige qué aplicaciones de WinGet sin asignar van en ella. Añade otra carpeta para las restantes hasta asignarlas todas. Puedes cambiar el nombre de una carpeta en cualquier momento antes de instalar.
+168¦Δεν έχουν δημιουργηθεί φάκελοι ακόμη.¦Todavía no se han creado carpetas.
+169¦＋ Προσθήκη φακέλου¦＋ Añadir carpeta
+170¦Τα στοιχεία λήψης από τον εκδότη δεν μπορούν να λάβουν διαχειριζόμενη θέση εγκατάστασης και θα ανοίξουν την επίσημη σελίδα λήψης. Ορισμένα προγράμματα εγκατάστασης WinGet μπορεί να αγνοήσουν προσαρμοσμένες θέσεις.¦Los elementos de descarga del editor no admiten una ubicación gestionada y seguirán abriendo su página de descarga oficial. Algunos instaladores de WinGet pueden ignorar las ubicaciones personalizadas.
+171¦Σημαντικό για τις προσαρμοσμένες θέσεις¦Importante sobre las ubicaciones personalizadas
+172¦Το WinGet περνά το αίτημα θέσης μόνο σε προγράμματα εγκατάστασης που το υποστηρίζουν. Ορισμένα πακέτα το αγνοούν ή εγκαθίστανται σε διαδρομή του κατασκευαστή. Οι χειροκίνητες λήψεις δεν υποστηρίζουν διαχειριζόμενες θέσεις εγκατάστασης.¦WinGet solo pasa la solicitud de ubicación a los instaladores que la admiten. Algunos paquetes la ignoran o se instalan en una ruta definida por el fabricante. Las descargas manuales no admiten ubicaciones gestionadas.
+173¦0 εφαρμογές επιλεγμένες¦0 aplicaciones seleccionadas
+174¦Έναρξη εγκατάστασης →¦Iniciar instalación →
+175¦ΕΞΟΔΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ¦SALIDA DE INSTALACIÓN
+176¦Εγκατάσταση…¦Instalando…
+177¦Παύση¦Pausa
+178¦Προετοιμασία του Windows Package Manager¦Preparando Windows Package Manager
+179¦0 από 0 εφαρμογές επεξεργάστηκαν¦0 de 0 aplicaciones procesadas
+180¦Το OpenCrate προετοιμάζει την ουρά εγκατάστασης…¦OpenCrate está preparando la cola de instalación…
+181¦Αφαίρεση του OpenCrate;¦¿Quitar OpenCrate?
+182¦Το OpenCrate θα κλείσει και θα αφαιρέσει τα δεδομένα του. Οι εφαρμογές που εγκαταστάθηκαν μέσω του OpenCrate και οι προσαρμοσμένοι προορισμοί δεν αφαιρούνται. Οι αλλαγές βελτιστοποίησης των Windows που εφαρμόσατε δεν αναιρούνται αυτόματα· χρησιμοποιήστε την Αναίρεση πριν από την απεγκατάσταση αν θέλετε να επαναφέρετε τις αποθηκευμένες τιμές μητρώου. Οι ενσωματωμένες εφαρμογές που αφαιρέθηκαν πρέπει να επανεγκατασταθούν ξεχωριστά.¦Esto cerrará OpenCrate y eliminará sus datos. No se eliminan las aplicaciones instaladas con OpenCrate ni los destinos personalizados. Los ajustes de Windows aplicados no se revierten automáticamente; usa Deshacer antes de desinstalar si quieres restaurar los valores del registro guardados. Las aplicaciones integradas eliminadas deben reinstalarse por separado.
+183¦Διατήρηση των ρυθμίσεών μου για μελλοντική λήψη¦Conservar mis ajustes para una futura descarga
+184¦Διατηρεί μόνο τις προτιμήσεις περιβάλλοντος, γλώσσας, συναίνεσης και αποθηκευμένων συνδέσμων. Η αυτόματη εκκίνηση με τα Windows απενεργοποιείται επειδή η παλιά διαδρομή προγράμματος αφαιρείται· το ιστορικό, οι ομάδες εγκατάστασης, οι αποθηκευμένες συνεδρίες και τα αρχεία καταγραφής διαγράφονται.¦Conserva solo tus preferencias de interfaz, idioma, consentimiento y enlaces guardados. El inicio automático con Windows se desactiva porque se elimina la ruta antigua del programa; se borran el historial, los grupos de instalación, las sesiones en caché y los registros.
+185¦Αφαίρεση και των αρχείων προγράμματος του OpenCrate¦Quitar también los archivos de programa de OpenCrate
+186¦Μετά το κλείσιμο της εφαρμογής, αφαιρείται ο φάκελος του OpenCrate που εντοπίστηκε. Επιλέξτε το μόνο αν ο φάκελος προορίζεται αποκλειστικά για το OpenCrate· όσα προσωπικά αρχεία βάλατε μέσα θα διαγραφούν επίσης.¦Cuando se cierre la aplicación, se eliminará la carpeta de OpenCrate identificada. Elígelo solo si esa carpeta es exclusiva de OpenCrate; también se borrarán los archivos personales que hayas guardado en ella.
+187¦Σημαντικό¦Importante
+188¦Το OpenCrate δεν θα αφαιρέσει εφαρμογές που εγκαταστήσατε από τον κατάλογό του, αρχεία στον φάκελο Λήψεις ή φακέλους που επιλέχθηκαν ως προσαρμοσμένοι προορισμοί.¦OpenCrate no eliminará las aplicaciones que instalaste desde su catálogo, los archivos de tu carpeta Descargas ni las carpetas elegidas como destinos personalizados.
+189¦Κύρια πλοήγηση¦Navegación principal
+190¦Εμφάνιση σχεδίου εγκατάστασης¦Mostrar plan de instalación
+191¦Βοήθεια ρύθμισης¦Ayuda de configuración
+192¦Κατηγορίες¦Categorías
+193¦Αναζήτηση εφαρμογών, εκδοτών, ετικετών, συνοδευτικών επιλογών και ιστορικού…¦Buscar aplicaciones, editores, etiquetas, complementos e historial…
+194¦Αναζήτηση¦Buscar
+195¦Αναζήτηση επιλογών βελτιστοποίησης Windows…¦Buscar ajustes de Windows…
+196¦Αναζήτηση στη βιβλιοθήκη…¦Buscar en la biblioteca…
+197¦Αναζήτηση οδηγών & θεμάτων…¦Buscar guías y temas…
+198¦Αναζήτηση ρυθμίσεων…¦Buscar ajustes…
+199¦Απόκρυψη σχεδίου εγκατάστασης¦Ocultar plan de instalación
+200¦Κλείσιμο¦Cerrar
+201¦π.χ. Σταθμός πολυμέσων¦p. ej. Estación multimedia
+202¦Σύρετε για μετακίνηση · διπλό κλικ για επαναφορά της προεπιλεγμένης θέσης¦Arrastra para mover · doble clic para volver a la posición predeterminada
+203¦Ελαχιστοποίηση κονσόλας¦Minimizar consola
+204¦Κλείσιμο κονσόλας¦Cerrar consola
+205¦Δεν ήταν δυνατό το άνοιγμα του συνδέσμου.¦No se pudo abrir el enlace.
+206¦Ο έλεγχος του εκδότη απέτυχε¦Falló la comprobación del editor
+207¦Το OpenCrate δεν μπόρεσε να επαληθεύσει τη σελίδα εκδότη του {0}: {1}. Μπορεί να είναι προσωρινό πρόβλημα δικτύου ή επαλήθευσης. Μπορείτε ακόμη να δοκιμάσετε την αποθηκευμένη διεύθυνση HTTPS του εκδότη.¦OpenCrate no pudo verificar la página del editor de {0}: {1}. Puede ser un problema temporal de red o de verificación. Aun así, puedes probar la dirección HTTPS guardada del editor.
+208¦Δοκιμή σελίδας εκδότη¦Probar la página del editor
+209¦Δεν ήταν δυνατή η επαλήθευση της σελίδας του εκδότη¦No se pudo verificar la página del editor
+210¦Ο ιστότοπος δεν απάντησε.¦El sitio web no respondió.
+211¦Άνοιγμα ούτως ή άλλως¦Abrir de todos modos
+212¦Μη αποθηκευμένες αλλαγές — οι ρυθμίσεις ισχύουν μόνο αφού τις αποθηκεύσετε.¦Cambios sin guardar: estos ajustes solo se aplican después de guardarlos.
+213¦ΕΞΕΡΕΥΝΗΣΗ ΕΡΓΑΛΕΙΩΝ · ΕΓΚΑΤΕΣΤΗΜΕΝΑ¦EXPLORAR HERRAMIENTAS · INSTALADAS
+214¦ΒΕΛΤΙΣΤΟΠΟΙΗΣΗ WINDOWS¦AJUSTES DE WINDOWS
+215¦ΔΩΡΕΑΝ & ΑΝΟΙΧΤΗ ΒΙΒΛΙΟΘΗΚΗ¦BIBLIOTECA LIBRE Y ABIERTA
+216¦ΟΔΗΓΟΙ & ΜΑΘΗΣΗ¦GUÍAS Y APRENDIZAJE
+217¦ΡΥΘΜΙΣΕΙΣ¦CONFIGURACIÓN
+218¦ΣΧΕΤΙΚΑ ΜΕ ΤΟ OPENCRATE¦ACERCA DE OPENCRATE
+219¦Εγκατεστημένα{1}¦Instaladas{1}
+220¦{0} εφαρμογές του σχεδίου σας είναι ήδη εγκατεστημένες και αφαιρέθηκαν από αυτό.¦{0} aplicaciones de tu plan ya están instaladas y se quitaron de él.
+221¦ΕΦΑΡΜΟΓΗ¦APLICACIÓN
+222¦ΣΥΝΔΕΣΜΟΣ¦ENLACE
+223¦Συνοδευτικές επιλογές¦Explorar complementos
+224¦Ανακαλύψτε πρόσθετα, χρήσιμα εργαλεία & ενσωματώσεις¦Descubre complementos, herramientas útiles e integraciones
+225¦{1} ΕΠΙΛΟΓΕΣ¦{1} OPCIONES
+226¦Προσθήκη επιλεγμένων εφαρμογών{5}¦Añadir aplicaciones seleccionadas{5}
+227¦Άνοιγμα επιλεγμένων συνδέσμων{8}¦Abrir enlaces seleccionados{8}
+228¦Επιμελημένες ιδέες ροής εργασίας, όχι παρακολούθηση χρήσης. Οι εφαρμογές προστίθενται στο σχέδιο εγκατάστασης· οι επεκτάσεις και τα πρόσθετα ανοίγουν στον εκδότη ή στην επιλεγμένη εφαρμογή για έγκρισή σας.¦Ideas de flujo de trabajo seleccionadas, sin seguimiento de uso. Las aplicaciones se añaden a tu plan de instalación; las extensiones y complementos se abren en su editor o en la aplicación elegida para que los apruebes.
+229¦Προσθήκη επιλεγμένων εφαρμογών{0}¦Añadir aplicaciones seleccionadas{0}
+230¦Άνοιγμα επιλεγμένων συνδέσμων{0}¦Abrir enlaces seleccionados{0}
+231¦Άγνωστη¦Desconocida
+232¦Επισκευή¦Reparar
+233¦Αφαίρεση¦Quitar
+234¦την πιο πρόσφατη έκδοση¦la última versión
+235¦Ενημέρωση¦Actualizar
+236¦Ενημερωμένο¦Actualizada
+237¦Επαναφορά στην {2}¦Volver a {2}
+238¦Δεν διαχειρίζεται από το WinGet¦No gestionada por WinGet
+239¦Ρυθμίσεις Windows¦Configuración de Windows
+240¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{0}¦INSTALADA{0}
+241¦όλες τις κατηγορίες¦todas las categorías
+242¦πρόσθετα προγράμματος περιήγησης¦complementos del navegador
+243¦ΠΡΟΣΘΕΤΟ ΠΡΟΓΡΑΜΜΑΤΟΣ ΠΕΡΙΗΓΗΣΗΣ¦COMPLEMENTO DEL NAVEGADOR
+244¦ΥΠΟΣΤΗΡΙΖΟΜΕΝΑ ΠΡΟΓΡΑΜΜΑΤΑ ΠΕΡΙΗΓΗΣΗΣ¦NAVEGADORES COMPATIBLES
+245¦ΕΛΕΓΧΟΣ & ΕΓΚΑΤΑΣΤΑΣΗ ΑΠΟ ΕΣΑΣ¦REVÍSALO E INSTÁLALO TÚ
+246¦Ανοίγει τη σελίδα του έργου ↗¦Abre la página del proyecto ↗
+247¦Το {0} είναι εγκατεστημένο¦{0} está instalada
+248¦Αφαίρεση του {0} από το σχέδιο εγκατάστασης¦Quitar {0} del plan de instalación
+249¦Προσθήκη του {0} στο σχέδιο εγκατάστασης¦Añadir {0} al plan de instalación
+250¦ΠΑΚΕΤΟ WINGET¦PAQUETE DE WINGET
+251¦ΣΥΝΔΕΣΜΟΣ ΕΚΔΟΤΗ¦ENLACE DEL EDITOR
+252¦✓ Στο σχέδιό σας¦✓ En tu plan
+253¦Κλικ για προσθήκη¦Haz clic para añadir
+254¦Δυνατό σημείο:¦Punto fuerte:
+255¦Ολοκληρώστε την τρέχουσα λειτουργία πακέτου πριν αλλάξετε το σχέδιο εγκατάστασης.¦Termina la operación de paquete actual antes de cambiar el plan de instalación.
+256¦{0} επιλεγμένες συνοδευτικές εφαρμογές είναι ήδη εγκατεστημένες.¦{0} aplicaciones complementarias seleccionadas ya están instaladas.
+257¦{0} συνοδευτικές εφαρμογές προστέθηκαν στο σχέδιό σας.¦Se añadieron {0} aplicaciones complementarias a tu plan.
+258¦Αυτές οι συνοδευτικές εφαρμογές είναι ήδη στο σχέδιό σας.¦Esas aplicaciones complementarias ya están en tu plan.
+259¦τη σχετική εφαρμογή¦la aplicación relacionada
+260¦Το {0} ίσως δεν είναι εγκατεστημένο¦Puede que {0} no esté instalada
+261¦Ορισμένες επιλεγμένες συνοδευτικές επιλογές χρειάζονται να είναι ήδη εγκατεστημένο το {0} (ή το πρόγραμμα περιήγησης της κάρτας). Το OpenCrate μπορεί να ανοίξει τις διαθέσιμες δημόσιες σελίδες στο προεπιλεγμένο πρόγραμμα περιήγησης, αλλά η επέκταση ή ενσωμάτωση δεν μπορεί να εγκατασταθεί ή να ενεργοποιηθεί μέχρι να εγκατασταθεί η κύρια εφαρμογή. Συνέχεια;¦Algunos complementos seleccionados necesitan que {0} (o el navegador de esta tarjeta) ya esté instalado. OpenCrate puede abrir las páginas públicas disponibles en tu navegador predeterminado, pero la extensión o integración no se podrá instalar ni activar hasta que la aplicación principal esté instalada. ¿Continuar de todos modos?
+262¦Άνοιγμα επιλεγμένων συνδέσμων¦Abrir enlaces seleccionados
+263¦Επιστροφή¦Volver
+264¦Άνοιξαν {0} επιλεγμένες σελίδες εκδότη/καταστήματος. Ολοκληρώστε την εγκατάσταση ή τη σύνδεση στην εφαρμογή ή στο πρόγραμμα περιήγησης.¦Se abrieron {0} páginas seleccionadas del editor o de la tienda. Completa la instalación o el inicio de sesión en la aplicación o el navegador.
+265¦{0} επιλεγμένα στοιχεία δεν ήταν δυνατό να ανοίξουν.¦No se pudieron abrir {0} elementos seleccionados.
+266¦Ελέγξτε τις επιλογές σας, ομαδοποιήστε τες και επιλέξτε πού θα εγκατασταθούν.¦Revisa tus elecciones, agrúpalas y elige dónde deben instalarse.
+267¦Εγκατάσταση σε εξέλιξη…¦Instalación en curso…
+268¦Έτοιμο για WinGet¦Listo para WinGet
+269¦Λήψη από τον εκδότη¦Descarga del editor
+270¦Το {0} είναι ήδη εγκατεστημένο. Χρησιμοποιήστε Επισκευή, Ενημέρωση ή Αφαίρεση στην κάρτα του.¦{0} ya está instalada. Usa Reparar, Actualizar o Quitar en su tarjeta.
+271¦Αυτή η εφαρμογή¦Esta aplicación
+272¦Το {0} προστέθηκε στο σχέδιό σας.¦{0} se añadió a tu plan.
+273¦Επίσκεψη πηγής ↗¦Visitar fuente ↗
+274¦ΑΝΟΙΧΤΟΣ ΠΟΡΟΣ¦RECURSO ABIERTO
+275¦Καμία πηγή δεν ταιριάζει με την αναζήτηση.¦Ninguna fuente coincide con esa búsqueda.
+276¦Κανένας οδηγός δεν ταιριάζει με την αναζήτησή σας.¦Ninguna guía coincide con tu búsqueda.
+277¦ΣΗΜΕΙΩΣΗ / {0}¦NOTA / {0}
+278¦ΟΔΗΓΟΣ OPENCRATE¦GUÍA DE OPENCRATE
+279¦ΚΡΑΤΗΣΤΕ ΑΥΤΟΝ ΤΟΝ ΟΔΗΓΟ ΠΡΟΧΕΙΡΟ¦TEN ESTA GUÍA A MANO
+280¦Αντιγραφή λίστας ελέγχου ↗¦Copiar lista de comprobación ↗
+281¦{0} εφαρμογές από αυτό το προφίλ είναι ήδη εγκατεστημένες και δεν προστέθηκαν.¦{0} aplicaciones de este perfil ya están instaladas y no se añadieron.
+282¦Το {0} προστέθηκε στο σχέδιο διαμόρφωσης.¦{0} se añadió a tu plan de configuración.
+283¦Η ενέργεια απέτυχε.¦La acción falló.
+284¦Χρήση επιλεγμένης έκδοσης¦Usar la versión seleccionada
+285¦Απεγκατάσταση όλων των εκδόσεων¦Desinstalar todas las versiones
+286¦Επιλέξτε μια γνωστή έκδοση ή χρησιμοποιήστε τη ρητή επιλογή όλων των εκδόσεων.¦Elige una versión conocida o usa la opción explícita de todas las versiones.
+287¦Το WinGet δεν έδωσε έκδοση προς επιλογή. Ακυρώστε και σαρώστε ξανά τις εγκατεστημένες εφαρμογές.¦WinGet no proporcionó una versión seleccionable. Cancela y vuelve a analizar las aplicaciones instaladas.
+288¦Διακοπή…¦Deteniendo…
+289¦Ζητήθηκε ακύρωση…¦Cancelación solicitada…
+290¦Ζητήθηκε ακύρωση. Ένα πρόγραμμα εγκατάστασης μπορεί να έχει ολοκληρώσει εν μέρει αλλαγές.¦Cancelación solicitada. Es posible que un instalador haya completado cambios parcialmente.
+291¦Το WinGet δεν εντοπίστηκε¦WinGet no detectado
+292¦Απαιτούνται Windows¦Se requiere Windows
+293¦¦
+294¦{0} επιλεγμένες εφαρμογές¦{0} aplicaciones seleccionadas
+295¦¦
+296¦Δεν χρειάζονται φάκελο εφαρμογές WinGet{0}.¦Ninguna aplicación de WinGet necesita carpeta{0}.

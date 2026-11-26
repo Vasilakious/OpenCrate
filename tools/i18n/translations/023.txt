@@ -1,0 +1,40 @@
+2511¦Εφαρμογές που εντοπίστηκαν σε αυτόν τον υπολογιστή¦Aplicaciones detectadas en este PC
+2512¦Ενημέρωση σε {0}¦Actualizar a {0}
+2513¦Δεν υπάρχει διαθέσιμη ενημέρωση¦No hay actualizaciones disponibles
+2514¦Επαναφορά της καταγεγραμμένης έκδοσης {1}¦Restaurar la versión registrada {1}
+2515¦Αυτό το αντίγραφο δεν διαχειρίζεται από το WinGet, οπότε η Επισκευή και η Ενημέρωση δεν είναι διαθέσιμες.¦Esta copia no la gestiona WinGet, así que Reparar y Actualizar no están disponibles.
+2516¦Άνοιγμα σελίδας έργου {0}¦Abrir la página del proyecto {0}
+2517¦Επίσημη σελίδα έργου¦Página oficial del proyecto
+2518¦Ιστότοπος εκδότη¦Sitio web del editor
+2519¦Άνοιγμα πηγής {1}¦Abrir la fuente {1}
+2520¦Ο φάκελος έχει ήδη δημιουργηθεί· δημιουργήστε νέα ομάδα για να επιλέξετε άλλον γονικό φάκελο¦La carpeta ya se ha creado; crea un grupo nuevo para elegir otra carpeta principal
+2521¦¦
+2522¦¦
+2523¦¦
+2524¦Ανοιχτές ταινίες Blender¦Películas abiertas de Blender
+2525¦itch.io — Δωρεάν παιχνίδια¦itch.io — Juegos gratuitos
+2526¦¦
+2527¦Ubuntu — Λήψεις BitTorrent¦Ubuntu — Descargas por BitTorrent
+2528¦Debian — Λήψεις BitTorrent¦Debian — Descargas por BitTorrent
+2529¦¦
+2530¦¦
+2531¦¦
+2532¦Βιβλιοθήκη του Κογκρέσου — National Screening Room¦Biblioteca del Congreso — National Screening Room
+2533¦¦
+2534¦¦
+2535¦Επίσημα πρόσθετα Stremio¦Complementos oficiales de Stremio
+2536¦Τεκμηρίωση πρόσθετων Stremio¦Documentación de complementos de Stremio
+2537¦Καταστήματα επεκτάσεων προγραμμάτων περιήγησης¦Tiendas de extensiones de navegador
+2538¦¦
+2539¦Όροι και αποδεκτή χρήση TorBox¦Condiciones y uso aceptable de TorBox
+2540¦Συλλογή λιστών mods & τεκμηρίωση Wabbajack¦Galería de listas de mods y documentación de Wabbajack
+2541¦¦
+2542¦SMAPI — API modding του Stardew Valley¦SMAPI — API de modding de Stardew Valley
+2543¦Τεκμηρίωση BepInEx¦Documentación de BepInEx
+2544¦CapFrameX εκδόσεις & τεκμηρίωση¦CapFrameX: versiones y documentación
+2545¦¦
+2546¦Microsoft Learn & τεχνική τεκμηρίωση¦Microsoft Learn y documentación técnica
+2547¦Σημείωση συμβατότητας AC3Filter¦Nota de compatibilidad de AC3Filter
+2548¦Κατάλογος Βιβλίων Ανοιχτής Πρόσβασης (DOAB)¦Directorio de Libros de Acceso Abierto (DOAB)
+2549¦¦
+2550¦¦

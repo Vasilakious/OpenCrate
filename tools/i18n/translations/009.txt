@@ -1,0 +1,146 @@
+1017¦Μόνο λήψη από τον εκδότη. Απαιτείται συνδρομή. Ελέγξτε τους όρους ανανέωσης και λογαριασμού πριν από την αγορά· το ESET HOME Security Essential είναι η προτεινόμενη βασική βαθμίδα.¦Solo descarga del editor. Requiere suscripción de pago. Revisa las condiciones de renovación y de la cuenta antes de comprar; ESET HOME Security Essential es el nivel básico recomendado.
+1018¦προστασία από ιούς¦antivirus
+1019¦ασφάλεια¦seguridad
+1020¦κακόβουλο λογισμικό¦malware
+1021¦κατά του phishing¦antiphishing
+1022¦Υψηλά βαθμολογημένη σουίτα ασφαλείας Windows με προστασία σε πραγματικό χρόνο από κακόβουλο λογισμικό, ransomware και απειλές web. Απαιτείται συνδρομή· τα διαφημιστικά μηνύματα απενεργοποιούνται από τις ρυθμίσεις της.¦Una suite de seguridad para Windows muy bien valorada, con protección en tiempo real contra malware, ransomware y amenazas web. Requiere suscripción de pago; los mensajes promocionales se pueden desactivar en sus ajustes.
+1023¦Το AV-Comparatives βαθμολόγησε την προστασία πραγματικών συνθηκών Ιουλίου–Οκτωβρίου 2026 στο 99,0% και απένειμε ADVANCED+· το AV-TEST έδωσε 18/18 τον Αύγουστο 2026.¦AV-Comparatives calificó su protección en condiciones reales de julio a octubre de 2026 con un 99,0 % y le otorgó ADVANCED+; AV-TEST le dio 18/18 en agosto de 2026.
+1024¦Μόνο λήψη από τον εκδότη. Απαιτείται συνδρομή. Στις Ρυθμίσεις Bitdefender → Γενικά, απενεργοποιήστε τις Ειδικές προσφορές και τις ειδοποιήσεις Προτάσεων. Ειδοποιήσεις λήξης και δοκιμής μπορεί να εμφανίζονται ακόμη.¦Solo descarga del editor. Requiere suscripción de pago. En Ajustes de Bitdefender → General, desactiva Ofertas especiales y las notificaciones de recomendaciones. Aun así pueden aparecer avisos de caducidad y de prueba.
+1025¦¦
+1026¦Πρωτόκολλο VPN¦Protocolo VPN
+1027¦Σύγχρονο, ελαφρύ λογισμικό σήραγγας VPN για σύνδεση σε συμβατούς διακομιστές WireGuard.¦Software de túnel VPN moderno y ligero para conectarse a servidores WireGuard compatibles.
+1028¦Γρήγορο, συμπαγές πρωτόκολλο VPN με μικρή βάση κώδικα· απαιτεί ρύθμιση διακομιστή ή παρόχου.¦Protocolo VPN rápido y compacto con poco código; requiere la configuración de un servidor o proveedor.
+1029¦πρωτόκολλο¦protocolo
+1030¦Κοινότητα & συνομιλία¦Comunidad y chat
+1031¦Κοινότητες φωνής, βίντεο και κειμένου για φίλους, ομάδες και gaming.¦Comunidades de voz, vídeo y texto para amigos, equipos y grupos de juego.
+1032¦Μεγάλο οικοσύστημα κοινοτήτων και ενσωματωμένα φωνητικά κανάλια.¦Gran ecosistema de comunidades y canales de voz integrados.
+1033¦συνομιλία¦chat
+1034¦φωνή¦voz
+1035¦κοινότητες¦comunidades
+1036¦Μηνύματα¦Mensajería
+1037¦Πρόγραμμα μηνυμάτων για υπολογιστή με μεγάλες ομάδες, κανάλια και συγχρονισμό σε πολλές συσκευές.¦Cliente de mensajería de escritorio con grupos grandes, canales y sincronización entre dispositivos.
+1038¦Λειτουργίες για μεγάλες ομάδες και κανάλια και γρήγορος συγχρονισμός μεταξύ συσκευών· δεν είναι όλες οι συνομιλίες κρυπτογραφημένες από άκρο σε άκρο από προεπιλογή.¦Funciones para grupos y canales grandes y sincronización rápida entre dispositivos; no todos los chats tienen cifrado de extremo a extremo por defecto.
+1039¦μηνύματα¦mensajería
+1040¦ομάδες¦grupos
+1041¦Εφαρμογή υπολογιστή για μηνύματα και κλήσεις WhatsApp.¦Aplicación de escritorio para mensajes y llamadas de WhatsApp.
+1042¦Βολική πρόσβαση από τον υπολογιστή σε υπάρχοντα λογαριασμό μηνυμάτων κινητού.¦Acceso cómodo desde el escritorio a una cuenta de mensajería móvil existente.
+1043¦κλήσεις¦llamadas
+1044¦Βιντεοσυσκέψεις¦Videorreuniones
+1045¦Βιντεοσυσκέψεις, κλήσεις και συνεργασία για εργασία, σπουδές και ομάδες.¦Videorreuniones, llamadas y colaboración para trabajo, estudios y grupos.
+1046¦Πλούσιο σύνολο λειτουργιών συσκέψεων και ευρεία συμβατότητα με επιχειρήσεις.¦Amplio conjunto de funciones para reuniones y buena compatibilidad empresarial.
+1047¦συσκέψεις¦reuniones
+1048¦βίντεο¦vídeo
+1049¦εργασία¦trabajo
+1050¦Email & ημερολόγιο¦Correo y calendario
+1051¦Δωρεάν πρόγραμμα email ανοιχτού κώδικα με ημερολόγιο, βιβλίο διευθύνσεων και επεκτάσεις.¦Cliente de correo gratuito y de código abierto con calendario, libreta de direcciones y extensiones.
+1052¦Καλό πρόγραμμα email υπολογιστή για πολλούς λογαριασμούς με ευέλικτες ρυθμίσεις.¦Buen cliente de correo de escritorio para varias cuentas, con configuración flexible.
+1053¦¦correo
+1054¦ημερολόγιο¦calendario
+1055¦Πρόγραμμα αναπαραγωγής πολυμέσων¦Reproductor multimedia
+1056¦Δωρεάν πρόγραμμα αναπαραγωγής που χειρίζεται πολλές μορφές ήχου και βίντεο χωρίς ξεχωριστά πακέτα codec.¦Reproductor gratuito que admite una amplia variedad de formatos de audio y vídeo sin paquetes de códecs aparte.
+1057¦Αναπαράγει σχεδόν τα πάντα, υπάρχουν φορητές εκδόσεις και υποστηρίζει ροές δικτύου.¦Reproduce casi cualquier cosa, tiene versiones portátiles y admite transmisiones de red.
+1058¦Το MKV είναι container, όχι codec. Το VLC περιλαμβάνει δικούς του demuxers/decoders· το AC3Filter δεν είναι γενική απαίτηση του VLC. Χρησιμοποιήστε το MediaInfo για να εξετάσετε προβληματικά κομμάτια.¦MKV es un contenedor, no un códec. VLC incluye sus propios demultiplexores y decodificadores; AC3Filter no es un requisito general de VLC. Usa MediaInfo para revisar pistas problemáticas.
+1059¦ήχος¦audio
+1060¦αναπαραγωγή¦reproductor
+1061¦Ελαφρύ πρόγραμμα αναπαραγωγής πολυμέσων ανοιχτού κώδικα για Windows με υποστήριξη κοινών μορφών ήχου και βίντεο.¦Reproductor multimedia ligero y de código abierto para Windows compatible con formatos habituales de audio y vídeo.
+1062¦Λιτό περιβάλλον και χαμηλή χρήση πόρων για τοπική αναπαραγωγή.¦Interfaz mínima y bajo consumo de recursos para reproducir contenido local.
+1063¦ελαφρύ¦ligero
+1064¦Κέντρο πολυμέσων¦Centro multimedia
+1065¦Ευέλικτο περιβάλλον κέντρου πολυμέσων για διαχείριση και αναπαραγωγή των δικών σας ταινιών, μουσικής, φωτογραφιών και εγγραφών TV.¦Interfaz de centro multimedia flexible para gestionar y reproducir tus películas, música, fotos y grabaciones de TV.
+1066¦Ιδανικό για σαλόνι και προσαρμόσιμες τοπικές βιβλιοθήκες πολυμέσων.¦Ideal para el salón y para bibliotecas multimedia locales personalizables.
+1067¦κέντρο πολυμέσων¦centro multimedia
+1068¦βιβλιοθήκη¦biblioteca
+1069¦¦
+1070¦Πρόγραμμα βιβλιοθήκης πολυμέσων¦Cliente de biblioteca multimedia
+1071¦Πρόγραμμα υπολογιστή για σύνδεση στον δικό σας διακομιστή πολυμέσων Jellyfin.¦Cliente de escritorio para conectarte a tu propio servidor multimedia Jellyfin.
+1072¦Αναπαραγωγή πολυμέσων ανοιχτού κώδικα, με αυτοφιλοξενία και χωρίς συνδρομή.¦Reproducción multimedia de código abierto y autoalojada, sin suscripción.
+1073¦πολυμέσα¦multimedia
+1074¦αυτοφιλοξενία¦autoalojado
+1075¦πρόγραμμα-πελάτης¦cliente
+1076¦Μετατροπή βίντεο¦Conversor de vídeo
+1077¦Εργαλείο ανοιχτού κώδικα για μετατροπή αρχείων βίντεο σε ευρέως υποστηριζόμενες μορφές και codecs.¦Herramienta de código abierto para convertir archivos de vídeo a formatos y códecs ampliamente compatibles.
+1078¦Χρήσιμες προρρυθμίσεις και λεπτομερής έλεγχος κωδικοποίησης και συμπίεσης βίντεο.¦Ajustes predefinidos útiles y control preciso de la codificación y compresión de vídeo.
+1079¦μετατροπή¦transcodificar
+1080¦κωδικοποίηση¦codificación
+1081¦Εγγραφή & streaming¦Grabación y streaming
+1082¦Δωρεάν λογισμικό ανοιχτού κώδικα για εγγραφή οθόνης, ζωντανή παραγωγή και streaming.¦Software gratuito y de código abierto para grabar la pantalla, producir en directo y hacer streaming.
+1083¦Ευέλικτες σκηνές, πηγές, δρομολόγηση ήχου και οικοσύστημα πρόσθετων.¦Escenas, fuentes y enrutamiento de audio flexibles, con un ecosistema de complementos.
+1084¦¦
+1085¦Επεξεργασία ήχου¦Editor de audio
+1086¦Πρόγραμμα επεξεργασίας ήχου πολλών κομματιών ανοιχτού κώδικα για εγγραφή, επεξεργασία και βασική αποκατάσταση.¦Editor de audio multipista de código abierto para grabar, editar y restaurar de forma básica.
+1087¦Καλό για φωνητικές εγγραφές, podcasts, επεξεργασία κυματομορφών και απλό καθαρισμό ήχου.¦Bueno para grabaciones de voz, podcasts, edición de forma de onda y limpieza sencilla de audio.
+1088¦επεξεργασία¦editor
+1089¦Βιβλιοθήκη e-book¦Biblioteca de libros electrónicos
+1090¦Οργανώστε, μετατρέψτε, επεξεργαστείτε και διαβάστε τη δική σας συλλογή e-book.¦Organiza, convierte, edita y lee tu propia colección de libros electrónicos.
+1091¦Ισχυρή διαχείριση μεταδεδομένων βιβλιοθήκης και μετατροπή μορφών.¦Potente gestión de metadatos de la biblioteca y conversión de formatos.
+1092¦¦libros electrónicos
+1093¦ανάγνωση¦lector
+1094¦¦libro electrónico
+1095¦διάβασμα¦lectura
+1096¦Πρόγραμμα αναπαραγωγής ήχου¦Reproductor de audio
+1097¦Προηγμένο πρόγραμμα αναπαραγωγής ήχου για Windows με συμπαγή πυρήνα και εκτεταμένη υποστήριξη στοιχείων.¦Reproductor de audio avanzado para Windows con un núcleo compacto y amplio soporte de componentes.
+1098¦Εξαιρετικό για όσους θέλουν παραμετροποιήσιμο πρόγραμμα αναπαραγωγής με έμφαση στη βιβλιοθήκη.¦Excelente para quien quiere un reproductor de audio configurable y centrado en la biblioteca.
+1099¦μουσική¦música
+1100¦Υπηρεσία VPN¦Servicio VPN
+1101¦Υπηρεσία VPN με δωρεάν βαθμίδα και πληρωμένα πακέτα· συγκρίνετε τις τρέχουσες λειτουργίες, την πολιτική απορρήτου και τους ανεξάρτητους ελέγχους πριν εγγραφείτε.¦Servicio VPN con nivel gratuito y planes de pago; compara las funciones actuales, la política de privacidad y las auditorías independientes antes de suscribirte.
+1102¦Προσφέρει δωρεάν βαθμίδα και δημοσιευμένο κέντρο πληροφοριών για ιδιωτικότητα/ασφάλεια.¦Ofrece un nivel gratuito y un centro de información publicado sobre privacidad y seguridad.
+1103¦Χειροκίνητη λήψη από τον εκδότη. Ένα VPN δεν κάνει νόμιμη την παραβίαση πνευματικών δικαιωμάτων ούτε εγγυάται ανωνυμία.¦Descarga manual del editor. Una VPN no hace legal infringir los derechos de autor ni garantiza el anonimato.
+1104¦χειροκίνητη εγκατάσταση¦instalación manual
+1105¦Πάροχος VPN με έμφαση στην ιδιωτικότητα, με μοντέλο αριθμού λογαριασμού και δημοσιευμένους ελέγχους.¦Proveedor de VPN centrado en la privacidad, con modelo de número de cuenta e información de auditorías publicada.
+1106¦Το μοντέλο λογαριασμού ελαχιστοποιεί τα στοιχεία εγγραφής· συγκρίνετε ταχύτητες, τοποθεσίες και εύρος ελέγχων.¦El modelo de cuenta minimiza los datos de registro; compara velocidades, ubicaciones y alcance de las auditorías.
+1107¦Διαχείριση κωδικών πρόσβασης¦Gestor de contraseñas
+1108¦Διαχειριστής κωδικών ανοιχτού κώδικα με συγχρονισμό κρυπτογραφημένου θησαυροφυλακίου και εφαρμογές για προγράμματα περιήγησης και συσκευές.¦Gestor de contraseñas de código abierto con sincronización de la bóveda cifrada y clientes para navegadores y dispositivos.
+1109¦Βολικός συγχρονισμός μεταξύ συσκευών με δωρεάν βαθμίδα και δυνατότητα αυτοφιλοξενίας.¦Sincronización cómoda entre dispositivos, con nivel gratuito y opción de autoalojamiento.
+1110¦κωδικοί πρόσβασης¦contraseñas
+1111¦θησαυροφυλάκιο¦bóveda
+1112¦Τοπικός διαχειριστής κωδικών που αποθηκεύει τα διαπιστευτήρια σε κρυπτογραφημένο αρχείο βάσης δεδομένων που ελέγχετε εσείς.¦Gestor de contraseñas local que guarda las credenciales en un archivo de base de datos cifrado que controlas tú.
+1113¦Δεν απαιτεί λογαριασμό ή συγχρονισμό cloud· εξαιρετικό για εκτός σύνδεσης και αυτοδιαχειριζόμενα θησαυροφυλάκια.¦No requiere cuenta ni sincronización en la nube; excelente para bóvedas sin conexión y autogestionadas.
+1114¦εκτός σύνδεσης¦sin conexión
+1115¦Κρυπτογράφηση αρχείων¦Cifrado de archivos
+1116¦Κρυπτογράφηση στη συσκευή για αρχεία σε υπηρεσίες cloud ή άλλους φακέλους.¦Cifrado en el cliente para archivos guardados en la nube u otras carpetas.
+1117¦Κρυπτογραφεί ονόματα και περιεχόμενο αρχείων πριν από τον συγχρονισμό στο cloud.¦Cifra los nombres y el contenido de los archivos antes de sincronizarlos con la nube.
+1118¦κρυπτογράφηση¦cifrado
+1119¦¦nube
+1120¦Ιδιωτικά μηνύματα¦Mensajería privada
+1121¦Μηνύματα και κλήσεις με κρυπτογράφηση από άκρο σε άκρο και εφαρμογές ανοιχτού κώδικα.¦Mensajes y llamadas con cifrado de extremo a extremo y clientes de código abierto.
+1122¦Ισχυρές προεπιλογές ιδιωτικότητας και κρυπτογράφηση από άκρο σε άκρο για συνομιλίες και κλήσεις.¦Opciones de privacidad sólidas por defecto y cifrado de extremo a extremo para conversaciones y llamadas.
+1123¦Πρόγραμμα περιήγησης ιδιωτικότητας¦Navegador privado
+1124¦Πρόγραμμα περιήγησης ρυθμισμένο για το δίκτυο Tor, για περιήγηση με έμφαση στην ιδιωτικότητα και παράκαμψη λογοκρισίας.¦Navegador configurado para usar la red Tor, para navegar con privacidad y sortear la censura.
+1125¦Χρήσιμο όταν χρειάζεται ιδιωτικότητα σε επίπεδο δικτύου ή πρόσβαση σε αποκλεισμένους ιστοτόπους· μπορεί να είναι πιο αργό από ένα κανονικό πρόγραμμα περιήγησης.¦Útil cuando se necesita privacidad a nivel de red o acceder a sitios bloqueados; puede ser más lento que un navegador normal.
+1126¦¦
+1127¦Επέκταση προγράμματος περιήγησης¦Extensión del navegador
+1128¦Αποδοτικό εργαλείο αποκλεισμού περιεχομένου για υποστηριζόμενα προγράμματα περιήγησης. Εγκαταστήστε το από το επίσημο κατάστημα επεκτάσεων του προγράμματος περιήγησης.¦Bloqueador de contenido eficiente para navegadores compatibles. Instálalo desde la tienda oficial de extensiones de tu navegador.
+1129¦Φιλτράρισμα με χαμηλή χρήση πόρων, εκτενείς λίστες και ρυθμίσεις ανά ιστότοπο.¦Filtrado con pocos recursos, listas extensas y controles por sitio.
+1130¦Επιλέξτε την επίσημη καταχώριση του εκδότη στο κατάστημα επεκτάσεων του προγράμματος περιήγησής σας.¦Elige la ficha oficial del editor en la tienda de extensiones de tu navegador.
+1131¦επέκταση προγράμματος περιήγησης¦extensión del navegador
+1132¦Πρόγραμμα BitTorrent¦Cliente BitTorrent
+1133¦Δωρεάν πρόγραμμα BitTorrent ανοιχτού κώδικα χωρίς διαφημίσεις, με ενσωματωμένη αναζήτηση, RSS, κατηγορίες και περιβάλλον web.¦Cliente BitTorrent gratuito, de código abierto y sin anuncios, con búsqueda integrada, RSS, categorías e interfaz web.
+1134¦Η καλύτερη γενική επιλογή για τους περισσότερους: πλήρεις λειτουργίες, χωρίς διαφημίσεις και ευρεία υποστήριξη πλατφορμών.¦La mejor opción general de escritorio para la mayoría: funciones completas, sin anuncios y amplio soporte de plataformas.
+1135¦Χρησιμοποιήστε το μόνο για αρχεία που σας ανήκουν ή που έχετε άδεια να κατεβάσετε και να μοιραστείτε.¦Úsalo solo con archivos que te pertenezcan o que tengas permiso para descargar y compartir.
+1136¦¦
+1137¦¦
+1138¦Δωρεάν πρόγραμμα BitTorrent ανοιχτού κώδικα με αρχιτεκτονική daemon/client και υποστήριξη πρόσθετων.¦Cliente BitTorrent gratuito y de código abierto con arquitectura de servicio y cliente y soporte de complementos.
+1139¦Καλό για όσους θέλουν λειτουργία χωρίς γραφικό περιβάλλον, απομακρυσμένο έλεγχο ή αυτοματοποίηση με πρόσθετα.¦Bueno para quien quiere funcionamiento sin interfaz, control remoto o automatización con complementos.
+1140¦πρόσθετα¦complementos
+1141¦Ελαφρύ πρόγραμμα BitTorrent ανοιχτού κώδικα με απλό περιβάλλον και χαμηλή χρήση πόρων.¦Cliente BitTorrent ligero y de código abierto con una interfaz sencilla y bajo consumo de recursos.
+1142¦Μια απλούστερη, ελαφριά εναλλακτική όταν δεν χρειάζεστε πολλές λειτουργίες.¦Una alternativa más sencilla y ligera cuando no necesitas muchas funciones.
+1143¦Πρόγραμμα ανοιχτού κώδικα χωρίς διαφημίσεις, πλούσιο σε λειτουργίες, με λεπτομερή έλεγχο, πρόσθετα και προηγμένες λειτουργίες swarm.¦Cliente completo, de código abierto y sin anuncios, con controles detallados, complementos y funciones avanzadas de enjambre.
+1144¦Ταιριάζει σε έμπειρους χρήστες που θέλουν εκτενή έλεγχο και αυτοματοποίηση.¦Más adecuado para usuarios con experiencia que quieren mucho control y automatización.
+1145¦προχωρημένο¦avanzado
+1146¦Λιτό πρόγραμμα BitTorrent για Windows με μικρό αποτύπωμα και απλά χειριστήρια.¦Cliente BitTorrent mínimo para Windows centrado en ocupar poco y en controles sencillos.
+1147¦Μια ελαφριά επιλογή για Windows για όσους προτιμούν συμπαγές περιβάλλον.¦Una opción ligera pensada para Windows, para quien prefiere una interfaz compacta.
+1148¦Δωρεάν, κλειστού κώδικα πρόγραμμα BitTorrent με λεπτομερή στατιστικά εύρους ζώνης, peers, swarm και συμβάντων.¦Cliente BitTorrent gratuito y propietario con estadísticas detalladas de ancho de banda, pares, enjambre y eventos.
+1149¦Καλό για όσους θέλουν λεπτομερή στατιστικά μεταφορών και αναλυτικό έλεγχο.¦Bueno para quien quiere estadísticas de transferencia detalladas y controles precisos.
+1150¦Χειροκίνητη λήψη από τον εκδότη. Χρησιμοποιήστε το μόνο για αρχεία που σας ανήκουν ή που έχετε άδεια να κατεβάσετε και να μοιραστείτε.¦Descarga manual del editor. Úsalo solo con archivos que te pertenezcan o que tengas permiso para descargar y compartir.
+1151¦στατιστικά¦estadísticas
+1152¦Διαχείριση λήψεων¦Gestor de descargas
+1153¦Διαχειριστής λήψεων για υπολογιστή με υποστήριξη HTTP, FTP, BitTorrent και magnet.¦Gestor de descargas de escritorio compatible con HTTP, FTP, BitTorrent y enlaces magnet.
+1154¦Συνδυάζει κλασικές ουρές λήψεων με σύγχρονο περιβάλλον· ελέγξτε αν το έργο συντηρείται πριν το υιοθετήσετε.¦Combina colas de descarga habituales con una interfaz moderna; comprueba que el proyecto se mantiene antes de adoptarlo.
+1155¦Χρησιμοποιήστε το μόνο με εξουσιοδοτημένες διευθύνσεις και αρχεία.¦Úsalo solo con URL y archivos autorizados.
+1156¦διαχείριση λήψεων¦gestor de descargas
+1157¦¦
+1158¦Διαχειριστής λήψεων με έλεγχο ουράς, παύση/συνέχιση, αποσυμπίεση αρχείων και πρόσθετα υπηρεσιών φιλοξενίας.¦Gestor de descargas con control de cola, pausa y reanudación, extracción de archivos y complementos para servicios de alojamiento.
+1159¦Χρήσιμο για διαχείριση μεγάλων ομάδων άμεσων λήψεων από υπηρεσίες που δικαιούστε να χρησιμοποιείτε.¦Útil para gestionar grandes lotes de descargas directas de servicios que tienes derecho a usar.
+1160¦Χρησιμοποιήστε το μόνο με περιεχόμενο και υπηρεσίες στις οποίες έχετε εξουσιοδοτημένη πρόσβαση.¦Úsalo solo con contenido y servicios a los que tengas acceso autorizado.
+1161¦αυτοματοποίηση¦automatización
+1162¦συμπιεσμένα αρχεία¦archivos comprimidos

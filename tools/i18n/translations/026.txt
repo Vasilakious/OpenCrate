@@ -1,0 +1,30 @@
+2608¦Γρήγορα προφίλ¦Perfiles rápidos
+2609¦Διάταξη¦Diseño
+2610¦¦
+2611¦Επιλέξτε πώς οργανώνεται όλος ο χώρος εργασίας. Όλα λειτουργούν το ίδιο σε κάθε διάταξη· αλλάζει μόνο η τοποθέτηση.¦Elige cómo se organiza todo el espacio de trabajo. Todo funciona igual en cada diseño; solo cambia la disposición.
+2612¦Κλασική (προεπιλογή)¦Clásico (predeterminado)
+2613¦Πλαϊνή στήλη αριστερά, κάρτες στη μέση και το σχέδιο εγκατάστασης δεξιά.¦Barra lateral a la izquierda, tarjetas en el centro y el plan de instalación a la derecha.
+2614¦Dock¦Dock
+2615¦Πλοήγηση στο πάνω μέρος, κατάλογος σε όλο το πλάτος και το σχέδιο εγκατάστασης ως dock με εικονίδια εφαρμογών στο κάτω μέρος.¦Navegación en la parte superior, catálogo a todo el ancho y el plan de instalación como un dock de iconos de aplicaciones en la parte inferior.
+2616¦Μπάρα¦Barra
+2617¦Λεπτή μπάρα εικονιδίων, εφαρμογές σε πυκνή λίστα μίας γραμμής η καθεμία και συμπαγής στήλη σχεδίου εγκατάστασης.¦Una barra fina de iconos, las aplicaciones en una lista compacta de una fila por aplicación y una columna estrecha para el plan de instalación.
+2618¦Γκαλερί¦Galería
+2619¦Κατηγορίες σε λίστα στα αριστερά, μεγάλες κάρτες προβολής και ένα αιωρούμενο καλάθι εγκατάστασης.¦Categorías en una lista a la izquierda, tarjetas grandes de presentación y una cesta de instalación flotante.
+2620¦ΟΤΑΝ ΟΛΟΚΛΗΡΩΝΟΝΤΑΙ ΟΙ ΕΡΓΑΣΙΕΣ¦CUANDO TERMINAN LAS TAREAS
+2621¦Εμφάνιση ειδοποίησης των Windows¦Mostrar una notificación de Windows
+2622¦Όταν ολοκληρώνεται μια σειρά εγκαταστάσεων ή ενημερώσεων, τα Windows εμφανίζουν ειδοποίηση με τα αποτελέσματα, ακόμη κι αν το OpenCrate είναι στο παρασκήνιο. Πατήστε την για να επιστρέψετε στο OpenCrate. Προεπιλογή: ενεργό.¦Cuando termina una cola de instalaciones o actualizaciones, Windows muestra una notificación con los resultados, aunque OpenCrate esté en segundo plano. Haz clic en ella para volver a OpenCrate. Predeterminado: activado.
+2623¦Αναπαραγωγή ήχου¦Reproducir un sonido
+2624¦Αναπαραγωγή ενός σύντομου, διακριτικού ήχου όταν ολοκληρώνεται μια σειρά εγκαταστάσεων ή ενημερώσεων. Η ενεργοποίηση παίζει ένα δείγμα. Προεπιλογή: ενεργό.¦Reproduce un sonido corto y suave cuando termina una cola de instalaciones o actualizaciones. Al activarlo se reproduce una muestra. Predeterminado: activado.
+2625¦Εμφάνιση λίστας¦Mostrar lista
+2626¦Εγκατεστημένα{3}¦Instaladas{3}
+2627¦Πατήστε ξανά για να δείτε όλα τα εργαλεία¦Haz clic de nuevo para ver todas las herramientas
+2628¦Οι εγκαταστάσεις ολοκληρώθηκαν με προβλήματα¦Las instalaciones terminaron con problemas
+2629¦Όλες οι εγκαταστάσεις ολοκληρώθηκαν¦Todas las instalaciones han terminado
+2630¦{0} εγκαταστάθηκαν · {1} απέτυχαν · {2} χειροκίνητες λήψεις¦{0} instaladas · {1} fallidas · {2} descargas manuales
+2631¦Δεν ήταν δυνατή η αποθήκευση αυτής της ρύθμισης.¦No se pudo guardar este ajuste.
+2632¦Οι ενημερώσεις ολοκληρώθηκαν με προβλήματα¦Las actualizaciones terminaron con problemas
+2633¦Όλες οι ενημερώσεις ολοκληρώθηκαν¦Todas las actualizaciones han terminado
+2634¦{0} ενημερώθηκαν · {1} παραλείφθηκαν · {2} απέτυχαν¦{0} actualizadas · {1} omitidas · {2} fallidas
+2635¦Απόκρυψη λίστας¦Ocultar lista
+2636¦¦
+2637¦¦

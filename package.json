@@ -1,0 +1,61 @@
+{
+  "name": "opencrate",
+  "version": "1.5.4",
+  "description": "A curated Windows software discovery, setup, health-check and maintenance manager.",
+  "main": "src/main.js",
+  "author": "Vasilakious",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "npm run dist:win:nsis && npm run dist:win:msi",
+    "dist:win:nsis": "electron-builder --win nsis --x64",
+    "dist:win:msi": "electron-builder --win msi --x64"
+  },
+  "devDependencies": {
+    "electron": "^45.0.0",
+    "electron-builder": "26.18.1"
+  },
+  "build": {
+    "appId": "app.opencrate.desktop",
+    "productName": "OpenCrate",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "artifactName": "OpenCrate-${version}-${arch}.${ext}",
+    "win": {
+      "icon": "assets/opencrate.ico"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "shortcutName": "OpenCrate",
+      "uninstallDisplayName": "OpenCrate"
+    },
+    "msi": {
+      "oneClick": false,
+      "perMachine": false,
+      "upgradeCode": "{82D53C40-4A95-46A7-8B12-A48D4B0A75C1}",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": true,
+      "shortcutName": "OpenCrate",
+      "warningsAsErrors": false,
+      "artifactName": "OpenCrate-${version}-${arch}.${ext}"
+    }
+  },
+  "allowScripts": {
+    "electron-winstaller@5.4.0": true
+  },
+  "dependencies": {
+    "openpgp": "6.3.3"
+  }
+}

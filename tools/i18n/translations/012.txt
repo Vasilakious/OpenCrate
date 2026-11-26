@@ -1,0 +1,140 @@
+1443¦Ισχυρό εργαλείο ελέγχου και επίλυσης συγκρούσεων για έμπειρους modders.¦Potente herramienta de inspección y resolución de conflictos para modders con experiencia.
+1444¦Προχωρημένο εργαλείο. Κρατήστε αντίγραφα των αποθηκεύσεων και των αρχείων plugins πριν κάνετε αλλαγές.¦Herramienta avanzada. Haz copia de las partidas guardadas y de los plugins antes de editar.
+1445¦Πλαίσιο mods για Unity¦Framework de mods para Unity
+1446¦Πλαίσιο plugins και patcher ανοιχτού κώδικα για υποστηριζόμενα παιχνίδια Unity.¦Framework de plugins y parcheador de código abierto para juegos de Unity compatibles.
+1447¦Μια κοινή βάση για συμβατά plugins παιχνιδιών Unity.¦Una base común para plugins compatibles con juegos de Unity.
+1448¦Εγκαταστήστε την έκδοση που ταιριάζει με την αρχιτεκτονική και το scripting backend του παιχνιδιού.¦Instala la versión que coincida con la arquitectura y el motor de scripts del juego.
+1449¦πλαίσιο¦framework
+1450¦Φόρτωση mods για Unity¦Cargador de mods para Unity
+1451¦Φόρτωση mods για υποστηριζόμενα παιχνίδια Unity και mods κοινότητας.¦Cargador de mods para juegos de Unity compatibles y mods de la comunidad.
+1452¦Ενεργοποιεί συμβατά mods και plugins σε υποστηριζόμενους τίτλους Unity.¦Habilita mods y plugins compatibles en títulos de Unity admitidos.
+1453¦Η συμβατότητα διαφέρει ανά έκδοση παιχνιδιού· αποφύγετε τη χρήση mods σε online παιχνίδι με προστασία anti-cheat.¦La compatibilidad varía según la versión del juego; evita usar mods en partidas en línea protegidas con antitrampas.
+1454¦Μετεπεξεργασία γραφικών¦Postprocesado gráfico
+1455¦Γενικό εργαλείο έγχυσης μετεπεξεργασίας για προσαρμογή των γραφικών παιχνιδιών με εφέ και shaders.¦Inyector genérico de postprocesado para ajustar los gráficos de los juegos con efectos y shaders.
+1456¦Μπορεί να προσαρμόσει την εικόνα σε υποστηριζόμενα παιχνίδια και εφαρμογές.¦Permite personalizar el aspecto visual de juegos y aplicaciones compatibles.
+1457¦Ορισμένα συστήματα anti-cheat απαγορεύουν τα εργαλεία έγχυσης. Ελέγξτε τους κανόνες του εκδότη του παιχνιδιού πριν το χρησιμοποιήσετε online.¦Algunos sistemas antitrampas prohíben los inyectores. Revisa las normas del editor del juego antes de usarlo en línea.
+1458¦γραφικά¦gráficos
+1459¦¦
+1460¦εικόνα¦aspecto visual
+1461¦Διακομιστής streaming παιχνιδιών¦Anfitrión de streaming de juegos
+1462¦Αυτοφιλοξενούμενος διακομιστής streaming παιχνιδιών χαμηλής καθυστέρησης, συμβατός με προγράμματα Moonlight.¦Anfitrión autoalojado de streaming de juegos de baja latencia, compatible con clientes Moonlight.
+1463¦Σας επιτρέπει να μεταδίδετε παιχνίδια από το PC σας σε υποστηριζόμενες συσκευές στο δικό σας δίκτυο.¦Te permite transmitir juegos desde tu PC a dispositivos compatibles en tu propia red.
+1464¦Χρησιμοποιήστε ισχυρά διαπιστευτήρια και μην εκθέτετε το περιβάλλον διαχείρισης στο δημόσιο διαδίκτυο.¦Usa credenciales seguras y no expongas la interfaz de administración a Internet.
+1465¦streaming παιχνιδιών¦streaming de juegos
+1466¦απομακρυσμένο παιχνίδι¦juego remoto
+1467¦διακομιστής¦anfitrión
+1468¦Πρόγραμμα streaming παιχνιδιών¦Cliente de streaming de juegos
+1469¦Πρόγραμμα ανοιχτού κώδικα για streaming παιχνιδιών από συμβατό διακομιστή όπως το Sunshine.¦Cliente de código abierto para transmitir juegos desde un anfitrión compatible como Sunshine.
+1470¦Χρήσιμο συνοδευτικό για απομακρυσμένο παιχνίδι σε άλλο PC, τηλεόραση ή κινητή συσκευή.¦Complemento útil para jugar en remoto en otro PC, una TV o un dispositivo móvil.
+1471¦Παρακολούθηση & ρύθμιση GPU¦Supervisión y ajuste de GPU
+1472¦Εργαλείο παρακολούθησης και ρύθμισης GPU με στατιστικά στην οθόνη και έλεγχο ανεμιστήρων σε υποστηριζόμενο υλικό.¦Utilidad de supervisión y ajuste de GPU con estadísticas en pantalla y control de ventiladores en hardware compatible.
+1473¦Επιτρέπει στους λάτρεις να παρακολουθούν θερμοκρασίες, συχνότητες, χρήση και ρυθμό καρέ.¦Permite a los entusiastas vigilar temperaturas, frecuencias, uso y fotogramas por segundo.
+1474¦Το overclocking μπορεί να προκαλέσει αστάθεια ή ζημιά στο υλικό. Αλλάζετε τις ρυθμίσεις σταδιακά και κατανοήστε τους κινδύνους.¦El overclocking puede causar inestabilidad o daños en el hardware. Cambia los ajustes poco a poco y entiende los riesgos.
+1475¦¦
+1476¦παρακολούθηση¦supervisión
+1477¦¦
+1478¦Διαχείριση ανεμιστήρων¦Gestión de ventiladores
+1479¦Εργαλείο ελέγχου ανεμιστήρων ανοιχτού κώδικα για υποστηριζόμενους αισθητήρες υλικού και ελεγκτές ανεμιστήρων.¦Utilidad de control de ventiladores de código abierto para sensores y controladores compatibles.
+1480¦Ευέλικτες καμπύλες ανεμιστήρων για υποστηριζόμενα συστήματα.¦Curvas de ventilación flexibles para sistemas compatibles.
+1481¦Η υποστήριξη υλικού και μητρικής διαφέρει· κρατήστε μια ασφαλή εφεδρική καμπύλη ανεμιστήρα.¦La compatibilidad con hardware y placas base varía; conserva una curva de ventilador segura de respaldo.
+1482¦ψύξη¦refrigeración
+1483¦ανεμιστήρες¦ventiladores
+1484¦Πληροφορίες υλικού¦Información del hardware
+1485¦Αναφέρει πληροφορίες επεξεργαστή, μητρικής, μνήμης και συστήματος.¦Muestra información del procesador, la placa base, la memoria y el sistema.
+1486¦Χρήσιμο για επιβεβαίωση προδιαγραφών υλικού και αντιμετώπιση προβλημάτων συμβατότητας.¦Útil para comprobar las especificaciones del hardware y resolver problemas de compatibilidad.
+1487¦¦
+1488¦Πληροφορίες GPU¦Información de la GPU
+1489¦Εμφανίζει λεπτομέρειες κάρτας γραφικών, αισθητήρες και πληροφορίες συσκευής.¦Muestra detalles de la tarjeta gráfica, sensores e información del dispositivo.
+1490¦Βολικό για έλεγχο μοντέλου GPU, μνήμης και ενδείξεων αισθητήρων.¦Práctico para comprobar el modelo de GPU, la memoria y las lecturas de los sensores.
+1491¦Εκκινητής παιχνιδιών¦Lanzador de juegos
+1492¦Εκκινητής και βιβλιοθήκη για παιχνίδια GOG, με προαιρετική ενσωμάτωση άλλων βιβλιοθηκών παιχνιδιών PC.¦Lanzador y biblioteca para juegos de GOG, con integración opcional de otras bibliotecas de juegos de PC.
+1493¦Χρήσιμο για οργάνωση αγορών GOG χωρίς DRM και υποστηριζόμενων ενσωματώσεων.¦Útil para organizar compras de GOG sin DRM e integraciones compatibles.
+1494¦Το επίσημο πρόγραμμα παιχνιδιών PC και λογαριασμού της Electronic Arts.¦Cliente y lanzador oficial de cuentas y juegos de PC de Electronic Arts.
+1495¦Απαιτείται για υποστηριζόμενους τίτλους και υπηρεσίες EA για PC.¦Necesario para títulos y servicios de EA para PC compatibles.
+1496¦¦
+1497¦Ο επίσημος εκκινητής παιχνιδιών, λογαριασμού και κοινότητας της Ubisoft.¦Lanzador oficial de juegos, cuenta y funciones sociales de Ubisoft.
+1498¦Απαιτείται για υποστηριζόμενα παιχνίδια PC και online υπηρεσίες της Ubisoft.¦Necesario para juegos de PC y servicios en línea de Ubisoft compatibles.
+1499¦¦
+1500¦Ο επίσημος εκκινητής της Blizzard για υποστηριζόμενα παιχνίδια, ενημερώσεις και κοινωνικές λειτουργίες.¦Lanzador oficial de Blizzard para juegos compatibles, actualizaciones y funciones sociales.
+1501¦Απαιτείται για υποστηριζόμενους τίτλους Blizzard για PC.¦Necesario para títulos de Blizzard para PC compatibles.
+1502¦¦
+1503¦Εναλλακτικός εκκινητής παιχνιδιών¦Lanzador de juegos alternativo
+1504¦Εκκινητής ανοιχτού κώδικα για διαχείριση υποστηριζόμενων βιβλιοθηκών Epic, GOG και Amazon Prime Gaming.¦Lanzador de código abierto para gestionar bibliotecas compatibles de Epic, GOG y Amazon Prime Gaming.
+1505¦Χρήσιμο για συνδυασμό πολλών καταστημάτων παιχνιδιών σε ένα πρόγραμμα.¦Útil para reunir varias tiendas de juegos en un solo cliente de escritorio.
+1506¦Αντίγραφα αποθηκεύσεων παιχνιδιών¦Copia de partidas guardadas
+1507¦Εργαλείο για αντίγραφα ασφαλείας και επαναφορά αποθηκεύσεων υποστηριζόμενων παιχνιδιών PC.¦Utilidad para hacer copias de seguridad y restaurar partidas guardadas de juegos de PC compatibles.
+1508¦Προσθέτει δυνατότητα χειροκίνητου αντιγράφου για παιχνίδια χωρίς αξιόπιστη αποθήκευση στο cloud.¦Añade una opción de copia manual para juegos sin guardado en la nube fiable.
+1509¦Ελέγξτε τις υποστηριζόμενες διαδρομές παιχνιδιών και δοκιμάστε μια επαναφορά πριν βασιστείτε σε αντίγραφο.¦Revisa las rutas de juegos compatibles y prueba una restauración antes de confiar en una copia.
+1510¦αντίγραφα αποθηκεύσεων¦copia de partidas
+1511¦αντίγραφο ασφαλείας¦copia de seguridad
+1512¦Εργαλεία streaming & φωνής¦Herramientas de streaming y voz
+1513¦Εφέ μικροφώνου, ηχείων και κάμερας με τη βοήθεια AI για υποστηριζόμενα συστήματα NVIDIA RTX.¦Efectos asistidos por IA para micrófono, altavoces y cámara web en sistemas NVIDIA RTX compatibles.
+1514¦Χρήσιμο για streamers και βιντεοκλήσεις με συμβατό υλικό NVIDIA.¦Útil para streamers y videollamadas con hardware NVIDIA compatible.
+1515¦Απαιτεί υποστηριζόμενο υλικό NVIDIA RTX και εκδόσεις προγραμμάτων οδήγησης.¦Requiere hardware NVIDIA RTX y versiones de controlador compatibles.
+1516¦μικρόφωνο¦micrófono
+1517¦κάμερα¦cámara web
+1518¦Υπηρεσία λήψεων στο cloud¦Servicio de descargas en la nube
+1519¦Υπηρεσία cloud για διαχείριση και προσωρινή αποθήκευση λήψεων αρχείων στα οποία έχετε εξουσιοδοτημένη πρόσβαση.¦Servicio en la nube de gestión y caché de descargas para archivos a los que tienes acceso autorizado.
+1520¦Προαιρετική υπηρεσία για νόμιμες λήψεις, όπως λογισμικό ανοιχτού κώδικα, αρχεία κοινού κτήματος και δικό σας υλικό.¦Servicio opcional para descargas legales como software de código abierto, archivos de dominio público y tu propio material.
+1521¦Οι όροι του TorBox απαγορεύουν την παραβίαση πνευματικών δικαιωμάτων. Η εγγραφή και κάθε πληρωμένο πακέτο ολοκληρώνονται στον επίσημο ιστότοπο· το OpenCrate δεν χειρίζεται ποτέ τα διαπιστευτήρια ή τα κλειδιά API σας.¦Las condiciones de TorBox prohíben infringir los derechos de autor. El registro y cualquier plan de pago se completan en el sitio oficial; OpenCrate nunca gestiona tus credenciales ni tus claves API.
+1522¦λήψεις στο cloud¦descargas en la nube
+1523¦λογαριασμός¦cuenta
+1524¦συνδρομή¦suscripción
+1525¦Αυτόματη εγκατάσταση λιστών mods¦Instalador automático de listas de mods
+1526¦Αυτοματοποιεί την εγκατάσταση επιμελημένων λιστών mods της κοινότητας για υποστηριζόμενα παιχνίδια, αναπαράγοντας μια πλήρη διαμόρφωση χωρίς να συμπεριλαμβάνει ή να αναδιανέμει τα mods.¦Automatiza la instalación de listas de mods comunitarias seleccionadas para juegos compatibles, reproduciendo una configuración completa sin empaquetar ni redistribuir los mods.
+1527¦Χρήσιμο για μεγαλύτερες, τεκμηριωμένες διαμορφώσεις mods όπου ο συντάκτης της λίστας διατηρεί τη συμβατότητα και τις οδηγίες εγκατάστασης.¦Útil para configuraciones de mods grandes y documentadas en las que el autor de la lista mantiene la compatibilidad y las instrucciones.
+1528¦λίστες mods¦listas de mods
+1529¦Εκκινητής Minecraft & διαχείριση modpacks¦Lanzador de Minecraft y gestor de modpacks
+1530¦Εκκινητής Minecraft για δημιουργία ξεχωριστών instances και εγκατάσταση επιμελημένων modpacks από υποστηριζόμενες πλατφόρμες.¦Lanzador de Minecraft para crear instancias separadas e instalar modpacks seleccionados de plataformas compatibles.
+1531¦Περιλαμβάνει διαχείριση instances, υποστηριζόμενες πηγές modpacks και επιλογές αυτόματης ρύθμισης Java.¦Incluye gestión de instancias, fuentes de modpacks compatibles y configuración automática de Java.
+1532¦Διαχείριση mods Stardew Valley¦Gestor de mods de Stardew Valley
+1533¦Διαχειριστής mods ανοιχτού κώδικα για το Stardew Valley με ενσωμάτωση SMAPI, προφίλ και διαχείριση ενημερώσεων mods.¦Gestor de mods de código abierto para Stardew Valley con integración de SMAPI, perfiles y gestión de actualizaciones de mods.
+1534¦Ένας τρόπος ειδικά για το παιχνίδι να κρατάτε οργανωμένες διαφορετικές ομάδες mods και παρτίδες Stardew Valley.¦Una forma específica para este juego de mantener organizados distintos grupos de mods y partidas de Stardew Valley.
+1535¦Χρησιμοποιήστε τις επίσημες εκδόσεις στο GitHub και ελέγξτε τη συμβατότητα κάθε mod με τις εκδόσεις Stardew Valley και SMAPI που έχετε.¦Usa las versiones oficiales de GitHub y revisa la compatibilidad de cada mod con tus versiones de Stardew Valley y SMAPI.
+1536¦¦
+1537¦Ανάλυση FPS & frametime¦Análisis de FPS y tiempos de fotograma
+1538¦Εργαλείο καταγραφής και ανάλυσης επιδόσεων παιχνιδιών για Windows βασισμένο στο PresentMon, με προβολές FPS, frametime, αισθητήρων και benchmark.¦Herramienta de captura y análisis del rendimiento en juegos para Windows basada en PresentMon, con vistas de FPS, tiempos de fotograma, sensores y pruebas.
+1539¦Βοηθά να συγκρίνετε επιδόσεις παιχνιδιών και να εντοπίζετε αιχμές frametime πέρα από έναν απλό μέσο όρο FPS.¦Ayuda a comparar el rendimiento y detectar picos en los tiempos de fotograma más allá de un simple promedio de FPS.
+1540¦¦prueba de rendimiento
+1541¦¦
+1542¦¦tiempo de fotograma
+1543¦Έλεγχος συσκευών RGB¦Control de dispositivos RGB
+1544¦Εργαλείο ανοιχτού κώδικα για έλεγχο υποστηριζόμενου φωτισμού RGB σε συμβατά εξαρτήματα PC και περιφερειακά.¦Utilidad de código abierto para controlar la iluminación RGB compatible en componentes y periféricos de PC.
+1545¦Μπορεί να συγκεντρώσει τη ρύθμιση φωτισμού όταν οι υποστηριζόμενες συσκευές παρέχουν συμβατές διεπαφές ελέγχου.¦Puede unificar la configuración de iluminación cuando los dispositivos ofrecen interfaces de control compatibles.
+1546¦Η υποστήριξη υλικού διαφέρει. Ελέγξτε τη λίστα συμβατότητας συσκευών και χρησιμοποιήστε αυξημένα δικαιώματα μόνο όταν απαιτείται.¦La compatibilidad del hardware varía. Revisa la lista de dispositivos compatibles y usa permisos elevados solo cuando haga falta.
+1547¦¦
+1548¦φωτισμός¦iluminación
+1549¦Περιορισμός ρυθμού καρέ & επικάλυψη¦Limitador de FPS y superposición
+1550¦Εργαλείο Windows που συνήθως συνδυάζεται με το MSI Afterburner για επικάλυψη παρακολούθησης μέσα στο παιχνίδι και περιορισμό ρυθμού καρέ.¦Utilidad de Windows que suele usarse con MSI Afterburner para superposiciones de supervisión en el juego y limitar los FPS.
+1551¦Χρήσιμο για εμφάνιση επιλεγμένων μετρήσεων επιδόσεων στην οθόνη κατά το παιχνίδι.¦Útil para mostrar en pantalla las métricas de rendimiento que elijas mientras juegas.
+1552¦Χρησιμοποιήστε την πηγή διανομής του Guru3D· αποφύγετε ιστοτόπους λήψης που τον μιμούνται.¦Usa la fuente de distribución de Guru3D; evita sitios de descarga que la imitan.
+1553¦επικάλυψη¦superposición
+1554¦Ebooks, ηχητικά βιβλία & κόμικς¦Libros electrónicos, audiolibros y cómics
+1555¦Προσβάσιμο πρόγραμμα ανάγνωσης ebooks και ηχητικών βιβλίων με υποστήριξη EPUB, PDF, DAISY, CBZ και Readium LCP. Φέρτε τα δικά σας βιβλία ή περιηγηθείτε σε υποστηριζόμενους καταλόγους.¦Lector accesible de libros electrónicos y audiolibros compatible con EPUB, PDF, DAISY, CBZ y Readium LCP. Usa tus propios libros o explora catálogos compatibles.
+1556¦¦
+1557¦¦
+1558¦ηχητικά βιβλία¦audiolibros
+1559¦κόμικς¦cómics
+1560¦προσβασιμότητα¦accesibilidad
+1561¦Πρόγραμμα ανάγνωσης ebooks¦Lector de libros electrónicos
+1562¦Πρόγραμμα ανάγνωσης ebooks για πολλές πλατφόρμες, για κοινές μορφές, με λειτουργίες βιβλιοθήκης και συγχρονισμού. Ελέγξτε την έκδοση για Windows και την τρέχουσα αδειοδότηση πριν το εγκαταστήσετε.¦Lector multiplataforma de libros electrónicos para formatos habituales, con biblioteca y sincronización. Revisa su edición para Windows y la licencia actual antes de instalarlo.
+1563¦¦
+1564¦Πρόγραμμα ανάγνωσης εγγράφων και ebooks ανοιχτού κώδικα. Οι εκδόσεις για Windows και η υποστήριξη συσκευών διαφέρουν ανά έκδοση· δείτε τη σελίδα λήψης του έργου.¦Lector de documentos y libros electrónicos de código abierto. Las versiones de escritorio para Windows y la compatibilidad con dispositivos varían; consulta la página de descarga del proyecto.
+1565¦Κατάστημα & ανάγνωση ebooks¦Tienda y lector de libros electrónicos
+1566¦Το επίσημο πρόγραμμα ανάγνωσης της Amazon για Windows για βιβλία Kindle που αγοράσατε ή δανειστήκατε μέσω υποστηριζόμενων υπηρεσιών Amazon.¦Lector oficial de Amazon para Windows para libros Kindle comprados o prestados mediante servicios de Amazon compatibles.
+1567¦Βιβλιοθήκη ebooks¦Biblioteca de libros electrónicos
+1568¦Πρόγραμμα ανάγνωσης και διαχείρισης βιβλιοθήκης ebooks ανοιχτού κώδικα με υποστήριξη μορφών και προσαρμογή ανάγνωσης.¦Lector y gestor de biblioteca de libros electrónicos de código abierto, con soporte de formatos y lectura personalizable.
+1569¦Επιθεώρηση αρχείων πολυμέσων¦Inspector de archivos multimedia
+1570¦Εξετάστε container, κομμάτια βίντεο, ήχου και υποτίτλων, ονόματα codec, ρυθμούς bit και διάταξη καναλιών. Χρήσιμο πριν εγκαταστήσετε επιπλέον codecs ή αλλάξετε ένα αρχείο.¦Inspecciona el contenedor y las pistas de vídeo, audio y subtítulos, los nombres de códec, las tasas de bits y la disposición de canales. Útil antes de instalar códecs adicionales o cambiar un archivo.
+1571¦¦
+1572¦πληροφορίες codec¦información de códec
+1573¦κομμάτια ήχου¦pistas de audio
+1574¦Φίλτρα ήχου/βίντεο DirectShow¦Filtros de audio y vídeo DirectShow
+1575¦Σύγχρονοι splitters και αποκωδικοποιητές ήχου/βίντεο DirectShow για συμβατά προγράμματα αναπαραγωγής Windows. Χρήσιμο για MPC-HC/BE ή παλαιότερες εφαρμογές DirectShow· δεν απαιτείται από το VLC.¦Separadores y decodificadores de audio y vídeo DirectShow modernos para reproductores de Windows compatibles. Útil para MPC-HC/BE o aplicaciones DirectShow antiguas; VLC no los necesita.
+1576¦Προαιρετικό στοιχείο για προγράμματα αναπαραγωγής βασισμένα στο DirectShow. Το VLC περιλαμβάνει ήδη δικούς του demuxers και αποκωδικοποιητές· μην εγκαθιστάτε πακέτα codec μόνο επειδή ένα αρχείο τελειώνει σε .mkv.¦Componente opcional para reproductores basados en DirectShow. VLC ya incluye sus propios demultiplexores y decodificadores; no instales paquetes de códecs solo porque un archivo termine en .mkv.
+1577¦¦
+1578¦Πλαίσιο πολυμέσων & μετατροπείς¦Framework multimedia y conversores
+1579¦Πλαίσιο πολυμέσων γραμμής εντολών που χρησιμοποιείται από πολλά εργαλεία για ανάλυση, αποκωδικοποίηση, κωδικοποίηση και remuxing. Επιλέξτε τις επίσημες εκδόσεις που αναφέρονται στην τεκμηρίωση του έργου.¦Framework multimedia de línea de comandos que usan muchas herramientas para analizar, decodificar, codificar y remultiplexar. Elige las compilaciones oficiales enlazadas en la documentación del proyecto.
+1580¦¦códec
+1581¦¦
+1582¦Στοιχείο εκτέλεσης Windows¦Componente de ejecución de Windows

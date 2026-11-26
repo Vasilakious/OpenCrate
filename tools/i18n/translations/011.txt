@@ -1,0 +1,130 @@
+1313¦Πρόγραμμα περιήγησης ενσωματωμένο στα Windows με μεγάλο οικοσύστημα επεκτάσεων.¦Navegador integrado en Windows con un amplio ecosistema de extensiones.
+1314¦Πρόγραμμα περιήγησης βασισμένο στο Firefox με προεπιλογές ιδιωτικότητας και ασφάλειας.¦Navegador basado en Firefox configurado con opciones de privacidad y seguridad por defecto.
+1315¦Χρήσιμο για όσους θέλουν ένα πιο θωρακισμένο ως προς την ιδιωτικότητα προφίλ βασισμένο στο Firefox.¦Útil para quien quiere un perfil derivado de Firefox más reforzado en privacidad.
+1316¦Ελέγξτε τις αυστηρότερες προεπιλογές πριν βασιστείτε στη συμβατότητα ιστοτόπων ή στον συγχρονισμό κωδικών.¦Revisa sus opciones más estrictas antes de confiar en la compatibilidad de sitios o en la sincronización de contraseñas.
+1317¦¦
+1318¦Προσαρμόσιμο πρόγραμμα περιήγησης¦Navegador personalizable
+1319¦Πρόγραμμα περιήγησης βασισμένο στο Firefox με έμφαση στην προσαρμογή του περιβάλλοντος και την παραγωγικότητα.¦Navegador basado en Firefox centrado en la personalización de la interfaz y la productividad.
+1320¦Μια εναλλακτική της οικογένειας Firefox με επιπλέον έλεγχο διάταξης και ροής εργασίας.¦Una alternativa de la familia Firefox con más controles de diseño y flujo de trabajo.
+1321¦Κέντρο streaming¦Centro de streaming
+1322¦Κέντρο πολυμέσων για πολλές πλατφόρμες που οργανώνει καταλόγους, μεταδεδομένα και αναπαραγωγή μέσω πρόσθετων.¦Centro multimedia multiplataforma que organiza catálogos, metadatos y reproducción mediante complementos.
+1323¦Ευέλικτο μοντέλο βιβλιοθήκης και πρόσθετων· ελέγξτε κάθε πρόσθετο ξεχωριστά και χρησιμοποιείτε μόνο πηγές στις οποίες έχετε εξουσιοδοτημένη πρόσβαση.¦Modelo flexible de biblioteca y complementos; revisa cada complemento por separado y usa solo fuentes a las que tengas acceso autorizado.
+1324¦Τα πρόσθετα της κοινότητας είναι ανεξάρτητες υπηρεσίες τρίτων. Το OpenCrate προεπιλέγει μόνο επίσημα πρόσθετα Stremio και νόμιμες επιλογές ανακάλυψης.¦Los complementos de la comunidad son servicios independientes de terceros. OpenCrate solo preselecciona complementos oficiales de Stremio y opciones de descubrimiento legales.
+1325¦πρόσθετα¦complementos
+1326¦Συνοδευτικό περιβάλλον Stremio¦Interfaz complementaria de Stremio
+1327¦Εναλλακτικό περιβάλλον σε στυλ Netflix που λειτουργεί με λογαριασμό Stremio και τα εγκατεστημένα πρόσθετά του.¦Interfaz alternativa al estilo de Netflix que funciona con una cuenta de Stremio y sus complementos instalados.
+1328¦Προσφέρει διαφορετική εμπειρία περιήγησης· δεν παρέχει ούτε αδειοδοτεί το περιεχόμενο που δείχνουν πρόσθετα τρίτων.¦Ofrece otra forma de navegar; no concede licencias ni proporciona el contenido que muestran los complementos de terceros.
+1329¦Έργο κοινότητας τρίτων, χωρίς σχέση με το Stremio. Ελέγξτε τις εκδόσεις και τα δικαιώματά του πριν το εγκαταστήσετε.¦Proyecto comunitario de terceros, sin relación con Stremio. Revisa sus versiones y permisos antes de instalarlo.
+1330¦¦
+1331¦περιβάλλον¦interfaz
+1332¦κοινότητα¦comunidad
+1333¦Διακομιστής & πρόγραμμα πολυμέσων¦Servidor y cliente multimedia
+1334¦Οργανώστε και μεταδώστε τη δική σας βιβλιοθήκη πολυμέσων σε υποστηριζόμενες συσκευές· οι προαιρετικές online υπηρεσίες είναι ξεχωριστές.¦Organiza y transmite tu propia biblioteca multimedia a dispositivos compatibles; los servicios en línea opcionales son aparte.
+1335¦Προσεγμένη εμπειρία βιβλιοθήκης σε πολλές συσκευές με επιλογές απομακρυσμένης πρόσβασης.¦Experiencia de biblioteca pulida en varios dispositivos con opciones de acceso remoto.
+1336¦Χρησιμοποιήστε το με πολυμέσα που σας ανήκουν ή στα οποία έχετε εξουσιοδοτημένη πρόσβαση. Ορισμένες λειτουργίες του Plex απαιτούν πληρωμένο πακέτο.¦Úsalo con contenido propio o al que tengas acceso autorizado. Algunas funciones de Plex requieren un plan de pago.
+1337¦διακομιστής πολυμέσων¦servidor multimedia
+1338¦Πρόγραμμα διακομιστή πολυμέσων¦Cliente de servidor multimedia
+1339¦Πρόγραμμα υπολογιστή για περιήγηση και αναπαραγωγή πολυμέσων από διακομιστή Emby.¦Cliente de escritorio para explorar y reproducir contenido alojado en un servidor Emby.
+1340¦Χρήσιμο συνοδευτικό όταν ήδη έχετε διακομιστή πολυμέσων Emby.¦Complemento útil si ya tienes un servidor multimedia Emby.
+1341¦Ορισμένες λειτουργίες απαιτούν συνδρομή Emby Premiere.¦Algunas funciones requieren una suscripción a Emby Premiere.
+1342¦Διακομιστής πολυμέσων¦Servidor multimedia
+1343¦Αυτοφιλοξενούμενος διακομιστής πολυμέσων για οργάνωση και streaming της βιβλιοθήκης σας σε όλες τις συσκευές.¦Servidor multimedia autoalojado para organizar y transmitir tu biblioteca a todos tus dispositivos.
+1344¦Αυτοφιλοξενούμενη εναλλακτική ανοιχτού κώδικα· συνδυάστε τη με το Jellyfin Media Player ή υποστηριζόμενα προγράμματα.¦Alternativa autoalojada de código abierto; combínala con Jellyfin Media Player o clientes compatibles.
+1345¦Η ρύθμιση του διακομιστή απαιτεί επιλογή φακέλου βιβλιοθήκης και ασφάλιση της απομακρυσμένης πρόσβασης.¦Configurar el servidor requiere elegir una carpeta de biblioteca y proteger el acceso remoto.
+1346¦αυτοφιλοξενία¦autoalojado
+1347¦Ελαφρύ πρόγραμμα αναπαραγωγής με δυνατότητα σεναρίων, ευρεία υποστήριξη codec και λιτό περιβάλλον.¦Reproductor ligero y programable con amplio soporte de códecs y una interfaz mínima.
+1348¦Προηγμένος έλεγχος αναπαραγωγής και προσαρμογή μέσω σεναρίων και ρυθμίσεων.¦Controles de reproducción avanzados y personalización mediante scripts y configuración.
+1349¦Πρόγραμμα αναπαραγωγής για Windows πλούσιο σε λειτουργίες, με εκτενή έλεγχο αναπαραγωγής και υποτίτλων.¦Reproductor multimedia para Windows con muchas funciones y amplios controles de reproducción y subtítulos.
+1350¦Μια παραμετροποιήσιμη εναλλακτική για τοπική αναπαραγωγή βίντεο.¦Una alternativa configurable para reproducir vídeo local.
+1351¦Τα προαιρετικά στοιχεία και οι προσφορές που περιλαμβάνονται διαφέρουν ανά πρόγραμμα εγκατάστασης· ελέγξτε κάθε οθόνη εγκατάστασης.¦Los componentes opcionales y las ofertas incluidas pueden variar según el instalador; revisa cada pantalla de instalación.
+1352¦υπότιτλοι¦subtítulos
+1353¦Επεξεργασία υποτίτλων¦Editor de subtítulos
+1354¦Εργαλείο ανοιχτού κώδικα για δημιουργία, επεξεργασία, συγχρονισμό και μετατροπή υποτίτλων.¦Herramienta de código abierto para crear, editar, sincronizar y convertir subtítulos.
+1355¦Χρήσιμο για διόρθωση χρονισμού, κωδικοποίησης και μορφής υποτίτλων σε πολυμέσα που έχετε δικαίωμα να χρησιμοποιείτε.¦Útil para corregir tiempos, codificación y formatos de subtítulos en contenido que tienes derecho a usar.
+1356¦Εργαλεία container πολυμέσων¦Herramientas de contenedores multimedia
+1357¦Εργαλεία για εξέταση, συγχώνευση, διαχωρισμό και επεξεργασία αρχείων Matroska (MKV) χωρίς επανακωδικοποίηση.¦Herramientas para inspeccionar, unir, dividir y editar archivos Matroska (MKV) sin volver a codificar.
+1358¦Ακριβείς λειτουργίες σε επίπεδο container για προσωπικές βιβλιοθήκες πολυμέσων.¦Operaciones precisas a nivel de contenedor para bibliotecas multimedia personales.
+1359¦Το MKVToolNix αλλάζει κομμάτια/μεταδεδομένα του container· δεν εγκαθιστά codecs ούτε προσθέτει αποκωδικοποιητές ήχου που λείπουν.¦MKVToolNix cambia pistas y metadatos del contenedor; no instala códecs ni añade decodificadores de audio no compatibles.
+1360¦¦
+1361¦¦
+1362¦Streaming μουσικής¦Streaming de música
+1363¦Πρόγραμμα streaming μουσικής για υπολογιστή με λίστες αναπαραγωγής, podcasts, Connect και ενσωματώσεις συσκευών.¦Cliente de escritorio de streaming de música con listas, pódcasts, Connect e integración con dispositivos.
+1364¦Καλή γενική βιβλιοθήκη streaming· πολλές συνοδευτικές ενσωματώσεις λειτουργούν με εξουσιοδότηση λογαριασμού και όχι με τροποποιήσεις του προγράμματος.¦Buena biblioteca de streaming general; muchas integraciones funcionan mediante autorización de la cuenta, no con clientes modificados.
+1365¦Το OpenCrate δεν εγκαθιστά τροποποιημένα προγράμματα Spotify, patches αφαίρεσης διαφημίσεων ή παρακάμψεις DRM/πληρωμών.¦OpenCrate no instala clientes de Spotify modificados, parches para quitar anuncios ni formas de saltarse el DRM o los pagos.
+1366¦λίστες αναπαραγωγής¦listas de reproducción
+1367¦Υπηρεσία streaming μουσικής με βαθμίδες υψηλής ποιότητας ήχου και ανακάλυψη με έμφαση στους καλλιτέχνες.¦Servicio de streaming de música con niveles de audio de alta calidad y descubrimiento centrado en los artistas.
+1368¦Μια εναλλακτική για ακροατές που δίνουν προτεραιότητα σε lossless/υψηλής ανάλυσης streaming όπου διατίθεται.¦Una alternativa para quien prioriza el streaming sin pérdidas o en alta resolución cuando está disponible.
+1369¦Η συνδρομή και η διαθεσιμότητα καταλόγου διαφέρουν ανά χώρα και πακέτο.¦La suscripción y el catálogo disponible varían según el país y el plan.
+1370¦¦alta resolución
+1371¦Πρόγραμμα αναπαραγωγής μουσικής¦Reproductor de música
+1372¦Πρόγραμμα αναπαραγωγής μουσικής για Windows με λίστες, διαχείριση βιβλιοθήκης, skins και εφέ ήχου.¦Reproductor de música para Windows con listas, gestión de biblioteca, máscaras y efectos de audio.
+1373¦Ευέλικτο πρόγραμμα για τοπική βιβλιοθήκη με εκτενή προσαρμογή.¦Un reproductor flexible para bibliotecas locales con mucha personalización.
+1374¦τοπική βιβλιοθήκη¦biblioteca local
+1375¦Διαχείριση βιβλιοθήκης μουσικής¦Gestor de biblioteca musical
+1376¦Πρόγραμμα αναπαραγωγής και διαχείρισης συλλογής μουσικής ανοιχτού κώδικα με ετικέτες, λίστες και εργαλεία βιβλιοθήκης.¦Reproductor y gestor de colecciones de música de código abierto con etiquetado, listas y herramientas de biblioteca.
+1377¦Ταιριάζει σε όσους διατηρούν μεγάλη τοπική βιβλιοθήκη μουσικής.¦Encaja bien con quien mantiene una gran biblioteca musical local.
+1378¦Ετικέτες μουσικής¦Etiquetado de música
+1379¦Εργαλείο ετικετών μουσικής ανοιχτού κώδικα που αναγνωρίζει ηχογραφήσεις και βοηθά στην οργάνωση ονομάτων αρχείων και μεταδεδομένων.¦Etiquetador de música de código abierto que identifica grabaciones y ayuda a organizar nombres de archivo y metadatos.
+1380¦Χρήσιμο για τακτοποίηση μεγάλων προσωπικών συλλογών μουσικής και συνεπή μεταδεδομένα.¦Útil para ordenar grandes colecciones de música personales y añadir metadatos coherentes.
+1381¦μεταδεδομένα¦metadatos
+1382¦ετικέτες¦etiquetado
+1383¦Επεξεργασία ετικετών μουσικής¦Editor de etiquetas de música
+1384¦Μαζική επεξεργασία μεταδεδομένων, εξωφύλλων, ονομάτων αρχείων και ετικετών σε πολλές μορφές ήχου.¦Editor por lotes de metadatos, carátulas, nombres de archivo y etiquetas para muchos formatos de audio.
+1385¦Αποδοτικό για μαζικό καθαρισμό βιβλιοθήκης και συνεπείς ετικέτες.¦Eficiente para limpiar la biblioteca en bloque y etiquetar de forma coherente.
+1386¦Δωρεάν λογισμικό με ξεχωριστούς όρους άδειας· όχι ανοιχτού κώδικα.¦Software gratuito con condiciones de licencia propias; no es de código abierto.
+1387¦Ισοσταθμιστής ήχου συστήματος¦Ecualizador de audio del sistema
+1388¦Παραμετρικός ισοσταθμιστής για όλο το σύστημα για συσκευές ήχου των Windows.¦Ecualizador paramétrico para todo el sistema en los dispositivos de audio de Windows.
+1389¦Ισχυρή διαμόρφωση ήχου χαμηλού επιπέδου· λειτουργεί με ξεχωριστό περιβάλλον όπως το Peace.¦Potente ajuste de audio de bajo nivel; funciona con una interfaz aparte, como Peace.
+1390¦Απαιτεί επιλογή των συσκευών ήχου κατά την εγκατάσταση και ίσως επανεκκίνηση.¦Requiere elegir los dispositivos de audio durante la instalación y puede necesitar un reinicio.
+1391¦ισοσταθμιστής¦ecualizador
+1392¦Περιβάλλον ισοσταθμιστή¦Interfaz del ecualizador
+1393¦Γραφικό περιβάλλον ρυθμίσεων για το Equalizer APO.¦Interfaz gráfica de configuración para Equalizer APO.
+1394¦Διευκολύνει τη διαχείριση προφίλ, φίλτρων και προρρυθμίσεων του Equalizer APO.¦Facilita la gestión de perfiles, filtros y ajustes predefinidos de Equalizer APO.
+1395¦Απαιτεί το Equalizer APO· εγκαταστήστε πρώτα τον βασικό ισοσταθμιστή.¦Requiere Equalizer APO; instala primero el ecualizador base.
+1396¦Βελτίωση ήχου¦Mejora de audio
+1397¦Εφαρμογή βελτίωσης ήχου για Windows με προρρυθμίσεις και ελέγχους ήχου.¦Aplicación de mejora de audio para Windows con ajustes predefinidos y controles de sonido.
+1398¦Μια απλούστερη επιλογή για βελτίωση ήχου σε όλο το σύστημα χωρίς χειροκίνητη ρύθμιση ισοσταθμιστή.¦Una opción más sencilla para mejorar el audio de todo el sistema sin montar un ecualizador a mano.
+1399¦βελτίωση¦mejora
+1400¦Διαχείριση βιβλιοθήκης παιχνιδιών¦Gestor de biblioteca de juegos
+1401¦Εκκινητής ανοιχτού κώδικα που συνδυάζει βιβλιοθήκες από πολλά καταστήματα παιχνιδιών PC σε ένα περιβάλλον.¦Lanzador de código abierto que reúne en una sola interfaz las bibliotecas de varias tiendas de juegos de PC.
+1402¦Εξαιρετικό ως ενιαία βιβλιοθήκη και περιβάλλον για πολλούς εκκινητές.¦Ideal como biblioteca unificada y lanzador central para varias tiendas.
+1403¦Διαχείριση mods για πολλά παιχνίδια¦Gestor de mods multijuego
+1404¦Διαχειριστής mods από το Nexus Mods με προφίλ, ανάπτυξη και υποστήριξη για πολλά παιχνίδια.¦Gestor de mods de Nexus Mods con perfiles, despliegue y soporte para una gran variedad de juegos.
+1405¦Ένας φιλικός για αρχάριους τρόπος διαχείρισης mods και συλλογών για υποστηριζόμενα παιχνίδια.¦Una forma sencilla de gestionar mods y colecciones de juegos compatibles.
+1406¦Ελέγξτε τους κανόνες modding κάθε παιχνιδιού και χρησιμοποιήστε τον σωστό οδηγό ρύθμισης για το συγκεκριμένο παιχνίδι.¦Revisa las normas de modding de cada juego y usa la guía de configuración correcta para ese juego.
+1407¦¦
+1408¦¦
+1409¦προφίλ¦perfiles
+1410¦Προηγμένη διαχείριση mods¦Gestor de mods avanzado
+1411¦Διαχειριστής mods ανοιχτού κώδικα με εικονικό σύστημα αρχείων, που χρησιμοποιείται συχνά για RPG της Bethesda και άλλα υποστηριζόμενα παιχνίδια.¦Gestor de mods virtualizado de código abierto, muy usado para los RPG de Bethesda y otros juegos compatibles.
+1412¦Ισχυρή απομόνωση προφίλ και διαχείριση συγκρούσεων για προχωρημένες ρυθμίσεις mods.¦Gran aislamiento de perfiles y gestión de conflictos para configuraciones de mods avanzadas.
+1413¦Μπορεί να απαιτούνται Windows 10 1809+ / Windows 11 και Microsoft Visual C++ runtime. Εκδόσεις παιχνιδιών από το Store ίσως δεν υποστηρίζονται.¦Pueden requerirse Windows 10 1809+ / Windows 11 y el runtime de Microsoft Visual C++. Las versiones de juegos de la Store pueden no ser compatibles.
+1414¦¦
+1415¦Διαχείριση mods Minecraft¦Gestor de mods de Minecraft
+1416¦Εκκινητής Minecraft ανοιχτού κώδικα και διαχείριση mods με modpacks, resource packs και διαχείριση instances.¦Lanzador de Minecraft de código abierto y gestor de mods con modpacks, paquetes de recursos y gestión de instancias.
+1417¦Επιμελημένη ροή εργασίας modding με διαχείριση προφίλ και instances.¦Un flujo de modding cuidado con gestión de perfiles e instancias.
+1418¦Η εφαρμογή υπολογιστή μπορεί να εμφανίζεται ως beta στον ιστότοπο του εκδότη.¦Puede que la aplicación de escritorio figure como beta en el sitio del editor.
+1419¦¦
+1420¦¦
+1421¦Εκκινητής Minecraft¦Lanzador de Minecraft
+1422¦Εκκινητής Minecraft ανοιχτού κώδικα για διαχείριση ξεχωριστών instances, mod loaders και modpacks.¦Lanzador de Minecraft de código abierto para gestionar instancias separadas, cargadores de mods y modpacks.
+1423¦Χρήσιμο για να κρατάτε απομονωμένα τα διαφορετικά προφίλ Minecraft με mods.¦Útil para mantener aislados entre sí los perfiles de Minecraft con mods.
+1424¦Διαχείριση mods παιχνιδιών¦Gestor de mods de juegos
+1425¦Εφαρμογή υπολογιστή για ανακάλυψη και διαχείριση modpacks και mods για υποστηριζόμενα παιχνίδια.¦Aplicación de escritorio para descubrir y gestionar modpacks y mods de juegos compatibles.
+1426¦Ευρεία κάλυψη καταλόγου για υποστηριζόμενα παιχνίδια και επιμελημένα modpacks.¦Amplio catálogo para juegos compatibles y modpacks seleccionados.
+1427¦Ελέγξτε τα προαιρετικά στοιχεία Overwolf και τα δικαιώματα κάθε modpack.¦Revisa los componentes opcionales de Overwolf y los permisos de cada modpack.
+1428¦Διαχείριση mods¦Gestor de mods
+1429¦Διαχειριστής mods για υπολογιστή για παιχνίδια με οικοσυστήματα modding κοινότητας, όπως το Risk of Rain 2 και άλλα.¦Gestor de mods de escritorio para juegos con ecosistemas de mods comunitarios como Risk of Rain 2 y otros.
+1430¦Βολική διαχείριση προφίλ για παιχνίδια που υποστηρίζονται από το Thunderstore.¦Gestión de perfiles cómoda para los juegos compatibles con Thunderstore.
+1431¦Χρησιμοποιήστε το μόνο με υποστηριζόμενα παιχνίδια και σεβαστείτε τους κανόνες multiplayer/anti-cheat.¦Úsalo solo con juegos compatibles y respeta las normas de multijugador y antitrampas.
+1432¦Διαχειριστής mods ανοιχτού κώδικα για αρκετά παιχνίδια Unity και PC, με προφίλ και ρυθμίσεις mods.¦Gestor de mods de código abierto para varios juegos de Unity y PC, con perfiles y configuración de mods.
+1433¦Χρήσιμο για ξεχωριστή διαχείριση προφίλ με mods και χωρίς mods.¦Útil para gestionar por separado perfiles con mods y sin mods.
+1434¦Το έργο προειδοποιεί για ψεύτικους ιστοτόπους λήψης τρίτων· χρησιμοποιήστε μόνο τις εκδόσεις στο GitHub ή στο Thunderstore.¦El proyecto advierte de sitios de descarga falsos de terceros; usa solo sus versiones en GitHub o Thunderstore.
+1435¦¦
+1436¦Εργαλείο σειράς φόρτωσης mods¦Herramienta de orden de carga de mods
+1437¦Load Order Optimization Tool για παιχνίδια με συστήματα mods βασισμένα σε plugins.¦Load Order Optimization Tool para juegos con sistemas de mods basados en plugins.
+1438¦Βοηθά στην ταξινόμηση της σειράς φόρτωσης plugins και αναφέρει συνήθη προβλήματα για υποστηριζόμενα παιχνίδια.¦Ayuda a ordenar la carga de plugins e informa de problemas habituales en juegos compatibles.
+1439¦Οι προτάσεις σειράς φόρτωσης δεν αντικαθιστούν την ανάγνωση των οδηγιών μιας λίστας mods.¦Las sugerencias de orden de carga no sustituyen a leer las instrucciones de una lista de mods.
+1440¦σειρά φόρτωσης¦orden de carga
+1441¦Επεξεργασία plugins παιχνιδιών¦Editor de plugins de juegos
+1442¦Προηγμένο εργαλείο επεξεργασίας plugins και εγγραφών για παιχνίδια της Bethesda, με εκδόσεις ανά παιχνίδι.¦Editor avanzado de plugins y registros para juegos de Bethesda, con versiones específicas para cada juego.

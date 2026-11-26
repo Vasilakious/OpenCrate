@@ -1,0 +1,150 @@
+867¦Τα Windows προστάτευσαν τη ρύθμιση Widgets της γραμμής εργασιών, οπότε δεν έγινε αλλαγή στο μητρώο. Άνοιξαν οι Ρυθμίσεις γραμμής εργασιών· απενεργοποιήστε τα Widgets στο Εξατομίκευση → Γραμμή εργασιών. Το OpenCrate δεν θα παρακάμψει την προστασία των Windows.¦Windows protegió el ajuste de Widgets de la barra de tareas, así que no se aplicó ningún cambio en el registro. Se abrió la configuración de la barra de tareas; desactiva Widgets en Personalización → Barra de tareas. OpenCrate no eludirá la protección de Windows.
+868¦Τα Windows δεν επιβεβαίωσαν όλες τις εγγραφές μητρώου ({0}/{1}). Το αρχικό αντίγραφο του μητρώου αποθηκεύτηκε, οπότε μπορείτε να χρησιμοποιήσετε την Αναίρεση αν άλλαξε κάποιο μέρος. {2}¦Windows no confirmó todas las escrituras del registro ({0}/{1}). Se guardó la copia original del registro, así que puedes usar Deshacer si cambió alguna parte. {2}
+869¦Το {0} εφαρμόστηκε για τον τρέχοντα χρήστη των Windows. Οι προηγούμενες τιμές αποθηκεύτηκαν πριν από την αλλαγή.¦{0} se aplicó para el usuario actual de Windows. Los valores anteriores se guardaron antes del cambio.
+870¦Η αφαίρεση εφαρμογής δεν αναιρείται αυτόματα.¦La eliminación de aplicaciones no se puede revertir automáticamente.
+871¦Το {0} ολοκληρώθηκε για τον τρέχοντα χρήστη των Windows.¦{0} se procesó para el usuario actual de Windows.
+872¦Αυτή η ενέργεια βελτιστοποίησης δεν έχει υλοποίηση.¦Este ajuste no tiene implementación.
+873¦Αυτή η ενέργεια δεν έχει αποθηκευμένες αναστρέψιμες ρυθμίσεις. Οι εφαρμογές που αφαιρέθηκαν πρέπει να επανεγκατασταθούν από το Microsoft Store.¦Esta acción no tiene ajustes reversibles guardados. Las aplicaciones eliminadas deben reinstalarse desde Microsoft Store.
+874¦Τα Windows δεν επιβεβαίωσαν την επαναφορά όλων των αποθηκευμένων τιμών ({0}/{1}). Το αντίγραφο διατηρήθηκε για να δοκιμάσετε ξανά. {2}¦Windows no confirmó que se restauraran todos los valores guardados ({0}/{1}). Se conservó la copia para que puedas reintentarlo. {2}
+875¦Το {0} επανήλθε στις προηγούμενες τιμές μητρώου.¦{0} volvió a sus valores anteriores del registro.
+876¦Η διεύθυνση του προγράμματος περιήγησης ή του καταστήματος επεκτάσεων δεν είναι εγκεκριμένη.¦La URL del navegador o de la tienda de extensiones no está aprobada.
+877¦Δεν βρέθηκε το {0} σε αυτό το PC.¦No se encontró {0} en este PC.
+878¦Δεν ήταν δυνατό να ανοίξει το {0}.¦No se pudo abrir {0}.
+879¦Αυτό δεν είναι εγκεκριμένο επίσημο μανιφέστο πρόσθετου Stremio.¦Este no es un manifiesto oficial aprobado de complemento de Stremio.
+880¦Δεν ήταν δυνατό να ανοίξουν οι ρυθμίσεις εφαρμογών των Windows: {0}¦No se pudo abrir la configuración de aplicaciones de Windows: {0}
+881¦Επιτρέπονται μόνο σύνδεσμοι HTTPS.¦Solo se permiten enlaces HTTPS.
+882¦Αυτός ο σύνδεσμος δεν ήταν δυνατό να ανοίξει.¦No se pudo abrir ese enlace.
+883¦Το OpenCrate δεν μπόρεσε να ξεκινήσει¦OpenCrate no pudo iniciarse
+884¦Το OpenCrate δεν μπόρεσε να προετοιμάσει τον φάκελο δεδομένων του:\n\n{0}¦OpenCrate no pudo preparar su carpeta de datos:\n\n{0}
+885¦Όλα τα εργαλεία¦Todas las herramientas
+886¦Βασικά για το PC¦Imprescindibles para el PC
+887¦Επικοινωνία¦Comunicación
+888¦Αναπαραγωγή & βιβλιοθήκες πολυμέσων¦Reproductores y bibliotecas multimedia
+889¦Ιδιωτικότητα & ασφάλεια¦Privacidad y seguridad
+890¦P2P & λήψεις¦P2P y descargas
+891¦Δημιουργικά εργαλεία¦Herramientas creativas
+892¦Βοηθητικά προγράμματα συστήματος¦Utilidades del sistema
+893¦Εργαλεία προγραμματιστών¦Herramientas para desarrolladores
+894¦Streaming & διακομιστές πολυμέσων¦Streaming y servidores multimedia
+895¦Μουσική & ήχος¦Música y audio
+896¦Gaming & modding¦Juegos y modding
+897¦Εξομοιωτές & Android¦Emuladores y Android
+898¦VR & Μικτή Πραγματικότητα¦VR y realidad mixta
+899¦Βιβλία & ανάγνωση¦Libros y lectura
+900¦Προγράμματα οδήγησης & στοιχεία¦Controladores y componentes
+901¦Πρόσθετα προγράμματος περιήγησης¦Complementos del navegador
+902¦Καθημερινό PC¦PC de diario
+903¦Μια πρακτική βάση για μια νέα εγκατάσταση Windows.¦Una base práctica para una instalación nueva de Windows.
+904¦Λάτρης πολυμέσων¦Aficionado multimedia
+905¦Αναπαραγωγή, οργάνωση, εγγραφή και διαχείριση των δικών σας πολυμέσων.¦Reproduce, organiza, graba y gestiona tu propio contenido multimedia.
+906¦Βασική ιδιωτικότητα¦Privacidad básica
+907¦Διαχείριση κωδικών πρόσβασης, ιδιωτικά μηνύματα και πρόγραμμα περιήγησης με ρυθμίσεις ιδιωτικότητας.¦Gestión de contraseñas, mensajería privada y un navegador con controles de privacidad.
+908¦Δημιουργική αφετηρία¦Kit creativo inicial
+909¦Ένα μικρό σύνολο εργαλείων για εικόνες, ήχο, βίντεο και 3D.¦Un pequeño kit para imágenes, audio, vídeo y 3D.
+910¦Εξουσιοδοτημένο P2P¦P2P autorizado
+911¦Λογισμικό torrent για επίσημα αρχεία εικόνας εκδοτών, ανοιχτά σύνολα δεδομένων και εξουσιοδοτημένη κοινή χρήση αρχείων.¦Software de torrent para imágenes oficiales de editores, conjuntos de datos abiertos e intercambio de archivos autorizado.
+912¦Σταθμός εργασίας προγραμματιστή¦Equipo de desarrollo
+913¦Βασικά εργαλεία για κώδικα, έλεγχο εκδόσεων και containers.¦Herramientas básicas para código, control de versiones y contenedores.
+914¦Βιβλιοθήκες παιχνιδιών, καταγραφή παιχνιδιού, έλεγχοι επιδόσεων και βάσεις για modding.¦Bibliotecas de juegos, captura de partidas, pruebas de rendimiento y bases para modding.
+915¦Streaming πολυμέσων¦Streaming multimedia
+916¦Συνδυασμός τοπικής αναπαραγωγής και αυτοφιλοξενούμενων προγραμμάτων/διακομιστών πολυμέσων. Επιλέξτε μόνο τον διακομιστή που σκοπεύετε να εκτελείτε.¦Una mezcla de reproducción local y clientes o servidores multimedia autoalojados. Elige solo el servidor que piensas usar.
+917¦Streaming, διαχείριση τοπικής βιβλιοθήκης, καθαρισμός μεταδεδομένων και προαιρετική επεξεργασία ήχου.¦Streaming, gestión de la biblioteca local, limpieza de metadatos y procesamiento de audio opcional.
+918¦Πρόγραμμα περιήγησης¦Navegador
+919¦Πρόγραμμα περιήγησης ανοιχτού κώδικα με ισχυρή προστασία από παρακολούθηση, ευέλικτες ρυθμίσεις ιδιωτικότητας και πλούσιο οικοσύστημα επεκτάσεων.¦Navegador de código abierto con fuerte protección contra el rastreo, controles de privacidad flexibles y un amplio ecosistema de extensiones.
+920¦Εξαιρετικές ρυθμίσεις ιδιωτικότητας και ευρεία υποστήριξη επεκτάσεων· μια δυνατή εναλλακτική εκτός Chromium.¦Grandes controles de privacidad y amplio soporte de extensiones; una sólida alternativa no basada en Chromium.
+921¦πρόγραμμα περιήγησης¦navegador
+922¦ιδιωτικότητα¦privacidad
+923¦επεκτάσεις¦extensiones
+924¦Ευρέως υποστηριζόμενο πρόγραμμα περιήγησης Chromium με συγχρονισμό λογαριασμού Google και μεγάλη συμβατότητα ιστοτόπων.¦Navegador Chromium muy compatible, con sincronización de la cuenta de Google y amplia compatibilidad con sitios web.
+925¦Εξαιρετική συμβατότητα και συγχρονισμός με τις υπηρεσίες Google.¦Excelente compatibilidad y sincronización con los servicios de Google.
+926¦¦
+927¦συγχρονισμός¦sincronización
+928¦Πρόγραμμα περιήγησης βασισμένο στο Chromium με ενσωματωμένο αποκλεισμό ιχνηλατών και προεπιλογές με έμφαση στην ιδιωτικότητα.¦Navegador basado en Chromium con bloqueo de rastreadores integrado y opciones predeterminadas orientadas a la privacidad.
+929¦Συμβατότητα Chromium με ενσωματωμένο αποκλεισμό περιεχομένου και ιχνηλατών.¦Compatibilidad con Chromium y bloqueo integrado de contenido y rastreadores.
+930¦αποκλεισμός διαφημίσεων¦bloqueo de anuncios
+931¦Πολύ παραμετροποιήσιμο πρόγραμμα περιήγησης Chromium με παράθεση καρτελών, χώρους εργασίας, σημειώσεις και ενσωματωμένο email.¦Navegador Chromium muy configurable con mosaico de pestañas, espacios de trabajo, notas y correo integrado.
+932¦Ιδανικό για όσους θέλουν εκτενή προσαρμογή του περιβάλλοντος και της ροής εργασίας.¦Ideal para quien quiere personalizar a fondo la interfaz y su forma de trabajar.
+933¦καρτέλες¦pestañas
+934¦προσαρμογή¦personalización
+935¦Πρόγραμμα περιήγησης Chromium με ενσωματωμένα εργαλεία πλαϊνής γραμμής και προαιρετικές λειτουργίες ευκολίας.¦Navegador Chromium con herramientas en la barra lateral y funciones prácticas opcionales.
+936¦Βολική πλαϊνή γραμμή και ενσωματωμένες λειτουργίες· ελέγξτε τις ρυθμίσεις ιδιωτικότητας πριν από τη χρήση.¦Barra lateral práctica y funciones integradas; revisa sus ajustes de privacidad antes de usarlo.
+937¦πλαϊνή γραμμή¦barra lateral
+938¦Βοηθητικό αρχείων¦Utilidad de archivos
+939¦Δωρεάν διαχειριστής συμπιεσμένων αρχείων ανοιχτού κώδικα με υποστήριξη 7z, ZIP, TAR, ISO και πολλών άλλων μορφών.¦Gestor de archivos comprimidos gratuito y de código abierto compatible con 7z, ZIP, TAR, ISO y muchos otros formatos.
+940¦Εξαιρετική συμπίεση, ευρεία υποστήριξη μορφών και ελαφρύ αποτύπωμα.¦Excelente compresión, amplio soporte de formatos y bajo consumo de recursos.
+941¦συμπιεσμένο αρχείο¦archivo comprimido
+942¦αποσυμπίεση¦extraer
+943¦¦
+944¦Διαχειριστής συμπιεσμένων αρχείων ανοιχτού κώδικα με γραφικό περιβάλλον και υποστήριξη πολλών μορφών.¦Gestor de archivos comprimidos de código abierto con interfaz gráfica y soporte para muchos formatos.
+945¦Φιλικό γραφικό περιβάλλον, μετατροπή αρχείων και ευρεία κάλυψη μορφών.¦Interfaz amigable, conversión de archivos comprimidos y amplia cobertura de formatos.
+946¦συμπίεση¦compresión
+947¦Πρόγραμμα συμπίεσης¦Compresor de archivos
+948¦Εμπορικός διαχειριστής συμπιεσμένων αρχείων για δημιουργία RAR και ZIP και αποσυμπίεση πολλών μορφών. Η επίσημη σελίδα λήψης προσφέρει σταθερές, beta και τοπικοποιημένες εκδόσεις.¦Gestor comercial de archivos comprimidos para crear RAR y ZIP y extraer muchos formatos. La página de descarga oficial ofrece versiones estables, beta y traducidas.
+949¦Χρήσιμο για δημιουργία αρχείων RAR, εγγραφών ανάκτησης, διαιρεμένων τόμων και ενσωμάτωση στην Εξερεύνηση αρχείων.¦Útil para crear archivos RAR, registros de recuperación, volúmenes divididos e integración con el Explorador.
+950¦Δοκιμαστικό λογισμικό: η RARLAB αναφέρει το WinRAR 7.23 ως σταθερή έκδοση και το 7.30 beta 2 ως τρέχουσα beta. Μετά τη δοκιμή 40 ημερών απαιτείται πληρωμένη άδεια. Επιλέξτε την έκδοση που θέλετε στην επίσημη σελίδα λήψης.¦Versión de prueba: RARLAB indica WinRAR 7.23 como versión estable y 7.30 beta 2 como beta actual. Tras la prueba de 40 días se necesita una licencia de pago. Elige la versión que quieras en la página de descarga oficial.
+951¦¦
+952¦θέματα¦temas
+953¦Παραγωγικότητα Windows¦Productividad en Windows
+954¦Συλλογή βοηθητικών προγραμμάτων Windows με FancyZones, PowerRename, Color Picker, PowerToys Run και άλλα.¦Colección de utilidades de Windows que incluye FancyZones, PowerRename, Color Picker, PowerToys Run y más.
+955¦Προσθέτει χρήσιμες λειτουργίες στο περιβάλλον και τη ροή εργασίας των Windows σε μία υποστηριζόμενη σουίτα.¦Añade funciones útiles al shell y al flujo de trabajo de Windows en una suite con soporte.
+956¦παραγωγικότητα¦productividad
+957¦¦
+958¦βοηθητικό πρόγραμμα¦utilidad
+959¦Αναζήτηση αρχείων¦Búsqueda de archivos
+960¦Άμεση αναζήτηση ονομάτων αρχείων σε τόμους NTFS με ελαφρύ ευρετήριο.¦Búsqueda instantánea de nombres de archivo en volúmenes NTFS con un índice ligero.
+961¦Πολύ γρηγορότερη εύρεση ονομάτων αρχείων από μια ευρεία αναζήτηση των Windows.¦Encuentra nombres de archivo mucho más rápido que una búsqueda general de Windows.
+962¦αναζήτηση¦búsqueda
+963¦αρχεία¦archivos
+964¦ευρετήριο¦índice
+965¦Στιγμιότυπα & καταγραφή¦Capturas y grabación
+966¦Εργαλείο ανοιχτού κώδικα για στιγμιότυπα οθόνης, εγγραφή οθόνης, σχολιασμό και αυτοματοποίηση ροής εργασίας.¦Utilidad de código abierto para capturas de pantalla, grabación de pantalla, anotaciones y automatización.
+967¦Πολύ παραμετροποιήσιμες ροές καταγραφής, συντομεύσεις και ενέργειες μετά την καταγραφή.¦Flujos de captura muy configurables, atajos de teclado y acciones tras la captura.
+968¦στιγμιότυπο οθόνης¦captura de pantalla
+969¦καταγραφή¦captura
+970¦εγγραφή¦grabación
+971¦Πρόγραμμα απεγκατάστασης¦Desinstalador
+972¦Πρόγραμμα μαζικής απεγκατάστασης ανοιχτού κώδικα που εντοπίζει υπολείμματα και υποστηρίζει πολλές μεθόδους απεγκατάστασης κλασικών εφαρμογών και εφαρμογών Store.¦Desinstalador masivo de código abierto que detecta restos y admite muchos métodos de desinstalación de aplicaciones clásicas y de la Store.
+973¦Χρήσιμο για έλεγχο και αφαίρεση πολλών ανεπιθύμητων εφαρμογών με βήματα επισκόπησης.¦Útil para revisar y quitar varias aplicaciones no deseadas con pasos de revisión.
+974¦απεγκατάσταση¦desinstalador
+975¦καθαρισμός¦limpieza
+976¦ανοιχτός κώδικας¦código abierto
+977¦Ανάλυση χώρου δίσκου¦Analizador de espacio en disco
+978¦Γρήγορο οπτικό εργαλείο ανάλυσης χρήσης δίσκου που δείχνει ποιοι φάκελοι και αρχεία καταλαμβάνουν χώρο.¦Analizador visual y rápido del uso del disco que muestra qué carpetas y archivos ocupan espacio.
+979¦Πολύ γρήγορες σαρώσεις NTFS και καθαρή απεικόνιση treemap· δωρεάν, όχι ανοιχτού κώδικα.¦Análisis NTFS muy rápidos y una visualización clara en mapa de árbol; gratuito, no de código abierto.
+980¦δίσκος¦disco
+981¦αποθήκευση¦almacenamiento
+982¦αναλυτής¦analizador
+983¦Πρόγραμμα προβολής χρήσης δίσκου ανοιχτού κώδικα με treemap και στατιστικά φακέλων.¦Visor de uso del disco de código abierto con mapa de árbol y estadísticas de carpetas.
+984¦Εναλλακτική ανοιχτού κώδικα για να καταλάβετε τη χρήση δίσκου και τους μεγάλους φακέλους.¦Alternativa de código abierto para entender el uso del disco y las carpetas grandes.
+985¦Υγεία μονάδων δίσκου¦Estado de las unidades
+986¦Διαβάζει πληροφορίες SMART και αναφέρει δείκτες υγείας για υποστηριζόμενες συσκευές αποθήκευσης.¦Lee la información SMART e informa de indicadores de estado de los dispositivos de almacenamiento compatibles.
+987¦Γρήγορη προβολή των χαρακτηριστικών SMART και προειδοποιήσεων υγείας δίσκου.¦Vista rápida de los atributos SMART y avisos sobre el estado de la unidad.
+988¦¦
+989¦υγεία¦estado
+990¦Δημιουργία εκκινήσιμου USB¦Creador de USB de arranque
+991¦Δημιουργεί εκκινήσιμα μέσα USB από εικόνες ISO και διαμορφώνει αφαιρούμενες μονάδες.¦Crea unidades USB de arranque a partir de imágenes ISO y formatea unidades extraíbles.
+992¦Γρήγορο, φορητό εργαλείο για τη δημιουργία μέσων εγκατάστασης Windows και Linux.¦Utilidad rápida y portátil para crear medios de instalación de Windows y Linux.
+993¦¦
+994¦εκκινήσιμο¦de arranque
+995¦¦
+996¦Δημιουργεί εκκινήσιμο USB στο οποίο μπορείτε να τοποθετήσετε πολλά αρχεία ISO χωρίς να ξαναγράφετε τη μονάδα κάθε φορά.¦Crea una unidad USB de arranque en la que puedes colocar varios archivos ISO sin reescribir la unidad cada vez.
+997¦Βολική ροή εργασίας με πολλά ISO· διαβάστε τις προειδοποιήσεις εγγραφής μονάδας πριν τη χρησιμοποιήσετε.¦Flujo de trabajo cómodo con varios ISO; lee las advertencias de escritura de la unidad antes de usarlo.
+998¦Αναλυτής δικτύου¦Analizador de red
+999¦Αναλύει την κίνηση δικτύου σε επίπεδο πακέτων για διάγνωση, μάθηση και αντιμετώπιση προβλημάτων.¦Analiza el tráfico de red a nivel de paquetes para diagnóstico, aprendizaje y resolución de problemas.
+1000¦Λεπτομερής επιθεώρηση πρωτοκόλλων· ταιριάζει σε χρήστες εξοικειωμένους με έννοιες δικτύων.¦Inspección profunda de protocolos; más adecuado para usuarios familiarizados con conceptos de redes.
+1001¦δίκτυο¦red
+1002¦πακέτα¦paquetes
+1003¦διάγνωση¦diagnóstico
+1004¦Απομακρυσμένη επιφάνεια εργασίας¦Escritorio remoto
+1005¦Λογισμικό απομακρυσμένης επιφάνειας εργασίας ανοιχτού κώδικα με δυνατότητα αυτοφιλοξενίας.¦Software de escritorio remoto de código abierto con opciones de autoalojamiento.
+1006¦Χρήσιμη επιλογή αυτοφιλοξενίας όταν θέλετε περισσότερο έλεγχο στην υποδομή απομακρυσμένης πρόσβασης.¦Opción útil de autoalojamiento si quieres más control sobre la infraestructura de acceso remoto.
+1007¦απομακρυσμένη επιφάνεια εργασίας¦escritorio remoto
+1008¦υποστήριξη¦soporte
+1009¦Ιδιωτική δικτύωση¦Red privada
+1010¦Mesh VPN βασισμένο στο WireGuard που συνδέει τις δικές σας συσκευές και υπηρεσίες.¦VPN en malla basada en WireGuard que conecta tus propios dispositivos y servicios.
+1011¦Απλή ιδιωτική δικτύωση ανάμεσα στις συσκευές σας χωρίς χειροκίνητη προώθηση θυρών.¦Red privada sencilla entre tus dispositivos sin redirigir puertos manualmente.
+1012¦¦
+1013¦¦malla
+1014¦Επί πληρωμή σουίτα προστασίας από ιούς¦Suite antivirus de pago
+1015¦Στοχευμένη σουίτα ασφαλείας για Windows με προστασία από κακόβουλο λογισμικό σε πραγματικό χρόνο, προστασία web και κατά του phishing. Απαιτείται συνδρομή.¦Una suite de seguridad para Windows con protección antimalware en tiempo real, protección web y antiphishing. Requiere una suscripción de pago.
+1016¦Το AV-Comparatives βαθμολόγησε την προστασία πραγματικών συνθηκών της ESET για Ιούλιο–Οκτώβριο 2026 στο 99,0% και της απένειμε ADVANCED+· το AV-TEST έδωσε 18/18 στο ESET Security Ultimate τον Αύγουστο 2026 (ίδια οικογένεια προϊόντων, διαφορετική βαθμίδα).¦AV-Comparatives calificó la protección en condiciones reales de ESET de julio a octubre de 2026 con un 99,0 % y le otorgó ADVANCED+; AV-TEST otorgó 18/18 a ESET Security Ultimate en agosto de 2026 (misma familia de productos, distinto nivel).

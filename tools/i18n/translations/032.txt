@@ -1,0 +1,13 @@
+2942¦Ενότητες βελτιστοποίησης Windows¦Secciones de optimización de Windows
+2943¦OpenCrate 1.5.2¦OpenCrate 1.5.2
+2944¦Home¦Home
+2945¦End¦End
+2946¦OpenCrate/1.5.2 (verified qBittorrent package download)¦OpenCrate/1.5.2 (verified qBittorrent package download)
+2947¦OpenCrate/1.5.2 (qBittorrent signing-key verification)¦OpenCrate/1.5.2 (qBittorrent signing-key verification)
+2948¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε δεν καθαρίστηκε τίποτα. Οι τοποθεσίες που δεν χρειάζονται δικαιώματα διαχειριστή μπορούν να καθαριστούν μόνες τους.¦Se rechazó la aprobación de administrador, así que no se limpió nada. Las ubicaciones que no necesitan permisos de administrador se pueden limpiar por separado.
+2949¦Το OpenCrate σταμάτησε επειδή το προσωρινό του σενάριο άλλαξε πριν εκτελεστεί.¦OpenCrate se detuvo porque su script temporal se modificó antes de poder ejecutarse.
+2950¦Το OpenCrate σταμάτησε επειδή το προσωρινό του σενάριο άλλαξε πριν εκτελεστεί ως διαχειριστής.¦OpenCrate se detuvo porque su script temporal se modificó antes de poder ejecutarse como administrador.
+2951¦Τα Windows δεν μπόρεσαν να ξεκινήσουν το βήμα διαχειριστή. {0}¦Windows no pudo iniciar el paso de administrador. {0}
+2952¦Το βήμα διαχειριστή εκτελέστηκε (κωδικός εξόδου {0}), αλλά το αποτέλεσμά του δεν μπόρεσε να διαβαστεί. {1}¦El paso de administrador se ejecutó (código de salida {0}), pero no se pudo leer su resultado. {1}
+2953¦Το OpenCrate δεν μπόρεσε να προετοιμάσει το σενάριο των Windows. {0}¦OpenCrate no pudo preparar el script de Windows. {0}
+2738¦Επικάλυψη πολλαπλών επιπέδων (MPO)¦Superposición multiplano (MPO)

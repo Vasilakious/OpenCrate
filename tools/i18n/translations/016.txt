@@ -1,0 +1,131 @@
+1901¦Εξετάστε τους πραγματικούς codecs ήχου/βίντεο/υποτίτλων μέσα σε ένα MKV ή MP4 πριν αλλάξετε οτιδήποτε.¦Comprueba los códecs reales de audio, vídeo y subtítulos de un MKV o MP4 antes de cambiar nada.
+1902¦ΣΥΝΙΣΤΑΤΑΙ¦RECOMENDADO
+1903¦Προαιρετικά φίλτρα DirectShow για άλλα προγράμματα αναπαραγωγής. Το VLC έχει δικούς του αποκωδικοποιητές και συνήθως δεν χρειάζεται τα LAV Filters.¦Filtros DirectShow opcionales para otros reproductores. VLC tiene sus propios decodificadores y normalmente no necesita LAV Filters.
+1904¦Εξετάστε, κάντε remux και διαχειριστείτε κομμάτια Matroska χωρίς επανακωδικοποίηση.¦Inspecciona, remultiplexa y gestiona pistas Matroska sin volver a codificar.
+1905¦Δημιουργήστε, συγχρονίστε και μετατρέψτε υπότιτλους.¦Crea, sincroniza y convierte subtítulos.
+1906¦Σύγχρονοι splitters και αποκωδικοποιητές DirectShow, αν η έκδοση του προγράμματος δεν παρέχει ήδη ό,τι χρειάζεστε.¦Separadores y decodificadores DirectShow modernos si tu reproductor no incluye ya lo que necesitas.
+1907¦Βρείτε ποια ροή ή ποιος codec προκαλεί πρόβλημα αναπαραγωγής.¦Descubre qué flujo o códec causa un problema de reproducción.
+1908¦Εξετάστε και κάντε remux κομμάτια Matroska χωρίς επανακωδικοποίηση.¦Inspecciona y remultiplexa pistas Matroska sin volver a codificar.
+1909¦Συνδέστε μια αυτοφιλοξενούμενη βιβλιοθήκη μέσω υποστηριζόμενης ενσωμάτωσης Jellyfin.¦Conecta una biblioteca autoalojada mediante una integración compatible con Jellyfin.
+1910¦Εξωτερικό πρόγραμμα αναπαραγωγής για συμβατά αρχεία.¦Reproductor externo para archivos compatibles.
+1911¦Μετατρέψτε τη δική σας βιβλιοθήκη πολυμέσων.¦Convierte tu propia biblioteca multimedia.
+1912¦Επεξεργαστείτε και συγχρονίστε υπότιτλους.¦Edita y sincroniza subtítulos.
+1913¦Φιλοξενήστε τη δική σας βιβλιοθήκη για αυτό το πρόγραμμα.¦Aloja tu propia biblioteca para este cliente de escritorio.
+1914¦Εναλλακτικό κέντρο πολυμέσων.¦Centro multimedia alternativo.
+1915¦Εφεδρικό τοπικό πρόγραμμα αναπαραγωγής.¦Reproductor local de respaldo.
+1916¦Κάντε remux containers χωρίς επανακωδικοποίηση.¦Remultiplexa contenedores sin volver a codificar.
+1917¦Προεπισκόπηση των αρχείων που μετατράπηκαν.¦Previsualiza los archivos convertidos.
+1918¦Προσαρμόστε αρχεία υποτίτλων πριν/μετά τη μετατροπή.¦Ajusta los subtítulos antes o después de la conversión.
+1919¦Εναλλακτικό πρόγραμμα ανάγνωσης για EPUB, PDF, κόμικς και ηχητικά βιβλία.¦Lector alternativo para EPUB, PDF, cómics y audiolibros.
+1920¦Εναλλακτικό πρόγραμμα ανάγνωσης ανοιχτού κώδικα· επιβεβαιώστε την υποστήριξη έκδοσης Windows για τη συσκευή σας.¦Lector alternativo de código abierto; confirma que haya versión para Windows compatible con tu equipo.
+1921¦Καλοσχεδιασμένα EPUB κοινού κτήματος.¦EPUB de dominio público bien maquetados.
+1922¦eBooks κοινού κτήματος· ελέγξτε την τοπική νομοθεσία πνευματικών δικαιωμάτων.¦Libros electrónicos de dominio público; revisa la ley de derechos de autor de tu país.
+1923¦Κατάλογος ηχητικών βιβλίων κοινού κτήματος.¦Catálogo de audiolibros de dominio público.
+1924¦Μαζική επεξεργασία μεταδεδομένων και ετικετών ήχου.¦Edita en bloque los metadatos y las etiquetas de audio.
+1925¦Αναγνωρίστε και οργανώστε αρχεία με το MusicBrainz.¦Identifica y organiza archivos con MusicBrainz.
+1926¦Ισοσταθμιστής για όλο το σύστημα.¦Ecualizador para todo el sistema.
+1927¦Απλές προρρυθμίσεις βελτίωσης ήχου.¦Ajustes predefinidos sencillos de mejora de audio.
+1928¦Αναπαράγετε τοπικά αρχεία βίντεο και ήχου που έχετε δικαίωμα να χρησιμοποιείτε.¦Reproduce archivos locales de vídeo y audio que tengas derecho a usar.
+1929¦Μετατρέψτε προσωπικά βίντεο σε συμβατές μορφές.¦Convierte vídeos personales a formatos compatibles.
+1930¦Εξετάστε και κάντε remux αρχεία Matroska χωρίς επανακωδικοποίηση.¦Inspecciona y remultiplexa archivos Matroska sin volver a codificar.
+1931¦Δημιουργήστε, συγχρονίστε και διορθώστε υπότιτλους.¦Crea, sincroniza y repara subtítulos.
+1932¦Οργανώστε και μεταδώστε τη δική σας βιβλιοθήκη πολυμέσων στο δίκτυό σας.¦Organiza y transmite tu propia biblioteca multimedia en tu red.
+1933¦Αποσυμπιέστε αρχεία από νόμιμες λήψεις λογισμικού και αρχείων.¦Extrae archivos comprimidos de descargas legítimas de software y archivos.
+1934¦Επίσημη τεκμηρίωση για κατηγορίες, RSS, όρια και ασφαλή ρύθμιση.¦Documentación oficial sobre categorías, RSS, límites y configuración segura.
+1935¦Ένα ευέλικτο τοπικό πρόγραμμα αναπαραγωγής για τα αρχεία που κατεβάσατε.¦Un reproductor local versátil para los archivos que descargues.
+1936¦Εξετάστε codecs και κομμάτια πριν αντιμετωπίσετε προβλήματα αναπαραγωγής.¦Revisa códecs y pistas antes de solucionar problemas de reproducción.
+1937¦Διαχειριστείτε κομμάτια, υπότιτλους και μεταδεδομένα MKV.¦Gestiona pistas, subtítulos y metadatos de MKV.
+1938¦Συνδυάστε υποστηριζόμενες βιβλιοθήκες καταστημάτων σε έναν εκκινητή.¦Reúne las bibliotecas de tiendas compatibles en un solo lanzador.
+1939¦Διαχειριστείτε υποστηριζόμενα mods παιχνιδιών και προφίλ.¦Gestiona mods y perfiles de juegos compatibles.
+1940¦Παρακολουθήστε μετρήσεις GPU/CPU και ρυθμίστε υποστηριζόμενες GPU.¦Supervisa las métricas de GPU y CPU y ajusta las GPU compatibles.
+1941¦Συνδυάστε το με το Afterburner για επικαλύψεις επιδόσεων στην οθόνη και περιορισμό ρυθμού καρέ.¦Combínalo con Afterburner para superposiciones de rendimiento en pantalla y limitar los FPS.
+1942¦Καταγράψτε και συγκρίνετε benchmarks FPS και frametime.¦Captura y compara pruebas de FPS y tiempos de fotograma.
+1943¦Φιλοξενήστε το δικό σας streaming παιχνιδιών σε υποστηριζόμενα προγράμματα Moonlight.¦Aloja tu propio streaming de juegos para clientes Moonlight compatibles.
+1944¦Συνδυάστε υποστηριζόμενες βιβλιοθήκες Epic, Steam και άλλες σε ένα σημείο.¦Reúne las bibliotecas compatibles de Epic, Steam y otras en un solo lugar.
+1945¦Εναλλακτικός εκκινητής ανοιχτού κώδικα για υποστηριζόμενες βιβλιοθήκες Epic και άλλων καταστημάτων.¦Lanzador alternativo de código abierto para bibliotecas de Epic y otras tiendas compatibles.
+1946¦Παρακολουθήστε μετρήσεις GPU/CPU και ρυθμίστε υποστηριζόμενο υλικό γραφικών.¦Supervisa las métricas de GPU y CPU y ajusta el hardware gráfico compatible.
+1947¦Καταγράψτε και συγκρίνετε τις επιδόσεις παιχνιδιών.¦Captura y compara el rendimiento en juegos.
+1948¦Κρατήστε αντίγραφα αποθηκεύσεων πριν από μεγάλες αλλαγές.¦Haz copia de las partidas guardadas antes de cambios importantes.
+1949¦Ένα χρήσιμο συνοδευτικό για gaming, βιβλιοθήκη παιχνιδιών ή επιδόσεις.¦Un complemento útil para jugar, organizar tu biblioteca o medir el rendimiento.
+1950¦Προαιρετικό πακέτο splitter/αποκωδικοποιητή DirectShow· ελέγξτε αν το πρόγραμμα αναπαραγωγής περιλαμβάνει ήδη συμβατή έκδοση.¦Paquete opcional de separador y decodificador DirectShow; comprueba si el reproductor ya incluye una versión compatible.
+1951¦Εξετάστε codecs ροών, ρυθμούς bit και διάταξη καναλιών ήχου.¦Revisa los códecs de los flujos, las tasas de bits y la disposición de canales de audio.
+1952¦Τακτοποιήστε τα μεταδεδομένα κομματιών πριν εισαγάγετε μια μεγάλη συλλογή μουσικής.¦Limpia los metadatos de las pistas antes de importar una gran colección de música.
+1953¦Μαζική επεξεργασία ετικετών και εξωφύλλων.¦Edita en bloque etiquetas y carátulas.
+1954¦Ισοστάθμιση ήχου για όλο το σύστημα.¦Ecualización de audio para todo el sistema.
+1955¦Προαιρετική υπηρεσία streaming μαζί με τοπική βιβλιοθήκη.¦Servicio de streaming opcional junto a una biblioteca local.
+1956¦Επίσημο πρόσθετο υποτίτλων για ταινίες και σειρές.¦Complemento oficial de subtítulos para películas y series.
+1957¦ΕΠΙΣΗΜΟ ΠΡΟΣΘΕΤΟ¦COMPLEMENTO OFICIAL
+1958¦Επίσημο πρόσθετο ανακάλυψης που δείχνει υπηρεσίες όπου ένας τίτλος μπορεί να είναι διαθέσιμος. Η συνδρομή και η διαθεσιμότητα ανά χώρα διαφέρουν.¦Complemento oficial de descubrimiento que indica en qué servicios puede estar disponible un título. La suscripción y la disponibilidad por país varían.
+1959¦Επίσημη ενσωμάτωση καταλόγου καναλιών και μεταδεδομένων για κανάλια YouTube.¦Integración oficial de catálogo de canales y metadatos para canales de YouTube.
+1960¦Επίσημος κατάλογος πρόσθετων Stremio για ταινίες κοινού κτήματος· ελέγξτε το καθεστώς δικαιωμάτων κάθε στοιχείου.¦Catálogo oficial de complementos de Stremio para películas de dominio público; revisa la situación de derechos de cada título.
+1961¦Προαιρετικό εναλλακτικό περιβάλλον Stremio· χρησιμοποιεί τα πρόσθετα που υπάρχουν ήδη στον λογαριασμό σας.¦Interfaz alternativa opcional para Stremio; usa los complementos que ya tienes en tu cuenta.
+1962¦Χρήσιμο εξωτερικό πρόγραμμα αναπαραγωγής για προσωπικά αρχεία πολυμέσων.¦Reproductor externo útil para archivos multimedia personales.
+1963¦Μόνο μεταδεδομένα, λίστες και ανακάλυψη anime· δεν είναι πηγή streaming ή πρόσθετο Stremio.¦Solo metadatos, listas y descubrimiento de anime; no es una fuente de streaming ni un complemento de Stremio.
+1964¦ΑΝΑΚΑΛΥΨΗ ANIME¦DESCUBRIMIENTO DE ANIME
+1965¦Βάση δεδομένων και εργαλείο παρακολούθησης anime· δεν παρέχει δικαιώματα streaming ή αναπαραγωγή βίντεο.¦Base de datos y seguimiento de anime; no ofrece derechos de streaming ni reproducción de vídeo.
+1966¦Αδειοδοτημένος πάροχος streaming anime· ο κατάλογος και η διαθεσιμότητα εξαρτώνται από την περιοχή και το πακέτο.¦Proveedor de streaming de anime con licencia; el catálogo y la disponibilidad dependen de la región y el plan.
+1967¦ΑΔΕΙΟΔΟΤΗΜΕΝΗ ΥΠΗΡΕΣΙΑ¦SERVICIO CON LICENCIA
+1968¦Αδειοδοτημένος πάροχος streaming anime· ελέγξτε την τρέχουσα διαθεσιμότητα στην περιοχή σας και τους όρους συνδρομής.¦Proveedor de streaming de anime con licencia; revisa la disponibilidad actual en tu región y las condiciones de suscripción.
+1969¦Επίσημη υπηρεσία βίντεο της UEFA για στιγμιότυπα και επιλεγμένες διοργανώσεις· τα δικαιώματα ζωντανής μετάδοσης διαφέρουν.¦Servicio oficial de vídeo de la UEFA con resúmenes y competiciones seleccionadas; los derechos en directo varían.
+1970¦ΕΠΙΣΗΜΑ ΑΘΛΗΤΙΚΑ¦DEPORTES OFICIALES
+1971¦Επίσημη υπηρεσία streaming και αρχείου της Formula 1· η ζωντανή πρόσβαση διαφέρει ανά χώρα και δικαιώματα.¦Servicio oficial de streaming y archivo de la Fórmula 1; el acceso en directo varía según el país y los derechos.
+1972¦Επίσημη συνδρομητική υπηρεσία του NBA· ισχύουν τοπικοί αποκλεισμοί και περιορισμοί ανά χώρα.¦Servicio oficial de suscripción de la NBA; se aplican bloqueos regionales y disponibilidad por país.
+1973¦Επίσημος πάροχος αθλητικού streaming· οι διοργανώσεις και η διαθεσιμότητα εξαρτώνται από τη χώρα και τα τρέχοντα δικαιώματα.¦Proveedor oficial de streaming deportivo; las competiciones y la disponibilidad dependen del país y de los derechos actuales.
+1974¦Εξετάστε αρχεία όταν στην τοπική αναπαραγωγή λείπει κομμάτι ήχου ή υποτίτλων.¦Inspecciona los archivos cuando falte una pista de audio o de subtítulos al reproducir.
+1975¦Για ebooks και ηχητικά βιβλία στη βιβλιοθήκη πολυμέσων σας.¦Para libros electrónicos y audiolibros de tu biblioteca multimedia.
+1976¦Απαραίτητο συνοδευτικό του οικοσυστήματος Stremio· το DX.BI χρησιμοποιεί τον λογαριασμό και τα πρόσθετα Stremio σας.¦Complemento necesario del ecosistema Stremio; DX.BI usa tu cuenta y tus complementos de Stremio.
+1977¦Προαιρετικό πρόγραμμα αναπαραγωγής για συμβατά τοπικά πολυμέσα.¦Reproductor opcional para contenido local compatible.
+1978¦Ελέγξτε τον πηγαίο κώδικα, τις σημειώσεις έκδοσης, τα δικαιώματα και τα θέματα πριν το εγκαταστήσετε.¦Revisa el código fuente, las notas de versión, los permisos y las incidencias antes de instalarlo.
+1979¦ΠΗΓΑΙΟΣ ΚΩΔΙΚΑΣ ΕΡΓΟΥ¦CÓDIGO DEL PROYECTO
+1980¦Ο διακομιστής/το πρόγραμμα Plex διαχειρίζονται από τον ίδιο εκδότη.¦El servidor y el cliente de Plex los gestiona el mismo editor.
+1981¦Εφεδρικό πρόγραμμα αναπαραγωγής για τοπικά αρχεία.¦Reproductor de respaldo para archivos locales.
+1982¦Μετατρέψτε προσωπικά βίντεο σε συμβατές μορφές.¦Convierte vídeos personales a formatos compatibles.
+1983¦Κάντε remux και εξετάστε containers MKV.¦Remultiplexa e inspecciona contenedores MKV.
+1984¦Συγχρονίστε και επεξεργαστείτε υπότιτλους.¦Sincroniza y edita subtítulos.
+1985¦Επίσημο πρόγραμμα υπολογιστή για διακομιστή Jellyfin.¦Cliente de escritorio oficial para un servidor Jellyfin.
+1986¦Εναλλακτικό περιβάλλον· οι ενσωματώσεις JellyCon/Jellyfin για Kodi συντηρούνται ξεχωριστά.¦Interfaz alternativa; las integraciones JellyCon/Jellyfin para Kodi se mantienen por separado.
+1987¦Μετατρέψτε προσωπικά πολυμέσα.¦Convierte tu contenido multimedia.
+1988¦Εξετάστε και κάντε remux containers Matroska.¦Inspecciona y remultiplexa contenedores Matroska.
+1989¦Διορθώστε χρονισμό και μορφή υποτίτλων.¦Corrige los tiempos y formatos de los subtítulos.
+1990¦Προεπισκόπηση αρχείων MKV.¦Previsualiza archivos MKV.
+1991¦Εναλλακτική μηχανή αναπαραγωγής.¦Motor de reproducción alternativo.
+1992¦Συγχρονίστε υπότιτλους.¦Sincroniza subtítulos.
+1993¦Εναλλακτικό πρόγραμμα αναπαραγωγής για τη δική σας τοπική βιβλιοθήκη μουσικής.¦Reproductor alternativo para tu biblioteca musical local.
+1994¦Ελαφρύ, προηγμένο τοπικό πρόγραμμα αναπαραγωγής ήχου.¦Reproductor de audio local ligero y avanzado.
+1995¦Ισοσταθμιστής για όλο το σύστημα για υποστηριζόμενες συσκευές ήχου Windows.¦Ecualizador para todo el sistema en dispositivos de audio de Windows compatibles.
+1996¦Απλούστερη βελτίωση ήχου με προρρυθμίσεις.¦Mejora de sonido más sencilla con ajustes predefinidos.
+1997¦Οργανώστε και προσθέστε ετικέτες σε τοπικά αρχεία μουσικής με μεταδεδομένα MusicBrainz.¦Organiza y etiqueta archivos de música locales con metadatos de MusicBrainz.
+1998¦Καταγράψτε το ιστορικό ακρόασης μέσω της τρέχουσας σύνδεσης Spotify του Last.fm· επαληθεύστε τη σύνδεση και τα δικαιώματα στο Last.fm.¦Registra tu historial de escucha con la conexión actual de Last.fm con Spotify; comprueba la conexión y los permisos en Last.fm.
+1999¦ΕΝΣΩΜΑΤΩΣΗ¦INTEGRACIÓN
+2000¦Συνοδευτικό στίχων και συγχρονισμένων στίχων όπου υποστηρίζεται από τον λογαριασμό και την περιοχή σας.¦Complemento de letras y letras sincronizadas donde lo admitan tu cuenta y tu región.
+2001¦Δημιουργήστε ή συνδέστε εξουσιοδοτημένες εφαρμογές με τα τεκμηριωμένα API και τα δικαιώματα OAuth του Spotify.¦Crea o conecta aplicaciones autorizadas con las API documentadas y los permisos OAuth de Spotify.
+2002¦ΕΠΙΣΗΜΟ API¦API OFICIAL
+2003¦Διαχείριση και αναπαραγωγή τοπικής βιβλιοθήκης μουσικής.¦Gestor y reproductor de biblioteca musical local.
+2004¦Πρόγραμμα αναπαραγωγής και διαχείρισης τοπικής μουσικής ανοιχτού κώδικα.¦Reproductor y gestor de música local de código abierto.
+2005¦Τελειοποιήστε ετικέτες και εξώφυλλα μετά την αναζήτηση στο MusicBrainz.¦Afina etiquetas y carátulas tras consultar MusicBrainz.
+2006¦Περιηγηθείτε σε μια τακτοποιημένη τοπική συλλογή μουσικής.¦Explora una colección de música local ya ordenada.
+2007¦Αναπαράγετε τοπικά αρχεία ήχου lossless με ετικέτες.¦Reproduce archivos de audio locales sin pérdidas y etiquetados.
+2008¦Αναγνωρίστε άγνωστες ηχογραφήσεις και εμπλουτίστε τα μεταδεδομένα.¦Identifica grabaciones desconocidas y completa sus metadatos.
+2009¦Διαχειριστείτε την ενημερωμένη τοπική βιβλιοθήκη.¦Gestiona la biblioteca local actualizada.
+2010¦Αναπαράγετε τη συλλογή με τις ετικέτες.¦Reproduce la colección etiquetada.
+2011¦Προτεινόμενο γραφικό περιβάλλον για διαχείριση προφίλ του Equalizer APO.¦Interfaz gráfica recomendada para gestionar perfiles de Equalizer APO.
+2012¦Εναλλακτική απλούστερη εφαρμογή βελτίωσης· αποφύγετε τον συνδυασμό πολλών επεξεργαστών εφέ ήχου.¦Aplicación de mejora alternativa y más sencilla; evita acumular varios procesadores de efectos de audio.
+2013¦Πρόγραμμα αναπαραγωγής για τοπική βιβλιοθήκη μουσικής.¦Reproductor para una biblioteca musical local.
+2014¦Απαραίτητη βασική μηχανή για το Peace Equalizer.¦Motor base necesario para Peace Equalizer.
+2015¦Εναλλακτική απλή βελτίωση ήχου· μη συνδυάζετε εφέ που συγκρούονται.¦Mejora de sonido sencilla alternativa; no combines efectos que se contradigan.
+2016¦Μια χρήσιμη επιλογή για να εξερευνήσετε μαζί με αυτό το εργαλείο.¦Una opción útil para explorar junto a esta herramienta.
+2017¦Εγκαταστήστε μια επιμελημένη λίστα mods όπου υπάρχουν διαθέσιμα υποστηριζόμενο παιχνίδι και λίστα.¦Instala una lista de mods seleccionada cuando haya un juego y una lista compatibles.
+2018¦Εναλλακτική προηγμένη διαχείριση με προφίλ· επιλέξτε τη διαχείριση που προτείνει ο οδηγός του παιχνιδιού/της λίστας.¦Gestor avanzado alternativo basado en perfiles; elige el que recomiende la guía del juego o de la lista.
+2019¦Ταξινομήστε τη σειρά φόρτωσης υποστηριζόμενων τίτλων Bethesda και ελέγξτε τις προειδοποιήσεις.¦Ordena la carga en títulos de Bethesda compatibles y revisa los avisos.
+2020¦Εξετάστε και καθαρίστε υποστηριζόμενα αρχεία plugins Bethesda· ακολουθήστε τους οδηγούς ανά παιχνίδι.¦Inspecciona y limpia plugins de Bethesda compatibles; sigue las guías de cada juego.
+2021¦Αποσυμπιέστε αρχεία mods όταν η διαχείριση mods δεν χειρίζεται αυτόματα μια μορφή.¦Extrae archivos de mods cuando el gestor no admita un formato automáticamente.
+2022¦Περιηγηθείτε σε mods και διαβάστε τις σημειώσεις εγκατάστασης, έκδοσης και συμβατότητας κάθε παιχνιδιού.¦Explora mods y lee las notas de instalación, versión y compatibilidad de cada juego.
+2023¦ΒΙΒΛΙΟΘΗΚΗ MODS¦BIBLIOTECA DE MODS
+2024¦Αυτοματοποιήστε μια επιμελημένη λίστα mods για υποστηριζόμενα παιχνίδια με τις οδηγίες του συντάκτη της.¦Automatiza una lista de mods seleccionada para juegos compatibles siguiendo las instrucciones de su autor.
+2025¦Εναλλακτική διαχείριση mods· μη διαχειρίζεστε το ίδιο προφίλ παιχνιδιού με δύο προγράμματα ταυτόχρονα.¦Gestor de mods alternativo; no gestiones el mismo perfil de juego con dos gestores a la vez.
+2026¦Υποστήριξη ταξινόμησης σειράς φόρτωσης για συμβατούς τίτλους Bethesda.¦Ayuda para ordenar la carga en títulos de Bethesda compatibles.
+2027¦Εξετάστε εγγραφές plugins και ακολουθήστε τις οδηγίες καθαρισμού ανά παιχνίδι.¦Inspecciona los registros de plugins y sigue las indicaciones de limpieza de cada juego.
+2028¦Κρατήστε αντίγραφα αποθηκεύσεων πριν από μεγάλες αλλαγές σε λίστες mods.¦Haz copia de las partidas guardadas antes de cambios importantes en tu lista de mods.
+2029¦Χρησιμοποιήστε ειδική διαχείριση με προφίλ για υποστηριζόμενα παιχνίδια Thunderstore.¦Usa un gestor dedicado basado en perfiles para los juegos compatibles con Thunderstore.
+2030¦Πλαίσιο plugins Unity που απαιτείται από πολλά συμβατά πακέτα.¦Framework de plugins de Unity que necesitan muchos paquetes compatibles.
+2031¦Εναλλακτικός loader για υποστηριζόμενους τίτλους Unity.¦Cargador alternativo para títulos de Unity compatibles.

@@ -1,0 +1,128 @@
+1583¦Βιβλιοθήκες εκτέλεσης της Microsoft που απαιτούνται από ορισμένες εφαρμογές και παιχνίδια Windows. Εγκαταστήστε την αντίστοιχη αρχιτεκτονική και το τρέχον υποστηριζόμενο πακέτο από τη Microsoft.¦Bibliotecas de ejecución de Microsoft que necesitan algunas aplicaciones y juegos de Windows. Instala la arquitectura correspondiente y el paquete compatible actual de Microsoft.
+1584¦περιβάλλον εκτέλεσης¦entorno de ejecución
+1585¦¦
+1586¦εξαρτήσεις¦dependencias
+1587¦Το .NET Desktop Runtime απαιτείται από ορισμένες εφαρμογές WPF και Windows. Οι εφαρμογές μπορεί να χρειάζονται συγκεκριμένη κύρια έκδοση· εγκαταστήστε ακριβώς την έκδοση που ζητά η εφαρμογή.¦.NET Desktop Runtime es necesario para algunas aplicaciones de escritorio WPF y Windows. Las aplicaciones pueden requerir una versión principal concreta; instala exactamente la que pida la aplicación.
+1588¦¦
+1589¦Στοιχείο παλαιότερων παιχνιδιών¦Componente para juegos antiguos
+1590¦Παλαιότερα D3DX, XAudio 2.7, XInput 1.3 και άλλα προαιρετικά παράλληλα στοιχεία που χρησιμοποιούν ορισμένα παλαιότερα παιχνίδια. Δεν αντικαθιστά το σύγχρονο DirectX των Windows.¦D3DX, XAudio 2.7, XInput 1.3 y otros componentes opcionales heredados que usan algunos juegos antiguos. No sustituye al DirectX moderno de Windows.
+1591¦¦
+1592¦παλαιότερα παιχνίδια¦juegos antiguos
+1593¦¦
+1594¦Βιβλιοθήκη ήχου 3D¦Biblioteca de audio 3D
+1595¦Υλοποίηση για πολλές πλατφόρμες του API ήχου 3D OpenAL. Ορισμένα παλαιότερα παιχνίδια και εφαρμογές ήχου εξαρτώνται από στοιχεία OpenAL.¦Implementación multiplataforma de la API de audio 3D OpenAL. Algunos juegos y aplicaciones de audio antiguos dependen de componentes OpenAL.
+1596¦¦
+1597¦ήχος 3D¦audio 3D
+1598¦Πρόγραμμα οδήγησης & ρυθμίσεις GPU¦Controlador y ajustes de GPU
+1599¦Επίσημο εργαλείο της NVIDIA για ενημερώσεις προγραμμάτων οδήγησης GeForce, ρυθμίσεις γραφικών και λειτουργίες καταγραφής. Επιλέξτε το πρόγραμμα οδήγησης που ταιριάζει στη GPU σας.¦Utilidad oficial de NVIDIA para actualizaciones de controladores GeForce compatibles, ajustes gráficos y funciones de captura. Elige el controlador adecuado para tu GPU.
+1600¦πρόγραμμα οδήγησης GPU¦controlador de GPU
+1601¦¦
+1602¦Επίσημο πακέτο προγράμματος οδήγησης γραφικών AMD και λογισμικό ελέγχου Radeon. Χρησιμοποιήστε τον επιλογέα συμβατότητας της AMD για τη δική σας GPU και έκδοση Windows.¦Paquete oficial de controladores gráficos de AMD y software de control Radeon. Usa el selector de compatibilidad de AMD para tu GPU y versión de Windows exactas.
+1603¦¦
+1604¦Ενημέρωση προγραμμάτων οδήγησης¦Actualizador de controladores
+1605¦Επίσημο εργαλείο για εντοπισμό υποστηριζόμενου υλικού Intel και εύρεση σχετικών ενημερώσεων προγραμμάτων οδήγησης και λογισμικού.¦Herramienta oficial para detectar hardware Intel compatible y encontrar actualizaciones de controladores y software de Intel.
+1606¦¦
+1607¦προγράμματα οδήγησης¦controladores
+1608¦¦
+1609¦Προσαρμογή προγράμματος Discord¦Personalización del cliente de Discord
+1610¦Προαιρετική τροποποίηση του προγράμματος από την κοινότητα με θέματα και πρόσθετα· προσφέρει και επιλογή userscript για το πρόγραμμα περιήγησης. Ελέγξτε τους κινδύνους και τις οδηγίες απεγκατάστασης πριν από τη χρήση.¦Modificación opcional del cliente creada por la comunidad, con temas y complementos; también ofrece una opción de userscript para el navegador. Revisa los riesgos y las instrucciones de desinstalación antes de usarla.
+1611¦Για προχωρημένους / δεν υποστηρίζεται από το Discord: οι Όροι του Discord απαγορεύουν την τροποποίηση του προγράμματος. Η χρήση τροποποιήσεων μπορεί να ενέχει κίνδυνο για τον λογαριασμό ή τη συμβατότητα. Ανοίξτε την τεκμηρίωση του έργου και αποφασίστε μόνοι σας.¦Avanzado / no admitido por Discord: las condiciones de Discord prohíben modificar su cliente. Usar modificaciones puede suponer riesgos para la cuenta o la compatibilidad. Abre la documentación del proyecto y decide por tu cuenta.
+1612¦¦
+1613¦Εκκινητής πληκτρολογίου¦Lanzador por teclado
+1614¦Γρήγορος εκκινητής με έμφαση στο πληκτρολόγιο για εφαρμογές, αρχεία, φακέλους, σελιδοδείκτες, αναζητήσεις web και πρόσθετα κοινότητας.¦Lanzador rápido centrado en el teclado para aplicaciones, archivos, carpetas, marcadores, búsquedas web y complementos de la comunidad.
+1615¦Μια χρήσιμη καθημερινή συντόμευση για όσους προτιμούν την αναζήτηση από την πλοήγηση σε μενού.¦Un atajo útil a diario para quien prefiere buscar antes que navegar por menús.
+1616¦Μίκτης ήχου¦Mezclador de audio
+1617¦Έλεγχος έντασης ανά εφαρμογή και πιο καθαρή εναλλαγή συσκευών ήχου στα Windows.¦Control de volumen por aplicación y un cambio de dispositivo de audio más limpio en Windows.
+1618¦Ισορροπήστε γρήγορα την ένταση των εφαρμογών ή αλλάξτε συσκευή εξόδου χωρίς να ψάχνετε στις Ρυθμίσεις.¦Ajusta rápido el volumen de cada aplicación o cambia de salida sin buscar en Configuración.
+1619¦ένταση¦volumen
+1620¦Διαχείριση προχείρου¦Gestor del portapapeles
+1621¦Κρατά ιστορικό με δυνατότητα αναζήτησης για κείμενα και εικόνες που αντιγράψατε, ώστε να ξαναχρησιμοποιείτε πρόσφατα στοιχεία.¦Guarda un historial con búsqueda del texto y las imágenes que copias para reutilizar elementos recientes.
+1622¦Πρακτική εξοικονόμηση χρόνου για επαναλαμβανόμενη αντιγραφή-επικόλληση.¦Un ahorro de tiempo práctico para el trabajo repetitivo de copiar y pegar.
+1623¦πρόχειρο¦portapapeles
+1624¦ιστορικό¦historial
+1625¦Τοπική κοινή χρήση αρχείων¦Compartir archivos en local
+1626¦Στείλτε αρχεία και κείμενο μεταξύ κοντινών συσκευών στο ίδιο τοπικό δίκτυο χωρίς λογαριασμό cloud.¦Envía archivos y texto entre dispositivos cercanos de la misma red local sin depender de una cuenta en la nube.
+1627¦Μεταφορές ανοιχτού κώδικα για πολλές πλατφόρμες, από κινητό σε PC ή από PC σε PC.¦Transferencias de código abierto y multiplataforma entre teléfono y PC o entre PC.
+1628¦κοινή χρήση αρχείων¦compartir archivos
+1629¦τοπικό δίκτυο¦red local
+1630¦πολλές πλατφόρμες¦multiplataforma
+1631¦Προεπισκόπηση αρχείων¦Vista previa de archivos
+1632¦Προεπισκόπηση κοινών αρχείων πατώντας Space στην Εξερεύνηση αρχείων, εμπνευσμένη από το Quick Look του macOS.¦Previsualiza archivos comunes pulsando Espacio en el Explorador de archivos, al estilo de Quick Look de macOS.
+1633¦Γρήγορες προεπισκοπήσεις χωρίς να ανοίγετε πλήρες πρόγραμμα επεξεργασίας ή πολυμέσων.¦Vistas previas rápidas sin abrir un editor completo ni una aplicación multimedia.
+1634¦προεπισκόπηση αρχείων¦vista previa de archivos
+1635¦εξερεύνηση αρχείων¦explorador
+1636¦Διαχείριση αρχείων¦Administrador de archivos
+1637¦Σύγχρονη διαχείριση αρχείων για Windows με καρτέλες, στήλες, ετικέτες και προσαρμόσιμη πλοήγηση.¦Administrador de archivos moderno para Windows con pestañas, columnas, etiquetas y navegación personalizable.
+1638¦Εναλλακτικό περιβάλλον Εξερεύνησης για όσους θέλουν περισσότερες λειτουργίες οργάνωσης.¦Una alternativa al Explorador para quien quiere más funciones de organización.
+1639¦διαχείριση αρχείων¦administrador de archivos
+1640¦Σημειώσεις & βάση γνώσεων¦Notas y base de conocimiento
+1641¦Εφαρμογή σημειώσεων και εργασιών ανοιχτού κώδικα με σημειωματάρια, Markdown, συνημμένα και προαιρετικό συγχρονισμό.¦Aplicación de notas y tareas de código abierto con cuadernos, Markdown, adjuntos y sincronización opcional.
+1642¦Φορητή βιβλιοθήκη σημειώσεων με επιλογές εξαγωγής και πολλές δυνατότητες συγχρονισμού.¦Una biblioteca de notas portátil con opciones de exportación y varias formas de sincronizar.
+1643¦σημειώσεις¦notas
+1644¦¦
+1645¦εργασίες¦tareas
+1646¦γνώση¦conocimiento
+1647¦Τοπική βάση γνώσεων¦Base de conocimiento local
+1648¦Δημιουργήστε συνδεδεμένες σημειώσεις Markdown σε φάκελο που ελέγχετε, με προβολές γράφου και μεγάλο οικοσύστημα πρόσθετων.¦Crea notas Markdown enlazadas en una carpeta que controlas, con vistas de grafo y un gran ecosistema de complementos.
+1649¦Οι σημειώσεις σας παραμένουν απλά τοπικά αρχεία· ο προαιρετικός συγχρονισμός και τα πρόσθετα κοινότητας είναι ξεχωριστές επιλογές.¦Tus notas siguen siendo archivos locales normales; la sincronización opcional y los complementos de la comunidad son elecciones aparte.
+1650¦Εργαλεία PDF¦Herramientas PDF
+1651¦Εργαλεία υπολογιστή για δημιουργία, συγχώνευση, διαχωρισμό, συμπίεση και μετατροπή αρχείων PDF.¦Herramientas de escritorio para crear, unir, dividir, comprimir y convertir archivos PDF.
+1652¦Ένα ευρύ σύνολο εργαλείων, φιλικό στη χρήση εκτός σύνδεσης, για συνηθισμένες εργασίες PDF.¦Una caja de herramientas amplia y apta para trabajar sin conexión con las tareas PDF habituales.
+1653¦μετατροπή¦conversión
+1654¦Καταγραφή οθόνης & επεξεργασία GIF¦Captura de pantalla y editor de GIF
+1655¦Καταγράψτε μια περιοχή της οθόνης, την κάμερα ή έναν πίνακα σχεδίασης και μετά επεξεργαστείτε τα καρέ και εξαγάγετε animations.¦Graba una zona de la pantalla, la cámara web o un tablero de dibujo, y después edita los fotogramas y exporta animaciones.
+1656¦Χρήσιμο για σύντομες επιδείξεις, αναφορές σφαλμάτων και ελαφριές εγγραφές οδηγιών.¦Útil para demostraciones breves, informes de errores y grabaciones sencillas de instrucciones.
+1657¦εγγραφή οθόνης¦grabación de pantalla
+1658¦¦
+1659¦οδηγίες¦tutoriales
+1660¦Συγκρίνετε φακέλους και συγχρονίστε αρχεία μεταξύ δίσκων, θέσεων δικτύου και εξωτερικών μονάδων.¦Compara carpetas y sincroniza archivos entre discos, ubicaciones de red y unidades externas.
+1661¦Οπτικές εργασίες αμφίδρομου συγχρονισμού και κατοπτρισμού βοηθούν σε επαναλαμβανόμενα αντίγραφα φακέλων.¦Las tareas visuales bidireccionales y de espejo ayudan a crear copias de carpetas repetibles.
+1662¦Ελέγξτε προσεκτικά την κατεύθυνση συγχρονισμού και τις ρυθμίσεις διαγραφής πριν εκτελέσετε κατοπτρισμό· κρατήστε ξεχωριστό αντίγραφο για σημαντικά δεδομένα.¦Revisa con cuidado la dirección de sincronización y los ajustes de eliminación antes de una tarea en espejo; guarda una copia aparte de los datos importantes.
+1663¦Σύνδεση κινητού & PC¦Integración de teléfono y PC
+1664¦Συνδέστε κινητό και PC για ειδοποιήσεις, κοινόχρηστο πρόχειρο, απομακρυσμένη είσοδο, έλεγχο πολυμέσων και μεταφορά αρχείων.¦Conecta un teléfono y un PC para notificaciones, portapapeles compartido, entrada remota, control multimedia y transferencia de archivos.
+1665¦Βολικές λειτουργίες μεταξύ συσκευών όταν και οι δύο βρίσκονται σε αξιόπιστο δίκτυο.¦Funciones prácticas entre dispositivos cuando ambos están en una red de confianza.
+1666¦κινητό¦teléfono
+1667¦μεταξύ συσκευών¦entre dispositivos
+1668¦ειδοποιήσεις¦notificaciones
+1669¦Εξομοιωτής αρχικού Xbox¦Emulador de la Xbox original
+1670¦Δωρεάν εξομοιωτής ανοιχτού κώδικα για το αρχικό Microsoft Xbox σε Windows, macOS και Linux.¦Emulador gratuito y de código abierto de la Xbox original de Microsoft para Windows, macOS y Linux.
+1671¦Καλύπτει τη γενιά του αρχικού Xbox· οι λήψεις για Windows είναι φορητές εκδόσεις ZIP.¦Cubre la generación de la Xbox original; las descargas para Windows son compilaciones ZIP portátiles.
+1672¦Το BIOS του αρχικού Xbox, το MCPX boot ROM και η εικόνα σκληρού δίσκου δεν περιλαμβάνονται. Χρησιμοποιήστε αρχεία από υλικό που σας ανήκει και νόμιμα αποκτημένα μέσα παιχνιδιών.¦No se incluyen la BIOS de la Xbox original, la ROM de arranque MCPX ni la imagen del disco duro. Usa archivos extraídos de hardware propio y juegos obtenidos legalmente.
+1673¦αρχικό xbox¦xbox original
+1674¦κονσόλα¦consola
+1675¦Εξομοιωτής Xbox 360¦Emulador de Xbox 360
+1676¦Πειραματικός εξομοιωτής Xbox 360 ανοιχτού κώδικα για Windows. Το επίσημο έργο παρέχει κλάδους Master, Canary και άλλους.¦Emulador experimental de Xbox 360 de código abierto para Windows. El proyecto oficial ofrece las ramas Master, Canary y otras.
+1677¦Χρησιμοποιήστε την επίσημη σελίδα λήψης του Xenia για να επιλέξετε κλάδο· το Canary λαμβάνει συχνότερες πειραματικές ενημερώσεις.¦Usa la página de descarga oficial de Xenia para elegir una rama; Canary recibe actualizaciones experimentales con más frecuencia.
+1678¦Η εξομοίωση Xbox 360 είναι πειραματική και η συμβατότητα διαφέρει ανά παιχνίδι και PC. Χρησιμοποιήστε αρχεία παιχνιδιών από δικά σας νόμιμα αποκτημένα μέσα· δεν περιλαμβάνονται παιχνίδια ή firmware.¦La emulación de Xbox 360 es experimental y la compatibilidad varía según el juego y el PC. Usa archivos de juegos de tus propios discos adquiridos legalmente; no se incluyen juegos ni firmware.
+1679¦¦
+1680¦πειραματικό¦experimental
+1681¦Εξομοιωτής PlayStation 3¦Emulador de PlayStation 3
+1682¦Εξομοιωτής PlayStation 3 ανοιχτού κώδικα για Windows, Linux, macOS και άλλες υποστηριζόμενες πλατφόρμες.¦Emulador de PlayStation 3 de código abierto para Windows, Linux, macOS y otras plataformas compatibles.
+1683¦Συντηρείται ενεργά· προσφέρει βάση δεδομένων συμβατότητας και οδηγούς ρύθμισης για firmware και εγκατάσταση παιχνιδιών.¦Se mantiene activamente; ofrece una base de datos de compatibilidad y guías para instalar firmware y juegos.
+1684¦Απαιτεί το επίσημο λογισμικό συστήματος PS3 και νόμιμα αποκτημένα αρχεία παιχνιδιών. Κατεβάστε το firmware μόνο από τη Sony και ακολουθήστε τις οδηγίες ρύθμισης του RPCS3.¦Requiere el software oficial del sistema de PS3 y archivos de juegos obtenidos legalmente. Descarga el firmware solo de Sony y sigue las instrucciones de configuración de RPCS3.
+1685¦¦
+1686¦Εξομοιωτής Wii U¦Emulador de Wii U
+1687¦Εξομοιωτής Wii U ανοιχτού κώδικα με πρόγραμμα εγκατάστασης για Windows και φορητές εκδόσεις.¦Emulador de Wii U de código abierto con instalador para Windows y versiones portátiles.
+1688¦Υποστηρίζει βελτιώσεις ανάλυσης, πακέτα γραφικών και ρύθμιση χειριστηρίων· ελέγξτε τη συμβατότητα ανά τίτλο.¦Admite mejoras de resolución, paquetes gráficos y configuración de mandos; revisa la compatibilidad de cada juego.
+1689¦Χρησιμοποιήστε εικόνες παιχνιδιών, κλειδιά και αρχεία συστήματος μόνο όπου έχετε δικαίωμα χρήσης τους. Το OpenCrate δεν παρέχει παιχνίδια ή κλειδιά.¦Usa imágenes de juegos, claves y archivos del sistema solo cuando tengas derecho a usarlos. OpenCrate no proporciona juegos ni claves.
+1690¦¦
+1691¦¦
+1692¦Εξομοιωτής Nintendo 3DS¦Emulador de Nintendo 3DS
+1693¦Δωρεάν εξομοιωτής Nintendo 3DS ανοιχτού κώδικα για Windows και άλλες πλατφόρμες, που συνεχίζει την κοινοτική ανάπτυξη των Citra και Lime3DS.¦Emulador gratuito y de código abierto de Nintendo 3DS para Windows y otras plataformas, que continúa el desarrollo comunitario de Citra y Lime3DS.
+1694¦Τρέχον έργο που συντηρείται από την κοινότητα, με πρόγραμμα εγκατάστασης για Windows και εκδόσεις ZIP.¦Proyecto actual mantenido por la comunidad, con instalador para Windows y versiones ZIP.
+1695¦Χρησιμοποιήστε νόμιμα αντίγραφα παιχνιδιών και δεδομένα συστήματος από υλικό που σας ανήκει. Το Azahar είναι ανεξάρτητο και δεν υποστηρίζεται από τη Nintendo.¦Usa copias de juegos y datos del sistema obtenidos legalmente de hardware propio. Azahar es independiente y no cuenta con el respaldo de Nintendo.
+1696¦¦
+1697¦φορητή κονσόλα¦portátil
+1698¦Εξομοιωτής Nintendo DS¦Emulador de Nintendo DS
+1699¦Εξομοιωτής Nintendo DS ανοιχτού κώδικα για Windows, macOS, Linux και κινητές πλατφόρμες.¦Emulador de Nintendo DS de código abierto para Windows, macOS, Linux y plataformas móviles.
+1700¦Ελαφριά εξομοίωση DS με επίσημη σελίδα λήψης του έργου που οδηγεί σε εκδόσεις για Windows.¦Emulación ligera de DS con una página de descarga oficial que enlaza a las versiones para Windows.
+1701¦Ορισμένες λειτουργίες μπορεί να απαιτούν αρχεία firmware ή BIOS. Χρησιμοποιήστε αρχεία από τη δική σας συσκευή και νόμιμα αποκτημένα μέσα παιχνιδιών.¦Algunas funciones pueden requerir archivos de firmware o BIOS. Usa archivos extraídos de tu propio dispositivo y juegos obtenidos legalmente.
+1702¦¦
+1703¦Εξομοιωτής PlayStation Vita¦Emulador de PlayStation Vita
+1704¦Πειραματικός εξομοιωτής PlayStation Vita ανοιχτού κώδικα με εκδόσεις για Windows, Linux, macOS και Android.¦Emulador experimental de PlayStation Vita de código abierto con versiones para Windows, Linux, macOS y Android.
+1705¦Αφοσιωμένος εξομοιωτής Vita με δημοσιευμένη λίστα συμβατότητας παιχνιδιών· δεν παίζονται όλα τα εμπορικά παιχνίδια.¦Un emulador dedicado de Vita con lista de compatibilidad publicada; no todos los juegos comerciales son jugables.
+1706¦Η πειραματική συμβατότητα διαφέρει. Ακολουθήστε τον οδηγό του έργου και χρησιμοποιήστε νόμιμα αποκτημένα αρχεία παιχνιδιών και συστήματος.¦La compatibilidad experimental varía. Sigue la guía del proyecto y usa archivos de juego y del sistema obtenidos legalmente.
+1707¦¦
+1708¦Εξομοιωτής PlayStation¦Emulador de PlayStation
+1709¦Γρήγορος εξομοιωτής PlayStation με έμφαση στην ακρίβεια για Windows 10/11, macOS και Linux.¦Emulador de PlayStation rápido y centrado en la precisión para Windows 10/11, macOS y Linux.
+1710¦Παρέχει τρέχουσες εκδόσεις x64 και Windows ARM64, με πρόγραμμα εγκατάστασης ή φορητό αρχείο.¦Ofrece versiones actuales para x64 y Windows ARM64, con instalador o archivo portátil.

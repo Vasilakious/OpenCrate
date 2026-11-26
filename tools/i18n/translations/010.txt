@@ -1,0 +1,150 @@
+1163¦Διαχειριστής λήψεων για HTTP, HTTPS, FTP και BitTorrent με προγραμματισμό και έλεγχο εύρους ζώνης.¦Gestor de descargas para HTTP, HTTPS, FTP y BitTorrent con programación y control del ancho de banda.
+1164¦Βολικός προγραμματισμός ουράς και οργάνωση μεταφορών για μεγάλες νόμιμες λήψεις.¦Programación cómoda de colas y organización de transferencias para descargas legítimas grandes.
+1165¦προγραμματισμός¦programador
+1166¦Δημιουργία 3D¦Creación 3D
+1167¦Σουίτα 3D ανοιχτού κώδικα για μοντελοποίηση, animation, απόδοση, σύνθεση και επεξεργασία βίντεο.¦Suite 3D de código abierto para modelado, animación, renderizado, composición y edición de vídeo.
+1168¦Εξαιρετικά ικανό εργαλείο 3D «όλα σε ένα» χωρίς συνδρομή.¦Herramienta 3D todo en uno muy completa y sin suscripción.
+1169¦κίνηση¦animación
+1170¦δημιουργικό¦creatividad
+1171¦Επεξεργασία εικόνας¦Editor de imágenes
+1172¦Δωρεάν πρόγραμμα επεξεργασίας εικόνας ανοιχτού κώδικα για ρετούς φωτογραφιών, σύνθεση και γραφικά.¦Editor de imágenes gratuito y de código abierto para retoque fotográfico, composición y gráficos.
+1173¦Ισχυρή επεξεργασία raster χωρίς συνδρομή.¦Potente edición de mapa de bits sin suscripción de pago.
+1174¦εικόνα¦imagen
+1175¦φωτογραφία¦foto
+1176¦Διανυσματικά γραφικά¦Gráficos vectoriales
+1177¦Εργαλείο διανυσματικού σχεδιασμού ανοιχτού κώδικα για εικονίδια, εικονογραφήσεις, διαγράμματα και έργα SVG.¦Herramienta de diseño vectorial de código abierto para iconos, ilustraciones, diagramas y gráficos SVG.
+1178¦Πλήρης ροή εργασίας SVG και ακριβής διανυσματική επεξεργασία.¦Flujo de trabajo SVG completo y edición vectorial precisa.
+1179¦διανυσματικό¦vectorial
+1180¦¦
+1181¦σχεδίαση¦diseño
+1182¦Ψηφιακή ζωγραφική¦Pintura digital
+1183¦Εφαρμογή ζωγραφικής ανοιχτού κώδικα με πινέλα, επίπεδα, σταθεροποιητές και εργαλεία animation.¦Aplicación de pintura de código abierto con pinceles, capas, estabilizadores y herramientas de animación.
+1184¦Εξαιρετικά πινέλα φυσικών μέσων και ροές εργασίας εικονογράφησης.¦Excelentes pinceles de medios naturales y flujos de trabajo de ilustración.
+1185¦ζωγραφική¦pintura
+1186¦σχέδιο¦dibujo
+1187¦Πρόγραμμα επεξεργασίας εικόνας για Windows με επίπεδα, εφέ και απλό περιβάλλον.¦Editor de imágenes para Windows con capas, efectos y una interfaz sencilla.
+1188¦Μια ελαφρύτερη, εύκολη επιλογή για καθημερινές επεξεργασίες εικόνων.¦Una opción más ligera y accesible para editar imágenes a diario.
+1189¦Πλατφόρμα παιχνιδιών¦Plataforma de juegos
+1190¦Κατάστημα και βιβλιοθήκη παιχνιδιών PC με αποθήκευση στο cloud, λειτουργίες κοινότητας και ενημερώσεις παιχνιδιών.¦Tienda y gestor de biblioteca de juegos de PC con partidas guardadas en la nube, funciones de comunidad y actualizaciones de juegos.
+1191¦Το μεγαλύτερο γενικό οικοσύστημα βιβλιοθήκης παιχνιδιών PC και ισχυρή υποστήριξη χειριστηρίων.¦El mayor ecosistema general de bibliotecas de juegos de PC y un gran soporte de mandos.
+1192¦παιχνίδια¦juegos
+1193¦κατάστημα¦tienda
+1194¦Βιβλιοθήκη και εκκινητής παιχνιδιών για τίτλους Epic, δωρεάν προσφορές και εργαλεία Unreal Engine.¦Biblioteca y lanzador de juegos para títulos de Epic, promociones gratuitas y herramientas de Unreal Engine.
+1195¦Χρήσιμο για αγορές από το Epic Store, δωρεάν παιχνίδια και πρόσβαση στο Unreal Engine.¦Útil para compras en Epic Store, promociones de juegos gratis y acceso a Unreal Engine.
+1196¦εκκινητής¦lanzador
+1197¦Περιβάλλον εξομοίωσης¦Interfaz de emulación
+1198¦Ενιαίο περιβάλλον για πυρήνες εξομοιωτών, shaders, ρύθμιση χειριστηρίων και διαχείριση βιβλιοθήκης παιχνιδιών.¦Interfaz unificada para núcleos de emuladores, shaders, configuración de mandos y gestión de la biblioteca de juegos.
+1199¦Ένα περιβάλλον για πολλά υποστηριζόμενα συστήματα με πολύ παραμετροποιήσιμη είσοδο και εικόνα.¦Una sola interfaz para muchos sistemas compatibles, con controles y pantalla muy configurables.
+1200¦Χρησιμοποιήστε εικόνες παιχνιδιών, firmware και αρχεία BIOS μόνο όπου έχετε δικαίωμα χρήσης τους.¦Usa imágenes de juegos, firmware y archivos BIOS solo cuando tengas derecho a usarlos.
+1201¦εξομοίωση¦emulación
+1202¦¦
+1203¦χειριστήριο¦mando
+1204¦Εξομοιωτής¦Emulador
+1205¦Εξομοιωτής ανοιχτού κώδικα για λογισμικό Nintendo GameCube και Wii.¦Emulador de código abierto para software de Nintendo GameCube y Wii.
+1206¦Ώριμες επιδόσεις και βελτιώσεις γραφικών· απαιτεί νόμιμα αποκτημένα αρχεία παιχνιδιών.¦Rendimiento maduro y mejoras gráficas; requiere archivos de juego obtenidos legalmente.
+1207¦Χρησιμοποιήστε εικόνες παιχνιδιών και firmware μόνο όπου έχετε δικαίωμα χρήσης τους.¦Usa imágenes de juegos y firmware solo cuando tengas derecho a usarlos.
+1208¦¦
+1209¦¦
+1210¦Εξομοιωτής PlayStation 2 ανοιχτού κώδικα για Windows, Linux και macOS.¦Emulador de PlayStation 2 de código abierto para Windows, Linux y macOS.
+1211¦Ώριμη συμβατότητα, αντιστοίχιση χειριστηρίων και κλιμάκωση ανάλυσης.¦Compatibilidad madura, asignación de mandos y escalado de resolución.
+1212¦¦
+1213¦παιχνίδια¦juegos
+1214¦Εξομοιωτής PSP ανοιχτού κώδικα με βελτιώσεις και ευρεία υποστήριξη πλατφορμών.¦Emulador de PSP de código abierto con mejoras y amplio soporte de plataformas.
+1215¦Καλές επιδόσεις σε μέτρια PC και προαιρετικές βελτιώσεις ανάλυσης/υφών.¦Buen rendimiento en PC modestos y mejoras opcionales de resolución y texturas.
+1216¦¦
+1217¦Επεξεργασία κώδικα¦Editor de código
+1218¦Επεκτάσιμο πρόγραμμα επεξεργασίας πηγαίου κώδικα με εντοπισμό σφαλμάτων, ενσωμάτωση Git και μεγάλο οικοσύστημα επεκτάσεων.¦Editor de código ampliable con depuración, integración con Git y un gran ecosistema de extensiones.
+1219¦Εξαιρετικό γενικό πρόγραμμα επεξεργασίας για web, σενάρια και ανάπτυξη εφαρμογών.¦Excelente editor general para web, scripts y desarrollo de aplicaciones.
+1220¦κώδικας¦código
+1221¦ανάπτυξη¦desarrollo
+1222¦Έλεγχος εκδόσεων¦Control de versiones
+1223¦Κατανεμημένο σύστημα ελέγχου εκδόσεων για παρακολούθηση αλλαγών κώδικα και συνεργασία.¦Sistema de control de versiones distribuido para seguir los cambios del código y colaborar.
+1224¦Βασικό θεμέλιο για ανάπτυξη λογισμικού και ιστορικό κώδικα.¦Base estándar para el desarrollo de software y el historial del código.
+1225¦¦
+1226¦έλεγχος εκδόσεων¦control de versiones
+1227¦προγραμματιστής¦desarrollador
+1228¦Πρόγραμμα Git¦Cliente de Git
+1229¦Γραφικό πρόγραμμα Git για ροές εργασίας GitHub, commits, branches και pull requests.¦Cliente gráfico de Git para flujos de trabajo de GitHub, commits, ramas y pull requests.
+1230¦Κάνει τις συνηθισμένες λειτουργίες Git εύκολες χωρίς να ζείτε στο τερματικό.¦Hace accesibles las operaciones habituales de Git sin vivir en un terminal.
+1231¦¦
+1232¦Γλώσσα προγραμματισμού¦Lenguaje de programación
+1233¦Περιβάλλον Python και εργαλεία για αυτοματοποίηση, σενάρια, εργασίες δεδομένων και ανάπτυξη εφαρμογών.¦Entorno de Python y herramientas para automatización, scripts, tareas de datos y desarrollo de aplicaciones.
+1234¦Εύκολη γλώσσα με μεγάλο οικοσύστημα· το αναγνωριστικό πακέτου ανά έκδοση θα ανανεώνεται καθώς εξελίσσονται τα μεταδεδομένα του καταλόγου.¦Lenguaje accesible con un gran ecosistema; el identificador del paquete por versión se irá actualizando con el catálogo.
+1235¦¦
+1236¦προγραμματισμός¦programación
+1237¦Περιβάλλον JavaScript¦Entorno de JavaScript
+1238¦Περιβάλλον JavaScript μακροχρόνιας υποστήριξης για σύγχρονα εργαλεία, εφαρμογές υπολογιστή και ανάπτυξη διακομιστών.¦Entorno de JavaScript con soporte a largo plazo para herramientas modernas, aplicaciones de escritorio y desarrollo de servidores.
+1239¦Τυπικό περιβάλλον για εργαλεία JavaScript και ανάπτυξη Electron.¦Entorno estándar para herramientas de JavaScript y desarrollo con Electron.
+1240¦¦
+1241¦¦
+1242¦Containers¦Contenedores
+1243¦Περιβάλλον υπολογιστή για δημιουργία και εκτέλεση εφαρμογών σε containers.¦Entorno de escritorio para crear y ejecutar aplicaciones en contenedores.
+1244¦Βολικά τοπικά containers και ροές εργασίας προγραμματιστών· ελέγξτε την τρέχουσα αδειοδότηση για τη δική σας χρήση.¦Contenedores locales y flujos de trabajo de desarrollo cómodos; revisa la licencia actual para tu caso de uso.
+1245¦¦contenedores
+1246¦¦
+1247¦Τερματικό¦Terminal
+1248¦Σύγχρονο τερματικό για PowerShell, Γραμμή εντολών, WSL και άλλα προφίλ γραμμής εντολών.¦Terminal moderno para PowerShell, Símbolo del sistema, WSL y otros perfiles de línea de comandos.
+1249¦Καρτέλες, προφίλ, παράθυρα και θέματα σε ένα παράθυρο τερματικού.¦Pestañas, perfiles, paneles y temas en una sola ventana de terminal.
+1250¦τερματικό¦terminal
+1251¦¦
+1252¦Σουίτα γραφείου¦Suite ofimática
+1253¦Πλήρης σουίτα γραφείου ανοιχτού κώδικα για έγγραφα, υπολογιστικά φύλλα, παρουσιάσεις και άλλα.¦Suite ofimática completa y de código abierto para documentos, hojas de cálculo, presentaciones y más.
+1254¦Η καλύτερη δωρεάν σουίτα γραφείου όταν θέλετε τοπική εναλλακτική σε λογισμικό με συνδρομή.¦La mejor suite ofimática gratuita de escritorio si quieres una alternativa local al software de suscripción.
+1255¦γραφείο¦ofimática
+1256¦έγγραφα¦documentos
+1257¦Προβολή PDF & εγγράφων¦Lector de PDF y documentos
+1258¦Ελαφρύ πρόγραμμα προβολής ανοιχτού κώδικα για PDF, EPUB, MOBI, CBZ, CBR και άλλες μορφές εγγράφων.¦Visor ligero y de código abierto para PDF, EPUB, MOBI, CBZ, CBR y otros formatos de documento.
+1259¦Γρήγορο, λιτό πρόγραμμα ανάγνωσης που ανοίγει πολλές μορφές εγγράφων και κόμικς χωρίς βαρύ σύνολο λειτουργιών.¦Lector rápido y mínimo que abre muchos formatos de documentos y cómics sin una gran carga de funciones.
+1260¦¦
+1261¦Επεξεργασία κειμένου¦Editor de texto
+1262¦Γρήγορο πρόγραμμα επεξεργασίας κειμένου και κώδικα για Windows με επισήμανση σύνταξης, καρτέλες, μακροεντολές και πρόσθετα.¦Editor de texto y código rápido para Windows con resaltado de sintaxis, pestañas, macros y complementos.
+1263¦Ελαφρύ καθημερινό πρόγραμμα επεξεργασίας για αρχεία καταγραφής, ρυθμίσεων και γρήγορες αλλαγές κώδικα.¦Un editor ligero para el día a día: registros, archivos de configuración y cambios rápidos de código.
+1264¦κείμενο¦texto
+1265¦Μεταφορά αρχείων¦Transferencia de archivos
+1266¦Πρόγραμμα ανοιχτού κώδικα για SFTP, SCP, FTP, FTPS, WebDAV και S3 για Windows.¦Cliente de código abierto para SFTP, SCP, FTP, FTPS, WebDAV y S3 en Windows.
+1267¦Ισχυρή επιλογή για ασφαλείς μεταφορές αρχείων σε διακομιστές και υπηρεσίες αποθήκευσης.¦Una gran opción para transferir archivos de forma segura a servidores y servicios de almacenamiento.
+1268¦¦
+1269¦¦
+1270¦μεταφορά αρχείων¦transferencia de archivos
+1271¦Συγχρονισμός αρχείων¦Sincronización de archivos
+1272¦Συνεχής συγχρονισμός αρχείων ανοιχτού κώδικα μεταξύ συσκευών χωρίς εξάρτηση από κεντρικό πάροχο cloud.¦Sincronización continua de archivos entre dispositivos, de código abierto y sin depender de un proveedor de nube central.
+1273¦Χρήσιμο για ιδιωτικό συγχρονισμό φακέλων μεταξύ συσκευών· εσείς ελέγχετε ποιοι φάκελοι και συσκευές μοιράζονται.¦Útil para sincronizar carpetas en privado entre dispositivos; tú decides qué carpetas y dispositivos se comparten.
+1274¦Κρυπτογράφηση δίσκου¦Cifrado de disco
+1275¦Λογισμικό κρυπτογράφησης δίσκου ανοιχτού κώδικα για κρυπτογραφημένα containers και τόμους.¦Software de cifrado de disco de código abierto para contenedores y volúmenes cifrados.
+1276¦Καλή επιλογή για προστασία τοπικών αρχείων και αφαιρούμενων μονάδων με κρυπτογραφημένη αποθήκευση.¦Buena opción para proteger archivos locales y unidades extraíbles con almacenamiento cifrado.
+1277¦Πρόγραμμα αναπαραγωγής πολυμέσων ανοιχτού κώδικα για Windows με ευρεία υποστήριξη μορφών και κλασικό περιβάλλον.¦Reproductor multimedia de código abierto para Windows con amplio soporte de formatos y una interfaz clásica.
+1278¦Παραμετροποιήσιμο πρόγραμμα με αίσθηση εγγενούς εφαρμογής για όσους προτιμούν το παραδοσιακό περιβάλλον πολυμέσων των Windows.¦Un reproductor configurable y de aspecto nativo para quien prefiere la interfaz multimedia tradicional de Windows.
+1279¦Εφαρμογή κοινής χρήσης αρχείων και λήψεων για υπολογιστή με υποστήριξη BitTorrent. Χρησιμοποιήστε τη μόνο για περιεχόμενο που έχετε άδεια να μοιραστείτε ή να κατεβάσετε.¦Aplicación de escritorio para compartir y descargar archivos con soporte BitTorrent. Úsala solo con contenido que tengas permiso para compartir o descargar.
+1280¦Συνδυάζει μεταφορές BitTorrent και διαχείριση λήψεων σε μία εφαρμογή· ελέγξτε τις προτάσεις πρόσθετου λογισμικού κατά την εγκατάσταση.¦Combina transferencias BitTorrent y un gestor de descargas en una sola aplicación; revisa las ofertas de software adicional durante la instalación.
+1281¦Πρόγραμμα P2P¦Cliente P2P
+1282¦Αποκεντρωμένο πρόγραμμα BitTorrent με ερευνητικό προσανατολισμό, ενσωματωμένη ανακάλυψη και λειτουργίες ιδιωτικότητας. Δεν εγγυάται ανωνυμία.¦Cliente BitTorrent descentralizado orientado a la investigación, con descubrimiento integrado y funciones relacionadas con la privacidad. No garantiza el anonimato.
+1283¦Ενδιαφέρον για όσους εξερευνούν αποκεντρωμένα πρωτόκολλα peer-to-peer και ερευνητικές λειτουργίες· πιο σύνθετο από ένα συμβατικό πρόγραμμα.¦Interesante para quien explora protocolos peer-to-peer descentralizados y funciones experimentales; más complejo que un cliente convencional.
+1284¦αποκεντρωμένο¦descentralizado
+1285¦έρευνα¦investigación
+1286¦Παραλλαγή του qBittorrent που συντηρείται από την κοινότητα, με επιπλέον φιλτράρισμα και προσαρμογές. Επαληθεύστε τις τρέχουσες εκδόσεις και υπογραφές του έργου πριν από τη χρήση.¦Variante de qBittorrent mantenida por la comunidad con filtros y personalizaciones adicionales. Verifica las versiones y firmas actuales del proyecto antes de usarla.
+1287¦Για έμπειρους χρήστες του qBittorrent που θέλουν συγκεκριμένα τις πρόσθετες αλλαγές της κοινότητας· η κανονική έκδοση qBittorrent είναι η απλούστερη προεπιλογή.¦Para usuarios expertos de qBittorrent que quieren justamente sus parches comunitarios adicionales; el qBittorrent estándar es la opción más sencilla.
+1288¦Παραλλαγή της κοινότητας· όχι η επίσημη έκδοση του qBittorrent.¦Bifurcación comunitaria; no es la versión oficial de qBittorrent.
+1289¦παραλλαγή κοινότητας¦bifurcación comunitaria
+1290¦Λήψεις από γραμμή εντολών¦Descargas por línea de comandos
+1291¦Ελαφρύ εργαλείο λήψεων γραμμής εντολών με υποστήριξη HTTP, HTTPS, FTP, SFTP, BitTorrent και Metalink.¦Utilidad ligera de descarga por línea de comandos compatible con HTTP, HTTPS, FTP, SFTP, BitTorrent y Metalink.
+1292¦Εξαιρετικό για αυτοματοποίηση, σενάρια, απομακρυσμένους διακομιστές και λήψεις πολλών πηγών με συνέχιση· όχι γραφικό πρόγραμμα για αρχάριους.¦Ideal para automatización, scripts, servidores remotos y descargas reanudables de varias fuentes; no es un cliente gráfico para principiantes.
+1293¦¦
+1294¦Συνοδευτικό συγχρονισμού¦Complemento de sincronización
+1295¦Ενσωμάτωση του Syncthing στη γραμμή εργασιών και την κατάσταση του υπολογιστή σε υποστηριζόμενες πλατφόρμες.¦Integración del estado de Syncthing en la bandeja del sistema en plataformas compatibles.
+1296¦Προσθέτει βολική ορατότητα και έλεγχο στον υπολογιστή όταν χρησιμοποιείτε το Syncthing.¦Añade visibilidad y controles cómodos en el escritorio cuando usas Syncthing.
+1297¦περιοχή ειδοποιήσεων¦bandeja
+1298¦Βιβλιοθήκη μουσικής¦Biblioteca musical
+1299¦Πρόγραμμα αναπαραγωγής και διαχείρισης μουσικής για Windows με ετικέτες, λίστες αναπαραγωγής και συγχρονισμό συσκευών.¦Reproductor y gestor de música para Windows con etiquetado, listas de reproducción y sincronización de dispositivos.
+1300¦Ιδιαίτερα δυνατό στην οργάνωση μεγάλων τοπικών συλλογών μουσικής και στη διατήρηση λεπτομερών μεταδεδομένων.¦Especialmente bueno para organizar grandes colecciones de música locales y mantener metadatos detallados.
+1301¦Λήψη από τον εκδότη· δεν έχει επαληθευτεί πακέτο WinGet ενός κλικ για αυτήν την έκδοση.¦Descarga desde el editor; no hay un paquete de WinGet de un clic verificado para esta versión.
+1302¦Βοηθητικό μεταφοράς αρχείων¦Utilidad de transferencia de archivos
+1303¦Εργαλείο αντιγραφής και μετακίνησης για Windows με ουρά, επαλήθευση και χειρισμό σφαλμάτων.¦Utilidad para copiar y mover en Windows con cola, verificación y gestión de errores.
+1304¦Χρήσιμο για μεγάλες μεταφορές αρχείων όπου μετρούν η επαλήθευση και ο χειρισμός αποτυχημένων αντιγραφών.¦Útil para transferencias grandes en las que importan la verificación y el manejo de copias fallidas.
+1305¦αντιγραφή¦copia
+1306¦επαλήθευση¦verificación
+1307¦Διάγνωση υλικού¦Diagnóstico de hardware
+1308¦Λεπτομερής απογραφή υλικού Windows, παρακολούθηση αισθητήρων και διάγνωση.¦Inventario detallado del hardware de Windows, supervisión de sensores y diagnóstico.
+1309¦Εξαιρετικό για αναγνώριση εξαρτημάτων και παρακολούθηση θερμοκρασιών, τάσεων και αισθητήρων συστήματος.¦Excelente para identificar componentes y vigilar temperaturas, voltajes y sensores del sistema.
+1310¦υλικό¦hardware
+1311¦αισθητήρες¦sensores
+1312¦Πρόγραμμα περιήγησης Chromium με συγχρονισμό λογαριασμού Microsoft, κάθετες καρτέλες και ενσωματωμένες λειτουργίες Windows.¦Navegador Chromium con sincronización de la cuenta Microsoft, pestañas verticales y funciones integradas de Windows.

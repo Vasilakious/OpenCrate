@@ -1,0 +1,54 @@
+2457¦{0} εργαλεία · όλες οι κατηγορίες¦{0} herramientas · todas las categorías
+2458¦{0} πρόσθετα προγράμματος περιήγησης · {1}¦{0} complementos del navegador · {1}
+2459¦¦
+2460¦¦
+2461¦¦
+2462¦¦
+2463¦¦
+2464¦¦
+2465¦Τεκμηρίωση qBittorrent¦Documentación de qBittorrent
+2466¦AniList — κατάλογος anime¦AniList — catálogo de anime
+2467¦MyAnimeList — βάση δεδομένων anime¦MyAnimeList — base de datos de anime
+2468¦¦
+2469¦¦
+2470¦¦
+2471¦¦
+2472¦¦
+2473¦¦
+2474¦DX.BI κώδικας & εκδόσεις¦DX.BI: código y versiones
+2475¦Last.fm scrobbling¦Scrobbling de Last.fm
+2476¦Στίχοι Musixmatch¦Letras de Musixmatch
+2477¦Πλατφόρμα προγραμματιστών Spotify¦Plataforma para desarrolladores de Spotify
+2478¦¦
+2479¦Τεκμηρίωση Thunderstore¦Documentación de Thunderstore
+2480¦¦
+2481¦Ρύθμιση OSD του MSI Afterburner¦Configuración del OSD de MSI Afterburner
+2482¦Λογαριασμός & πακέτα TorBox¦Cuenta y planes de TorBox
+2483¦Όροι Υπηρεσίας TorBox¦Condiciones del servicio de TorBox
+2484¦Πολιτική Αποδεκτής Χρήσης TorBox¦Política de uso aceptable de TorBox
+2485¦Τεκμηρίωση Wabbajack¦Documentación de Wabbajack
+2486¦Loader mods Fabric¦Cargador de mods Fabric
+2487¦¦
+2488¦¦
+2489¦¦
+2490¦¦
+2491¦CapFrameX κώδικας & εκδόσεις¦CapFrameX: código y versiones
+2492¦Υποστηριζόμενες συσκευές OpenRGB¦Dispositivos compatibles con OpenRGB
+2493¦Εκδόσεις RTSS στο Guru3D¦Versiones de RTSS en Guru3D
+2494¦¦
+2495¦Υποστηριζόμενες μορφές FBReader¦Formatos compatibles con FBReader
+2496¦Wiki του KOReader¦Wiki de KOReader
+2497¦¦
+2498¦Τεκμηρίωση Koodo Reader¦Documentación de Koodo Reader
+2499¦Υποστηριζόμενες λήψεις Visual C++ της Microsoft¦Descargas de Visual C++ compatibles de Microsoft
+2500¦¦
+2501¦¦
+2502¦Τεκμηρίωση OpenAL Soft¦Documentación de OpenAL Soft
+2503¦Υποστήριξη προγραμμάτων οδήγησης Intel¦Soporte de controladores de Intel
+2504¦Υποστήριξη και επισκευή Vencord¦Soporte y reparación de Vencord
+2505¦Κατάλογος πρόσθετων Vencord¦Directorio de complementos de Vencord
+2506¦Επίσημα θέματα περιβάλλοντος¦Temas de interfaz oficiales
+2507¦Δημιουργία προσαρμοσμένου θέματος¦Crear un tema personalizado
+2508¦Επίσημα πρόσθετα & βοηθήματα¦Extras y utilidades oficiales
+2509¦Γλωσσικές εκδόσεις¦Versiones de idioma
+2510¦Λεπτομέρειες άδειας WinRAR¦Detalles de la licencia de WinRAR

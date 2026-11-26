@@ -1,0 +1,93 @@
+1711¦Απαιτείται εικόνα BIOS του PlayStation. Εξαγάγετέ τη από τη δική σας κονσόλα· το OpenCrate δεν παρέχει αρχεία BIOS ή παιχνίδια.¦Se necesita una imagen de la BIOS de PlayStation. Extráela de tu propia consola; OpenCrate no proporciona archivos BIOS ni juegos.
+1712¦¦
+1713¦¦
+1714¦Πλατφόρμα παιχνιδιών Android¦Plataforma de juegos Android
+1715¦Πρόγραμμα εφαρμογών και παιχνιδιών Android για Windows με χειρισμό παιχνιδιών, εργαλεία πολλαπλών instances και ρυθμίσεις γραφικών/επιδόσεων.¦Reproductor de aplicaciones y juegos Android para Windows con controles de juego, herramientas de varias instancias y ajustes de gráficos y rendimiento.
+1716¦Μια ευρέως χρησιμοποιούμενη γενική επιλογή για παιχνίδια Android σε PC.¦Una opción general muy usada para jugar juegos Android compatibles en un PC.
+1717¦Η διαθεσιμότητα παιχνιδιών, οι εκδόσεις Android και οι απαιτήσεις εικονικοποίησης υλικού διαφέρουν. Κατεβάστε μόνο από τον επίσημο ιστότοπο της BlueStacks.¦La disponibilidad de juegos, las versiones de Android y los requisitos de virtualización varían. Descarga solo desde el sitio oficial de BlueStacks.
+1718¦¦
+1719¦εξομοιωτής¦emulador
+1720¦παιχνίδια κινητού¦juegos móviles
+1721¦Πλατφόρμα παιχνιδιών Android¦Plataforma de juegos Android
+1722¦Η επίσημη εφαρμογή Windows της Google για μια επιλεγμένη συλλογή παιχνιδιών Android, με υποστήριξη πληκτρολογίου/ποντικιού και συγχρονισμό προόδου για υποστηριζόμενα παιχνίδια.¦Aplicación oficial de Google para Windows con una selección de juegos Android, compatible con teclado y ratón y con sincronización del progreso en juegos compatibles.
+1723¦Το καλύτερο σημείο εκκίνησης για υποστηριζόμενους τίτλους Google Play· είναι επιμελημένος κατάλογος παιχνιδιών για PC, όχι γενικός εξομοιωτής Android.¦El mejor punto de partida para títulos de Google Play compatibles; es un catálogo seleccionado de juegos para PC, no un emulador Android general.
+1724¦Διατίθεται μόνο σε υποστηριζόμενες αγορές και παιχνίδια. Οι τρέχουσες ελάχιστες απαιτήσεις περιλαμβάνουν Windows 10 v2004, SSD, 8 GB RAM και εικονικοποίηση υλικού.¦Solo está disponible en mercados y juegos compatibles. Los requisitos mínimos actuales incluyen Windows 10 v2004, almacenamiento SSD, 8 GB de RAM y virtualización por hardware.
+1725¦¦
+1726¦Εξομοιωτής Android για Windows με έμφαση στα παιχνίδια κινητού, την αντιστοίχιση πληκτρολογίου και τις πολλαπλές instances.¦Emulador Android para Windows centrado en juegos móviles, asignación de teclado y trabajo con varias instancias.
+1727¦Εναλλακτική στο BlueStacks για όσους συγκρίνουν εκδόσεις Android, χειρισμό και χρήση πόρων.¦Alternativa a BlueStacks para quien compara versiones de Android, controles y consumo de recursos.
+1728¦Ελέγξτε τις οθόνες εγκατάστασης και τις πληροφορίες ιδιωτικότητας/ασφάλειας του εκδότη πριν αποδεχτείτε προαιρετικές προσφορές ή ρυθμίσεις.¦Revisa las pantallas del instalador y la información de privacidad y seguridad del editor antes de aceptar ofertas o ajustes opcionales.
+1729¦Πρόγραμμα παιχνιδιών Android για Windows με υποστήριξη Windows ARM που ο εκδότης αναφέρει ως beta.¦Reproductor de juegos Android para Windows con soporte para Windows ARM que el editor indica como beta.
+1730¦Άλλη μία εναλλακτική στο BlueStacks· συγκρίνετε τη συμβατότητα παιχνιδιών και τις απαιτήσεις πόρων πριν επιλέξετε.¦Otra alternativa a BlueStacks; compara la compatibilidad de juegos y los requisitos de recursos antes de elegir.
+1731¦Ο εκδότης χαρακτηρίζει το Windows ARM ως beta. Η συμβατότητα παιχνιδιών και οι λειτουργίες διαφέρουν ανά έκδοση.¦El editor marca Windows ARM como beta. La compatibilidad de juegos y las funciones varían según la versión.
+1732¦Περιβάλλον PC VR¦Entorno de PC VR
+1733¦Το περιβάλλον PC VR και ο πίνακας ελέγχου της Valve για εκκίνηση και διαχείριση συμβατών κρανών και παιχνιδιών SteamVR.¦Entorno de PC VR y panel de Valve para iniciar y gestionar visores y juegos SteamVR compatibles.
+1734¦Βασικό στοιχείο PCVR για πολλά κράνη και εργαλεία Windows· η εγκατάσταση και οι ενημερώσεις γίνονται μέσω Steam.¦Componente básico de PCVR para muchos visores y herramientas de Windows; la instalación y las actualizaciones se hacen desde Steam.
+1735¦Απαιτεί την εφαρμογή Steam και συμβατό υλικό VR. Το OpenCrate ανοίγει τη σελίδα στο Steam· δεν εγκαθιστά απευθείας εφαρμογές της βιβλιοθήκης Steam.¦Requiere el cliente de escritorio de Steam y hardware VR compatible. OpenCrate abre la página de Steam; no instala directamente aplicaciones de la biblioteca de Steam.
+1736¦¦
+1737¦¦
+1738¦¦
+1739¦Σύνδεση PC VR¦Conexión de PC VR
+1740¦Η εφαρμογή PC της Meta για Windows που συνδέει υποστηριζόμενα κράνη Quest με περιεχόμενο PC VR μέσω USB Link ή υποστηριζόμενων ασύρματων λειτουργιών.¦Aplicación de Meta para PC con Windows que conecta visores Quest compatibles a contenido de PC VR mediante USB Link o funciones inalámbricas compatibles.
+1741¦Η επίσημη διαδρομή σύνδεσης και εκτέλεσης για Meta Quest PCVR.¦La vía oficial de conexión y ejecución para Meta Quest PCVR.
+1742¦Απαιτεί υποστηριζόμενο κράνος Quest και PC που πληροί τις τρέχουσες απαιτήσεις υλικού της Meta. Ελέγξτε τη συμβατότητα πριν από την εγκατάσταση.¦Requiere un visor Quest compatible y un PC que cumpla los requisitos de hardware actuales de Meta. Revisa la compatibilidad antes de instalar.
+1743¦¦
+1744¦¦
+1745¦Διαχείριση εφαρμογών Quest¦Gestor de aplicaciones de Quest
+1746¦Συνοδευτικό υπολογιστή για ανακάλυψη και διαχείριση υποστηριζόμενων εφαρμογών Quest, εγκατάσταση αρχείων APK/OBB και ρυθμίσεις κράνους.¦Complemento de escritorio para descubrir y gestionar aplicaciones de Quest compatibles, instalar archivos APK/OBB y ajustar el visor.
+1747¦Χρήσιμο για sideloading και διαχείριση εφαρμογών κοινότητας σε συμβατό κράνος· το SideQuest διαθέτει και εμπειρία μέσα στο κράνος.¦Útil para instalar por sideloading y gestionar aplicaciones comunitarias en un visor compatible; SideQuest también tiene una experiencia dentro del visor.
+1748¦Η ρύθμιση του κράνους απαιτεί υποστηριζόμενο υλικό, λειτουργία προγραμματιστή όπου χρειάζεται, σύνδεση USB δεδομένων και έγκριση της προτροπής εντοπισμού σφαλμάτων USB. Αυτή η λήψη δεν εγκαθιστά από μόνη της εφαρμογές στο κράνος.¦Configurar el visor requiere hardware compatible, modo desarrollador cuando haga falta, una conexión USB de datos y aprobar el aviso de depuración USB. Esta descarga de escritorio no instala por sí sola aplicaciones en el visor.
+1749¦¦
+1750¦διαχείριση κράνους¦gestión del visor
+1751¦Ασύρματο streaming PC VR¦Streaming inalámbrico de PC VR
+1752¦Συνοδευτικό streamer για Windows του Virtual Desktop, που στέλνει την επιφάνεια εργασίας και υποστηριζόμενα παιχνίδια PCVR σε συμβατά αυτόνομα κράνη μέσω Wi-Fi.¦Componente de transmisión para Windows de Virtual Desktop que envía el escritorio del PC y juegos de PCVR compatibles a visores autónomos por Wi-Fi.
+1753¦Δημοφιλής ασύρματη λύση PCVR για Quest, Pico και υποστηριζόμενα κράνη Vive Focus.¦Una vía inalámbrica de PCVR popular para Quest, Pico y visores Vive Focus compatibles.
+1754¦Αυτό είναι το δωρεάν στοιχείο Windows Streamer. Η αυτόνομη εφαρμογή Virtual Desktop για το κράνος αγοράζεται ξεχωριστά από το επίσημο κατάστημα του κράνους· για PCVR απαιτούνται κατάλληλο δίκτυο Wi-Fi και PC έτοιμο για VR.¦Este es el componente gratuito Windows Streamer. La aplicación Virtual Desktop para el visor se compra aparte en la tienda oficial del visor; para PCVR se necesita una red Wi-Fi adecuada y un PC preparado para VR.
+1755¦ασύρματο streaming¦transmisión inalámbrica
+1756¦¦
+1757¦¦
+1758¦Ασύρματο streaming PC VR ανοιχτού κώδικα¦Streaming inalámbrico de PC VR de código abierto
+1759¦Streaming VR ανοιχτού κώδικα από PC σε κράνος μέσω Wi-Fi, με εκκινητή για Windows και εκδόσεις για συμβατά κράνη.¦Streaming VR de código abierto del PC al visor por Wi-Fi, con lanzador para Windows y clientes para visores compatibles.
+1760¦Δωρεάν εναλλακτική ασύρματου streaming με υποστήριξη για Quest, Pico και αρκετά άλλα αυτόνομα κράνη.¦Alternativa gratuita de streaming inalámbrico compatible con Quest, Pico y otros visores autónomos.
+1761¦Ο streamer για Windows και το πρόγραμμα του κράνους πρέπει να έχουν συμβατές εκδόσεις. Εγκαταστήστε ξεχωριστά το πρόγραμμα του κράνους και ελέγξτε την τρέχουσα λίστα συμβατότητας πριν από τη ρύθμιση.¦El servidor para Windows y el cliente del visor deben usar versiones compatibles. Instala el cliente del visor por separado y revisa la lista de compatibilidad actual antes de configurar.
+1762¦Διαχείριση & ανάπτυξη συσκευών VR¦Gestión y desarrollo de dispositivos VR
+1763¦Το εργαλείο υπολογιστή της Meta για Windows/macOS (πρώην Meta Quest Developer Hub) για διαχείριση συσκευών, αρχεία καταγραφής, προβολή, καταγραφές, SDK και ανάπτυξη εφαρμογών σε κράνη Quest.¦Utilidad de escritorio de Meta para Windows y macOS (antes Meta Quest Developer Hub) para gestionar dispositivos, registros, proyección, capturas, SDK e instalar aplicaciones en visores Quest.
+1764¦Χρήσιμο για προχωρημένους κατόχους Quest και προγραμματιστές που χρειάζονται διάγνωση συσκευών, ροές ADB ή ανάπτυξη στο κράνος.¦Útil para usuarios avanzados de Quest y desarrolladores que necesitan diagnóstico del dispositivo, flujos ADB o instalación en el visor.
+1765¦Για προγραμματιστές. Ορισμένες λειτουργίες απαιτούν λογαριασμό προγραμματιστή Meta, λειτουργία προγραμματιστή, υποστηριζόμενο κράνος και έγκριση εντοπισμού σφαλμάτων USB.¦Orientado a desarrolladores. Algunas funciones requieren una cuenta de desarrollador de Meta, modo desarrollador, un visor compatible y aprobar la depuración USB.
+1766¦εργαλεία προγραμματιστών¦herramientas de desarrollo
+1767¦διαχείριση συσκευών¦gestión de dispositivos
+1768¦Βοηθητικό SteamVR¦Utilidad para SteamVR
+1769¦Βοηθητικό πίνακα ελέγχου SteamVR που συντηρείται από την κοινότητα, για προχωρημένες ρυθμίσεις χώρου παιχνιδιού, ορίων, εισόδου και σχετικών ρυθμίσεων VR.¦Utilidad del panel de SteamVR mantenida por la comunidad para ajustes avanzados del espacio de juego, límites, controles y opciones relacionadas.
+1770¦Προσθέτει επιπλέον ρυθμίσεις για όσους θέλουν να τελειοποιήσουν τη διαμόρφωση SteamVR.¦Añade controles extra para quien quiere afinar su configuración de SteamVR.
+1771¦Οι προχωρημένες ρυθμίσεις μπορούν να αλλάξουν τον χώρο παιχνιδιού και την παρακολούθηση. Διαβάστε την τεκμηρίωση του έργου πριν αλλάξετε τη διαμόρφωση χώρου.¦Los ajustes avanzados pueden cambiar el espacio de juego y el seguimiento. Lee la documentación del proyecto antes de cambiar la configuración de escala de sala.
+1772¦¦
+1773¦χώρος παιχνιδιού¦espacio de juego
+1774¦Επί πληρωμή επικάλυψη SteamVR¦Superposición de pago para SteamVR
+1775¦Επικάλυψη SteamVR για παρακολούθηση ρυθμού καρέ, frametime, επιδόσεων GPU/CPU και περιστροφής καλωδίου κράνους.¦Superposición de SteamVR para seguir los FPS, los tiempos de fotograma, el rendimiento de GPU y CPU y el giro del cable del visor.
+1776¦Βολικό για διάγνωση επιδόσεων PCVR και παρακολούθηση ρυθμού καρέ μέσα στο παιχνίδι.¦Práctica para diagnosticar el rendimiento de PCVR y vigilar el ritmo de fotogramas dentro del juego.
+1777¦Επί πληρωμή λογισμικό που πωλείται μέσω Steam. Το OpenCrate ανοίγει τη σελίδα του στο κατάστημα· την αγορά και την εγκατάσταση χειρίζεται το Steam.¦Software de pago vendido en Steam. OpenCrate abre su página en la tienda; la compra y la instalación las gestiona Steam.
+1778¦επιδόσεις¦rendimiento
+1779¦Επί πληρωμή επικάλυψη επιφάνειας εργασίας SteamVR¦Superposición de escritorio de pago para SteamVR
+1780¦Προσαρμόσιμη επικάλυψη επιφάνειας εργασίας και παραθύρων για OpenVR/SteamVR, με μετακινούμενα παράθυρα, ειδοποιήσεις και ενσωματώσεις πολυμέσων.¦Superposición personalizable de escritorio y ventanas para OpenVR/SteamVR, con ventanas arrastrables, notificaciones e integración multimedia.
+1781¦Χρήσιμη για να έχετε πρόσβαση σε παράθυρα επιφάνειας εργασίας, συνομιλίες και βοηθητικούς πίνακες μέσα στο PCVR.¦Útil para tener a mano ventanas del escritorio, chats y paneles de utilidades dentro de PCVR.
+1782¦Επί πληρωμή εφαρμογή Steam για Windows PCVR. Απαιτεί συμβατή διαμόρφωση SteamVR· την αγορά και την εγκατάσταση χειρίζεται το Steam.¦Aplicación de pago de Steam para PCVR en Windows. Requiere una configuración SteamVR compatible; la compra y la instalación las gestiona Steam.
+1783¦επιφάνεια εργασίας¦escritorio
+1784¦Καταγραφή μικτής πραγματικότητας VR¦Captura de realidad mixta en VR
+1785¦Εφαρμογή καταγραφής και σύνθεσης PCVR για υποστηριζόμενα παιχνίδια, για δημιουργία πλάνων μικτής πραγματικότητας με κάμερα και OBS ή εργαλεία streaming.¦Aplicación de captura y composición de PCVR para juegos compatibles, usada para crear vídeos de realidad mixta con una cámara y OBS u otras herramientas de streaming.
+1786¦Χρήσιμη για δημιουργούς και streamers VR· δωρεάν στο Steam, αλλά υποστηρίζονται αυτόματα μόνο παιχνίδια που ενσωματώνουν το LIV SDK.¦Útil para creadores y streamers de VR; es gratuita en Steam, pero solo admite automáticamente los juegos que integran el SDK de LIV.
+1787¦Απαιτεί κράνος PC συμβατό με SteamVR και παιχνίδι με υποστήριξη LIV SDK για ενσωματωμένη καταγραφή. Δεν καταγράφει αυτόματα κάθε παιχνίδι VR.¦Requiere un visor de PC compatible con SteamVR y un juego con soporte del SDK de LIV para la captura integrada. No captura automáticamente cualquier juego VR.
+1788¦μικτή πραγματικότητα¦realidad mixta
+1789¦Εργαλεία δημιουργίας VR¦Kit de creación para VR
+1790¦Επίσημη εφαρμογή διαχείρισης για Windows για έργα κόσμων/avatar VRChat, πακέτα SDK και συμβατές εκδόσεις έργων Unity.¦Gestor oficial de escritorio para Windows de proyectos de mundos y avatares de VRChat, paquetes del SDK y versiones compatibles de Unity.
+1791¦Το προτεινόμενο σημείο εκκίνησης για δημιουργούς κόσμων και avatar στο VRChat.¦El punto de partida recomendado para crear mundos y avatares de VRChat.
+1792¦Για δημιουργούς, όχι εκκινητής παιχνιδιών. Απαιτεί το Unity Hub και έκδοση Unity συμβατή με το VRChat SDK.¦Orientado a creadores, no es un lanzador de juegos. Requiere Unity Hub y una versión de Unity compatible con el SDK de VRChat.
+1793¦¦
+1794¦εργαλεία δημιουργών¦herramientas para creadores
+1795¦Εξομοιωτής κονσόλας¦Emulador de consola
+1796¦Εξομοιωτής Nintendo Switch 1 ανοιχτού κώδικα που συντηρείται από την κοινότητα, με εκδόσεις για Windows, Linux, macOS και Android. Οι τρέχουσες εκδόσεις για Windows διανέμονται ως φορητά πακέτα ZIP.¦Emulador de Nintendo Switch 1 de código abierto mantenido por la comunidad, con versiones para Windows, Linux, macOS y Android. Las versiones actuales para Windows se distribuyen como paquetes ZIP portátiles.
+1797¦Προσθέτει το Nintendo Switch 1 στην κάλυψη κονσολών, με εγγενείς εκδόσεις Windows και δημοσιευμένο κανάλι εκδόσεων με έμφαση στη συμβατότητα.¦Añade Nintendo Switch 1 a las consolas cubiertas, con versiones nativas para Windows y un canal de publicación centrado en la compatibilidad.
+1798¦Πειραματικό και εξελίσσεται γρήγορα. Κατεβάστε μόνο από τη συνδεδεμένη σελίδα εκδόσεων του αρχικού έργου· τα πακέτα Windows είναι αρχεία ZIP και οι εκδόσεις ARM64 είναι πειραματικές. Χρησιμοποιήστε μόνο δικά σας νόμιμα αντίγραφα παιχνιδιών και δεδομένα κονσόλας.¦Experimental y en rápida evolución. Descárgalo solo desde la página de versiones del proyecto original enlazada; los paquetes de Windows son archivos ZIP y las versiones ARM64 son experimentales. Usa solo copias de juegos y datos de consola propios obtenidos legalmente.
+1799¦¦
+1800¦¦
+1801¦φορητό¦portátil
+1802¦Πλατφόρμα παιχνιδιών Android για Windows με έμφαση σε υποστηριζόμενους τίτλους κινητού, όπως παιχνίδια της Tencent και συνεργατών, με αντιστοίχιση πληκτρολογίου/ποντικιού και βελτιστοποιήσεις ανά παιχνίδι.¦Plataforma de juegos Android para Windows centrada en títulos móviles compatibles, incluidos juegos de Tencent y socios, con asignación de teclado y ratón y optimizaciones por juego.
+1803¦Χρήσιμη όταν θέλετε κυρίως να παίζετε υποστηριζόμενα παιχνίδια κινητού σε PC και όχι ένα γενικό περιβάλλον Android.¦Útil si sobre todo quieres jugar juegos móviles compatibles en un PC en lugar de usar un escritorio Android general.

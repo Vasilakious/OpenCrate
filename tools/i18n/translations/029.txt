@@ -1,0 +1,201 @@
+2737¦Πάροχος DNS¦Proveedor de DNS
+2738¦Multiplane overlay¦Multiplane overlay
+2739¦¦
+2740¦Καθαρίστε χώρο στον δίσκο, εφαρμόστε μεμονωμένες ρυθμίσεις των Windows και προαιρετικές αφαιρέσεις εφαρμογών, και αλλάξτε καθημερινές προτιμήσεις. Τίποτα στη λίστα ρυθμίσεων δεν αλλάζει μέχρι να επιλέξετε στοιχεία και να πατήσετε Εφαρμογή επιλεγμένων.¦Libera espacio en disco, aplica ajustes individuales de Windows y eliminaciones opcionales de aplicaciones, y cambia preferencias del día a día. Nada de la lista de ajustes cambia hasta que selecciones elementos y pulses Aplicar seleccionados.
+2741¦Οι αναστρέψιμες ρυθμίσεις αποθηκεύουν τις προηγούμενες τιμές μητρώου και τους τύπους εκκίνησης υπηρεσιών και εμφανίζουν ενέργεια Αναίρεσης. Τα στοιχεία με σήμανση διαχειριστή αλλάζουν ρυθμίσεις για όλο το σύστημα και ζητούν μία φορά έγκριση διαχειριστή. Οι αφαιρέσεις ενσωματωμένων εφαρμογών αφορούν μόνο τον τρέχοντα χρήστη των Windows και πρέπει να επανεγκατασταθούν ξεχωριστά. Το OpenCrate δεν απενεργοποιεί ποτέ το Windows Update, το Microsoft Defender ή το τείχος προστασίας· οι μόνες υπηρεσίες που αλλάζει (τηλεμετρία, αναφορά σφαλμάτων, τοποθεσία) αναφέρονται στην περιγραφή κάθε στοιχείου. Συμπεριλάβετε το «Δημιουργία σημείου επαναφοράς» για επιπλέον ασφάλεια.¦Los ajustes reversibles guardan los valores anteriores del registro y los tipos de inicio de los servicios y muestran una acción Deshacer. Los elementos marcados como admin cambian ajustes de todo el sistema y piden una vez la aprobación de administrador. Las eliminaciones de aplicaciones integradas solo afectan al usuario actual de Windows y deben reinstalarse por separado. OpenCrate nunca desactiva Windows Update, Microsoft Defender ni el firewall; los únicos servicios que cambia (telemetría, informe de errores, ubicación) se indican en la descripción de cada elemento. Incluye «Crear un punto de restauración» como red de seguridad adicional.
+2742¦Προτεινόμενες επιλογές¦Selecciones recomendadas
+2743¦Ελάχιστη¦Mínima
+2744¦Τυπική¦Estándar
+2745¦Προσαρμογή προτιμήσεων¦Personalizar preferencias
+2746¦Κάθε διακόπτης δείχνει πώς είναι ρυθμισμένα τα Windows αυτή τη στιγμή και τα αλλάζει αμέσως. Οι διακόπτες με σήμανση¦Cada interruptor muestra cómo está configurado Windows ahora mismo y lo cambia al instante. Los interruptores marcados con
+2747¦ζητούν έγκριση διαχειριστή. Ορισμένοι ισχύουν μετά την επανεκκίνηση της Εξερεύνησης, την αποσύνδεση ή την επανεκκίνηση του υπολογιστή.¦piden aprobación de administrador. Algunos se aplican después de reiniciar el Explorador, cerrar sesión o reiniciar.
+2748¦Ανάγνωση των τρεχουσών ρυθμίσεων των Windows…¦Leyendo la configuración actual de Windows…
+2749¦Διακομιστής DNS¦Servidor DNS
+2750¦Επιλέξτε ποια υπηρεσία DNS μεταφράζει τα ονόματα ιστοτόπων σε κάθε συνδεδεμένο προσαρμογέα. Οι επιλογές φιλτραρίσματος μπλοκάρουν κακόβουλους ιστοτόπους ή ιστοτόπους ενηλίκων πριν φορτώσουν.¦Elige qué servicio DNS resuelve los nombres de sitios web en cada adaptador conectado. Las opciones con filtro bloquean sitios maliciosos o para adultos antes de que carguen.
+2751¦Εφαρμογή DNS¦Aplicar DNS
+2752¦Η απενεργοποίηση μπορεί να διορθώσει τρεμόπαιγμα, μαύρες οθόνες ή κολλήματα με ορισμένα προγράμματα οδήγησης γραφικών και πολλές οθόνες. Αφήστε το ενεργό εκτός αν έχετε τέτοια προβλήματα. Απαιτείται επανεκκίνηση.¦Desactivarlo puede corregir parpadeos, pantallas negras o tirones con algunos controladores gráficos y configuraciones de varios monitores. Déjalo activado salvo que tengas esos problemas. Requiere reiniciar.
+2753¦Ενεργό (προεπιλογή Windows)¦Activado (predeterminado de Windows)
+2754¦Απενεργοποιημένο για συμβατότητα¦Desactivado por compatibilidad
+2755¦Πλήρως απενεργοποιημένο¦Totalmente desactivado
+2756¦Εφαρμογή¦Aplicar
+2757¦Σχέδιο παροχής ενέργειας Ultimate Performance¦Plan de energía Ultimate Performance
+2758¦Το κρυφό σχέδιο υψηλής απόδοσης της Microsoft που αφαιρεί μικρές καθυστερήσεις εξοικονόμησης ενέργειας. Όχι για φορητούς: μειώνει τη διάρκεια μπαταρίας και αυξάνει τη θερμότητα.¦El plan oculto de alto rendimiento de Microsoft que elimina pequeños retrasos de ahorro de energía. No es para portátiles: acorta la batería y genera más calor.
+2759¦Προσθήκη & ενεργοποίηση¦Añadir y activar
+2760¦Λεπτομέρειες στην μπλε οθόνη (BSoD)¦Información detallada en la pantalla azul (BSoD)
+2761¦Εμφανίζει τις τεχνικές λεπτομέρειες του κωδικού διακοπής σε οθόνη σφάλματος αντί για το λυπημένο πρόσωπο.¦Muestra los detalles técnicos del código de detención en la pantalla de error en lugar de la cara triste.
+2762¦Σκοτεινό θέμα για τα Windows¦Tema oscuro para Windows
+2763¦Χρήση σκοτεινής λειτουργίας για τα Windows και τις εφαρμογές.¦Usa el modo oscuro para Windows y las aplicaciones.
+2764¦Ενεργοποίηση μεγάλων διαδρομών αρχείων¦Activar rutas de archivo largas
+2765¦Επιτρέπει διαδρομές μεγαλύτερες από 260 χαρακτήρες για εφαρμογές που το υποστηρίζουν, όπως εργαλεία προγραμματιστών.¦Permite rutas de más de 260 caracteres en las aplicaciones que lo admiten, como las herramientas para desarrolladores.
+2766¦Εμφάνιση επεκτάσεων αρχείων¦Mostrar extensiones de archivo
+2767¦Εμφανίζει τα .exe, .pdf και άλλες επεκτάσεις στην Εξερεύνηση αρχείων, ώστε τα μεταμφιεσμένα αρχεία να εντοπίζονται ευκολότερα.¦Muestra .exe, .pdf y otras extensiones en el Explorador de archivos para detectar más fácilmente los archivos disfrazados.
+2768¦Εμφάνιση κρυφών αρχείων¦Mostrar archivos ocultos
+2769¦Εμφανίζει τα κρυφά αρχεία και φακέλους στην Εξερεύνηση αρχείων.¦Muestra los archivos y carpetas ocultos en el Explorador de archivos.
+2770¦Λειτουργία παιχνιδιού¦Modo de juego
+2771¦Επιτρέπει στα Windows να δίνουν προτεραιότητα στα παιχνίδια και να παύουν κάποιες εργασίες παρασκηνίου όσο παίζετε.¦Permite que Windows dé prioridad a los juegos y pause parte del trabajo en segundo plano mientras juegas.
+2772¦Παράλειψη της οθόνης κλειδώματος¦Saltar la pantalla de bloqueo
+2773¦Μετάβαση απευθείας στο πλαίσιο σύνδεσης αντί για την εικόνα της οθόνης κλειδώματος.¦Ve directamente al cuadro de inicio de sesión en lugar de la imagen de la pantalla de bloqueo.
+2774¦Θόλωμα οθόνης σύνδεσης¦Desenfoque de la pantalla de inicio de sesión
+2775¦Θολώνει την εικόνα φόντου στην οθόνη σύνδεσης.¦Desenfoca la imagen de fondo en la pantalla de inicio de sesión.
+2776¦Λεπτομερή μηνύματα σύνδεσης και τερματισμού¦Mensajes detallados de inicio de sesión y apagado
+2777¦Νέο Outlook για Windows¦Nuevo Outlook para Windows
+2778¦Χρησιμοποιεί τη νέα εφαρμογή Outlook αντί για το κλασικό Outlook, όπου είναι εγκατεστημένα και τα δύο.¦Usa la nueva aplicación Outlook en lugar de Outlook clásico, donde estén instalados ambos.
+2779¦Επιτάχυνση ποντικιού¦Aceleración del ratón
+2780¦Βελτίωση ακρίβειας δείκτη. Πολλοί παίκτες την απενεργοποιούν για σταθερή στόχευση.¦Mejorar la precisión del puntero. Muchos jugadores la desactivan para apuntar de forma constante.
+2781¦Num Lock ενεργό κατά την εκκίνηση¦Bloq Num activado al iniciar
+2782¦Ενεργοποιεί το Num Lock στην οθόνη σύνδεσης και όταν συνδέεστε.¦Activa Bloq Num en la pantalla de inicio de sesión y al iniciar sesión.
+2783¦Σύνδεση δικτύου σε Modern Standby¦Conexión de red en Modern Standby
+2784¦Διατηρεί το Wi-Fi/Ethernet συνδεδεμένο όσο ο υπολογιστής κοιμάται συνδεδεμένος στο ρεύμα (φορητοί και υπολογιστές με modern standby).¦Mantiene el Wi-Fi/Ethernet conectado mientras el PC está en suspensión enchufado (portátiles y PC con modern standby).
+2785¦Κλασική αναστολή S3 αντί για Modern Standby¦Suspensión S3 clásica en lugar de Modern Standby
+2786¦Χρησιμοποιεί την παραδοσιακή αναστολή σε υπολογιστές με υλικολογισμικό που ακόμη την υποστηρίζει, κάτι που μπορεί να σταματήσει την αποφόρτιση ενός φορητού μέσα στην τσάντα. Απαιτείται επανεκκίνηση.¦Usa la suspensión tradicional en PC cuyo firmware todavía la admite, lo que puede evitar que un portátil se descargue en la mochila. Requiere reiniciar.
+2787¦Μόνιμη εμφάνιση γραμμών κύλισης¦Mostrar siempre las barras de desplazamiento
+2788¦Διατηρεί τις γραμμές κύλισης ορατές αντί να τις κρύβει μέχρι να περάσετε το ποντίκι από πάνω.¦Mantiene visibles las barras de desplazamiento en lugar de ocultarlas hasta que pases el ratón.
+2789¦Αρχική σελίδα Ρυθμίσεων¦Página de inicio de Configuración
+2790¦Εμφανίζει την Αρχική σελίδα (με προτάσεις) όταν ανοίγουν οι Ρυθμίσεις.¦Muestra la página de inicio (con recomendaciones) al abrir Configuración.
+2791¦Αποτελέσματα web του Bing στην αναζήτηση Έναρξης¦Resultados web de Bing en la búsqueda de Inicio
+2792¦Περιλαμβάνει αποτελέσματα web από το Bing όταν κάνετε αναζήτηση από το μενού Έναρξη.¦Incluye resultados web de Bing cuando buscas desde el menú Inicio.
+2793¦Προτάσεις στο μενού Έναρξη¦Recomendaciones del menú Inicio
+2794¦Εμφανίζει την ενότητα Προτεινόμενα στην Έναρξη. Η απενεργοποίηση απενεργοποιεί επίσης το Windows Spotlight στην οθόνη κλειδώματος.¦Muestra la sección Recomendado en Inicio. Desactivarla también desactiva Windows Spotlight en la pantalla de bloqueo.
+2795¦Συντόμευση Sticky Keys¦Acceso directo de Teclas especiales
+2796¦Πατώντας το Shift πέντε φορές προτείνεται η ενεργοποίηση των Sticky Keys. Πολλοί παίκτες απενεργοποιούν τη συντόμευση.¦Al pulsar Mayús cinco veces se ofrece activar las Teclas especiales. Muchos jugadores desactivan el acceso directo.
+2797¦Ποσοστό μπαταρίας στην περιοχή ειδοποιήσεων¦Porcentaje de batería en la bandeja del sistema
+2798¦Εμφανίζει το ποσοστό μπαταρίας δίπλα στο εικονίδιο μπαταρίας (φορητοί, πρόσφατα Windows 11).¦Muestra el porcentaje de batería junto al icono de la batería (portátiles, Windows 11 reciente).
+2799¦Κεντραρισμένα εικονίδια γραμμής εργασιών¦Iconos de la barra de tareas centrados
+2800¦Κεντράρει τα εικονίδια της γραμμής εργασιών· απενεργοποιήστε για στοίχιση αριστερά όπως στα Windows 10.¦Centra los iconos de la barra de tareas; desactívalo para alinearlos a la izquierda como en Windows 10.
+2801¦Εικονίδιο αναζήτησης στη γραμμή εργασιών¦Icono de búsqueda en la barra de tareas
+2802¦Εμφανίζει το εικονίδιο αναζήτησης στη γραμμή εργασιών.¦Muestra el icono de búsqueda en la barra de tareas.
+2803¦Κουμπί Προβολή εργασιών στη γραμμή εργασιών¦Botón Vista de tareas en la barra de tareas
+2804¦Εμφανίζει το κουμπί Προβολή εργασιών (εικονικές επιφάνειες εργασίας).¦Muestra el botón Vista de tareas (escritorios virtuales).
+2805¦Προσκόλληση παραθύρων¦Acoplar ventanas
+2806¦Προσκολλήστε παράθυρα στις άκρες και τις γωνίες της οθόνης σέρνοντάς τα.¦Acopla las ventanas a los bordes y esquinas de la pantalla arrastrándolas.
+2807¦Δεν ήταν δυνατή η ανάγνωση των τρεχουσών ρυθμίσεων των Windows.¦No se pudo leer la configuración actual de Windows.
+2808¦Δεν ήταν δυνατή η ανάγνωση των τρεχουσών ρυθμίσεων των Windows: {0}¦No se pudo leer la configuración actual de Windows: {0}
+2809¦Δεν υπάρχουν διαθέσιμες προτιμήσεις.¦No hay preferencias disponibles.
+2810¦Τα Windows δεν αποδέχτηκαν την αλλαγή.¦Windows no aceptó el cambio.
+2811¦Δεν ήταν δυνατή η αλλαγή αυτής της ρύθμισης: {0}¦No se pudo cambiar este ajuste: {0}
+2812¦Τρέχον DNS στο {0}: {1}.¦DNS actual en {0}: {1}.
+2813¦Επιλέξτε ποια υπηρεσία DNS μεταφράζει τα ονόματα ιστοτόπων σε κάθε συνδεδεμένο προσαρμογέα.¦Elige qué servicio DNS resuelve los nombres de sitios web en cada adaptador conectado.
+2814¦Το Ultimate Performance είναι εγκατεστημένο{0}. Όχι για φορητούς: μειώνει τη διάρκεια μπαταρίας και αυξάνει τη θερμότητα.¦Ultimate Performance está instalado{0}. No es para portátiles: acorta la batería y genera más calor.
+2815¦και ενεργό¦y activo
+2816¦(ενεργό σχέδιο: {0})¦(plan activo: {0})
+2817¦Δεν είναι εγκατεστημένο (ενεργό σχέδιο: {0}). Όχι για φορητούς: μειώνει τη διάρκεια μπαταρίας και αυξάνει τη θερμότητα.¦No instalado (plan activo: {0}). No es para portátiles: acorta la batería y genera más calor.
+2818¦Ολοκληρώθηκε.¦Hecho.
+2819¦Δεν ήταν δυνατή η εφαρμογή αυτής της αλλαγής: {0}¦No se pudo aplicar este cambio: {0}
+2820¦Εκτελέστηκε παλαιότερα¦Ejecutado antes
+2821¦Ενέργεια μίας φοράς¦Acción puntual
+2822¦Υψηλός¦Alto
+2823¦Απαιτείται επανεκκίνηση¦Requiere reiniciar
+2824¦{0} επιλογές · {1} αναστρέψιμες · {2} αφαιρέσεις εφαρμογών · {3} χρειάζονται έγκριση διαχειριστή¦{0} opciones · {1} reversibles · {2} eliminaciones de aplicaciones · {3} necesitan aprobación de administrador
+2825¦Εφαρμογή επιλεγμένων αλλαγών ({0})¦Aplicar los cambios seleccionados ({0})
+2826¦Βασικές ρυθμίσεις¦Ajustes esenciales
+2827¦Ασφαλείς για τους περισσότερους υπολογιστές¦Seguros para la mayoría de los PC
+2828¦Προχωρημένες ρυθμίσεις — προσοχή¦Ajustes avanzados — precaución
+2829¦Διαβάστε κάθε περιγραφή πριν την εφαρμογή¦Lee cada descripción antes de aplicar
+2830¦Επιλέχθηκε η ελάχιστη προεπιλογή ({0} στοιχεία δεν έχουν εφαρμοστεί ακόμη).¦Preajuste mínimo seleccionado ({0} elementos aún sin aplicar).
+2831¦Επιλέχθηκε η τυπική προεπιλογή ({0} στοιχεία δεν έχουν εφαρμοστεί ακόμη).¦Preajuste estándar seleccionado ({0} elementos aún sin aplicar).
+2832¦{0} αλλαγές είναι επιλεγμένες.{1} Οι ρυθμίσεις αποθηκεύονται ώστε να μπορείτε να τις αναιρέσετε.{2}{3}¦{0} cambios seleccionados.{1} Los ajustes se guardan para que puedas deshacerlos.{2}{3}
+2833¦{0} αφαιρούν προαιρετικές εφαρμογές και δεν μπορούν να επαναφερθούν αυτόματα.¦{0} eliminan aplicaciones opcionales y no se pueden restaurar automáticamente.
+2834¦Τα Windows θα ζητήσουν μία φορά έγκριση διαχειριστή για τις αλλαγές επιπέδου συστήματος.¦Windows pedirá una vez la aprobación de administrador para los cambios a nivel de sistema.
+2835¦Πρώτα δημιουργείται σημείο επαναφοράς.¦Primero se crea un punto de restauración.
+2836¦Εφαρμογή (εγκρίνετε το μήνυμα διαχειριστή)¦Aplicar (aprueba el aviso de administrador)
+2837¦Εφαρμογή {0} αλλαγών συστήματος…¦Aplicando {0} cambio(s) del sistema…
+2838¦Δεν ήταν δυνατή η εφαρμογή των αλλαγών συστήματος.¦No se pudieron aplicar los cambios del sistema.
+2839¦Δεν επιστράφηκε αποτέλεσμα.¦No se devolvió ningún resultado.
+2840¦Επανεκκινήστε τα Windows για να ολοκληρωθούν ορισμένες αλλαγές.¦Reinicia Windows para terminar algunos cambios.
+2841¦Το OpenCrate θα επαναφέρει τις αποθηκευμένες προηγούμενες τιμές, μαζί με ρυθμίσεις συστήματος και τύπους εκκίνησης υπηρεσιών. Τα Windows θα ζητήσουν έγκριση διαχειριστή.¦OpenCrate restaurará los valores anteriores guardados, incluidos los ajustes del sistema y los tipos de inicio de los servicios. Windows pedirá aprobación de administrador.
+2842¦¦
+2843¦¦
+2844¦Οι ρυθμίσεις συστήματος εφαρμόζονται μαζί μέσω της ομαδικής εφαρμογής.¦Los ajustes del sistema se aplican juntos mediante el motor por lotes.
+2845¦Μη έγκυρη διαδρομή μητρώου: {0}¦Ruta de registro no válida: {0}
+2846¦¦
+2847¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε τίποτα που χρειάζεται δικαιώματα διαχειριστή δεν άλλαξε.¦Se rechazó la aprobación de administrador, así que no cambió nada que necesite permisos de administrador.
+2848¦Το βήμα με αυξημένα δικαιώματα εκτελέστηκε, αλλά το αποτέλεσμά του δεν ήταν δυνατό να διαβαστεί. {0}¦El paso con permisos elevados se ejecutó, pero su resultado no se pudo leer. {0}
+2849¦Δεν επιλέχθηκαν ρυθμίσεις συστήματος.¦No se seleccionó ningún ajuste del sistema.
+2850¦Το {0} εφαρμόστηκε. Οι προηγούμενες τιμές αποθηκεύτηκαν ώστε να μπορείτε να το αναιρέσετε.¦{0} aplicado. Se guardaron los valores anteriores para que puedas deshacerlo.
+2851¦Τα Windows δεν επιβεβαίωσαν την αλλαγή.¦Windows no confirmó el cambio.
+2852¦Όποιο μέρος άλλαξε μπορεί να επανέλθει με την Αναίρεση.¦Cualquier parte que haya cambiado se puede revertir con Deshacer.
+2853¦Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.¦Esta acción no se puede deshacer.
+2854¦Δεν βρέθηκαν αποθηκευμένες τιμές για αυτή τη ρύθμιση, οπότε δεν υπάρχει κάτι να αναιρεθεί.¦No se encontraron valores guardados para este ajuste, así que no hay nada que deshacer.
+2855¦ρυθμίσεις συστήματος¦ajustes del sistema
+2856¦ρυθμίσεις χρήστη¦ajustes de usuario
+2857¦{0}: ορισμένες τιμές δεν επαναφέρθηκαν ({1}). Οι αποθηκευμένες τιμές διατηρούνται ώστε να δοκιμάσετε ξανά.¦{0}: algunos valores no se pudieron restaurar ({1}). Los valores guardados se conservan para que puedas volver a intentarlo.
+2858¦Το {0} αναιρέθηκε. Οι αρχικές τιμές των Windows επαναφέρθηκαν.¦{0} deshecho. Se restauraron los valores originales de Windows.
+2859¦Δεν ήταν δυνατή η ανάγνωση των τρεχουσών προτιμήσεων των Windows.¦No se pudieron leer las preferencias actuales de Windows.
+2860¦Άγνωστη προτίμηση.¦Preferencia desconocida.
+2861¦Το Multiplane overlay ενημερώθηκε. Επανεκκινήστε τα Windows για να ισχύσει.¦Multiplane overlay actualizado. Reinicia Windows para que surta efecto.
+2862¦Αυτόματα (από τον δρομολογητή σας / DHCP)¦Automático (desde tu router / DHCP)
+2863¦Cloudflare — μπλοκάρισμα κακόβουλου λογισμικού¦Cloudflare — bloquea malware
+2864¦Cloudflare — μπλοκάρισμα κακόβουλου λογισμικού & περιεχομένου ενηλίκων¦Cloudflare — bloquea malware y contenido para adultos
+2865¦Quad9 — μπλοκάρει κακόβουλους τομείς¦Quad9 — bloquea dominios maliciosos
+2866¦AdGuard — μπλοκάρισμα διαφημίσεων & ιχνηλατών¦AdGuard — bloquea anuncios y rastreadores
+2867¦AdGuard Family — διαφημίσεις, ιχνηλάτες & περιεχόμενο ενηλίκων¦AdGuard Family — anuncios, rastreadores y contenido para adultos
+2868¦Δεν ήταν δυνατή η ανάγνωση των τρεχουσών ρυθμίσεων DNS.¦No se pudo leer la configuración DNS actual.
+2869¦Άγνωστος πάροχος DNS.¦Proveedor de DNS desconocido.
+2870¦Τα Windows δεν αποδέχτηκαν την αλλαγή DNS.¦Windows no aceptó el cambio de DNS.
+2871¦Το DNS ορίστηκε σε {0} σε {1} συνδεδεμένους προσαρμογείς.¦DNS establecido en {0} en {1} adaptador(es) conectado(s).
+2872¦Τα Windows δεν δημιούργησαν το σχέδιο Ultimate Performance. Ορισμένες εκδόσεις το κρύβουν· τα σχέδια Ισορροπημένο ή Υψηλή απόδοση εξακολουθούν να λειτουργούν.¦Windows no creó el plan Ultimate Performance. Algunas ediciones lo ocultan; los planes Equilibrado o Alto rendimiento siguen funcionando.
+2873¦Το σχέδιο υπάρχει αλλά δεν ήταν δυνατή η ενεργοποίησή του. {0}¦El plan existe, pero no se pudo activar. {0}
+2874¦Το σχέδιο Ultimate Performance προστέθηκε και ενεργοποιήθηκε.¦Plan Ultimate Performance añadido y activado.
+2875¦Το σχέδιο Ultimate Performance δεν είναι εγκατεστημένο.¦El plan Ultimate Performance no está instalado.
+2876¦Το σχέδιο Ultimate Performance αφαιρέθηκε. Τα Windows επανήλθαν στο Ισορροπημένο σχέδιο.¦Plan Ultimate Performance eliminado. Windows ha vuelto al plan Equilibrado.
+2877¦Εργαλείο ρυθμίσεων απορρήτου¦Herramienta de ajustes de privacidad
+2878¦Δωρεάν φορητό εργαλείο με εκατοντάδες μεμονωμένους διακόπτες απορρήτου των Windows, ο καθένας με εξήγηση, με προτεινόμενες προεπιλογές και αναίρεση για οτιδήποτε αλλάζει.¦Herramienta portátil gratuita con cientos de interruptores de privacidad de Windows, cada uno explicado, con preajustes recomendados y la posibilidad de deshacer todo lo que cambia.
+2879¦Ο πιο αναλυτικός πίνακας ελέγχου απορρήτου για Windows 10 και 11· συνδυάζεται καλά με το tune-up του OpenCrate για όσα δεν καλύπτονται εκεί.¦El panel de privacidad más detallado para Windows 10 y 11; combina bien con el tune-up de OpenCrate para lo que no cubre.
+2880¦τηλεμετρία¦telemetría
+2881¦antispy¦antispy
+2882¦Δημιουργία σημείου επαναφοράς¦Crear un punto de restauración
+2883¦Δημιουργεί ένα σημείο Επαναφοράς Συστήματος με όνομα «OpenCrate tune-up» πριν εκτελεστεί οτιδήποτε άλλο στην ομάδα. Απαιτεί ενεργή Προστασία Συστήματος για τη μονάδα συστήματος.¦Crea un punto de Restaurar sistema llamado «OpenCrate tune-up» antes de que se ejecute cualquier otra cosa del lote. Requiere que la Protección del sistema esté activada en la unidad del sistema.
+2884¦Συντήρηση¦Mantenimiento
+2885¦Εκκαθάριση αποθήκης στοιχείων (WinSxS) — Εκτέλεση¦Limpieza del almacén de componentes (WinSxS) — Ejecutar
+2886¦Εκτελεί την εκκαθάριση στοιχείων DISM των ίδιων των Windows για να αφαιρέσει αρχεία ενημερώσεων που έχουν αντικατασταθεί. Οι ήδη εγκατεστημένες ενημερώσεις παραμένουν εγκαταστάσιμες και αφαιρέσιμες. Μπορεί να διαρκέσει αρκετά λεπτά.¦Ejecuta la limpieza de componentes DISM del propio Windows para eliminar archivos de actualizaciones reemplazadas. Las actualizaciones ya instaladas se pueden seguir instalando y desinstalando. Puede tardar varios minutos.
+2887¦Ιστορικό δραστηριότητας — Απενεργοποίηση¦Historial de actividad — Desactivar
+2888¦Σταματά τα Windows από τη συλλογή και αποστολή του ιστορικού δραστηριότητάς σας (το παλιό Timeline) μέσω πολιτικής συστήματος.¦Impide que Windows recopile y suba tu historial de actividad (la antigua Escala de tiempo) mediante una directiva del equipo.
+2889¦Απόρρητο & τηλεμετρία¦Privacidad y telemetría
+2890¦Λειτουργίες καταναλωτή — Απενεργοποίηση¦Características de consumidor — Desactivar
+2891¦Σταματά τα Windows από την αυτόματη εγκατάσταση προωθούμενων παιχνιδιών και εφαρμογών (π.χ. Candy Crush) για νέους λογαριασμούς χρηστών.¦Impide que Windows instale automáticamente juegos y aplicaciones promocionados (por ejemplo Candy Crush) en cuentas de usuario nuevas.
+2892¦Τηλεμετρία — Μείωση στο ελάχιστο¦Telemetría — Reducir al mínimo
+2893¦Ορίζει τα διαγνωστικά δεδομένα στο χαμηλότερο επίπεδο που επιτρέπει η έκδοσή σας, κρύβει τις προτροπές σχολίων, εξαιρεί το PowerShell από την τηλεμετρία και απενεργοποιεί τις υπηρεσίες Connected User Experiences (DiagTrack) και Windows Error Reporting. Το Microsoft Defender δεν αλλάζει.¦Fija los datos de diagnóstico en el nivel más bajo que permite tu edición, oculta los avisos de comentarios, excluye PowerShell de la telemetría y desactiva los servicios Connected User Experiences (DiagTrack) e Informe de errores de Windows. Microsoft Defender no se toca.
+2894¦Παρακολούθηση τοποθεσίας — Απενεργοποίηση¦Seguimiento de ubicación — Desactivar
+2895¦Αρνείται την πρόσβαση στην τοποθεσία για όλο τον υπολογιστή, απενεργοποιεί τον αισθητήρα τοποθεσίας και τις αυτόματες ενημερώσεις χαρτών εκτός σύνδεσης, και απενεργοποιεί την υπηρεσία Geolocation. Εφαρμογές όπως οι Χάρτες και ο Καιρός θα σας ζητούν να πληκτρολογήσετε τοποθεσία.¦Deniega el acceso a la ubicación para todo el PC, desactiva el sensor de ubicación y las actualizaciones automáticas de mapas sin conexión, y desactiva el servicio de geolocalización. Aplicaciones como Mapas y El Tiempo te pedirán que escribas un lugar.
+2896¦Delivery Optimization — Απενεργοποίηση κοινής χρήσης¦Optimización de distribución — Desactivar el uso compartido
+2897¦Το Windows Update κατεβάζει μόνο από τη Microsoft αντί να μοιράζεται κομμάτια ενημερώσεων με άλλους υπολογιστές. Οι ενημερώσεις εγκαθίστανται κανονικά.¦Windows Update descarga solo desde Microsoft en lugar de compartir partes de actualizaciones con otros PC. Las actualizaciones se siguen instalando con normalidad.
+2898¦Αποτροπή συνοδευτικών εφαρμογών συσκευών¦Evitar aplicaciones complementarias de dispositivos
+2899¦Σταματά τα Windows από τη λήψη μεταδεδομένων συσκευών από το διαδίκτυο, που προκαλεί αυτόματες εγκαταστάσεις συνοδευτικών εφαρμογών (όπως βοηθήματα κατασκευαστών) όταν συνδέετε υλικό.¦Impide que Windows descargue metadatos de dispositivos de internet, que es lo que provoca la instalación automática de aplicaciones complementarias (como utilidades del fabricante) al conectar hardware.
+2900¦Windows Platform Binary Table (WPBT) — Απενεργοποίηση¦Windows Platform Binary Table (WPBT) — Desactivar
+2901¦Εμποδίζει το υλικολογισμικό να εισάγει πρόγραμμα στα Windows κατά την εκκίνηση (χρησιμοποιείται από ορισμένους κατασκευαστές για να επανεγκαταστήσουν το λογισμικό τους). Απαιτείται επανεκκίνηση.¦Impide que el firmware inyecte un programa en Windows al arrancar (lo usan algunos fabricantes para reinstalar su software). Requiere reiniciar.
+2902¦Τερματισμός εργασίας με δεξί κλικ — Ενεργοποίηση¦Finalizar tarea con clic derecho — Activar
+2903¦Προσθέτει το «Τερματισμός εργασίας» στο μενού δεξιού κλικ των εφαρμογών στη γραμμή εργασιών (Windows 11).¦Añade «Finalizar tarea» al menú contextual de las aplicaciones en la barra de tareas (Windows 11).
+2904¦Σύστημα & περιβάλλον¦Sistema e interfaz
+2905¦Αδρανοποίηση — Απενεργοποίηση¦Hibernación — Desactivar
+2906¦Απενεργοποιεί την αδρανοποίηση και διαγράφει το hiberfil.sys, ελευθερώνοντας αρκετά GB. Απενεργοποιεί επίσης τη Γρήγορη εκκίνηση. Δεν συνιστάται για φορητούς που βασίζονται στην αδρανοποίηση για εξοικονόμηση μπαταρίας.¦Desactiva la hibernación y elimina hiberfil.sys, liberando varios GB. También desactiva el Inicio rápido. No se recomienda en portátiles que dependen de la hibernación para ahorrar batería.
+2907¦Εφαρμογές παρασκηνίου — Απενεργοποίηση¦Aplicaciones en segundo plano — Desactivar
+2908¦Σταματά την εκτέλεση εφαρμογών του Store στο παρασκήνιο για τον λογαριασμό σας. Ορισμένες εφαρμογές (όπως η Αλληλογραφία ή το Phone Link) θα ενημερώνονται μόνο όταν είναι ανοιχτές.¦Impide que las aplicaciones de Store se ejecuten en segundo plano en tu cuenta. Algunas (como Correo o Phone Link) solo se actualizarán mientras estén abiertas.
+2909¦Αίσθηση αποθήκευσης — Απενεργοποίηση¦Sensor de almacenamiento — Desactivar
+2910¦Απενεργοποιεί την αυτόματη εκκαθάριση από την Αίσθηση αποθήκευσης. Χρησιμοποιήστε το αν η Αίσθηση αποθήκευσης διέγραψε αρχεία που θέλατε να κρατήσετε στις Λήψεις ή στον Κάδο Ανακύκλωσης.¦Desactiva la limpieza automática del Sensor de almacenamiento. Úsalo si el Sensor de almacenamiento borró archivos que querías conservar en Descargas o en la Papelera.
+2911¦Δεσμευμένος χώρος αποθήκευσης — Απενεργοποίηση¦Almacenamiento reservado — Desactivar
+2912¦Επιστρέφει τα ~7 GB που δεσμεύουν τα Windows για ενημερώσεις. Οι ενημερώσεις μπορεί να αποτύχουν σε πολύ γεμάτους δίσκους. Τα Windows το αρνούνται όσο εκκρεμεί μια ενημέρωση.¦Recupera los ~7 GB que Windows reserva para actualizaciones. Las actualizaciones pueden fallar en unidades muy llenas. Windows lo rechaza mientras haya una actualización pendiente.
+2913¦Οπτικά εφέ — Καλύτερη απόδοση¦Efectos visuales — Mejor rendimiento
+2914¦Απενεργοποιεί κινήσεις, σκιές και διαφανή επιλογή για πιο γρήγορη αίσθηση σε πιο αργούς υπολογιστές. Αποσυνδεθείτε και συνδεθείτε ξανά για να δείτε το πλήρες αποτέλεσμα.¦Desactiva animaciones, sombras y la selección translúcida para una sensación más ágil en PC lentos. Cierra sesión y vuelve a entrar para ver el efecto completo.
+2915¦Ρολόι υλικού ως UTC (διπλή εκκίνηση)¦Reloj de hardware como UTC (arranque dual)
+2916¦Κάνει τα Windows να διαβάζουν το ρολόι υλικού ως UTC, όπως το Linux. Χρήσιμο μόνο αν έχετε διπλή εκκίνηση με Linux και η ώρα σας αλλάζει συνέχεια. Απαιτείται επανεκκίνηση.¦Hace que Windows lea el reloj de hardware como UTC, igual que Linux. Solo es útil si tienes arranque dual con Linux y la hora no deja de cambiar. Requiere reiniciar.
+2917¦Μενού δεξιού κλικ — Κλασικό (στυλ Windows 10)¦Menú contextual — Clásico (estilo Windows 10)
+2918¦Εμφανίζει αμέσως το πλήρες κλασικό μενού δεξιού κλικ αντί για το μενού των Windows 11 με το «Εμφάνιση περισσότερων επιλογών». Η Εξερεύνηση επανεκκινείται για λίγο.¦Muestra el menú contextual clásico completo directamente en lugar del menú de Windows 11 con «Mostrar más opciones». El Explorador se reinicia un momento.
+2919¦Αρχική και Συλλογή της Εξερεύνησης αρχείων — Απόκρυψη¦Inicio y Galería del Explorador de archivos — Ocultar
+2920¦Αφαιρεί την Αρχική και τη Συλλογή από την πλαϊνή στήλη της Εξερεύνησης αρχείων και ανοίγει την Εξερεύνηση στον Αυτόν τον υπολογιστή. Η Εξερεύνηση επανεκκινείται για λίγο.¦Quita Inicio y Galería del panel lateral del Explorador de archivos y abre el Explorador en Este equipo. El Explorador se reinicia un momento.
+2921¦Κέντρο ειδοποιήσεων & ημερολόγιο — Απενεργοποίηση¦Centro de notificaciones y calendario — Desactivar
+2922¦Κρύβει το κέντρο ειδοποιήσεων και απενεργοποιεί τις αναδυόμενες ειδοποιήσεις για τον λογαριασμό σας. Θα χάνετε τις αναδυόμενες ειδοποιήσεις εφαρμογών. Η Εξερεύνηση επανεκκινείται για λίγο.¦Oculta el centro de notificaciones y desactiva las notificaciones emergentes de tu cuenta. Te perderás los avisos de las aplicaciones. El Explorador se reinicia un momento.
+2923¦Teredo — Απενεργοποίηση¦Teredo — Desactivar
+2924¦Απενεργοποιεί τη σήραγγα Teredo IPv6-μέσω-IPv4. Μπορεί να βελτιώσει ορισμένα online παιχνίδια· μπορεί να επηρεάσει το NAT του Xbox party chat σε ορισμένα δίκτυα.¦Desactiva el túnel Teredo de IPv6 sobre IPv4. Puede mejorar algunos juegos en línea; puede afectar al NAT del chat de grupo de Xbox en algunas redes.
+2925¦Δίκτυο¦Red
+2926¦IPv6 — Προτίμηση IPv4¦IPv6 — Preferir IPv4
+2927¦Διατηρεί το IPv6 διαθέσιμο αλλά κάνει τα Windows να προτιμούν συνδέσεις IPv4. Δεν συνδυάζεται με το «IPv6 — Απενεργοποίηση». Απαιτείται επανεκκίνηση.¦Mantiene IPv6 disponible pero hace que Windows prefiera las conexiones IPv4. No se puede combinar con «IPv6 — Desactivar». Requiere reiniciar.
+2928¦IPv6 — Απενεργοποίηση¦IPv6 — Desactivar
+2929¦Απενεργοποιεί το IPv6 σε όλους τους προσαρμογείς. Η Microsoft δεν το συνιστά και ορισμένες λειτουργίες (κοινή χρήση τύπου HomeGroup, DirectAccess, ορισμένα VPN) χρειάζονται IPv6. Δεν συνδυάζεται με το «Προτίμηση IPv4». Απαιτείται επανεκκίνηση.¦Desactiva IPv6 en todos los adaptadores. Microsoft no lo recomienda y algunas funciones (uso compartido tipo Grupo Hogar, DirectAccess, algunas VPN) necesitan IPv6. No se puede combinar con «Preferir IPv4». Requiere reiniciar.
+2930¦Microsoft Edge — Αφαίρεση περιττών¦Microsoft Edge — Limpiar extras
+2931¦Χρησιμοποιεί πολιτικές του Edge για να απενεργοποιήσει τον βοηθό αγορών, τις ανταμοιβές, τις προτάσεις, τις προτροπές πρώτης εκτέλεσης, τα widgets της πλαϊνής στήλης, τα διαγνωστικά δεδομένα και το πορτοφόλι κρυπτονομισμάτων. Το Edge θα εμφανίζει «Διαχειρίζεται από τον οργανισμό σας» επειδή χρησιμοποιούνται πολιτικές.¦Usa directivas de Edge para desactivar el asistente de compras, las recompensas, las recomendaciones, los avisos de primer uso, los widgets de la barra lateral, los datos de diagnóstico y la cartera de criptomonedas. Edge mostrará «Administrado por tu organización» porque se usan directivas.
+2932¦Προγράμματα περιήγησης¦Navegadores
+2933¦Brave — Αφαίρεση περιττών¦Brave — Limpiar extras
+2934¦Χρησιμοποιεί πολιτικές του Brave για να απενεργοποιήσει Rewards, Wallet, VPN, Leo AI, News, Talk, παράθυρα Tor και αποστολές χρήσης. Το Brave θα δείχνει ότι ορισμένες ρυθμίσεις διαχειρίζονται από πολιτική.¦Usa directivas de Brave para desactivar Rewards, Wallet, VPN, Leo AI, News, Talk, las ventanas Tor y los pings de uso. Brave mostrará que algunos ajustes están administrados por directiva.
+2935¦Windows AI (Copilot & Recall) — Απενεργοποίηση¦Windows AI (Copilot y Recall) — Desactivar
+2936¦Απενεργοποιεί το Windows Copilot, τα στιγμιότυπα Recall και τις λειτουργίες AI του Σημειωματάριου μέσω πολιτικής, και απενεργοποιεί την προαιρετική λειτουργία Recall όπου υπάρχει. Η Αναίρεση ενεργοποιεί ξανά το Recall μόνο αν ήταν ενεργό πριν. Συνδυάστε με το «Αφαίρεση εφαρμογής Microsoft Copilot» για να αφαιρεθεί και η εφαρμογή.¦Desactiva Windows Copilot, las instantáneas de Recall y las funciones de IA del Bloc de notas mediante directivas, y desactiva la característica opcional Recall donde exista. Deshacer vuelve a activar Recall solo si estaba activado antes. Combínalo con «Quitar la aplicación Microsoft Copilot» para eliminar también la aplicación.
+2937¦Windows AI¦Windows AI

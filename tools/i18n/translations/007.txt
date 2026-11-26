@@ -1,0 +1,87 @@
+780¦Το πρόγραμμα εγκατάστασης υποστηρίζει προς το παρόν μόνο Windows 10/11.¦Por ahora, el instalador solo es compatible con Windows 10/11.
+781¦Το Windows Package Manager {0} είναι έτοιμο.¦Windows Package Manager {0} está listo.
+782¦Δεν βρέθηκε το Windows Package Manager (App Installer).¦No se encontró Windows Package Manager (App Installer).
+783¦Επιλέξτε φάκελο προορισμού¦Elige una carpeta de destino
+784¦Εισαγάγετε ένα έγκυρο όνομα φακέλου Windows.¦Escribe un nombre de carpeta de Windows válido.
+785¦Επιλέξτε πρώτα έναν υπάρχοντα γονικό φάκελο.¦Elige primero una carpeta principal existente.
+786¦Η επιλεγμένη γονική διαδρομή δεν είναι φάκελος.¦La ruta principal seleccionada no es una carpeta.
+787¦Δεν βρέθηκε αχρησιμοποίητο προεπιλεγμένο όνομα ομάδας στον επιλεγμένο φάκελο.¦No se encontró un nombre de grupo predeterminado libre en la carpeta seleccionada.
+788¦Το όνομα του φακέλου δεν πρέπει να περιέχει διαδρομή.¦El nombre de la carpeta no debe contener una ruta.
+789¦Υπάρχει ήδη φάκελος με αυτό το όνομα στην επιλεγμένη θέση. Επιλέξτε άλλο όνομα.¦Ya existe una carpeta con ese nombre en la ubicación seleccionada. Elige otro nombre.
+790¦Δεν ήταν δυνατή η δημιουργία του φακέλου εγκατάστασης: {0}¦No se pudo crear la carpeta de instalación: {0}
+791¦Η διαδρομή του φακέλου δεν είναι έγκυρη.¦La ruta de la carpeta no es válida.
+792¦Το OpenCrate μπορεί να μετονομάσει μόνο φάκελο που δημιούργησε σε αυτήν τη συνεδρία σχεδιασμού εγκατάστασης.¦OpenCrate solo puede renombrar una carpeta que haya creado en esta sesión de planificación.
+793¦Το νέο όνομα πρέπει να παραμείνει μέσα στον επιλεγμένο γονικό φάκελο.¦El nuevo nombre debe quedar dentro de la carpeta principal seleccionada.
+794¦Δεν ήταν δυνατή η μετονομασία του φακέλου εγκατάστασης: {0}¦No se pudo renombrar la carpeta de instalación: {0}
+795¦Αυτό το στοιχείο δεν έχει εγκεκριμένο πακέτο εγκατάστασης με ένα κλικ. Χρησιμοποιήστε τη σελίδα του εκδότη.¦Este elemento no tiene un paquete aprobado de instalación con un clic. Usa la página del editor.
+796¦Ο επιλεγμένος προορισμός εγκατάστασης δεν είναι έγκυρη απόλυτη διαδρομή.¦El destino de instalación seleccionado no es una ruta absoluta válida.
+797¦Οι εφαρμογές δεν μπορούν να εγκατασταθούν μέσα στον φάκελο συστήματος των Windows. Επιλέξτε άλλον προορισμό.¦No se pueden instalar aplicaciones dentro de la carpeta del sistema de Windows. Elige otro destino.
+798¦Δεν ήταν δυνατή η δημιουργία του επιλεγμένου προορισμού: {0}¦No se pudo crear el destino seleccionado: {0}
+799¦Η εγκατάσταση ακυρώθηκε κατά τον προέλεγχο του πακέτου.¦Instalación cancelada durante la comprobación previa del paquete.
+800¦Δεν ήταν δυνατή η επαλήθευση του {0} στο WinGet. Το πακέτο μπορεί να έχει καταργηθεί, μετονομαστεί ή να είναι προσωρινά μη διαθέσιμο, ή η πηγή μπορεί να μην είναι προσβάσιμη. Ανοίξτε τη σελίδα του εκδότη για να βρείτε τρέχουσα λήψη.¦No se pudo verificar {0} en WinGet. Puede que el paquete esté obsoleto, haya cambiado de nombre o no esté disponible temporalmente, o que el origen no sea accesible. Abre la página del editor para buscar una descarga actual.
+801¦Πηγή λήψης: {0}. Οι λήψεις από το SourceForge μπορεί να είναι αργές ή να διακόπτονται· το OpenCrate θα εντοπίσει λήψη που σταματά να δείχνει πρόοδο.¦Origen de la descarga: {0}. Las descargas de SourceForge pueden ser lentas o dejar de responder a ratos; OpenCrate detectará una descarga que deje de mostrar progreso.
+802¦Ο προέλεγχος της διεύθυνσης του προγράμματος εγκατάστασης δεν ήταν οριστικός: {0}¦La comprobación previa de la URL del instalador no fue concluyente: {0}
+803¦Η εγκατάσταση του {0} ολοκληρώθηκε.¦Instalación de {0} terminada.
+804¦Η εγκατάσταση μέσω WinGet απέτυχε.¦Falló la instalación con WinGet.
+805¦Αυτό το αναγνωριστικό πακέτου δεν βρίσκεται στην τρέχουσα επαληθευμένη λίστα ή στον κατάλογο του OpenCrate.¦Este identificador de paquete no está en el inventario verificado actual ni en el catálogo de OpenCrate.
+806¦Η ομάδα εγκατάστασης δεν βρέθηκε.¦No se encontró el grupo de instalación.
+807¦Εισαγάγετε όνομα ομάδας.¦Escribe un nombre de grupo.
+808¦Η απεγκατάσταση ακυρώθηκε πριν ξεκινήσει.¦Desinstalación cancelada antes de empezar.
+809¦Το OpenCrate δεν μπόρεσε να επαληθεύσει τη λίστα εγκατεστημένων εκδόσεων για το {0}· δεν εκτέλεσε την απεγκατάσταση όλων των εκδόσεων. {1}¦OpenCrate no pudo verificar el inventario de versiones instaladas de {0}; no ejecutó la desinstalación de todas las versiones. {1}
+810¦Το WinGet δεν εντόπισε εγκατεστημένη έκδοση του {0}. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές πριν επιχειρήσετε αφαίρεση.¦WinGet no detectó ninguna versión instalada de {0}. Vuelve a analizar las aplicaciones instaladas antes de quitarla.
+811¦Η απεγκατάσταση όλων των εκδόσεων ακυρώθηκε. Το OpenCrate σταμάτησε χωρίς να εκκινήσει άλλα προγράμματα απεγκατάστασης.¦Se canceló la desinstalación de todas las versiones. OpenCrate se detuvo sin abrir más desinstaladores.
+812¦Το WinGet εξακολουθεί να αναφέρει {0} εγγραφές έκδοσης/πηγής μετά το --all-versions. Το OpenCrate ελέγχει τώρα κάθε υπόλοιπη συγκεκριμένη έκδοση.¦WinGet sigue indicando {0} registros de versión u origen tras --all-versions. OpenCrate está revisando cada versión exacta restante.
+813¦Η απεγκατάσταση όλων των εκδόσεων ακυρώθηκε κατά τον καθαρισμό ανά έκδοση. Το OpenCrate σταμάτησε χωρίς να εκκινήσει άλλο πρόγραμμα απεγκατάστασης.¦Se canceló la desinstalación de todas las versiones durante la limpieza por versión. OpenCrate se detuvo sin abrir otro desinstalador.
+814¦Η απεγκατάσταση όλων των εκδόσεων ακυρώθηκε κατά τον καθαρισμό ανά έκδοση.¦Se canceló la desinstalación de todas las versiones durante la limpieza por versión.
+815¦Όλες οι εκδόσεις του {0} που εντόπισε το WinGet αφαιρέθηκαν. Το OpenCrate επαλήθευσε ότι δεν απομένουν εγκατεστημένες εκδόσεις.¦Se quitaron todas las versiones de {0} detectadas por WinGet. OpenCrate verificó que no queda ninguna versión instalada.
+816¦Το WinGet εξακολουθεί να εντοπίζει {0} εγγραφές εγκατεστημένης έκδοσης/πηγής μετά την απεγκατάσταση όλων των εκδόσεων: {1}. Το OpenCrate δεν έχει σημειώσει το πακέτο ως πλήρως απεγκατεστημένο. Χρησιμοποιήστε την ενέργεια συγκεκριμένης έκδοσης ή το υπόλοιπο πρόγραμμα απεγκατάστασης του εκδότη και σαρώστε ξανά.¦WinGet sigue detectando {0} registros de versión u origen instalados tras intentar desinstalar todas las versiones: {1}. OpenCrate no ha marcado el paquete como totalmente desinstalado. Usa la acción de versión exacta o el desinstalador restante del editor y vuelve a analizar.
+817¦Το WinGet εκτέλεσε την απεγκατάσταση όλων των εκδόσεων, αλλά το OpenCrate δεν μπόρεσε να επαληθεύσει την τελική λίστα εκδόσεων. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές πριν θεωρήσετε ότι το πακέτο αφαιρέθηκε πλήρως.¦WinGet ejecutó la desinstalación de todas las versiones, pero OpenCrate no pudo verificar el inventario final. Vuelve a analizar las aplicaciones instaladas antes de dar por hecho que el paquete se quitó por completo.
+818¦Η λειτουργία πακέτου ακυρώθηκε πριν ξεκινήσει.¦Operación de paquete cancelada antes de empezar.
+819¦Η ενημέρωση ακυρώθηκε κατά τον προέλεγχο του πακέτου.¦Actualización cancelada durante la comprobación previa del paquete.
+820¦Το WinGet δεν μπόρεσε να επαληθεύσει το τρέχον μανιφέστο εγκατάστασης για το {0}. Το πακέτο μπορεί να έχει καταργηθεί ή η πηγή του να μην είναι διαθέσιμη.¦WinGet no pudo verificar el manifiesto de instalación actual de {0}. Puede que el paquete esté obsoleto o que su origen no esté disponible.
+821¦Η ενημέρωση σταμάτησε: {0} Ανοίξτε τη σελίδα του εκδότη και δοκιμάστε ξανά όταν το πακέτο είναι διαθέσιμο.¦Actualización detenida: {0} Abre la página del editor y vuelve a intentarlo cuando el paquete esté disponible.
+822¦Επιλέξτε μία έκδοση ή όλες τις εκδόσεις, όχι και τα δύο.¦Elige una versión o todas las versiones, no ambas cosas.
+823¦Το WinGet ανέφερε ότι το {0} {1} απεγκαταστάθηκε, αλλά η ίδια έκδοση εμφανίζεται ακόμη. Το OpenCrate δεν το σημείωσε ως αφαιρεμένο. Δοκιμάστε Επισκευή ή χρησιμοποιήστε το καταχωρισμένο πρόγραμμα απεγκατάστασης του εκδότη.¦WinGet indicó que {0} {1} se desinstaló, pero esa misma versión sigue apareciendo. OpenCrate no la ha marcado como eliminada. Prueba Reparar o usa el desinstalador registrado del editor.
+824¦Το WinGet βρήκε πολλές εγκατεστημένες εκδόσεις. Σαρώστε ξανά τις εκδόσεις του πακέτου και επιλέξτε μία συγκεκριμένη ή ρητά «Απεγκατάσταση όλων των εκδόσεων». Το OpenCrate δεν αφαίρεσε καμία έκδοση.¦WinGet encontró varias versiones instaladas. Vuelve a consultar las versiones del paquete y elige una versión exacta o selecciona explícitamente «Desinstalar todas las versiones». OpenCrate no quitó ninguna versión.
+825¦{0} Το OpenCrate δεν επανεγκατέστησε αυτόματα το πακέτο επειδή δεν μπόρεσε να εντοπίσει συγκεκριμένη εγκατεστημένη έκδοση. Έτσι αποφεύγεται η αθόρυβη αντικατάστασή του με διαφορετική έκδοση.¦{0} OpenCrate no reinstaló el paquete automáticamente porque no pudo identificar una versión instalada exacta. Así se evita reemplazarlo sin avisar por otra versión.
+826¦Η επισκευή του εκδότη απέτυχε.¦Falló la reparación del editor.
+827¦Η ανάκτηση της επισκευής ακυρώθηκε πριν γίνει νέα λήψη του πακέτου.¦La recuperación de la reparación se canceló antes de volver a descargar el paquete.
+828¦{0} Το WinGet δεν μπόρεσε να επαληθεύσει την έκδοση {1} στη ρυθμισμένη πηγή, οπότε το OpenCrate δεν την αντικατέστησε με άλλη έκδοση ούτε ξεκίνησε επανεγκατάσταση.¦{0} WinGet no pudo verificar la versión {1} en el origen configurado, así que OpenCrate no la sustituyó por otra versión ni inició una reinstalación.
+829¦Ο αποθηκευμένος προορισμός εγκατάστασης δεν είναι φάκελος.¦El destino de instalación guardado no es una carpeta.
+830¦{0} Η επαληθευμένη επανεγκατάσταση του qBittorrent δεν ξεκίνησε επειδή το OpenCrate δεν μπόρεσε να δημιουργήσει ξανά με ασφάλεια τον καταγεγραμμένο προορισμό: {1}¦{0} La reinstalación verificada de qBittorrent no se inició porque OpenCrate no pudo volver a crear con seguridad el destino registrado: {1}
+831¦Η κανονική επισκευή απέτυχε, αλλά το OpenCrate κατέβασε ξανά το qBittorrent {0}, επαλήθευσε το SHA-256 και την υπογραφή PGP και εκτέλεσε ξανά το πρόγραμμα εγκατάστασης.¦La reparación estándar falló, pero OpenCrate volvió a descargar qBittorrent {0}, verificó su SHA-256 y su firma PGP y volvió a ejecutar el instalador.
+832¦Απέτυχαν τόσο η κανονική επισκευή όσο και η επαληθευμένη επανεγκατάσταση του qBittorrent. {0}¦Fallaron tanto la reparación estándar como la reinstalación verificada de qBittorrent. {0}
+833¦Ελέγξτε το αρχείο καταγραφής του πακέτου ή χρησιμοποιήστε τις οδηγίες ανάκτησης του εκδότη.¦Revisa el registro del paquete o usa las instrucciones de recuperación del editor.
+834¦Η κανονική επισκευή του πακέτου δεν ολοκληρώθηκε. Το OpenCrate επαλήθευσε ότι η έκδοση {0} είναι διαθέσιμη και τώρα κατεβάζει/εκτελεί το πρόγραμμα εγκατάστασης αυτής της έκδοσης με --force. Αυτό μπορεί να επαναφέρει αρχεία προγράμματος που λείπουν και το καταχωρισμένο πρόγραμμα απεγκατάστασης.¦La reparación normal del paquete no terminó. OpenCrate verificó que la versión {0} está disponible y ahora descarga y ejecuta el instalador de esa versión exacta con --force. Esto puede restaurar archivos de programa que falten y el desinstalador registrado.
+835¦Ο καταγεγραμμένος προορισμός της εφαρμογής θα δημιουργηθεί ξανά και θα δοθεί στο πρόγραμμα εγκατάστασης: {0}¦El destino registrado de la aplicación se volverá a crear y se pasará al instalador: {0}
+836¦{0} Η επανεγκατάσταση της συγκεκριμένης έκδοσης δεν ξεκίνησε επειδή το OpenCrate δεν μπόρεσε να δημιουργήσει ξανά με ασφάλεια τον καταγεγραμμένο προορισμό: {1}¦{0} La reinstalación de la versión exacta no se inició porque OpenCrate no pudo volver a crear con seguridad el destino registrado: {1}
+837¦Η κανονική επισκευή απέτυχε, αλλά το OpenCrate κατέβασε και εκτέλεσε ξανά το πρόγραμμα εγκατάστασης του {0} έκδοση {1}. Ελέγξτε τη σάρωση εγκατεστημένων εφαρμογών για να επιβεβαιώσετε την ανάκτηση.¦La reparación estándar falló, pero OpenCrate volvió a descargar y ejecutar el instalador de {0} versión {1}. Revisa el análisis de aplicaciones instaladas para confirmar la recuperación.
+838¦Απέτυχαν τόσο η κανονική επισκευή όσο και η επανεγκατάσταση της συγκεκριμένης έκδοσης. {0}¦Fallaron tanto la reparación estándar como la reinstalación de la versión exacta. {0}
+839¦Δεν βρέθηκε ασφαλές καταχωρισμένο πρόγραμμα απεγκατάστασης. Χρησιμοποιήστε τις Ρυθμίσεις Windows για να αφαιρέσετε αυτήν την εφαρμογή.¦No se encontró un desinstalador registrado seguro. Usa la Configuración de Windows para quitar esta aplicación.
+840¦Η απεγκατάσταση ακυρώθηκε.¦Desinstalación cancelada.
+841¦Η απεγκατάσταση ακυρώθηκε κατά τον επανέλεγχο του καταχωρισμένου προγράμματος απεγκατάστασης.¦Desinstalación cancelada al volver a comprobar el desinstalador registrado.
+842¦Δεν ήταν δυνατή η επαλήθευση του καταχωρισμένου προγράμματος απεγκατάστασης. Χρησιμοποιήστε τις Ρυθμίσεις Windows.¦No se pudo volver a verificar el desinstalador registrado. Usa la Configuración de Windows.
+843¦Το καταχωρισμένο πρόγραμμα απεγκατάστασης άλλαξε ή δεν είναι πλέον ασφαλές για εκκίνηση. Χρησιμοποιήστε τις Ρυθμίσεις Windows.¦El desinstalador registrado cambió o ya no es seguro ejecutarlo. Usa la Configuración de Windows.
+844¦Το πρόγραμμα απεγκατάστασης του {0} ολοκληρώθηκε.{1}¦El desinstalador de {0} terminó.{1}
+845¦ Τα Windows μπορεί να χρειαστούν επανεκκίνηση για να ολοκληρωθεί η αφαίρεση.¦ Puede que Windows necesite reiniciarse para completar la eliminación.
+846¦Μη υποστηριζόμενη ενέργεια πακέτου.¦Acción de paquete no compatible.
+847¦Δεν υπάρχει προηγουμένως καταγεγραμμένη έκδοση για επαναφορά.¦No hay ninguna versión anterior registrada para restaurar.
+848¦Η επαναφορά ακυρώθηκε πριν επανεγκατασταθεί η προηγούμενη έκδοση.¦Reversión cancelada antes de reinstalar la versión anterior.
+849¦Το WinGet δεν μπόρεσε να επαληθεύσει ότι η έκδοση {0} είναι ακόμη διαθέσιμη. Δεν επιχειρήθηκε επαναφορά.¦WinGet no pudo verificar que la versión {0} siga disponible. No se intentó la reversión.
+850¦Το πρόγραμμα εγκατάστασης επαναφοράς ολοκληρώθηκε. Εντοπισμένη έκδοση: {0}.¦El instalador de reversión terminó. Versión detectada: {0}.
+851¦Η ζητούμενη ομάδα ή ενέργεια δεν βρέθηκε.¦No se encontró el grupo o la acción solicitados.
+852¦Δεν ήταν δυνατός ο έλεγχος διαθεσιμότητας ενημερώσεων: {0}¦No se pudo comprobar si hay actualizaciones: {0}
+853¦Δεν ήταν δυνατός ο έλεγχος των εγκατεστημένων εκδόσεων: {0}¦No se pudieron consultar las versiones instaladas: {0}
+854¦Ακυρώθηκε μετά από {0}/{1} ολοκληρωμένες ενέργειες πακέτων.¦Cancelado tras {0}/{1} acciones de paquete completadas.
+855¦Η ενέργεια {0} ολοκληρώθηκε για {1}/{2} πακέτα.¦Acción {0} completada para {1}/{2} paquetes.
+856¦Η αποδοχή κινδύνου επανεκκίνησης αποθηκεύτηκε. Οι ενημερώσεις θα παραλείπουν τις επιβεβαιώσεις ανά εφαρμογή αφού εγκρίνετε μια ομάδα.¦Consentimiento del riesgo de reinicio guardado. Las actualizaciones omitirán las confirmaciones por aplicación después de que apruebes un lote.
+857¦Οι επιβεβαιώσεις ενημέρωσης ανά εφαρμογή επανήλθαν.¦Se restauraron las confirmaciones de actualización por aplicación.
+858¦προέκδοση beta¦versión preliminar beta
+859¦σταθερή έκδοση¦versión estable
+860¦Η καταχώριση εκκίνησης στα Windows απέτυχε· η προτίμηση δεν άλλαξε: {0}¦Falló el registro de inicio en Windows; la preferencia no se cambió: {0}
+861¦Το OpenCrate θα ξεκινά με τα Windows και θα ρωτά πριν εφαρμόσει διαθέσιμες ενημερώσεις.¦OpenCrate se iniciará con Windows y preguntará antes de aplicar las actualizaciones disponibles.
+862¦Το OpenCrate δεν θα ξεκινά αυτόματα με τα Windows.¦OpenCrate no se iniciará automáticamente con Windows.
+863¦Άγνωστη ενέργεια βελτιστοποίησης.¦Ajuste desconocido.
+864¦Δεν ήταν δυνατή η ανάγνωση των προηγούμενων ρυθμίσεων Windows· δεν επιχειρήθηκε καμία αλλαγή. {0}¦No se pudieron leer los ajustes anteriores de Windows; no se intentó ningún cambio. {0}
+865¦Το OpenCrate δεν μπόρεσε να επαληθεύσει το αντίγραφο του μητρώου, οπότε δεν άλλαξε τις ρυθμίσεις Windows. Δεν εφαρμόστηκε καμία ενέργεια.¦OpenCrate no pudo verificar la copia de seguridad del registro, así que no cambió los ajustes de Windows. No se aplicó ninguna acción.
+866¦Δεν ήταν δυνατή η αποθήκευση του αντιγράφου μητρώου στα δεδομένα του OpenCrate· δεν επιχειρήθηκε αλλαγή στα Windows. {0}¦No se pudo guardar la copia de seguridad del registro en los datos de OpenCrate; no se intentó ningún cambio en Windows. {0}

@@ -1,0 +1,114 @@
+297¦ · {0} στοιχεία λήψης από τον εκδότη θα ανοίξουν ξεχωριστά¦ · {0} elementos de descarga del editor se abrirán por separado
+298¦{0} από {1} εφαρμογές WinGet αντιστοιχίστηκαν · {2} χρειάζονται ακόμη φάκελο{3}.¦{0} de {1} aplicaciones de WinGet asignadas · {2} aún necesitan carpeta{3}.
+299¦ · {0} στοιχεία λήψης από τον εκδότη δεν μπορούν να χρησιμοποιήσουν διαχειριζόμενο φάκελο¦ · {0} elementos de descarga del editor no pueden usar una carpeta gestionada
+300¦Και οι {0} εφαρμογές WinGet έχουν φάκελο{1}.¦Las {0} aplicaciones de WinGet tienen carpeta{1}.
+301¦Δεν απομένουν μη αντιστοιχισμένες εφαρμογές για αυτόν τον φάκελο.¦No quedan aplicaciones sin asignar para esta carpeta.
+302¦Επιλέξτε γονική διαδρομή και δημιουργήστε αυτόν τον φάκελο πριν αντιστοιχίσετε εφαρμογές.¦Elige una ruta principal y crea esta carpeta antes de asignar aplicaciones.
+303¦ΟΜΑΔΑ ΦΑΚΕΛΟΥ {1}¦GRUPO DE CARPETA {1}
+304¦{2} εφαρμογές αντιστοιχίστηκαν¦{2} aplicaciones asignadas
+305¦Αφαίρεση φακέλου¦Quitar carpeta
+306¦Όνομα φακέλου¦Nombre de la carpeta
+307¦Γονική θέση¦Ubicación principal
+308¦Αναζήτηση…¦Examinar…
+309¦Δεν επιλέχθηκε γονική θέση¦No se ha elegido ubicación principal
+310¦ΦΑΚΕΛΟΣ ΠΟΥ ΔΗΜΙΟΥΡΓΗΘΗΚΕ¦CARPETA CREADA
+311¦Μετονομασία φακέλου¦Cambiar nombre
+312¦Δημιουργία φακέλου & συνέχεια →¦Crear carpeta y continuar →
+313¦ΕΠΙΛΟΓΗ ΕΦΑΡΜΟΓΩΝ ΓΙΑ {0}¦SELECCIONA APLICACIONES PARA {0}
+314¦Εμφανίζονται μόνο μη αντιστοιχισμένες εφαρμογές¦Solo se muestran aplicaciones sin asignar
+315¦Δημιουργήστε τον τρέχοντα φάκελο πριν προσθέσετε άλλον.¦Crea la carpeta actual antes de añadir otra.
+316¦Κάθε εφαρμογή WinGet έχει ήδη αντιστοιχιστεί σε φάκελο.¦Todas las aplicaciones de WinGet ya están asignadas a una carpeta.
+317¦Επιλογή…¦Elegir…
+318¦Προεπιλεγμένη θέση του προγράμματος εγκατάστασης¦Usar la ubicación predeterminada del instalador
+319¦Μόνο σύνδεσμος εκδότη · το OpenCrate δεν μπορεί να ορίσει τη θέση αυτής της εφαρμογής¦Solo enlace del editor · OpenCrate no puede definir la ubicación de esta aplicación
+320¦Δεν ήταν δυνατό να ανοίξει η επιλογή φακέλου: {0}¦No se pudo abrir el selector de carpetas: {0}
+321¦Άγνωστο σφάλμα.¦Error desconocido.
+322¦εφαρμογές επεξεργάστηκαν¦aplicaciones procesadas
+323¦Σε παύση ανάμεσα στις εφαρμογές. Συνεχίστε όταν είστε έτοιμοι.¦En pausa entre aplicaciones. Continúa cuando quieras.
+324¦Συνέχιση της ουράς εγκατάστασης…¦Continuando la cola de instalación…
+325¦Το WinGet δεν είναι διαθέσιμο. Άνοιξαν οι σελίδες των εκδοτών και το σχέδιο καθαρίστηκε· εγκαταστήστε το App Installer για εγκαταστάσεις με ένα κλικ.¦WinGet no está disponible. Se abrieron las páginas de los editores y se vació el plan; instala App Installer para habilitar las instalaciones con un clic.
+326¦Εγκαταστάσεις OpenCrate¦Instalaciones de OpenCrate
+327¦Δημιουργήστε ή αφαιρέστε κάθε ημιτελή φάκελο πριν ξεκινήσετε την εγκατάσταση.¦Crea o quita todas las carpetas sin terminar antes de iniciar la instalación.
+328¦Αποθηκεύστε κάθε επεξεργασμένο όνομα φακέλου με το κουμπί Μετονομασία φακέλου πριν ξεκινήσετε.¦Guarda cada nombre de carpeta editado con su botón Cambiar nombre antes de empezar.
+329¦Αντιστοιχίστε και τις {0} υπόλοιπες εφαρμογές WinGet σε φάκελο πριν ξεκινήσετε.¦Asigna las {0} aplicaciones de WinGet restantes a una carpeta creada antes de empezar.
+330¦Κάθε φάκελος πρέπει να περιέχει τουλάχιστον μία επιλεγμένη εφαρμογή. Αντιστοιχίστε μια εφαρμογή ή αφαιρέστε τον κενό φάκελο.¦Cada carpeta creada debe contener al menos una aplicación seleccionada. Asigna una aplicación o quita la carpeta vacía.
+331¦Επιλέξτε φάκελο εγκατάστασης για το {0}¦Elige la carpeta de instalación de {0}
+332¦Δεν επιλέχθηκε θέση για το {0}· η εγκατάσταση ακυρώθηκε.¦No se eligió ubicación para {0}; instalación cancelada.
+333¦Εγκατάσταση {0} επιλεγμένων εργαλείων;¦¿Instalar {0} herramientas seleccionadas?
+334¦Το OpenCrate θα εκκινήσει το πρόγραμμα εγκατάστασης κάθε εκδότη μέσω WinGet σε διαδραστική λειτουργία. Μπορείτε να ακυρώσετε την ουρά οποιαδήποτε στιγμή· η διακοπή ενός προγράμματος εγκατάστασης μπορεί να αφήσει μερικές αλλαγές. Ένα πρόγραμμα εγκατάστασης μπορεί ακόμη να έχει δική του συμπεριφορά επανεκκίνησης.¦OpenCrate abrirá el instalador de cada editor mediante WinGet en modo interactivo. Puedes cancelar la cola en cualquier momento; detener un instalador puede dejar cambios parciales. Un instalador puede tener su propio comportamiento de reinicio.
+335¦Έναρξη εγκατάστασης¦Iniciar instalación
+336¦Εγκατάσταση {0} επιλεγμένων εργαλείων¦Instalando {0} herramientas seleccionadas
+337¦Το {0} απαιτεί λήψη από τον εκδότη¦{0} requiere una descarga del editor
+338¦Ζητήθηκε παύση · ολοκληρώνεται το {0}…¦Pausa solicitada · terminando {0}…
+339¦Το αίτημα εγκατάστασης απέτυχε: {0}¦La solicitud de instalación falló: {0}
+340¦Δεν ήταν δυνατή η εγκατάσταση του {0}.¦No se pudo instalar {0}.
+341¦Το {0} δεν είναι διαθέσιμο στο WinGet¦{0} no está disponible en WinGet
+342¦Η εγκατάσταση του {0} απέτυχε¦Falló la instalación de {0}
+343¦{0}\n\nΕλέγξτε τη σελίδα του εκδότη για τρέχουσα λήψη, ανακοίνωση υπηρεσίας ή οδηγίες μετάβασης.¦{0}\n\nRevisa la página del editor para obtener una descarga actual, avisos del servicio o instrucciones de migración.
+344¦Η εγκατάσταση του πακέτου δεν ολοκληρώθηκε.¦La instalación del paquete no se completó.
+345¦Άνοιγμα σελίδας εκδότη¦Abrir la página del editor
+346¦Ακυρώθηκε · {0} εγκαταστάθηκαν · {1} απέτυχαν · {2} χειροκίνητοι σύνδεσμοι¦Cancelado · {0} instaladas · {1} fallidas · {2} enlaces manuales
+347¦Ολοκληρώθηκε · {0} εγκαταστάθηκαν · {1} απέτυχαν · {2} χειροκίνητες λήψεις¦Terminado · {0} instaladas · {1} fallidas · {2} descargas manuales
+348¦Η ουρά εγκατάστασης ακυρώθηκε¦Cola de instalación cancelada
+349¦Η ουρά εγκατάστασης ολοκληρώθηκε¦Cola de instalación terminada
+350¦Η ουρά ακυρώθηκε μετά από {0} επιτυχείς εγκαταστάσεις.¦Cola cancelada tras {0} instalaciones correctas.
+351¦Η ομάδα εγκατάστασης ολοκληρώθηκε: {0} επιτυχείς, {1} αποτυχίες.¦Grupo de instalación completado: {0} correctas, {1} fallidas.
+352¦Προετοιμασία του Windows Package Manager…¦Preparando Windows Package Manager…
+353¦Επαναφορά κονσόλας¦Restaurar consola
+354¦¦
+355¦Σάρωση εφαρμογών που βλέπει το WinGet…¦Analizando las aplicaciones visibles para WinGet…
+356¦Βρέθηκαν {0} εγκατεστημένες εφαρμογές.¦Se encontraron {0} aplicaciones instaladas.
+357¦Έλεγχος διαθεσιμότητας ενημερώσεων…¦Comprobando actualizaciones disponibles…
+358¦{0} ενημερώσεις διαθέσιμες σύμφωνα με το WinGet.¦{0} actualizaciones disponibles según WinGet.
+359¦Βρέθηκαν {0} ενημερώσεις.¦Se encontraron {0} actualizaciones.
+360¦Δεν βρέθηκαν ενημερώσεις WinGet.¦No se encontraron actualizaciones de WinGet.
+361¦Ανανέωση εγκατεστημένων εφαρμογών…¦Actualizando la lista de aplicaciones instaladas…
+362¦Δεν ήταν δυνατή η ανανέωση της λίστας εγκατεστημένων εφαρμογών: {0}¦No se pudo actualizar la lista de aplicaciones instaladas: {0}
+363¦Ο καταγεγραμμένος φάκελος εγκατάστασης λείπει · δοκιμάστε Επισκευή¦Falta la carpeta de instalación registrada · prueba Reparar
+364¦Αθόρυβο πρόγραμμα απεγκατάστασης: η εφαρμογή μπορεί να αφαιρεθεί χωρίς τον συνηθισμένο οδηγό της.¦Desinstalador silencioso: la aplicación puede quitarse sin su asistente habitual.
+365¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{6}¦INSTALADA{6}
+366¦ΠΡΟΓΡΑΜΜΑ WINDOWS¦PROGRAMA DE WINDOWS
+367¦Περιλαμβάνεται στα εγκατεστημένα προγράμματα των Windows.¦Aparece en los programas instalados de Windows.
+368¦Καμία εγκατεστημένη εφαρμογή δεν ταιριάζει¦Ninguna aplicación instalada coincide
+369¦Δεν έγινε σάρωση ακόμη¦Aún no se ha analizado
+370¦Δοκιμάστε άλλον όρο αναζήτησης.¦Prueba con otro término de búsqueda.
+371¦Οι εγκατεστημένες εφαρμογές εμφανίζονται εδώ όταν ολοκληρωθεί η σάρωση.¦Las aplicaciones instaladas aparecen aquí cuando termina el análisis.
+372¦Χρησιμοποιήστε τη Νέα σάρωση για να εμφανιστούν οι εφαρμογές που είναι εγκατεστημένες σε αυτό το PC.¦Usa Analizar de nuevo para ver las aplicaciones instaladas en este PC.
+373¦{0} εγκατεστημένες εφαρμογές σε αυτό το PC{1}¦{0} aplicaciones instaladas en este PC{1}
+374¦ · {0} ταιριάζουν με την αναζήτησή σας¦ · {0} coinciden con tu búsqueda
+375¦Σάρωση των εφαρμογών που είναι εγκατεστημένες σε αυτό το PC…¦Analizando las aplicaciones instaladas en este PC…
+376¦Σαρώστε αυτό το PC για να δείτε τις εγκατεστημένες εφαρμογές του.¦Analiza este PC para ver sus aplicaciones instaladas.
+377¦Σάρωση αυτού του PC για εγκατεστημένες εφαρμογές…¦Analizando este PC en busca de aplicaciones instaladas…
+378¦Έλεγχος για ενημερώσεις εφαρμογών…¦Buscando actualizaciones de aplicaciones…
+379¦Πριν συνεχίσετε: το OpenCrate χρησιμοποιεί τη διαδραστική λειτουργία του WinGet και δεν περνά την επιλογή --allow-reboot. Ωστόσο, το πρόγραμμα εγκατάστασης ενός εκδότη μπορεί ακόμη να ζητήσει ή να προκαλέσει επανεκκίνηση με δικό του τρόπο. Το OpenCrate δεν μπορεί να αποτρέψει με βεβαιότητα κάθε επανεκκίνηση. Αποθηκεύστε πρώτα την εργασία σας.¦Antes de continuar: OpenCrate usa el modo interactivo de WinGet y no pasa --allow-reboot. Aun así, el instalador de un editor puede solicitar o provocar un reinicio a su manera. OpenCrate no puede interceptar de forma fiable todos los reinicios iniciados por instaladores. Guarda tu trabajo primero.
+380¦Εκτελείται ήδη άλλη λειτουργία πακέτου. Περιμένετε να ολοκληρωθεί.¦Ya hay otra operación de paquete en curso. Espera a que termine.
+381¦Δεν ήταν δυνατός ο έλεγχος των εγκατεστημένων εκδόσεων του πακέτου.¦No se pudieron consultar las versiones instaladas del paquete.
+382¦Δεν ήταν δυνατός ο έλεγχος των εγκατεστημένων εκδόσεων. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές και δοκιμάστε πάλι.¦No se pudieron consultar las versiones instaladas. Vuelve a analizar las aplicaciones instaladas e inténtalo de nuevo.
+383¦Επιλέξτε έκδοση για απεγκατάσταση¦Elige la versión que quieres desinstalar
+384¦Επιλέξτε έκδοση για επισκευή¦Elige la versión que quieres reparar
+385¦Το WinGet αναφέρει περισσότερες από μία εγκατεστημένες εκδόσεις. Επιλέξτε μία συγκεκριμένη έκδοση ή χρησιμοποιήστε την ξεχωριστή ενέργεια για όλες τις εκδόσεις. Το OpenCrate δεν θα αφαιρέσει όλες τις εκδόσεις αν δεν το επιλέξετε ρητά.¦WinGet indica que hay más de una versión instalada. Selecciona una versión exacta o usa la acción independiente para todas las versiones. OpenCrate no quitará todas las versiones a menos que elijas esa opción explícitamente.
+386¦Είναι εγκατεστημένες περισσότερες από μία εκδόσεις. Επιλέξτε την ακριβή έκδοση για επισκευή. Αν αποτύχει η κανονική επισκευή, το OpenCrate μπορεί να κατεβάσει και να επανεγκαταστήσει την ίδια έκδοση. Επειδή διαφορετικές εκδόσεις μπορεί να χρησιμοποιούν διαφορετικούς φακέλους, το OpenCrate δεν θα μαντέψει ποιος καταγεγραμμένος φάκελος ανήκει στην επιλεγμένη έκδοση.¦Hay más de una versión instalada. Selecciona la versión exacta que quieres reparar. Si su reparación normal falla, OpenCrate puede descargar y reinstalar esa misma versión. Como varias versiones pueden usar carpetas distintas, OpenCrate no adivinará qué carpeta registrada pertenece a la versión seleccionada.
+387¦Το OpenCrate θα ζητήσει πρώτα από το WinGet να εκτελέσει την επισκευή του εκδότη{0}. Αν αποτύχει, θα επαληθεύσει ότι η ίδια ακριβώς έκδοση είναι ακόμη διαθέσιμη και θα επιχειρήσει αναγκαστική επανεγκατάσταση, που κατεβάζει ξανά το πρόγραμμα εγκατάστασης και μπορεί να επαναφέρει αρχεία προγράμματος που λείπουν και το καταχωρισμένο πρόγραμμα απεγκατάστασης. Δεν θα αλλάξει αθόρυβα στην πιο πρόσφατη έκδοση. Ορισμένα πακέτα δεν υποστηρίζουν επισκευή ή ίσως δεν διαθέτουν πλέον την επιλεγμένη έκδοση.{1}{2}¦OpenCrate pedirá primero a WinGet que ejecute la reparación del editor{0}. Si falla, verificará que esa misma versión siga disponible e intentará una reinstalación forzada, que vuelve a descargar el instalador y puede restaurar archivos de programa que falten y el desinstalador registrado. No cambiará sin avisar a la última versión. Algunos paquetes no admiten reparación o puede que ya no publiquen la versión seleccionada.{1}{2}
+388¦ για την έκδοση {0}¦ para la versión {0}
+389¦Ο καταγεγραμμένος φάκελος εγκατάστασης λείπει. Η Επισκευή μπορεί να τον επαναφέρει· αν το πρόγραμμα εγκατάστασης του εκδότη χρησιμοποιεί άλλη προεπιλεγμένη θέση, ίσως δεν επαναφέρει τον αρχικό προσαρμοσμένο φάκελο.¦Falta la carpeta de instalación registrada. Reparar puede restaurarla; si el instalador del editor usa otra ubicación predeterminada, puede que no restaure la carpeta personalizada original.
+390¦Υπάρχουν πολλές εγκατεστημένες εκδόσεις, οπότε το OpenCrate δεν θα μαντέψει ποιος αποθηκευμένος φάκελος ανήκει στην επιλεγμένη έκδοση. Αν χρειαστεί ανάκτηση, το πρόγραμμα εγκατάστασης του εκδότη θα επιλέξει τον δικό του προορισμό.¦Hay varias versiones instaladas, así que OpenCrate no adivinará qué carpeta guardada pertenece a la versión seleccionada. Si hace falta recuperarla, el instalador del editor elegirá su propio destino.
+391¦Το WinGet θα επιχειρήσει να απεγκαταστήσει ΟΛΕΣ τις εγκατεστημένες εκδόσεις του {0}. Το OpenCrate θα σαρώσει ξανά μετά και θα επιχειρήσει καθαρισμό ανά έκδοση αν το WinGet αφήσει παράλληλες εγγραφές. Όσες εκδόσεις εντοπίζονται ακόμη θα παραμείνουν ορατές και δεν θα σημειωθούν ως απεγκατεστημένες. Δεδομένα εφαρμογών, προτιμήσεις και κοινόχρηστα στοιχεία μπορεί να παραμείνουν.¦WinGet intentará desinstalar TODAS las versiones instaladas de {0}. OpenCrate volverá a analizar después e intentará una limpieza por versión exacta si WinGet deja entradas paralelas. Las versiones que sigan detectándose seguirán visibles y no se marcarán como desinstaladas. Pueden quedar datos de la aplicación, preferencias y componentes compartidos.
+392¦Το WinGet θα εκκινήσει το καταχωρισμένο πρόγραμμα απεγκατάστασης του {0}{1} σε διαδραστική λειτουργία. Ελέγξτε το πρόγραμμα απεγκατάστασης του εκδότη πριν επιβεβαιώσετε. Δεδομένα εφαρμογών, προτιμήσεις ή κοινόχρηστα στοιχεία μπορεί να παραμείνουν, ανάλογα με το πακέτο.¦WinGet abrirá el desinstalador registrado de {0}{1} en modo interactivo. Revisa el desinstalador del editor antes de confirmar. Pueden quedar datos de la aplicación, preferencias o componentes compartidos, según el paquete.
+393¦Το WinGet θα ξεκινήσει την ενημέρωση του εκδότη σε διαδραστική λειτουργία.\n\n{0}¦WinGet iniciará la actualización del editor en modo interactivo.\n\n{0}
+394¦Επισκευή¦Reparando
+395¦Απεγκατάσταση¦Desinstalando
+396¦Ενημέρωση¦Actualizando
+397¦Η αποθηκευμένη αποδοχή κινδύνου επανεκκίνησης είναι ενεργή. Αυτή η ενημέρωση ξεκινά χωρίς επιπλέον επιβεβαίωση.\n\n{0}¦El consentimiento guardado del riesgo de reinicio está activo. Esta actualización empieza sin confirmación adicional.\n\n{0}
+398¦Το αίτημα ενέργειας πακέτου απέτυχε: {0}¦La solicitud de acción del paquete falló: {0}
+399¦Ολοκληρώθηκε.¦Completado.
+400¦{0}\n\nΜπορείτε να ελέγξετε τη σελίδα του εκδότη για τρέχον πρόγραμμα εγκατάστασης ή γνωστό πρόβλημα υπηρεσίας.¦{0}\n\nPuedes revisar la página del editor para ver un instalador actual o problemas conocidos del servicio.
+401¦Το WinGet δεν μπόρεσε να ολοκληρώσει την ενέργεια.¦WinGet no pudo completar la acción.
+402¦Αυτή η εφαρμογή δεν εντοπίζεται πλέον. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές.¦Esta aplicación ya no se detecta. Vuelve a analizar las aplicaciones instaladas.
+403¦Δεν ήταν δυνατό να ανοίξουν οι ρυθμίσεις εφαρμογών των Windows.¦No se pudo abrir la configuración de aplicaciones de Windows.
+404¦Αυτό το αντίγραφο δεν διαχειρίζεται από το WinGet. Χρησιμοποιήστε τις Ρυθμίσεις Windows για να το αλλάξετε.¦Esta copia no está gestionada por WinGet. Usa la Configuración de Windows para cambiarla.
+405¦Δεν υπάρχει πλέον ασφαλές καταχωρισμένο πρόγραμμα απεγκατάστασης. Χρησιμοποιήστε τις Ρυθμίσεις Windows.¦Ya no hay un desinstalador registrado seguro. Usa la Configuración de Windows.
+406¦Είναι καταχωρισμένο μόνο αθόρυβο πρόγραμμα απεγκατάστασης, οπότε ο εκδότης μπορεί να αφαιρέσει την εφαρμογή χωρίς τον κανονικό οδηγό του.¦Solo hay un desinstalador silencioso registrado, por lo que el editor puede quitar la aplicación sin mostrar su asistente habitual.
+407¦Το OpenCrate θα εκκινήσει το καταχωρισμένο πρόγραμμα απεγκατάστασης του {0}. Ελέγξτε κάθε παράθυρο του εκδότη πριν επιβεβαιώσετε την αφαίρεση. Δεδομένα εφαρμογών, ρυθμίσεις ή κοινόχρηστα στοιχεία μπορεί να παραμείνουν.{1}¦OpenCrate abrirá el desinstalador registrado de {0}. Revisa cualquier ventana del editor antes de confirmar la eliminación. Pueden quedar datos de la aplicación, ajustes o componentes compartidos.{1}
+408¦Εκκίνηση προγράμματος απεγκατάστασης¦Abrir el desinstalador
+409¦Απεγκατάσταση του {0}¦Desinstalando {0}
+410¦Δεν ήταν δυνατή η εκκίνηση του καταχωρισμένου προγράμματος απεγκατάστασης: {0}¦No se pudo abrir el desinstalador registrado: {0}

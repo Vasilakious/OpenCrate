@@ -1,0 +1,24 @@
+2954¦Εμφάνιση σχεδίου εγκατάστασης¦Mostrar plan de instalación
+2955¦Απόκρυψη σχεδίου εγκατάστασης¦Ocultar plan de instalación
+2957¦Σχέδιο εγκατάστασης¦Plan de instalación
+2964¦Επιμελημένες ιδέες ροής εργασίας, όχι παρακολούθηση χρήσης. Οι εφαρμογές προστίθενται στο σχέδιο εγκατάστασης· οι επεκτάσεις και τα πρόσθετα ανοίγουν στον εκδότη ή στην επιλεγμένη εφαρμογή για έγκρισή σας.¦Ideas de flujo de trabajo seleccionadas, sin seguimiento de uso. Las aplicaciones se añaden a tu plan de instalación; las extensiones y complementos se abren en su editor o en la aplicación elegida para que los apruebes.
+2965¦Αφαίρεση του {0} από το σχέδιο εγκατάστασης¦Quitar {0} del plan de instalación
+2966¦Προσθήκη του {0} στο σχέδιο εγκατάστασης¦Añadir {0} al plan de instalación
+2967¦Ολοκληρώστε την τρέχουσα λειτουργία πακέτου πριν αλλάξετε το σχέδιο εγκατάστασης.¦Termina la operación de paquete actual antes de cambiar el plan de instalación.
+2956¦Αφαίρεση όλων των εφαρμογών από το σχέδιο εγκατάστασης¦Quitar todas las aplicaciones del plan de instalación
+2962¦Εμφάνιση λεπτομερειών¦Mostrar detalles
+2963¦Αφαίρεση όλων¦Quitar todo
+2968¦Αναίρεση¦Deshacer
+2969¦Επαναφορά των εφαρμογών που αφαιρέθηκαν¦Volver a añadir las aplicaciones quitadas
+2970¦Το σχέδιο εγκατάστασης επανήλθε.¦Plan de instalación restaurado.
+2971¦Αφαιρέθηκαν {0} εφαρμογές από το σχέδιο εγκατάστασης.¦Se quitaron {0} aplicaciones del plan de instalación.
+2973¦Απόκρυψη λεπτομερειών¦Ocultar detalles
+2974¦Εμφάνιση λεπτομερειών ({0})¦Mostrar detalles ({0})
+2975¦repair-summary {0}¦repair-summary {0}
+2976¦URL Protocol¦URL Protocol
+2977¦Δεν υπάρχει εφαρμογή καταχωρημένη για συνδέσμους {0}:.¦No hay ninguna aplicación registrada para los enlaces {0}:.
+2958¦Εμφανίζονται μόνο για εφαρμογές που εντοπίστηκαν σε αυτόν τον υπολογιστή. Τα εργαλεία υπολογιστή μπορούν να προστεθούν στο σχέδιο εγκατάστασης· οι επεκτάσεις και οι ενσωματώσεις ανοίγουν τις επίσημες σελίδες τους.¦Solo aparecen para aplicaciones detectadas en este PC. Las herramientas de escritorio se pueden añadir a tu plan de instalación; las extensiones e integraciones abren sus páginas oficiales.
+2959¦Πλαϊνή στήλη αριστερά, κάρτες στη μέση και το σχέδιο εγκατάστασης δεξιά.¦Barra lateral a la izquierda, tarjetas en el centro y el plan de instalación a la derecha.
+2960¦Πλοήγηση στο πάνω μέρος, κατάλογος σε όλο το πλάτος και το σχέδιο εγκατάστασης ως dock με εικονίδια εφαρμογών στο κάτω μέρος.¦Navegación en la parte superior, catálogo a todo el ancho y el plan de instalación como un dock de iconos de aplicaciones en la parte inferior.
+2961¦Λεπτή μπάρα εικονιδίων, εφαρμογές σε πυκνή λίστα μίας γραμμής η καθεμία και συμπαγής στήλη σχεδίου εγκατάστασης.¦Una barra fina de iconos, las aplicaciones en una lista compacta de una fila por aplicación y una columna estrecha para el plan de instalación.
+2972¦Επιλέξτε συνοδευτικά εργαλεία υπολογιστή για να τα προσθέσετε στο σχέδιο εγκατάστασης ή ανοίξτε τις επίσημες σελίδες για επεκτάσεις και ενσωματώσεις.¦Selecciona complementos de escritorio para añadirlos a tu plan de instalación, o abre las páginas oficiales de extensiones e integraciones.

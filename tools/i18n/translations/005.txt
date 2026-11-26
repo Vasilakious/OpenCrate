@@ -1,0 +1,119 @@
+547¦Περιηγηθείτε στο λογισμικό ανάλογα με το τι θέλετε να κάνετε. Ένα πλαίσιο αναζήτησης κάτω από τις κατηγορίες αναζητά σε όλα όσα εμφανίζονται εδώ.¦Explora el software según lo que quieras hacer. Un único cuadro de búsqueda bajo las categorías busca en todo lo que se muestra aquí.
+548¦ΠΡΟΣΑΡΜΟΣΤΕ ΤΗ ΔΙΑΜΟΡΦΩΣΗ ΣΑΣ¦PERSONALIZA TU CONFIGURACIÓN
+549¦Ανοίξτε αυτήν την επισημασμένη ενότητα σε μια κάρτα εφαρμογής για να ανακαλύψετε σχετικά εργαλεία, πρόσθετα, επεκτάσεις προγράμματος περιήγησης και ενσωματώσεις. Επιλέξτε μόνο όσα θέλετε.¦Abre esta sección resaltada en una tarjeta para descubrir herramientas relacionadas, complementos, extensiones del navegador e integraciones. Marca solo las opciones que quieras.
+550¦ΤΟ ΛΟΓΙΣΜΙΚΟ ΣΑΣ¦TU SOFTWARE
+551¦Εγκατεστημένες εφαρμογές¦Aplicaciones instaladas
+552¦Η επισημασμένη κατηγορία Εγκατεστημένα εμφανίζει ως κάρτες το λογισμικό που εντοπίστηκε σε αυτό το PC, με Επισκευή, Ενημέρωση και Αφαίρεση, μαζί με το ιστορικό εγκαταστάσεων.¦La categoría resaltada Instaladas muestra como tarjetas el software detectado en este PC, con Reparar, Actualizar y Quitar, además de tu historial de instalaciones.
+553¦Βελτιστοποιήστε τα Windows προσεκτικά¦Ajusta Windows con cuidado
+554¦Επιλέξτε προαιρετικές ρυθμίσεις Windows και αλλαγές ενσωματωμένων εφαρμογών. Ελέγξτε κάθε στοιχείο πριν από την εφαρμογή· χρησιμοποιήστε την Αναίρεση για τις αναστρέψιμες αλλαγές.¦Elige ajustes opcionales de Windows y cambios en aplicaciones integradas. Revisa cada elemento antes de aplicarlo; usa Deshacer para los cambios reversibles.
+555¦ΚΑΝΤΕ ΤΟ ΔΙΚΟ ΣΑΣ¦HAZLO TUYO
+556¦Ορίστε θέμα, κλίμακα, μέγεθος κειμένου, αποστάσεις και γλώσσα. Οι αλλαγές εμφάνισης παραμένουν σε αναμονή μέχρι να τις αποθηκεύσετε. Μπορείτε να δείτε ξανά αυτόν τον οδηγό εδώ.¦Configura el tema, la escala, el tamaño del texto, el espaciado y el idioma. Los cambios de apariencia quedan pendientes hasta que los guardes. Puedes volver a ver esta guía aquí.
+557¦ΥΠΟΣΤΗΡΙΞΗ ΚΟΙΝΟΤΗΤΑΣ¦SOPORTE DE LA COMUNIDAD
+558¦Γίνετε μέλος της κοινότητας του OpenCrate¦Únete a la comunidad de OpenCrate
+559¦Χρησιμοποιήστε την Κοινότητα Discord στην αριστερή πλοήγηση ή αυτό το κουμπί για να κάνετε ερωτήσεις, να αναφέρετε προβλήματα και να προτείνετε νέα εργαλεία.¦Usa Comunidad de Discord en la navegación izquierda o este botón para hacer preguntas, informar de problemas y sugerir herramientas nuevas.
+560¦ΓΡΗΓΟΡΗ ΠΕΡΙΗΓΗΣΗ · {0} ΑΠΟ {1}¦RECORRIDO RÁPIDO · {0} DE {1}
+561¦Δεν ήταν δυνατή η αποθήκευση της ολοκλήρωσης του οδηγού.¦No se pudo guardar que completaste la guía.
+562¦Δεν ήταν δυνατή η αποθήκευση της ολοκλήρωσης του οδηγού: {0}¦No se pudo guardar que completaste la guía: {0}
+563¦{0} Προσθέτει {1} προτεινόμενες εφαρμογές· αφαιρέστε όσες δεν χρειάζεστε πριν από την εγκατάσταση.¦{0} Añade {1} aplicaciones sugeridas; quita las que no necesites antes de instalar.
+564¦Προσθήκη προφίλ¦Añadir perfil
+565¦Ο οδηγός αντιγράφηκε.¦Guía copiada.
+566¦Το πρόχειρο δεν είναι διαθέσιμο.¦El portapapeles no está disponible.
+567¦Επιλέξτε γονική θέση για {0}¦Elige la ubicación principal de {0}
+568¦αυτόν τον φάκελο¦esta carpeta
+569¦Δεν ήταν δυνατή η δημιουργία του φακέλου: {0}¦No se pudo crear la carpeta: {0}
+570¦Δεν ήταν δυνατή η δημιουργία του φακέλου.¦No se pudo crear la carpeta.
+571¦Δημιουργήθηκε ο φάκελος {0}. Επιλέξτε τις εφαρμογές που θα μπουν σε αυτόν.¦Se creó {0}. Elige las aplicaciones que irán en ella.
+572¦Δεν ήταν δυνατή η μετονομασία του φακέλου: {0}¦No se pudo cambiar el nombre de la carpeta: {0}
+573¦Δεν ήταν δυνατή η μετονομασία του φακέλου.¦No se pudo cambiar el nombre de la carpeta.
+574¦Ο φάκελος μετονομάστηκε σε {0}.¦Carpeta renombrada a {0}.
+575¦Ο φάκελος {0} παρέμεινε στον δίσκο· οι αντιστοιχίσεις εφαρμογών του αποδεσμεύτηκαν.¦La carpeta {0} se dejó en el disco; sus asignaciones de aplicaciones se liberaron.
+576¦Επιλέξτε προορισμό για το {0}¦Elige el destino de {0}
+577¦Δεν ήταν δυνατή η αποθήκευση της ρύθμισης κονσόλας.¦No se pudo guardar el ajuste de la consola.
+578¦Η κονσόλα δραστηριότητας θα εμφανίζει ζωντανή έξοδο.¦La consola de actividad mostrará la salida en directo.
+579¦Θα εμφανίζεται συμπαγής γραμμή προόδου αντί για την κονσόλα.¦Se mostrará una barra de progreso compacta en lugar de la consola.
+580¦Μετακίνηση τοπικών δεδομένων του OpenCrate;¦¿Mover los datos locales de OpenCrate?
+581¦Επιλέξτε γονικό φάκελο. Το OpenCrate θα δημιουργήσει υποφάκελο OpenCrate, θα αντιγράψει και θα επαληθεύσει τις προτιμήσεις, το ιστορικό εγκαταστάσεων και τα μόνιμα δεδομένα σας και θα χρησιμοποιήσει τη νέα θέση μετά την επανεκκίνηση. Ο προηγούμενος φάκελος δεδομένων διατηρείται ως αντίγραφο ασφαλείας. Οι προσωρινές μνήμες δημιουργούνται ξανά. Δεν μετακινούνται εγκατεστημένες εφαρμογές τρίτων.¦Elige una carpeta principal. OpenCrate creará una subcarpeta OpenCrate, copiará y verificará tus preferencias, el historial de instalaciones y los datos persistentes, y usará la nueva ubicación tras reiniciar. La carpeta de datos anterior se conserva como copia de seguridad. Las cachés temporales se vuelven a crear. Esto no mueve las aplicaciones de terceros instaladas.
+582¦Επιλογή προορισμού¦Elegir destino
+583¦Επιλέξτε φάκελο προορισμού…¦Elige una carpeta de destino…
+584¦Η μετακίνηση ακυρώθηκε. Τα υπάρχοντα δεδομένα δεν άλλαξαν.¦Movimiento cancelado. Los datos actuales no cambiaron.
+585¦Τα τοπικά δεδομένα αντιγράφηκαν και επαληθεύτηκαν. Επανεκκίνηση του OpenCrate…¦Datos locales copiados y verificados. Reiniciando OpenCrate…
+586¦Δεν ήταν δυνατή η αποθήκευση της αποδοχής κινδύνου επανεκκίνησης.¦No se pudo guardar el consentimiento del riesgo de reinicio.
+587¦Η ενέργεια απέτυχε: {0}¦La acción falló: {0}
+588¦Το OpenCrate δεν μπόρεσε να ξεκινήσει: {0}¦OpenCrate no pudo iniciarse: {0}
+589¦Η αποθηκευμένη θέση δεδομένων του OpenCrate δεν είναι έγκυρη. Θα χρησιμοποιηθεί η προεπιλεγμένη θέση.¦La ubicación de datos guardada de OpenCrate no es válida. Se usará la ubicación predeterminada.
+590¦¦
+591¦Στην αποθηκευμένη θέση λείπει ο δείκτης ιδιοκτησίας του OpenCrate. Θα χρησιμοποιηθεί ο προεπιλεγμένος φάκελος δεδομένων.¦A la ubicación guardada le falta el marcador de propiedad de OpenCrate. Se usará la carpeta de datos predeterminada.
+592¦Δεν ήταν δυνατό να ανοίξει η αποθηκευμένη θέση δεδομένων: {0}. Το OpenCrate θα χρησιμοποιήσει τον προεπιλεγμένο φάκελο δεδομένων.¦No se pudo abrir la ubicación de datos guardada: {0}. OpenCrate usará su carpeta de datos predeterminada.
+593¦Το αρχείο δεδομένων του OpenCrate δεν περιέχει αντικείμενο ρυθμίσεων.¦El archivo de datos de OpenCrate no contiene un objeto de ajustes.
+594¦Το αίτημα απορρίφθηκε: δεν προήλθε από το περιβάλλον του OpenCrate.¦Solicitud rechazada: no procede de la interfaz de OpenCrate.
+595¦Ακυρώθηκε πριν ξεκινήσει η διεργασία.¦Cancelado antes de que empezara el proceso.
+596¦Η λήψη του προγράμματος εγκατάστασης δεν έδειξε πρόοδο για {0} λεπτά. Η πηγή λήψης μπορεί να είναι αργή ή να μην αποκρίνεται. Ελέγξτε τη σύνδεσή σας ή χρησιμοποιήστε τη σελίδα λήψης του εκδότη και δοκιμάστε ξανά.¦La descarga del instalador no mostró progreso durante {0} minutos. Puede que la fuente sea lenta o no responda. Revisa tu conexión o usa la página de descarga del editor y vuelve a intentarlo.
+597¦Η διεργασία έληξε λόγω χρόνου.¦El proceso superó el tiempo de espera.
+598¦Ζητήθηκε ακύρωση· η διεργασία σταμάτησε.¦Cancelación solicitada; el proceso se detuvo.
+599¦Η διεργασία τερμάτισε με κωδικό {0}.¦El proceso terminó con el código {0}.
+600¦Μη έγκυρη αναφορά λειτουργίας.¦Referencia de operación no válida.
+601¦Ζητήθηκε ακύρωση λήψης. Το μερικό πρόγραμμα εγκατάστασης θα διαγραφεί.¦Cancelación de la descarga solicitada. Se borrará el instalador parcial.
+602¦Η ακύρωση καταγράφηκε. Η ουρά θα σταματήσει πριν από το επόμενο στοιχείο.¦Cancelación registrada. La cola se detendrá antes del siguiente elemento.
+603¦Ζητήθηκε ακύρωση. Το τρέχον πρόγραμμα εγκατάστασης μπορεί να έχει αλλάξει εν μέρει την εφαρμογή.¦Cancelación solicitada. Puede que el instalador actual haya cambiado parcialmente la aplicación.
+604¦Απαιτείται το Windows PowerShell.¦Se requiere Windows PowerShell.
+605¦Ο έλεγχος της διεύθυνσης του προγράμματος εγκατάστασης ακυρώθηκε.¦Comprobación de la URL del instalador cancelada.
+606¦Δεν ήταν δυνατή η ανάλυση της διεύθυνσης του προγράμματος εγκατάστασης για έλεγχο προσβασιμότητας.¦No se pudo interpretar la URL del instalador para comprobar si está disponible.
+607¦Η διεύθυνση του προγράμματος εγκατάστασης δεν είναι HTTPS· τη λήψη θα χειριστεί το WinGet.¦La URL del instalador no es HTTPS; WinGet se encargará de la descarga.
+608¦Η διεύθυνση του προγράμματος εγκατάστασης επέστρεψε πάρα πολλές ανακατευθύνσεις.¦La URL del instalador devolvió demasiadas redirecciones.
+609¦Ο διακομιστής ανακατεύθυνε χωρίς να δείξει προορισμό στο αίτημα HEAD.¦El servidor redirigió sin indicar un destino a la solicitud HEAD.
+610¦Δεν ήταν δυνατή η ανάλυση του προορισμού ανακατεύθυνσης.¦No se pudo interpretar el destino de la redirección.
+611¦Η διεύθυνση του προγράμματος εγκατάστασης απάντησε με HTTP {0}.¦La URL del instalador respondió con HTTP {0}.
+612¦Ο διακομιστής δεν επιτρέπει αυτόν τον προέλεγχο HEAD (HTTP {0})· το WinGet θα επιχειρήσει κανονικά την επαληθευμένη λήψη.¦El servidor no permite esta comprobación previa HEAD (HTTP {0}); WinGet intentará igualmente la descarga verificada.
+613¦Η διεύθυνση εγκατάστασης του μανιφέστου WinGet επέστρεψε HTTP {0}· η λήψη του πακέτου μπορεί να λείπει ή να έχει καταργηθεί.¦La URL del instalador del manifiesto de WinGet devolvió HTTP {0}; puede que la descarga del paquete falte o esté obsoleta.
+614¦Ο διακομιστής του προγράμματος εγκατάστασης επέστρεψε HTTP {0}· μπορεί να είναι προσωρινά μη διαθέσιμος.¦El servidor del instalador devolvió HTTP {0}; puede que no esté disponible temporalmente.
+615¦Ο διακομιστής του προγράμματος εγκατάστασης επέστρεψε HTTP {0}.¦El servidor del instalador devolvió HTTP {0}.
+616¦Ο προέλεγχος της διεύθυνσης του προγράμματος εγκατάστασης έληξε λόγω χρόνου.¦La comprobación previa de la URL del instalador superó el tiempo de espera.
+617¦Πρόγραμμα εγκατάστασης qBittorrent¦Instalador de qBittorrent
+618¦Η λήψη ακυρώθηκε. Το μερικό πρόγραμμα εγκατάστασης απορρίφθηκε.¦Descarga cancelada. Se descartó el instalador parcial.
+619¦Η επαληθευμένη λήψη του προγράμματος εγκατάστασης ξεπέρασε τα 45 λεπτά.¦La descarga verificada del instalador superó los 45 minutos.
+620¦Ακυρώθηκε πριν ξεκινήσει η λήψη.¦Cancelado antes de que empezara la descarga.
+621¦Η επαληθευμένη διεύθυνση του προγράμματος εγκατάστασης δεν είναι έγκυρη.¦La URL verificada del instalador no es válida.
+622¦Η λήψη από το SourceForge επέστρεψε πάρα πολλές ανακατευθύνσεις.¦La descarga de SourceForge devolvió demasiadas redirecciones.
+623¦¦
+624¦Το SourceForge επέστρεψε HTTP {0} χωρίς προορισμό ανακατεύθυνσης.¦SourceForge devolvió HTTP {0} sin destino de redirección.
+625¦Το SourceForge επέστρεψε μη έγκυρη διεύθυνση ανακατεύθυνσης.¦SourceForge devolvió una URL de redirección no válida.
+626¦Το SourceForge επέστρεψε HTTP {0} κατά τη λήψη του προγράμματος εγκατάστασης.¦SourceForge devolvió HTTP {0} al descargar el instalador.
+627¦Το SourceForge επέστρεψε ιστοσελίδα αντί για το αρχείο εγκατάστασης.¦SourceForge devolvió una página web en lugar del archivo del instalador.
+628¦Ο διακομιστής ανέφερε απρόσμενο μέγεθος αρχείου ({0} byte).¦El servidor indicó un tamaño de archivo inesperado ({0} bytes).
+629¦Δεν ήταν δυνατή η δημιουργία του προσωρινού αρχείου εγκατάστασης: {0}¦No se pudo crear el archivo temporal del instalador: {0}
+630¦Δεν ήταν δυνατή η αποθήκευση του προγράμματος εγκατάστασης: {0}¦No se pudo guardar el instalador: {0}
+631¦Η λήψη από το SourceForge απέτυχε: {0}¦Falló la descarga de SourceForge: {0}
+632¦Το αρχείο που κατέβηκε ξεπέρασε το όριο ασφαλείας των {0} KB.¦El archivo descargado superó el límite de seguridad de {0} KB.
+633¦άγνωστο μέγεθος¦tamaño desconocido
+634¦Λήψη {0}: {1} MB / {2}{3}¦Descargando {0}: {1} MB / {2}{3}
+635¦Η επαλήθευση SHA-256 του αρχείου απέτυχε. Αναμενόταν {0}· ελήφθη {1}. Το αρχείο διαγράφηκε.¦Falló la verificación SHA-256 del archivo descargado. Se esperaba {0}; se recibió {1}. El archivo se eliminó.
+636¦Το {0} κατέβηκε και επαληθεύτηκε με SHA-256.¦{0} descargado y verificado con SHA-256.
+637¦Δεν ελήφθησαν δεδομένα από το SourceForge για {0} λεπτά.¦No se recibieron datos de SourceForge durante {0} minutos.
+638¦Η λήψη του κλειδιού υπογραφής του qBittorrent ακυρώθηκε.¦Descarga de la clave de firma de qBittorrent cancelada.
+639¦Η διεύθυνση του κλειδιού υπογραφής του qBittorrent δεν είναι έγκυρη.¦La URL de la clave de firma de qBittorrent no es válida.
+640¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent επέστρεψε πάρα πολλές ανακατευθύνσεις.¦El servidor de la clave de firma de qBittorrent devolvió demasiadas redirecciones.
+641¦¦
+642¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent ανακατεύθυνε χωρίς προορισμό.¦El servidor de la clave de firma de qBittorrent redirigió sin destino.
+643¦Η ανακατεύθυνση του κλειδιού υπογραφής του qBittorrent δεν ήταν έγκυρη.¦La redirección de la clave de firma de qBittorrent no era válida.
+644¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent επέστρεψε HTTP {0}.¦El servidor de la clave de firma de qBittorrent devolvió HTTP {0}.
+645¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent επέστρεψε ιστοσελίδα αντί για δημόσιο κλειδί.¦El servidor de la clave de firma de qBittorrent devolvió una página web en lugar de una clave pública.
+646¦Το δημόσιο κλειδί του qBittorrent ξεπέρασε το όριο των 64 KB.¦La clave pública de qBittorrent superó el límite de 64 KB.
+647¦Δεν ήταν δυνατή η ανάγνωση του δημόσιου κλειδιού του qBittorrent: {0}¦No se pudo leer la clave pública de qBittorrent: {0}
+648¦Το αίτημα για το κλειδί υπογραφής του qBittorrent έληξε λόγω χρόνου.¦La solicitud de la clave de firma de qBittorrent superó el tiempo de espera.
+649¦Δεν ήταν δυνατή η λήψη του δημόσιου κλειδιού του qBittorrent: {0}¦No se pudo descargar la clave pública de qBittorrent: {0}
+650¦Αποσπασμένη υπογραφή PGP του qBittorrent¦Firma PGP separada de qBittorrent
+651¦Το αποτύπωμα του κλειδιού υπογραφής του qBittorrent δεν ταιριάζει. Αναμενόταν {0}· ελήφθη {1}. Το πρόγραμμα εγκατάστασης δεν εκκινήθηκε.¦La huella de la clave de firma de qBittorrent no coincide. Se esperaba {0}; se recibió {1}. El instalador no se ejecutó.
+652¦Το πρόγραμμα εγκατάστασης του qBittorrent δεν είχε επαληθεύσιμη αποσπασμένη υπογραφή PGP.¦El instalador de qBittorrent no tenía una firma PGP separada verificable.
+653¦Η αποσπασμένη υπογραφή PGP του qBittorrent επαληθεύτηκε με το καθορισμένο αποτύπωμα κλειδιού.¦La firma PGP separada de qBittorrent se verificó con la huella de clave fijada.
+654¦Η επαλήθευση της υπογραφής PGP του qBittorrent απέτυχε: {0}. Το πρόγραμμα εγκατάστασης δεν εκκινήθηκε.¦Falló la verificación de la firma PGP de qBittorrent: {0}. El instalador no se ejecutó.
+655¦Άγνωστο σφάλμα επαλήθευσης.¦Error de verificación desconocido.
+656¦Το OpenCrate κατεβάζει το qBittorrent {0} από τον επίσημο φάκελο εκδόσεων στο SourceForge. Πριν από την εκκίνηση θα ελεγχθούν το SHA-256 και η αποσπασμένη υπογραφή PGP.¦OpenCrate está descargando qBittorrent {0} desde la carpeta oficial de versiones en SourceForge. Antes de ejecutarlo se comprobarán el SHA-256 y la firma PGP separada.
+657¦Η υπογραφή PGP επαληθεύτηκε ({0}· SHA-256 υπογραφής {1}). Εκκίνηση του {2} του qBittorrent…¦Firma PGP verificada ({0}; SHA-256 de la firma {1}). Iniciando el {2} de qBittorrent…
+658¦προγράμματος ανάκτησης¦instalador de recuperación
+659¦προγράμματος ενημέρωσης¦instalador de actualización
+660¦Το OpenCrate κατεβάζει το επίσημο qBittorrent {0}. Πριν από την εκκίνηση, το καθορισμένο SHA-256 και η αποσπασμένη υπογραφή PGP θα επαληθευτούν με το αποτύπωμα {1}.¦OpenCrate está descargando qBittorrent {0} oficial. Antes de ejecutarlo, el SHA-256 fijado y la firma PGP separada se verificarán con la huella {1}.
+661¦Η υπογραφή PGP επαληθεύτηκε ({0}· SHA-256 υπογραφής {1}). Εκκίνηση του προγράμματος εγκατάστασης του qBittorrent…¦Firma PGP verificada ({0}; SHA-256 de la firma {1}). Iniciando el instalador de qBittorrent…
+662¦Το πρόγραμμα εγκατάστασης του {0} ολοκληρώθηκε μετά την επαλήθευση SHA-256 και υπογραφής PGP.¦El instalador de {0} terminó tras verificar el SHA-256 y la firma PGP.
+663¦Η επαληθευμένη λήψη ή εγκατάσταση απέτυχε.¦Falló la descarga verificada o la instalación.
+664¦Αυτή η λειτουργία είναι προς το παρόν διαθέσιμη μόνο στα Windows.¦Esta función por ahora solo está disponible en Windows.
+665¦Η εγκατάσταση ολοκληρώθηκε, αλλά το OpenCrate δεν μπόρεσε να την αποθηκεύσει στο τοπικό ιστορικό: {0}¦La instalación terminó, pero OpenCrate no pudo guardarla en el historial local: {0}

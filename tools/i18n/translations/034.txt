@@ -1,0 +1,51 @@
+2978¦OpenCrate 1.5.4¦OpenCrate 1.5.4
+2979¦Ctrl F¦Ctrl F
+2980¦🛡 Το OpenCrate εκτελείται ως διαχειριστής, οπότε οι αλλαγές διαχειριστή εφαρμόζονται αμέσως χωρίς ερώτηση από τα Windows.¦🛡 OpenCrate se está ejecutando como administrador, así que los cambios de administrador se aplican al momento, sin aviso de Windows.
+2981¦ΔΙΕΠΑΦΗ¦INTERFAZ
+2982¦Εμφάνιση αναδυόμενων μηνυμάτων¦Mostrar mensajes emergentes
+2983¦Μικρά μηνύματα στην κάτω δεξιά γωνία, όπως «Το Firefox προστέθηκε στο σχέδιό σας». Όταν είναι απενεργοποιημένα, οι επιβεβαιώσεις κρύβονται· οι προειδοποιήσεις και τα σφάλματα εμφανίζονται κανονικά, ώστε να ξέρετε πότε κάτι δεν λειτούργησε. Προεπιλογή: ενεργό.¦Pequeños mensajes en la esquina inferior derecha, como «Firefox añadido a tu plan». Si se desactivan, las confirmaciones se ocultan; los avisos y errores siguen apareciendo para que sepas cuándo algo no ha funcionado. Predeterminado: activado.
+2984¦Συντομεύσεις πληκτρολογίου¦Atajos de teclado
+2985¦Κάντε κλικ σε μια συντόμευση και πατήστε τον νέο συνδυασμό πλήκτρων. Χρησιμοποιήστε Ctrl ή Alt με ένα πλήκτρο, ή ένα πλήκτρο λειτουργίας (F1–F12). Πατήστε Backspace για να απενεργοποιήσετε μια συντόμευση ή Esc για ακύρωση.¦Haz clic en un atajo y pulsa la nueva combinación de teclas. Usa Ctrl o Alt con una tecla, o una tecla de función (F1–F12). Pulsa Retroceso para desactivar un atajo o Esc para cancelar.
+2986¦Επαναφορά προεπιλογών¦Restablecer valores predeterminados
+2987¦Δείτε ξανά τη σύντομη περιήγηση στο OpenCrate. Δεν ξεκινά ποτέ αυτόματα μετά την πρώτη εκκίνηση και μπορείτε να την παραλείψετε σε οποιοδήποτε βήμα.¦Vuelve a ver el breve recorrido por OpenCrate. Nunca se inicia automáticamente después del primer arranque y puedes saltarlo en cualquier paso.
+2988¦Προβολή οδηγού ↗¦Ver la guía ↗
+2989¦Μετάβαση στην Εξερεύνηση εργαλείων¦Ir a Explorar herramientas
+2990¦Μετάβαση στη Βελτιστοποίηση Windows¦Ir a Optimización de Windows
+2991¦Μετάβαση στη Δωρεάν & ανοιχτή βιβλιοθήκη¦Ir a la Biblioteca gratuita y abierta
+2992¦Μετάβαση στους Οδηγούς¦Ir a Guías y aprendizaje
+2993¦Άνοιγμα Ρυθμίσεων¦Abrir Ajustes
+2994¦Ctrl+Comma¦Ctrl+Comma
+2995¦Εμφάνιση ή απόκρυψη του σχεδίου εγκατάστασης¦Mostrar u ocultar el plan de instalación
+2996¦Επιλογές εγκατάστασης για το σχέδιο¦Elegir opciones de instalación del plan
+2997¦Ctrl+Enter¦Ctrl+Enter
+2998¦Comma¦Comma
+2999¦Period¦Period
+3000¦Slash¦Slash
+3001¦Space¦Space
+3002¦Αλλαγή συντόμευσης για {0}¦Cambiar el atajo de {0}
+3003¦Πατήστε πλήκτρα…¦Pulsa las teclas…
+3004¦Δεν ήταν δυνατή η αποθήκευση της συντόμευσης.¦No se pudo guardar el atajo.
+3005¦Control¦Control
+3006¦Shift¦Shift
+3007¦Alt¦Alt
+3008¦Meta¦Meta
+3009¦Backspace¦Backspace
+3010¦Delete¦Delete
+3011¦Το {0} χρησιμοποιείται ήδη για «{1}».¦{0} ya se usa para «{1}».
+3012¦ΑΝΑΖΗΤΗΣΗ¦BÚSQUEDA
+3013¦Αναζήτηση σε όλα¦Busca en todo
+3014¦Αναζητήστε εφαρμογές, εκδότες, ετικέτες, συνοδευτικές επιλογές και το ιστορικό σας. Πατήστε {0} από οπουδήποτε για να έρθετε κατευθείαν εδώ.¦Busca aplicaciones, editores, etiquetas, sugerencias complementarias y tu historial. Pulsa {0} desde cualquier lugar para venir directamente aquí.
+3015¦Το σχέδιο εγκατάστασής σας¦Tu plan de instalación
+3016¦Οι εφαρμογές που προσθέτετε συγκεντρώνονται εδώ. Αφαιρέστε μία με το ×, αδειάστε όλη τη λίστα με την Αφαίρεση όλων και επιλέξτε ρυθμίσεις εγκατάστασης όταν είστε έτοιμοι.¦Las aplicaciones que añades se reúnen aquí. Quita una con su ×, vacía toda la lista con Quitar todo y elige las opciones de instalación cuando estés listo.
+3017¦Τρεις ενότητες βελτιστοποίησης¦Tres secciones de optimización
+3018¦Ο Καθαρισμός & απελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις & εφαρμογές και η Προσαρμογή προτιμήσεων έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν έγκριση από τα Windows μία φορά ανά ομάδα και οι αναστρέψιμες ρυθμίσεις μπορούν να αναιρεθούν.¦Limpiar y liberar espacio, Ajustes y aplicaciones opcionales y Personalizar preferencias tienen cada una su propia pestaña. Los cambios que requieren permisos de administrador piden aprobación a Windows una vez por lote, y los ajustes reversibles se pueden deshacer.
+3019¦Εμφάνιση¦Apariencia
+3020¦Ορίστε θέμα, διάταξη, κλίμακα, μέγεθος κειμένου, αποστάσεις και γλώσσα. Οι αλλαγές εμφάνισης παραμένουν σε αναμονή μέχρι να τις αποθηκεύσετε.¦Configura el tema, el diseño, la escala, el tamaño del texto, el espaciado y el idioma. Los cambios de apariencia quedan pendientes hasta que los guardes.
+3021¦Συντομεύσεις και αναδυόμενα μηνύματα¦Atajos y mensajes emergentes
+3022¦Αλλάξτε οποιαδήποτε συντόμευση πληκτρολογίου εδώ και ενεργοποιήστε ή απενεργοποιήστε τα μικρά αναδυόμενα μηνύματα στη γωνία.¦Cambia aquí cualquier atajo de teclado y activa o desactiva los pequeños mensajes emergentes de la esquina.
+3023¦ΒΟΗΘΕΙΑ & ΚΟΙΝΟΤΗΤΑ¦AYUDA Y COMUNIDAD
+3024¦Επιστρέψτε όποτε θέλετε¦Vuelve cuando quieras
+3025¦Δείτε ξανά αυτόν τον οδηγό από το Σχετικά με το OpenCrate. Εκεί θα βρείτε επίσης το αποθετήριο GitHub και την κοινότητα Discord για ερωτήσεις και προτάσεις εργαλείων.¦Vuelve a ver esta guía desde Acerca de OpenCrate. Allí también encontrarás el repositorio de GitHub y la comunidad de Discord para preguntas y sugerencias de herramientas.
+3026¦Τα αναδυόμενα μηνύματα είναι ενεργά.¦Los mensajes emergentes están activados.
+3027¦OpenCrate/1.5.4 (verified qBittorrent package download)¦OpenCrate/1.5.4 (verified qBittorrent package download)
+3028¦OpenCrate/1.5.4 (qBittorrent signing-key verification)¦OpenCrate/1.5.4 (qBittorrent signing-key verification)

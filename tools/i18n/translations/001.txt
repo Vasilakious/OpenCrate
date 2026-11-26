@@ -1,0 +1,149 @@
+1¦OpenCrate 1.3.1¦OpenCrate 1.3.1
+2¦¦
+3¦ΤΟ PC ΣΑΣ, ΣΩΣΤΑ ΡΥΘΜΙΣΜΕΝΟ¦TU PC, BIEN CONFIGURADO
+4¦ΧΩΡΟΣ ΕΡΓΑΣΙΑΣ¦ESPACIO DE TRABAJO
+5¦Εξερεύνηση εργαλείων¦Explorar herramientas
+6¦Βελτιστοποίηση Windows¦Ajustes de Windows
+7¦Δωρεάν & ανοιχτή βιβλιοθήκη¦Biblioteca libre y abierta
+8¦Οδηγοί & μάθηση¦Guías y aprendizaje
+9¦Ρυθμίσεις¦Configuración
+10¦Σχετικά με το OpenCrate¦Acerca de OpenCrate
+11¦Κοινότητα Discord¦Comunidad de Discord
+12¦ΓΡΗΓΟΡΑ ΠΡΟΦΙΛ¦PERFILES RÁPIDOS
+13¦¦
+14¦ΕΞΕΡΕΥΝΗΣΗ ΕΡΓΑΛΕΙΩΝ¦EXPLORAR HERRAMIENTAS
+15¦Σάρωση εγκατεστημένων εφαρμογών…¦Analizando aplicaciones instaladas…
+16¦Σχέδιο εγκατάστασης¦Plan de instalación
+17¦Έλεγχος προγράμματος εγκατάστασης…¦Comprobando el instalador…
+18¦Εξερεύνηση¦Explorar
+19¦Περιηγηθείτε σε έναν επιμελημένο κατάλογο εργαλείων για Windows.¦Explora un catálogo seleccionado de herramientas para Windows.
+20¦Πώς λειτουργεί¦Cómo funciona
+21¦¦
+22¦Σάρωση αυτού του PC…¦Analizando este PC…
+23¦Η κατάσταση εγκατάστασης και οι εκδόσεις ενδέχεται να μην είναι ενημερωμένες μέχρι να ολοκληρωθεί η σάρωση.¦Es posible que el estado de instalación y las versiones no estén actualizados hasta que termine el análisis.
+24¦Νέα σάρωση ↻¦Analizar de nuevo ↻
+25¦Έλεγχος για ενημερώσεις¦Buscar actualizaciones
+26¦Ενημέρωση όλων των διαθέσιμων¦Actualizar todas las disponibles
+27¦Εκτελέστε μια σάρωση για να δημιουργηθεί η λίστα εγκατεστημένων εφαρμογών.¦Ejecuta un análisis para crear tu inventario de aplicaciones instaladas.
+28¦Δεν βρέθηκαν εργαλεία¦No se encontraron herramientas
+29¦Δοκιμάστε άλλον όρο αναζήτησης ή άλλη κατηγορία.¦Prueba con otro término de búsqueda u otra categoría.
+30¦Καθαρισμός φίλτρων¦Borrar filtros
+31¦Ιστορικό εγκαταστάσεων¦Historial de instalaciones
+32¦Ανανέωση ↻¦Actualizar ↻
+33¦Δεν υπάρχουν ακόμη ομάδες εγκατάστασης του OpenCrate.¦Todavía no hay grupos de instalación de OpenCrate.
+34¦Το ιστορικό αποθηκεύεται τοπικά στο προφίλ χρήστη των Windows. Καταγράφει τις προσπάθειες εγκατάστασης του OpenCrate, όχι πλήρες αρχείο όλου του λογισμικού του PC.¦El historial se guarda localmente en tu perfil de usuario de Windows. Registra los intentos de instalación de OpenCrate, no un registro completo de todo el software del PC.
+35¦Επιλέξτε μεμονωμένες προτιμήσεις Windows σε επίπεδο χρήστη και προαιρετικές ενσωματωμένες εφαρμογές. Τίποτα δεν αλλάζει μέχρι να επιλέξετε ένα στοιχείο και να πατήσετε Εφαρμογή επιλεγμένων.¦Elige preferencias de Windows a nivel de usuario y aplicaciones integradas opcionales. No cambia nada hasta que selecciones un elemento y pulses Aplicar seleccionados.
+36¦Πριν από την εφαρμογή¦Antes de aplicar
+37¦Οι αναστρέψιμες προτιμήσεις αποθηκεύουν τις προηγούμενες τιμές μητρώου και εμφανίζουν ενέργεια Αναίρεσης. Οι αφαιρέσεις ενσωματωμένων εφαρμογών αφορούν μόνο τον τρέχοντα χρήστη των Windows και πρέπει να επανεγκατασταθούν ξεχωριστά. Το OpenCrate δεν απενεργοποιεί το Windows Update, το Microsoft Defender, το τείχος προστασίας ή βασικές υπηρεσίες των Windows. Δημιουργήστε σημείο επαναφοράς πριν εφαρμόσετε αλλαγές.¦Las preferencias reversibles guardan sus valores anteriores del registro y muestran la acción Deshacer. La eliminación de aplicaciones integradas afecta solo al usuario actual de Windows y deben reinstalarse por separado. OpenCrate no desactiva Windows Update, Microsoft Defender, el firewall ni servicios básicos de Windows. Crea un punto de restauración antes de aplicar cambios.
+38¦Επιλογή όλων¦Seleccionar todo
+39¦Απαλοιφή επιλογής¦Borrar selección
+40¦Εφαρμογή επιλεγμένων αλλαγών¦Aplicar cambios seleccionados
+41¦Φόρτωση διαθέσιμων επιλογών…¦Cargando opciones disponibles…
+42¦Βρείτε βιβλία κοινού κτήματος, μέσα με ανοιχτή άδεια, έργα ανοιχτού κώδικα και λήψεις από τους εκδότες. Ελέγχετε πάντα τους όρους κάθε στοιχείου.¦Encuentra libros de dominio público, contenido con licencia abierta, proyectos de código abierto y descargas alojadas por sus editores. Revisa siempre las condiciones de cada elemento.
+43¦ΕΠΙΜΕΛΗΜΕΝΟΙ ΠΡΟΟΡΙΣΜΟΙ¦DESTINOS SELECCIONADOS
+44¦Το «δωρεάν» δεν είναι μία άδεια.¦«Gratis» no es una sola licencia.
+45¦Μηδενική τιμή δεν σημαίνει αυτόματα άδεια αντιγραφής, τροποποίησης ή αναδιανομής. Ελέγξτε τους όρους κάθε πηγής.¦Un precio cero no concede automáticamente permiso para copiar, modificar o redistribuir. Revisa las condiciones de cada fuente.
+46¦Οδηγοί¦Guías
+47¦Σύντομοι, πρακτικοί οδηγοί για ρύθμιση Windows, ιδιωτικότητα, νόμιμη κοινή χρήση αρχείων και συντήρηση λογισμικού.¦Guías breves y prácticas sobre configuración de Windows, privacidad, intercambio legal de archivos y mantenimiento de software.
+48¦Επιλέξτε έναν οδηγό για να ξεκινήσετε¦Elige una guía para empezar
+49¦Κάθε οδηγός είναι σχεδιασμένος να είναι χρήσιμος χωρίς να προϋποθέτει ότι γνωρίζετε ήδη την ορολογία.¦Cada guía está pensada para ser útil sin dar por hecho que ya conoces la jerga.
+50¦Προσαρμόστε το περιβάλλον, τη γλώσσα, τη συμπεριφορά εκκίνησης και τους ελέγχους εκδόσεων του OpenCrate.¦Ajusta la interfaz, el idioma, el comportamiento al iniciar y las comprobaciones de versiones de OpenCrate.
+51¦Όλες οι ρυθμίσεις εμφάνισης έχουν αποθηκευτεί.¦Todos los ajustes de apariencia están guardados.
+52¦Οι αλλαγές παραμένουν σε αναμονή μέχρι να τις αποθηκεύσετε.¦Los cambios quedan pendientes hasta que los guardes.
+53¦Απόρριψη¦Descartar
+54¦Αποθήκευση αλλαγών¦Guardar cambios
+55¦Καμία ρύθμιση δεν ταιριάζει με την αναζήτησή σας.¦Ningún ajuste coincide con tu búsqueda.
+56¦ΒΟΗΘΕΙΑ & ΚΑΘΟΔΗΓΗΣΗ¦AYUDA Y ORIENTACIÓN
+57¦Σύντομος οδηγός καλωσορίσματος¦Guía rápida de bienvenida
+58¦Δείτε ξανά τη σύντομη περιήγηση μία φορά. Δεν θα εκτελείται αυτόματα σε κάθε εκκίνηση. Μπορείτε να την παραλείψετε σε οποιοδήποτε βήμα.¦Vuelve a ver el recorrido breve una vez. No se ejecutará automáticamente en cada inicio. Puedes omitirlo en cualquier paso.
+59¦Προβολή οδηγού μία φορά ↗¦Ver la guía una vez ↗
+60¦ΕΜΦΑΝΙΣΗ & ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ¦APARIENCIA Y ACCESIBILIDAD
+61¦Θέμα¦Tema
+62¦Επιλέξτε την εμφάνιση που ταιριάζει στον χώρο εργασίας σας.¦Elige el aspecto que mejor se adapte a tu espacio de trabajo.
+63¦Σκούρο (προεπιλογή)¦Oscuro (predeterminado)
+64¦Ανοιχτό¦Claro
+65¦Μεσάνυχτα / OLED¦Medianoche / OLED
+66¦Κλίμακα περιβάλλοντος¦Escala de la interfaz
+67¦Μεγεθύνετε ή σμικρύνετε ολόκληρο το περιβάλλον, μαζί με καρτέλες και χειριστήρια.¦Amplía o reduce toda la interfaz, incluidas pestañas y controles.
+68¦Μέγεθος κειμένου¦Tamaño del texto
+69¦Ρυθμίστε το μέγεθος ανάγνωσης ανεξάρτητα από τη συνολική κλίμακα.¦Ajusta el tamaño de lectura por separado de la escala general.
+70¦Μικρό¦Pequeño
+71¦Προεπιλογή¦Predeterminado
+72¦Μεγάλο¦Grande
+73¦Αποστάσεις πλοήγησης & καρτελών¦Espaciado de navegación y pestañas
+74¦Επιλέξτε συμπαγή, άνετα ή ευρύχωρα χειριστήρια.¦Elige controles compactos, cómodos o amplios.
+75¦Συμπαγές¦Compacto
+76¦Άνετο¦Cómodo
+77¦Ευρύχωρο¦Amplio
+78¦Γλώσσα περιβάλλοντος¦Idioma de la interfaz
+79¦Μεταφράζεται ολόκληρο το περιβάλλον, μαζί με περιγραφές εφαρμογών, οδηγούς και μηνύματα. Τα ονόματα προϊόντων και εκδοτών παραμένουν στην αρχική τους μορφή.¦Se traduce toda la interfaz, incluidas las descripciones de las aplicaciones, las guías y los mensajes. Los nombres de productos y editores se mantienen en su forma original.
+80¦¦
+81¦¦
+82¦ΕΝΗΜΕΡΩΣΕΙΣ & ΑΥΤΟΜΑΤΙΣΜΟΣ¦ACTUALIZACIONES Y AUTOMATIZACIÓN
+83¦Αποδοχή κινδύνου επανεκκίνησης και παράλειψη επιβεβαίωσης ανά εφαρμογή¦Aceptar el riesgo de reinicio y omitir las confirmaciones por aplicación
+84¦Όταν είναι ενεργό, το OpenCrate παραλείπει τις επιβεβαιώσεις ενημέρωσης ανά εφαρμογή. Ρωτά ακόμη μία φορά πριν από μια ομάδα ενημερώσεων· η επιλογή Ενημέρωση για μία εφαρμογή ξεκινά αμέσως την ενημέρωση. Ένας εκδότης μπορεί και πάλι να ζητήσει ή να προκαλέσει επανεκκίνηση που το OpenCrate δεν μπορεί να αποτρέψει με βεβαιότητα. Αποθηκεύστε την εργασία σας πριν από την ενημέρωση.¦Si está activado, OpenCrate omite las confirmaciones de actualización por aplicación. Sigue preguntando una vez antes de un lote de actualizaciones; elegir Actualizar en una sola aplicación inicia esa actualización de inmediato. Un editor aún puede solicitar o provocar un reinicio del equipo que OpenCrate no puede interceptar de forma fiable. Guarda tu trabajo antes de actualizar.
+85¦Έλεγχος για ενημερώσεις του OpenCrate¦Buscar actualizaciones de OpenCrate
+86¦Ελέγχει το επίσημο αποθετήριο GitHub του OpenCrate για δημοσιευμένες εκδόσεις beta και σταθερές. Όταν υπάρχει ενημέρωση, το OpenCrate ανοίγει τη σελίδα της έκδοσης για να διαβάσετε τις σημειώσεις και να κατεβάσετε το πρόγραμμα εγκατάστασης.¦Comprueba el repositorio oficial de OpenCrate en GitHub en busca de versiones beta y estables publicadas. Si hay una actualización, OpenCrate abre la página de la versión para que revises las notas y descargues el instalador.
+87¦Έτοιμο για έλεγχο των επίσημων εκδόσεων του OpenCrate στο GitHub.¦Listo para comprobar las versiones oficiales de OpenCrate en GitHub.
+88¦Έλεγχος για ενημερώσεις¦Buscar actualizaciones
+89¦Έλεγχος για ενημερώσεις κατά την εκκίνηση των Windows¦Buscar actualizaciones al iniciar Windows
+90¦Το OpenCrate ελέγχει το WinGet κατά τη σύνδεση και ρωτά αν θέλετε να ξεκινήσουν οι ενημερώσεις. Οι επιβεβαιώσεις ανά εφαρμογή μπορούν να απενεργοποιηθούν με τη ρύθμιση αποδοχής κινδύνου επανεκκίνησης παραπάνω. Προεπιλογή: ανενεργό.¦OpenCrate comprueba WinGet al iniciar sesión y pregunta si quieres empezar las actualizaciones. Las confirmaciones por aplicación se pueden desactivar con el ajuste de aceptación del riesgo de reinicio de arriba. Predeterminado: desactivado.
+91¦ΚΟΝΣΟΛΑ ΔΡΑΣΤΗΡΙΟΤΗΤΑΣ¦CONSOLA DE ACTIVIDAD
+92¦Εμφάνιση της κονσόλας δραστηριότητας¦Mostrar la consola de actividad
+93¦Εμφανίζει λεπτομερή ζωντανή έξοδο κατά την εγκατάσταση, ενημέρωση, επισκευή ή απεγκατάσταση εφαρμογών και κατά τις αλλαγές βελτιστοποίησης των Windows. Όταν είναι ανενεργή, εμφανίζεται μια συμπαγής γραμμή προόδου. Η κονσόλα μπορεί να ελαχιστοποιηθεί και να μετακινηθεί οπουδήποτε στην οθόνη από τη γραμμή τίτλου της.¦Muestra la salida detallada en directo mientras se instalan, actualizan, reparan o desinstalan aplicaciones y mientras se aplican ajustes de Windows. Si está desactivada, aparece en su lugar una barra de progreso compacta. La consola se puede minimizar y arrastrar a cualquier parte de la pantalla desde su barra de título.
+94¦ΣΥΝΤΗΡΗΣΗ¦MANTENIMIENTO
+95¦Επισκευή & έλεγχος υγείας¦Reparación y comprobación de estado
+96¦Επαληθεύει τα ενσωματωμένα αρχεία της εφαρμογής, τη σύνταξη JavaScript, την ακεραιότητα του καταλόγου, την πρόσβαση στα τοπικά δεδομένα, το περιβάλλον εκτέλεσης και τη διαθεσιμότητα του WinGet. Τα κατεστραμμένα τοπικά δεδομένα αποθηκεύονται ως αντίγραφο πριν από την επαναφορά των προεπιλογών.¦Verifica los archivos incluidos de la aplicación, la sintaxis de JavaScript, la integridad del catálogo, el acceso a los datos locales, el entorno de ejecución y la disponibilidad de WinGet. Los datos locales dañados se respaldan antes de restaurar los valores predeterminados.
+97¦Ο έλεγχος υγείας δεν έχει εκτελεστεί ακόμη.¦La comprobación de estado aún no se ha ejecutado.
+98¦Εκτέλεση ελέγχου υγείας¦Ejecutar comprobación
+99¦Επισκευή εξαρτήσεων¦Reparar dependencias
+100¦Απεγκατάσταση του OpenCrate¦Desinstalar OpenCrate
+101¦Αφαιρεί το τοπικό ιστορικό, την προσωρινή μνήμη, τα αρχεία καταγραφής και τις ρυθμίσεις του OpenCrate. Προαιρετικά διατηρεί μόνο τις προτιμήσεις σας για μελλοντική επανεγκατάσταση. Αυτό¦Elimina el historial local, la caché, los registros y los ajustes creados por OpenCrate. Opcionalmente conserva solo tus preferencias para una futura reinstalación. Esto
+102¦δεν¦no
+103¦απεγκαθιστά άλλες εφαρμογές που εγκαταστήσατε από το OpenCrate ούτε διαγράφει τους φακέλους εγκατάστασης που επιλέξατε.¦desinstala otras aplicaciones que instalaste desde OpenCrate ni elimina las carpetas de instalación que elegiste.
+104¦ΚΟΙΝΟΤΗΤΑ¦COMUNIDAD
+105¦Κοινότητα OpenCrate στο Discord¦Comunidad de OpenCrate en Discord
+106¦Γίνετε μέλος της κοινότητας για να αναφέρετε προβλήματα, να μοιραστείτε σχόλια και να προτείνετε νέο λογισμικό. Το OpenCrate δοκιμάζει πρώτα την εφαρμογή Discord για υπολογιστή και μετά το πρόγραμμα περιήγησης.¦Únete a la comunidad para informar de problemas, compartir comentarios y sugerir software nuevo. OpenCrate prueba primero la aplicación de escritorio de Discord y después tu navegador.
+107¦¦
+108¦Συμμετοχή στο Discord¦Unirse a Discord
+109¦Αντιγραφή πρόσκλησης¦Copiar invitación
+110¦ΤΟΠΙΚΑ ΔΕΔΟΜΕΝΑ¦DATOS LOCALES
+111¦Θέση τοπικών δεδομένων¦Ubicación de los datos locales
+112¦Μεταφέρετε τις προτιμήσεις, το ιστορικό εγκαταστάσεων και τα μόνιμα τοπικά δεδομένα του OpenCrate σε άλλη μονάδα ή φάκελο. Το OpenCrate αντιγράφει και επαληθεύει τα δεδομένα πριν από την αλλαγή· ο παλιός φάκελος διατηρείται ως αντίγραφο ασφαλείας. Οι προσωρινές μνήμες του προγράμματος περιήγησης δημιουργούνται ξανά αυτόματα. Επιλέξτε έναν αξιόπιστο τοπικό φάκελο· μονάδες που συγχρονίζονται στο cloud ή αφαιρούμενες μονάδες μπορεί να εκθέσουν ή να αποσυνδέσουν προσωρινά τα δεδομένα σας.¦Mueve las preferencias, el historial de instalaciones y los datos locales persistentes de OpenCrate a otra unidad o carpeta. OpenCrate copia y verifica los datos antes del cambio; la carpeta anterior se conserva como copia de seguridad. Las cachés temporales del navegador se vuelven a crear automáticamente. Elige una carpeta local de confianza; las unidades sincronizadas en la nube o extraíbles pueden exponer o desconectar temporalmente los datos de la aplicación.
+113¦¦
+114¦Τα τοπικά δεδομένα παραμένουν σε αυτό το PC εκτός αν τα μετακινήσετε.¦Los datos locales permanecen en este PC a menos que los muevas.
+115¦Μετακίνηση δεδομένων…¦Mover datos…
+116¦Η αλλαγή του φακέλου εγκατάστασης μιας υπάρχουσας εφαρμογής τρίτου είναι διαφορετική: η χειροκίνητη μετακίνηση των αρχείων της μπορεί να χαλάσει συντομεύσεις, υπηρεσίες, ενημερώσεις και αναφορές μητρώου. Χρησιμοποιήστε τη λειτουργία μετακίνησης/επισκευής της ίδιας της εφαρμογής ή επανεγκαταστήστε την στη νέα θέση.¦Cambiar la carpeta de instalación de una aplicación de terceros ya instalada es distinto: mover sus archivos manualmente puede romper accesos directos, servicios, actualizaciones y referencias del registro. Usa la función de mover o reparar de esa aplicación o reinstálala en la nueva ubicación.
+117¦Το OpenCrate βοηθά να ανακαλύψετε χρήσιμα εργαλεία, να καταλάβετε τι κάνουν, να τα εγκαταστήσετε από αξιόπιστες πηγές και να διαχειριστείτε τις υποστηριζόμενες ενημερώσεις.¦OpenCrate ayuda a descubrir herramientas útiles, entender qué hacen, instalarlas desde canales de confianza y gestionar las actualizaciones compatibles.
+118¦Πρώτα ο εκδότης¦Primero el editor
+119¦Οι εγκαταστάσεις γίνονται μέσω WinGet με ακριβή αναγνωριστικά πακέτων από τον τοπικό κατάλογο.¦Las instalaciones se delegan en WinGet con identificadores de paquete exactos del catálogo local.
+120¦Γνώση εγκατεστημένων¦Conoce tu inventario
+121¦Σαρώστε το λογισμικό που βλέπει το WinGet, ελέγξτε για ενημερώσεις και δείτε το ιστορικό εγκαταστάσεων του OpenCrate.¦Analiza el software visible para WinGet, busca actualizaciones y revisa el historial de instalaciones de OpenCrate.
+122¦Αλλαγές συστήματος μόνο με επιλογή σας¦Cambios del sistema opcionales
+123¦Οι επιλογές βελτιστοποίησης των Windows γίνονται από τον χρήστη. Οι αναστρέψιμες αλλαγές μητρώου αποθηκεύονται ως αντίγραφο· οι αφαιρέσεις εφαρμογών επισημαίνονται ξεχωριστά.¦Los ajustes de Windows los elige el usuario. Los cambios reversibles del registro se respaldan; la eliminación de aplicaciones se indica por separado.
+124¦ΕΚΔΟΣΗ¦VERSIÓN
+125¦ΠΛΑΤΦΟΡΜΑ¦PLATAFORMA
+126¦¦
+127¦ΜΗΧΑΝΙΣΜΟΣ ΕΓΚΑΤΑΣΤΑΣΗΣ¦MOTOR DE INSTALACIÓN
+128¦¦
+129¦Μείνετε σε επαφή¦Mantente en contacto
+130¦Παρακολουθήστε την ανάπτυξη, αναφέρετε προβλήματα, προτείνετε εργαλεία ή γνωρίστε άλλους χρήστες του OpenCrate.¦Sigue el desarrollo, informa de problemas, sugiere herramientas o conoce a otros usuarios de OpenCrate.
+131¦Αποθετήριο GitHub ↗¦Repositorio de GitHub ↗
+132¦Συμμετοχή στο Discord ↗¦Unirse a Discord ↗
+133¦Η ΔΙΑΜΟΡΦΩΣΗ ΣΑΣ¦TU CONFIGURACIÓN
+134¦Δημιουργήστε μια διαμόρφωση που ταιριάζει στον τρόπο που χρησιμοποιείτε το PC σας.¦Crea una configuración que se adapte a cómo usas tu PC.
+135¦Η λίστα σας είναι κενή¦Tu lista está vacía
+136¦Προσθέστε εργαλεία από τον κατάλογο για να δημιουργήσετε σχέδιο εγκατάστασης.¦Añade herramientas del catálogo para crear un plan de instalación.
+137¦ΕΠΙΛΕΓΜΕΝΑ ΕΡΓΑΛΕΙΑ¦HERRAMIENTAS SELECCIONADAS
+138¦Επιλογές εγκατάστασης →¦Elegir opciones de instalación →
+139¦Οι προσαρμοσμένες θέσεις εγκατάστασης εξαρτώνται από το πρόγραμμα εγκατάστασης κάθε πακέτου· ορισμένοι εκδότες αγνοούν τα αιτήματα θέσης.¦Las ubicaciones personalizadas dependen del instalador de cada paquete; algunos editores ignoran las solicitudes de ubicación.
+140¦ΓΡΗΓΟΡΗ ΠΕΡΙΗΓΗΣΗ · 1 ΑΠΟ 6¦RECORRIDO RÁPIDO · 1 DE 6
+141¦Βρείτε εργαλεία ανά κατηγορία¦Encuentra herramientas por categoría
+142¦Περιηγηθείτε στο λογισμικό ανάλογα με το τι θέλετε να κάνετε. Οι κατηγορίες κάνουν έναν μεγάλο κατάλογο πιο εύκολο στην εξερεύνηση.¦Explora el software según lo que quieras hacer. Las categorías facilitan recorrer un catálogo grande.
+143¦Παράλειψη οδηγού¦Omitir guía
+144¦Πίσω¦Atrás
+145¦Επόμενο →¦Siguiente →
+146¦Επιβεβαίωση ενέργειας¦Confirmar acción
+147¦Ελέγξτε αυτήν την ενέργεια.¦Revisa esta acción.
+148¦Εγκατεστημένη έκδοση¦Versión instalada
+149¦Παράλειψη¦Omitir

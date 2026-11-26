@@ -1,0 +1,3 @@
+2938¦Δείχνει τι κάνουν τα Windows (για παράδειγμα «Εφαρμογή ρυθμίσεων χρήστη») κατά τη σύνδεση ή τον τερματισμό.¦Muestra lo que está haciendo Windows (por ejemplo «Aplicando la configuración del usuario») al iniciar sesión o apagar.
+2939¦Συμβουλή: συμπεριλάβετε το «Δημιουργία σημείου επαναφοράς» για επιπλέον ασφάλεια.¦Consejo: incluye «Crear un punto de restauración» como red de seguridad adicional.
+2940¦{0} από {1} αλλαγές εφαρμόστηκαν{2}{3}.{4}¦{0} de {1} cambios aplicados{2}{3}.{4}

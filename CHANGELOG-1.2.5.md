@@ -1,0 +1,12 @@
+# OpenCrate 1.2.5 — version-aware uninstall and resilient package repair
+
+- Before a single-app Repair or Uninstall, inspect WinGet's installed-version inventory. When multiple versions are detected, allow the user to choose one exact version; Uninstall also presents a separate, explicit all-versions option.
+- Exact-version Uninstall passes `--version`. The all-versions choice first verifies the installed-version inventory, passes `--all-versions`, then rescans. If WinGet leaves side-by-side entries behind, OpenCrate attempts cleanup against each remaining exact version and verifies the final inventory before marking the package removed. If an uninstaller reports user cancellation, OpenCrate stops rather than launching additional uninstallers.
+- History records now keep the detected installed version and package source for new installs. Removing one version does not incorrectly mark the package as fully uninstalled while another version remains; history is marked removed only when the inventory confirms no matching versions remain (or the exact stored version is removed).
+- Repair targets the selected version. If the publisher's normal WinGet repair fails, OpenCrate verifies the same version is still available, then runs a forced reinstall of that exact version to reacquire the installer and restore missing program files and the registered uninstaller. It never silently substitutes the newest release.
+- If an OpenCrate-recorded per-app install directory is missing, Repair can recreate and reuse it when the package has one unambiguous installed version. The UI explicitly disables recorded-location reuse when multiple versions are selected so it cannot send an ambiguous folder mapping to the repair handler. When multiple versions exist, OpenCrate avoids guessing which folder belongs to which version. Recovery paths are rejected if they point at a drive root or inside the Windows directory.
+- qBittorrent 5.3.1 recovery continues to use the pinned SourceForge installer with SHA-256 and detached PGP signature verification before launch.
+
+## Validation boundary
+
+JavaScript syntax, version-table parsing, mocked all-versions cleanup scenarios, package metadata, HTML IDs, JSON structure, integrity hashes and ZIP structure are validated in this source build. Actual WinGet package actions, publisher installer repair/reinstall behavior, directory restoration and EXE/MSI builds still require Windows testing with the affected packages.

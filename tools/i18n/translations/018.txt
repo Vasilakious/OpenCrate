@@ -1,0 +1,140 @@
+2158¦Μια μεγάλη ψηφιακή βιβλιοθήκη. Τα δικαιώματα διαφέρουν ανά στοιχείο· ελέγξτε τη δήλωση δικαιωμάτων και την τοπική νομοθεσία πριν κατεβάσετε ή αναδιανείμετε.¦Una gran biblioteca digital. Los derechos varían según el elemento; revisa la declaración de derechos y la ley local antes de descargar o redistribuir.
+2159¦Ψηφιακό αρχείο¦Archivo digital
+2160¦Ελέγξτε τα δικαιώματα¦Revisa los derechos
+2161¦Βιβλία¦Libros
+2162¦eBooks κοινού κτήματος, κυρίως έργα των οποίων τα πνευματικά δικαιώματα έχουν λήξει στις Ηνωμένες Πολιτείες.¦Libros electrónicos de dominio público, sobre todo obras cuyos derechos de autor han expirado en Estados Unidos.
+2163¦Βιβλία κοινού κτήματος¦Libros de dominio público
+2164¦Κοινό κτήμα¦Dominio público
+2165¦Βιβλία & ήχος¦Libros y audio
+2166¦Ηχητικά βιβλία έργων κοινού κτήματος, διαβασμένα από εθελοντές.¦Audiolibros de obras de dominio público leídos por voluntarios.
+2167¦Ηχητικά βιβλία κοινού κτήματος¦Audiolibros de dominio público
+2168¦Εικόνες & ήχος¦Imágenes y audio
+2169¦Αναζητήστε μέσα με ανοιχτή άδεια ή κοινού κτήματος· ελέγχετε πάντα την άδεια και τις απαιτήσεις απόδοσης κάθε στοιχείου.¦Busca contenido con licencia abierta o de dominio público; revisa siempre la licencia y los requisitos de atribución de cada elemento.
+2170¦Αναζήτηση Creative Commons¦Búsqueda de Creative Commons
+2171¦Ανοιχτή άδεια¦Licencia abierta
+2172¦Εικόνες, ήχος & βίντεο¦Imágenes, audio y vídeo
+2173¦Αποθετήριο μέσων με άδεια ανά στοιχείο. Ακολουθήστε τους όρους απόδοσης και επαναχρησιμοποίησης κάθε αρχείου.¦Repositorio multimedia con licencias por elemento. Sigue los términos de atribución y reutilización de cada archivo.
+2174¦Ανοιχτή βιβλιοθήκη μέσων¦Biblioteca multimedia abierta
+2175¦Ταινίες & κινούμενα σχέδια¦Películas y animación
+2176¦Ανοιχτά κινηματογραφικά έργα από την κοινότητα του Blender. Ελέγξτε την άδεια κάθε παραγωγής πριν από την επαναχρησιμοποίηση.¦Proyectos de cine abiertos de la comunidad de Blender. Revisa la licencia de cada producción antes de reutilizarla.
+2177¦Ανοιχτές ταινίες¦Películas abiertas
+2178¦Ανοιχτό περιεχόμενο¦Contenido abierto
+2179¦Παιχνίδια¦Juegos
+2180¦Ανακαλύψτε δωρεάν παιχνίδια από ανεξάρτητους δημιουργούς. Δωρεάν δεν σημαίνει αυτόματα ανοιχτός κώδικας· σεβαστείτε τους όρους κάθε δημιουργού.¦Descubre juegos gratuitos de creadores independientes. Gratis no significa automáticamente código abierto; respeta las condiciones de cada creador.
+2181¦Δωρεάν παιχνίδια¦Juegos gratuitos
+2182¦Δωρεάν για παιχνίδι¦Gratis para jugar
+2183¦Υλοποίηση ανοιχτού κώδικα κλασικών μηχανών στρατηγικής πραγματικού χρόνου. Ελέγξτε τη σελίδα του έργου για υποστηριζόμενα στοιχεία και σημειώσεις άδειας.¦Reimplementación de código abierto de motores clásicos de estrategia en tiempo real. Revisa la página del proyecto para ver los recursos compatibles y las notas de licencia.
+2184¦Έργο παιχνιδιού ανοιχτού κώδικα¦Proyecto de juego de código abierto
+2185¦Ανοιχτός κώδικας¦Código abierto
+2186¦Λήψεις P2P¦Descargas P2P
+2187¦Επίσημες λήψεις torrent του Ubuntu. Καλό παράδειγμα νόμιμης διανομής BitTorrent από έναν εκδότη.¦Descargas torrent oficiales de Ubuntu. Un buen ejemplo de distribución legítima por BitTorrent por parte de un editor.
+2188¦Επίσημες λήψεις torrent¦Descargas torrent oficiales
+2189¦Πηγή εκδότη¦Fuente del editor
+2190¦Επίσημοι σύνδεσμοι torrent CD/DVD του Debian από το έργο Debian.¦Enlaces torrent oficiales de CD/DVD de Debian proporcionados por el proyecto Debian.
+2191¦Λογισμικό¦Software
+2192¦Αποθετήριο δωρεάν εφαρμογών Android ανοιχτού κώδικα. Ελέγξτε τα δικαιώματα των εφαρμογών και τα στοιχεία του αποθετηρίου.¦Repositorio de aplicaciones Android libres y de código abierto. Revisa los permisos de las aplicaciones y los detalles del repositorio.
+2193¦Αποθετήριο εφαρμογών ανοιχτού κώδικα¦Repositorio de aplicaciones de código abierto
+2194¦Λογισμικό & εργαλεία¦Software y herramientas
+2195¦Βρείτε έργα ανοιχτού κώδικα και ελέγξτε τις άδειες, τις σημειώσεις εκδόσεων και τη δραστηριότητα των συντηρητών.¦Encuentra proyectos de código abierto y revisa sus licencias, notas de versión y actividad de los mantenedores.
+2196¦Ανακάλυψη κώδικα και εκδόσεων¦Descubrimiento de código y versiones
+2197¦Πηγή προγραμματιστών¦Fuente para desarrolladores
+2198¦Μουσική¦Música
+2199¦Περιηγηθείτε σε ανεξάρτητη μουσική για δωρεάν ακρόαση και λήψη. Ελέγξτε την άδεια και τα δικαιώματα κάθε κομματιού.¦Explora música independiente gratuita para escuchar y descargar. Revisa la licencia y los permisos de cada pista.
+2200¦Βιβλιοθήκη ανεξάρτητης μουσικής¦Biblioteca de música independiente
+2201¦Ελέγξτε την άδεια κομματιού¦Revisa la licencia de la pista
+2202¦Ταινίες & ιστορία¦Películas e historia
+2203¦Εξερευνήστε ταινίες που διαθέτει η Βιβλιοθήκη του Κογκρέσου. Τα δικαιώματα διαφέρουν ανά στοιχείο· ελέγξτε τη σημείωση δικαιωμάτων πριν από επαναχρησιμοποίηση ή αναδιανομή.¦Explora películas puestas a disposición por la Biblioteca del Congreso. Los derechos varían según el elemento; revisa el aviso de derechos antes de reutilizar o redistribuir.
+2204¦Δημόσια πολιτιστική συλλογή¦Colección cultural pública
+2205¦Μεγάλη κοινότητα modding παιχνιδιών με οδηγίες, αρχεία και συλλογές ανά παιχνίδι.¦Gran comunidad de modding con instrucciones, archivos y colecciones para cada juego.
+2206¦Κόμβος mods κοινότητας¦Centro comunitario de mods
+2207¦¦
+2208¦Ανοιχτή πλατφόρμα για mods, modpacks, shaders και resource packs Minecraft.¦Plataforma abierta de mods, modpacks, shaders y paquetes de recursos de Minecraft.
+2209¦Κατάλογος έργων¦Directorio de proyectos
+2210¦Κατάλογος mods κοινότητας για υποστηριζόμενα παιχνίδια· χρησιμοποιήστε την επίσημη διαχείριση ή τις εκδόσεις στο GitHub.¦Catálogo comunitario de mods para juegos compatibles; usa el gestor oficial del proyecto o sus versiones en GitHub.
+2211¦Κατάλογος mods¦Catálogo de mods
+2212¦Οδηγός αναφοράς από την κοινότητα για συμβατότητα, διορθώσεις, ρυθμίσεις και επιδόσεις παιχνιδιών PC.¦Referencia comunitaria sobre compatibilidad, correcciones, configuración y rendimiento de juegos de PC.
+2213¦Βάση γνώσεων¦Base de conocimiento
+2214¦ΑΝΑΦΟΡΑ¦REFERENCIA
+2215¦Streaming & πολυμέσα¦Streaming y multimedia
+2216¦Επίσημο μητρώο πρόσθετων και τεκμηρίωση· ξεχωρίστε τα επίσημα πρόσθετα από τα έργα της κοινότητας.¦Registro oficial de complementos y documentación; distingue los complementos oficiales de los proyectos comunitarios.
+2217¦Επίσημος κατάλογος¦Catálogo oficial
+2218¦¦
+2219¦Εξηγεί την εγκατάσταση πρόσθετων, τα manifests και τον διαχωρισμό επίσημων και κοινοτικών πρόσθετων.¦Explica la instalación de complementos, los manifiestos y la separación entre complementos oficiales y comunitarios.
+2220¦Τεκμηρίωση¦Documentación
+2221¦ΤΕΚΜΗΡΙΩΣΗ¦DOCUMENTACIÓN
+2222¦Πρόγραμμα περιήγησης & ιδιωτικότητα¦Navegador y privacidad
+2223¦Εγκαθιστάτε επεκτάσεις από το επίσημο κατάστημα κάθε προγράμματος περιήγησης και επιβεβαιώνετε τον εκδότη πριν δώσετε δικαιώματα.¦Instala las extensiones desde la tienda oficial de cada navegador y confirma el editor antes de conceder permisos.
+2224¦Καταστήματα επεκτάσεων¦Tiendas de extensiones
+2225¦ΠΡΟΓΡΑΜΜΑ ΠΕΡΙΗΓΗΣΗΣ¦NAVEGADOR
+2226¦Ανεξάρτητοι οδηγοί για εργαλεία ιδιωτικότητας, προγράμματα περιήγησης και επιλογές ρυθμίσεων.¦Guías independientes sobre herramientas de privacidad, navegadores y opciones de configuración.
+2227¦ΙΔΙΩΤΙΚΟΤΗΤΑ¦PRIVACIDAD
+2228¦Λήψεις & εργαλεία cloud¦Descargas y herramientas en la nube
+2229¦Διαβάστε τους όρους της υπηρεσίας πριν εγγραφείτε. Χρησιμοποιείτε υπηρεσίες λήψης cloud μόνο για περιεχόμενο στο οποίο έχετε άδεια πρόσβασης.¦Lee las condiciones del servicio antes de registrarte. Usa los servicios de descarga en la nube solo con contenido al que tengas permiso de acceder.
+2230¦Αναφορά πολιτικής¦Referencia de la política
+2231¦ΝΟΜΙΜΗ ΧΡΗΣΗ¦USO LEGAL
+2232¦Anime¦Anime
+2233¦Αδειοδοτημένη υπηρεσία streaming anime· ελέγξτε περιοχή, κατάλογο και όρους συνδρομής.¦Servicio de streaming de anime con licencia; revisa la región, el catálogo y las condiciones de suscripción.
+2234¦Επίσημη υπηρεσία¦Servicio oficial
+2235¦¦
+2236¦Αθλητικά¦Deportes
+2237¦Επίσημος προορισμός βίντεο της UEFA για στιγμιότυπα και επιλεγμένο πρόγραμμα· τα δικαιώματα ζωντανής μετάδοσης διαφέρουν.¦Destino oficial de vídeo de la UEFA con resúmenes y programación seleccionada; los derechos en directo varían.
+2238¦ΑΘΛΗΤΙΚΑ¦DEPORTES
+2239¦Επίσημη συνδρομή streaming του NBA με τοπικούς αποκλεισμούς και περιορισμούς διαθεσιμότητας.¦Suscripción oficial de streaming de la NBA con bloqueos regionales y restricciones de disponibilidad.
+2240¦Επιμελημένες λίστες mods και οδηγίες εγκατάστασης. Ελέγξτε την υποστηριζόμενη έκδοση παιχνιδιού και τις προϋποθέσεις κάθε λίστας.¦Listas de mods seleccionadas e instrucciones de instalación. Revisa la versión del juego compatible y los requisitos de cada lista.
+2241¦ΛΙΣΤΕΣ MODS / ΤΕΚΜΗΡΙΩΣΗ¦LISTAS DE MODS / DOCUMENTACIÓN
+2242¦Επίσημη λήψη εκκινητή Minecraft και τεκμηρίωση modpacks.¦Descarga oficial del lanzador de Minecraft y documentación de modpacks.
+2243¦ΕΚΚΙΝΗΤΗΣ MINECRAFT¦LANZADOR DE MINECRAFT
+2244¦Ο loader mods και η τεκμηρίωση που χρησιμοποιούν πολλά mods του Stardew Valley και ροές εργασίας του Stardrop.¦El cargador de mods y la documentación que usan muchos mods de Stardew Valley y los flujos de Stardrop.
+2245¦ΠΛΑΙΣΙΟ MODDING¦FRAMEWORK DE MODDING
+2246¦Επίσημο πρόγραμμα εγκατάστασης Fabric και τεκμηρίωση για συμβατές εκδόσεις Minecraft.¦Instalador oficial de Fabric y documentación para versiones de Minecraft compatibles.
+2247¦LOADER MODS MINECRAFT¦CARGADOR DE MODS DE MINECRAFT
+2248¦Επίσημες λήψεις και τεκμηρίωση Forge· ταιριάζετε πάντα τις εκδόσεις Minecraft και mods.¦Descargas oficiales y documentación de Forge; haz coincidir siempre las versiones de Minecraft y de los mods.
+2249¦Επίσημες λήψεις και τεκμηρίωση NeoForge για υποστηριζόμενες εκδόσεις Minecraft.¦Descargas oficiales y documentación de NeoForge para versiones de Minecraft compatibles.
+2250¦Επίσημη τεκμηρίωση του πλαισίου plugins παιχνιδιών Unity, με σημειώσεις εγκατάστασης και ρύθμισης.¦Documentación oficial del framework de plugins para juegos de Unity, con notas de instalación y configuración.
+2251¦Επίσημες εκδόσεις και τεκμηρίωση του έργου για καταγραφή FPS και frametime.¦Versiones oficiales y documentación del proyecto para capturar FPS y tiempos de fotograma.
+2252¦ΕΡΓΑΛΕΙΟ ΕΠΙΔΟΣΕΩΝ¦HERRAMIENTA DE RENDIMIENTO
+2253¦Προσεκτικά μορφοποιημένα, προσβάσιμα ebooks κοινού κτήματος με ανοιχτά μεταδεδομένα και πρότυπα παραγωγής. Ελέγξτε το καθεστώς κοινού κτήματος στη χώρα σας.¦Libros electrónicos de dominio público accesibles y cuidadosamente maquetados, con metadatos abiertos y estándares de producción. Comprueba si están en dominio público en tu país.
+2254¦Ο online κατάλογος και το πρόγραμμα ελεγχόμενου ψηφιακού δανεισμού του Internet Archive. Η διαθεσιμότητα και οι όροι δανεισμού διαφέρουν ανά τίτλο και τοποθεσία.¦El catálogo en línea y el programa de préstamo digital controlado de Internet Archive. La disponibilidad y las condiciones de préstamo varían según el título y la ubicación.
+2255¦Ψηφιακή δανειστική βιβλιοθήκη¦Biblioteca de préstamo digital
+2256¦Δανεισμός¦Préstamo
+2257¦Βιβλία & ηχητικά βιβλία¦Libros y audiolibros
+2258¦Δανειστείτε ebooks και ηχητικά βιβλία από συμμετέχουσες δημόσιες βιβλιοθήκες με κάρτα βιβλιοθήκης.¦Toma prestados libros electrónicos y audiolibros de bibliotecas públicas participantes con tu carné de biblioteca.
+2259¦Δανεισμός βιβλιοθήκης¦Préstamo bibliotecario
+2260¦Κάρτα βιβλιοθήκης¦Carné de biblioteca
+2261¦Τεχνικά βιβλία¦Libros técnicos
+2262¦Δωρεάν επίσημες διαδρομές εκμάθησης, τεκμηρίωση προϊόντων και τεχνικό υλικό αναφοράς της Microsoft.¦Rutas de aprendizaje oficiales y gratuitas de Microsoft, documentación de productos y material técnico de referencia.
+2263¦Τεχνική αναφορά¦Referencia técnica
+2264¦Επίσημη τεκμηρίωση¦Documentación oficial
+2265¦Μορφές ήχου & βίντεο¦Formatos de audio y vídeo
+2266¦Παλαιότερο φίλτρο AC-3 DirectShow. Η τελευταία καταγεγραμμένη έκδοση είναι του 2013· προτιμήστε έναν συντηρούμενο αποκωδικοποιητή όπως τα LAV Filters για νέες διαμορφώσεις DirectShow.¦Filtro AC-3 DirectShow heredado. Su última versión publicada es de 2013; para configuraciones DirectShow nuevas, mejor un decodificador mantenido como LAV Filters.
+2267¦Συμβατότητα με παλαιότερα¦Compatibilidad heredada
+2268¦Παλαιό · προσοχή στη χρήση¦Heredado · úsalo con precaución
+2269¦Ανακαλύψτε επιστημονικά βιβλία με αξιολόγηση από ομοτίμους που δημοσιεύονται με ανοιχτή πρόσβαση. Το DOAB είναι υπηρεσία ανακάλυψης· ελέγξτε την άδεια και τη σελίδα του εκδότη για κάθε βιβλίο.¦Descubre libros académicos revisados por pares publicados en acceso abierto. DOAB es un servicio de descubrimiento; revisa la licencia y la página del editor de cada libro.
+2270¦Ακαδημαϊκά βιβλία ανοιχτής πρόσβασης¦Libros académicos de acceso abierto
+2271¦Ανοιχτή πρόσβαση¦Acceso abierto
+2272¦Βιβλία & εγχειρίδια¦Libros y manuales
+2273¦Δωρεάν online και PDF εγχειρίδια με ανοιχτές άδειες. Ελέγξτε την άδεια κάθε τίτλου· πολλά χρησιμοποιούν Creative Commons BY-NC-SA.¦Manuales gratuitos en línea y en PDF con licencias abiertas. Revisa la licencia de cada título; muchos usan Creative Commons BY-NC-SA.
+2274¦Εγχειρίδια με ανοιχτή άδεια¦Manuales con licencia abierta
+2275¦Δωρεάν εγχειρίδια¦Manuales gratuitos
+2276¦Βιβλία & πολιτιστικές συλλογές¦Libros y colecciones culturales
+2277¦Εξερευνήστε βιβλία και άλλο ψηφιοποιημένο υλικό πολιτιστικής κληρονομιάς από ιδρύματα σε όλη την Ευρώπη. Τα δικαιώματα επαναχρησιμοποίησης διαφέρουν ανά στοιχείο· ελέγξτε τη δήλωση δικαιωμάτων πριν το κατεβάσετε ή το επαναχρησιμοποιήσετε.¦Explora libros y otro material digitalizado del patrimonio cultural de instituciones de toda Europa. Los derechos de reutilización varían según el elemento; revisa su declaración de derechos antes de descargarlo o reutilizarlo.
+2278¦Ευρωπαϊκή ψηφιακή πολιτιστική κληρονομιά¦Patrimonio cultural digital europeo
+2279¦Μια ασφαλέστερη πρώτη ρύθμιση¦Una primera configuración más segura
+2280¦Ρυθμίστε ένα καθαρό PC με Windows χωρίς να μαζεύετε προγράμματα εγκατάστασης από τυχαίους ιστοτόπους λήψεων.¦Configura un PC con Windows limpio sin reunir instaladores de sitios de descarga cualesquiera.
+2281¦5 λεπτά¦5 min
+2282¦Χρησιμοποιήστε πρώτα το Windows Update και κάντε επανεκκίνηση αν εκκρεμούν ενημερώσεις.¦Usa primero Windows Update y reinicia si hay actualizaciones pendientes.
+2283¦Εγκαταστήστε καθημερινά εργαλεία από την επιμελημένη λίστα του OpenCrate ή απευθείας από τον επίσημο ιστότοπο του εκδότη.¦Instala las herramientas de uso diario desde la lista seleccionada de OpenCrate o directamente desde el sitio oficial del editor.
+2284¦Αφήστε ενεργά το Microsoft Defender και το SmartScreen. Μην απενεργοποιείτε εργαλεία ασφαλείας επειδή το ζητά ένας ιστότοπος λήψεων.¦Mantén activados Microsoft Defender y SmartScreen. No desactives herramientas de seguridad porque te lo pida un sitio de descargas.
+2285¦Χρησιμοποιήστε διαχειριστή κωδικών και ενεργοποιήστε τον έλεγχο ταυτότητας πολλών παραγόντων για σημαντικούς λογαριασμούς.¦Usa un gestor de contraseñas y activa la autenticación multifactor en tus cuentas importantes.
+2286¦Κρατήστε τις εφαρμογές ενημερωμένες. Αφαιρέστε λογισμικό που δεν χρησιμοποιείτε πια.¦Mantén las aplicaciones actualizadas. Quita el software que ya no uses.
+2287¦BitTorrent, με υπευθυνότητα¦BitTorrent, con responsabilidad
+2288¦Το BitTorrent είναι πρωτόκολλο διανομής. Αυτό που μετρά είναι αν έχετε άδεια να αποκτήσετε και να μοιραστείτε τα αρχεία.¦BitTorrent es un protocolo de distribución. Lo que importa es si tienes permiso para obtener y compartir los archivos.
+2289¦4 λεπτά¦4 min
+2290¦Επιλέξτε πρόγραμμα με βάση τα πλεονεκτήματα και μειονεκτήματα που αναφέρει το OpenCrate: το qBittorrent είναι ισορροπημένη, πλήρης προεπιλογή· το Transmission είναι απλούστερο· το Deluge έχει έμφαση σε πρόσθετα/daemon· το BiglyBT είναι για προχωρημένο έλεγχο· το PicoTorrent είναι λιτό.¦Elige un cliente según las ventajas e inconvenientes que indica OpenCrate: qBittorrent es una opción completa y equilibrada; Transmission es más sencillo; Deluge se orienta a complementos y servicio; BiglyBT ofrece controles avanzados; PicoTorrent es mínimo.
+2291¦Χρησιμοποιήστε torrents που παρέχει ο εκδότης του λογισμικού, ο δημιουργός ή σαφώς εξουσιοδοτημένος διανομέας. Το OpenCrate περιλαμβάνει επίσημους συνδέσμους torrent για Ubuntu και Debian.¦Usa torrents ofrecidos por el editor del software, el creador o un distribuidor claramente autorizado. OpenCrate incluye enlaces torrent oficiales de Ubuntu y Debian.
+2292¦Ελέγξτε το άθροισμα ελέγχου ή την υπογραφή του εκδότη όταν παρέχεται.¦Comprueba la suma de comprobación o la firma del editor cuando se proporcione.
+2293¦Μην εκτελείτε άγνωστα εκτελέσιμα που περιλαμβάνονται σε συμπιεσμένα αρχεία. Σαρώνετε τις λήψεις και κρατήστε ενεργές τις λειτουργίες ασφαλείας των Windows.¦No ejecutes ejecutables desconocidos incluidos en archivos comprimidos. Analiza las descargas y mantén activas las funciones de seguridad de Windows.
+2294¦Θυμηθείτε ότι πολλά προγράμματα torrent ανεβάζουν κομμάτια σε άλλους peers κατά τη λήψη· μοιραστείτε μόνο υλικό που έχετε δικαίωμα να διανέμετε.¦Recuerda que muchos clientes torrent suben fragmentos a otros pares mientras descargan; comparte solo material que tengas permiso para distribuir.
+2295¦Τι κάνει (και τι δεν κάνει) ένα VPN¦Qué hace (y qué no) una VPN
+2296¦Ένα VPN μπορεί να προστατεύσει την κίνηση σε μη αξιόπιστα δίκτυα, αλλά δεν είναι διακόπτης ανωνυμίας ούτε άδεια για παραβίαση πνευματικών δικαιωμάτων.¦Una VPN puede proteger el tráfico en redes no fiables, pero no es un interruptor de anonimato ni un permiso para infringir derechos de autor.
+2297¦Συγκρίνετε την πολιτική απορρήτου του παρόχου, τους ανεξάρτητους ελέγχους, τη δικαιοδοσία, την ιδιοκτησία και το ιστορικό περιστατικών.¦Compara la política de privacidad del proveedor, las auditorías independientes, la jurisdicción, la propiedad y su historial de incidentes.

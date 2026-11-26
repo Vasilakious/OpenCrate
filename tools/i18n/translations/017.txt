@@ -1,0 +1,126 @@
+2032¦Αποσυμπιέστε αρχεία που κατεβάσατε χειροκίνητα.¦Extrae archivos comprimidos descargados manualmente.
+2033¦Διαβάστε οδηγίες για εγκατάσταση, προφίλ, εξαρτήσεις και αντιμετώπιση προβλημάτων.¦Revisa las indicaciones de instalación, perfiles, dependencias y solución de problemas.
+2034¦ΙΣΤΟΤΟΠΟΣ ΕΡΓΟΥ¦SITIO DEL PROYECTO
+2035¦Περιηγηθείτε σε υποστηριζόμενα modpacks και πακέτα κοινότητας του Thunderstore.¦Explora modpacks compatibles y paquetes comunitarios de Thunderstore.
+2036¦Εγκαταστήστε το πλαίσιο mods για Unity όπου το απαιτεί ο οδηγός modding του παιχνιδιού.¦Instala el framework de mods de Unity cuando lo pida la guía de modding del juego.
+2037¦Εναλλακτικός loader mods για Unity σε παιχνίδια που τον υποστηρίζουν· μη συνδυάζετε loaders αν δεν το λέει ο οδηγός του παιχνιδιού.¦Cargador de mods de Unity alternativo para juegos compatibles; no mezcles cargadores salvo que lo indique la guía del juego.
+2038¦Αποσυμπιέστε και εξετάστε αρχεία mods.¦Extrae e inspecciona archivos de mods.
+2039¦Περιηγηθείτε σε mods ανά παιχνίδι και ελέγξτε εξαρτήσεις και σημειώσεις ενημερώσεων.¦Explora mods de cada juego y revisa sus dependencias y notas de actualización.
+2040¦Η επικάλυψη και ο περιορισμός ρυθμού καρέ που εγκαθίστανται συνήθως μαζί με το Afterburner.¦La superposición y el limitador de FPS que suelen instalarse junto a Afterburner.
+2041¦Μετρήστε FPS και frametime για επαναλήψιμα benchmarks.¦Mide FPS y tiempos de fotograma para pruebas repetibles.
+2042¦Συμπληρωματική παρακολούθηση αισθητήρων υλικού.¦Supervisión complementaria de sensores de hardware.
+2043¦Ξεχωριστή διαχείριση καμπυλών ανεμιστήρων για υποστηριζόμενο υλικό.¦Gestión aparte de curvas de ventilador para hardware compatible.
+2044¦Η MSI αναφέρει ότι το RTSS απαιτείται για την εμφάνιση παρακολούθησης στην οθόνη.¦MSI indica que RTSS es necesario para su visualización de supervisión en pantalla.
+2045¦ΕΠΙΣΗΜΟΣ ΟΔΗΓΟΣ¦GUÍA OFICIAL
+2046¦Ανοίξτε τον επίσημο ιστότοπο για να δείτε τα τρέχοντα πακέτα και να εγγραφείτε απευθείας· το OpenCrate δεν χειρίζεται ποτέ διαπιστευτήρια ή στοιχεία πληρωμής.¦Abre el sitio oficial para ver los planes actuales y registrarte directamente; OpenCrate nunca gestiona credenciales ni datos de pago.
+2047¦ΕΓΓΡΑΦΗ ΣΤΗΝ ΥΠΗΡΕΣΙΑ¦REGISTRO EN EL SERVICIO
+2048¦Διαβάστε τους τρέχοντες όρους πριν εγγραφείτε ή γίνετε συνδρομητές.¦Revisa las condiciones actuales antes de registrarte o suscribirte.
+2049¦ΟΡΟΙ¦CONDICIONES
+2050¦Η πολιτική απαγορεύει τη χρήση της υπηρεσίας για πρόσβαση σε υλικό που παραβιάζει δικαιώματα ή διευκόλυνσή της.¦La política prohíbe usar el servicio para acceder a material que infrinja derechos o facilitarlo.
+2051¦ΑΠΟΔΕΚΤΗ ΧΡΗΣΗ¦USO ACEPTABLE
+2052¦Προαιρετικό εργαλείο συμπιεσμένων αρχείων για νόμιμα αρχεία που κατεβάζετε και σας ανήκουν.¦Utilidad opcional de archivos comprimidos para archivos legales que descargues y te pertenezcan.
+2053¦Χρησιμοποιείται συχνά από υποστηριζόμενες λίστες mods· ακολουθήστε τη διαχείριση και τα βήματα ρύθμισης που απαιτεί η επιλεγμένη λίστα.¦Lo usan a menudo las listas de mods compatibles; sigue el gestor y los pasos que exija la lista elegida.
+2054¦Χειριστείτε βοηθητικά αρχεία και χειροκίνητες προϋποθέσεις.¦Gestiona archivos de apoyo y requisitos manuales.
+2055¦Κρατήστε αντίγραφα αποθηκεύσεων πριν αντικαταστήσετε μια μεγάλη διαμόρφωση με mods.¦Haz copia de las partidas guardadas antes de sustituir una configuración grande con mods.
+2056¦Κρατήστε οργανωμένες τις υποστηριζόμενες βιβλιοθήκες παιχνιδιών σε έναν εκκινητή.¦Mantén organizadas las bibliotecas de juegos compatibles en un solo lanzador.
+2057¦Διαβάστε προϋποθέσεις, υποστηριζόμενα παιχνίδια και οδηγίες εγκατάστασης ανά λίστα.¦Lee los requisitos, los juegos compatibles y las instrucciones de instalación de cada lista.
+2058¦ΤΕΚΜΗΡΙΩΣΗ ΕΡΓΟΥ¦DOCUMENTACIÓN DEL PROYECTO
+2059¦Εναλλακτικός εκκινητής Minecraft με πολλαπλές instances· επιλέξτε έναν εκκινητή για κάθε instance αντί να διπλασιάζετε ένα modpack.¦Lanzador alternativo de Minecraft con varias instancias; usa un lanzador por instancia en lugar de duplicar un modpack.
+2060¦Περιηγηθείτε σε υποστηριζόμενα mods, resource packs και modpacks Minecraft.¦Explora mods, paquetes de recursos y modpacks de Minecraft compatibles.
+2061¦Εναλλακτικός κατάλογος modpacks και mods για υποστηριζόμενα παιχνίδια.¦Catálogo alternativo de modpacks y mods para juegos compatibles.
+2062¦Αποσυμπιέστε χειροκίνητα αντίγραφα modpacks και αρχεία όταν χρειάζεται.¦Extrae copias manuales de modpacks y archivos cuando haga falta.
+2063¦Επίσημο πρόγραμμα εγκατάστασης και τεκμηρίωση για υποστηριζόμενες εκδόσεις Minecraft.¦Instalador oficial y documentación para versiones de Minecraft compatibles.
+2064¦LOADER MODS¦CARGADOR DE MODS
+2065¦Επίσημες λήψεις και οδηγίες συμβατότητας.¦Descargas oficiales e indicaciones de compatibilidad.
+2066¦Επίσημες λήψεις· ταιριάξτε τις εκδόσεις Minecraft, loader και mods.¦Descargas oficiales; haz coincidir las versiones de Minecraft, del cargador y de los mods.
+2067¦Αποσυμπιέστε χειροκίνητα αρχεία mods και κρατήστε αντίγραφα των αρχείων ρυθμίσεων.¦Extrae archivos de mods manuales y guarda copias de los archivos de configuración.
+2068¦Κρατήστε αντίγραφα αποθηκεύσεων Stardew Valley πριν αλλάξετε ένα μεγάλο σύνολο mods.¦Haz copia de las partidas de Stardew Valley antes de cambiar un conjunto grande de mods.
+2069¦Ο επίσημος loader mods του Stardew Valley, με πρόγραμμα εγκατάστασης και τεκμηρίωση συμβατότητας.¦Cargador de mods oficial de Stardew Valley, con instalador y documentación de compatibilidad.
+2070¦Περιηγηθείτε σε mods Stardew Valley και διαβάστε τις απαιτήσεις έκδοσης SMAPI κάθε mod.¦Explora mods de Stardew Valley y lee los requisitos de versión de SMAPI de cada uno.
+2071¦Προαιρετικό συνοδευτικό παρακολούθησης και ρύθμισης GPU.¦Complemento opcional de supervisión y ajuste de GPU.
+2072¦Επιπλέον αισθητήρες υλικού για πλαίσιο στα benchmarks.¦Sensores de hardware adicionales para dar contexto a las pruebas.
+2073¦Προαιρετική επικάλυψη στο παιχνίδι και περιορισμός ρυθμού καρέ.¦Superposición opcional en el juego y limitador de FPS.
+2074¦Παρακολουθήστε τη συμπεριφορά ψύξης όσο δοκιμάζετε το φορτίο παιχνιδιού.¦Vigila la refrigeración mientras pruebas la carga de un juego.
+2075¦Διαβάστε τις επίσημες σημειώσεις έκδοσης, τις απαιτήσεις και τις οδηγίες ρύθμισης.¦Revisa las notas de versión oficiales, los requisitos y las instrucciones de configuración.
+2076¦Ξεχωριστός έλεγχος καμπύλης ανεμιστήρα για υποστηριζόμενο υλικό· ο φωτισμός RGB και ο έλεγχος ανεμιστήρων είναι διαφορετικές λειτουργίες.¦Control aparte de la curva de ventilador para hardware compatible; la iluminación RGB y el control de ventiladores son funciones distintas.
+2077¦Ελέγξτε ενδείξεις αισθητήρων και λεπτομέρειες υλικού.¦Revisa las lecturas de los sensores y los detalles del hardware.
+2078¦Αποσυμπιέστε αρχεία φορητών εφαρμογών.¦Extrae archivos de aplicaciones portátiles.
+2079¦Ελέγξτε τη συμβατότητα και γνωστούς περιορισμούς συσκευών πριν συνδέσετε υλικό.¦Revisa la compatibilidad y las limitaciones conocidas antes de conectar hardware.
+2080¦Συνηθισμένος συνδυασμός για τιμές παρακολούθησης GPU/CPU που εμφανίζονται μέσω RTSS.¦Combinación habitual para mostrar valores de GPU y CPU a través de RTSS.
+2081¦Ξεχωριστή καταγραφή benchmarks και ανάλυση frametime.¦Captura de pruebas y análisis de tiempos de fotograma por separado.
+2082¦Συμπληρωματική παρακολούθηση αισθητήρων.¦Supervisión complementaria de sensores.
+2083¦Χρησιμοποιήστε τη γνωστή πηγή διανομής και αποφύγετε ιστοτόπους λήψης με παρόμοια ονόματα.¦Usa la fuente de distribución conocida y evita sitios de descarga con nombres parecidos.
+2084¦ΕΠΙΣΗΜΗ ΔΙΑΝΟΜΗ¦DISTRIBUCIÓN OFICIAL
+2085¦Διαχειριστείτε, μετατρέψτε και οργανώστε την προσωπική σας βιβλιοθήκη ebooks.¦Gestiona, convierte y organiza tu biblioteca personal de libros electrónicos.
+2086¦Ανακαλύψτε και δανειστείτε διαθέσιμους τίτλους μέσω συμμετεχουσών υπηρεσιών βιβλιοθηκών.¦Descubre y toma prestados títulos disponibles a través de bibliotecas participantes.
+2087¦Ebooks κοινού κτήματος.¦Libros electrónicos de dominio público.
+2088¦Διαχειριστείτε και μετατρέψτε μια προσωπική συλλογή ebooks.¦Gestiona y convierte una colección personal de libros electrónicos.
+2089¦Συλλογή ebooks κοινού κτήματος.¦Colección de libros electrónicos de dominio público.
+2090¦Κρατήστε μια βιβλιοθήκη και κατάλογο μεταδεδομένων ανεξάρτητα από συσκευή.¦Mantén una biblioteca y un catálogo de metadatos independientes del dispositivo.
+2091¦Ελέγξτε τις υποστηριζόμενες ροές εργασίας για ebooks και βιβλιοθήκες cloud.¦Revisa los flujos compatibles de libros electrónicos y bibliotecas en la nube.
+2092¦ΠΟΡΟΣ¦RECURSO
+2093¦Προετοιμάστε, μετατρέψτε και οργανώστε ebooks.¦Prepara, convierte y organiza libros electrónicos.
+2094¦Προσεγμένα ebooks κοινού κτήματος.¦Libros electrónicos de dominio público cuidadosamente editados.
+2095¦Διαχειριστείτε μεταδεδομένα βιβλιοθήκης και μετατρέψτε υποστηριζόμενες μορφές.¦Gestiona los metadatos de la biblioteca y convierte formatos compatibles.
+2096¦Σημειώσεις για υποστήριξη συσκευών, ρυθμίσεις και αντιμετώπιση προβλημάτων.¦Notas sobre compatibilidad de dispositivos, configuración y solución de problemas.
+2097¦Οργανώστε μεταδεδομένα ebooks και διαχειριστείτε βιβλία σε διάφορα προγράμματα ανάγνωσης.¦Organiza los metadatos y gestiona tus libros en distintos lectores.
+2098¦Μια ευέλικτη εναλλακτική για EPUB και προσβάσιμες εκδόσεις.¦Una alternativa flexible para EPUB y publicaciones accesibles.
+2099¦Ένα ελαφρύ συνοδευτικό για PDF και άλλες μορφές εγγράφων.¦Un complemento ligero para PDF y otros formatos de documento.
+2100¦Η επίσημη διαδικασία της Amazon για αποστολή υποστηριζόμενων προσωπικών εγγράφων στο Kindle.¦El flujo oficial de Amazon para enviar documentos personales compatibles a Kindle.
+2101¦Διαχειριστείτε την τοπική συλλογή ebooks και τα μεταδεδομένα της.¦Gestiona tu colección local de libros electrónicos y sus metadatos.
+2102¦Εναλλακτικό πρόγραμμα ανάγνωσης EPUB με λειτουργίες προσβασιμότητας.¦Lector EPUB alternativo con funciones de accesibilidad.
+2103¦Ανοίξτε γρήγορα PDF μαζί με τη βιβλιοθήκη ebooks.¦Abre PDF rápidamente junto a tu biblioteca de libros electrónicos.
+2104¦Τεκμηρίωση έργου, υποστηριζόμενες μορφές και αναφορά προβλημάτων.¦Documentación del proyecto, formatos compatibles y notificación de problemas.
+2105¦Δοκιμάστε την αναπαραγωγή με πρόγραμμα που έχει ενσωματωμένους αποκωδικοποιητές.¦Prueba la reproducción con un reproductor con decodificadores integrados.
+2106¦Εξετάστε και διαχειριστείτε κομμάτια και containers Matroska.¦Inspecciona y gestiona pistas y contenedores Matroska.
+2107¦Μετατρέψτε ένα αρχείο όταν μια συσκευή ή πρόγραμμα δεν μπορεί να αποκωδικοποιήσει τα κομμάτια του.¦Convierte un archivo cuando un dispositivo o reproductor no pueda decodificar sus pistas.
+2108¦Προαιρετικά φίλτρα DirectShow για συμβατά προγράμματα αναπαραγωγής Windows.¦Filtros DirectShow opcionales para reproductores de Windows compatibles.
+2109¦Πρόγραμμα αναπαραγωγής για DirectShow που συνήθως συνδυάζεται με εξωτερικά φίλτρα.¦Reproductor orientado a DirectShow que suele combinarse con filtros externos.
+2110¦Εναλλακτικό πρόγραμμα DirectShow για προσαρμοσμένη διαμόρφωση φίλτρων.¦Reproductor DirectShow alternativo para una configuración de filtros personalizada.
+2111¦Άλλο ένα πρόγραμμα αναπαραγωγής Windows με ρυθμιζόμενη υποστήριξη εξωτερικών φίλτρων.¦Otro reproductor de Windows con soporte configurable de filtros externos.
+2112¦Αναγνωρίστε τους πραγματικούς codecs πριν αλλάξετε ρυθμίσεις φίλτρων.¦Identifica los códecs reales antes de cambiar los ajustes de filtros.
+2113¦Καθοδηγούμενο περιβάλλον μετατροπής που βασίζεται σε στοιχεία FFmpeg.¦Interfaz guiada de transcodificación basada en componentes de FFmpeg.
+2114¦Εξετάστε λεπτομέρειες ροών και codecs πριν από την επεξεργασία.¦Revisa los detalles de flujos y códecs antes de procesar.
+2115¦Κάντε remux ή αλλάξτε σειρά σε κομμάτια Matroska χωρίς επανακωδικοποίηση.¦Remultiplexa o reordena pistas Matroska sin volver a codificar.
+2116¦Επεξεργαστείτε υποστηριζόμενα κομμάτια ήχου ξεχωριστά από το βίντεο.¦Edita pistas de audio compatibles por separado del vídeo.
+2117¦Προαιρετικά παλαιότερα στοιχεία που χρησιμοποιούν ορισμένα παλαιότερα παιχνίδια Windows.¦Componentes heredados opcionales que usan algunos juegos antiguos de Windows.
+2118¦Υλοποίηση OpenAL που χρησιμοποιούν ορισμένα παιχνίδια και εφαρμογές ήχου.¦Implementación de OpenAL que usan algunos juegos y aplicaciones de audio.
+2119¦Ελέγξτε τα αρχεία παιχνιδιών και εκκινήστε τίτλους που αναφέρουν ότι λείπουν βιβλιοθήκες εκτέλεσης.¦Verifica los archivos del juego e inicia los títulos que indiquen que faltan bibliotecas de ejecución.
+2120¦Χρησιμοποιήστε την επίσημη λίστα πακέτων της Microsoft· εγκαταστήστε μόνο την αρχιτεκτονική/έκδοση που χρειάζεται ένα πρόγραμμα.¦Usa la lista oficial de paquetes de Microsoft; instala solo la arquitectura y versión que necesite un programa.
+2121¦Επιλέξτε την έκδοση εκτέλεσης που απαιτεί η εφαρμογή· δεν χρειάζεται να εγκαταστήσετε όλες τις εκδόσεις.¦Elige la versión del entorno de ejecución que pida la aplicación; no hace falta instalarlas todas.
+2122¦Σουίτα βοηθητικών Windows· ελέγξτε τις τρέχουσες απαιτήσεις της πριν εγκαταστήσετε επιπλέον περιβάλλοντα εκτέλεσης.¦Una suite de utilidades de Windows; revisa sus requisitos actuales antes de instalar más entornos de ejecución.
+2123¦Χρήσιμο μαζί με τα εργαλεία .NET SDK κατά την ανάπτυξη ή διάγνωση εφαρμογών .NET.¦Útil junto a las herramientas del SDK de .NET para desarrollar o diagnosticar aplicaciones .NET de escritorio.
+2124¦Εκκινήστε παλαιότερα παιχνίδια και χρησιμοποιήστε την επαλήθευση αρχείων της πλατφόρμας όταν λείπουν στοιχεία.¦Inicia juegos antiguos y usa la opción de verificar archivos de la plataforma cuando falten componentes.
+2125¦Διαχειριστείτε παιχνίδια PC χωρίς DRM και χρησιμοποιήστε τα επίσημα προγράμματα εγκατάστασης.¦Gestiona juegos de PC sin DRM y usa los instaladores oficiales.
+2126¦Κρατήστε αντίγραφα αποθηκεύσεων πριν αντιμετωπίσετε προβλήματα σε παλαιότερες εγκαταστάσεις παιχνιδιών.¦Haz copia de las partidas antes de solucionar problemas en instalaciones de juegos antiguos.
+2127¦Παλαιότερες προαιρετικές βιβλιοθήκες· δεν αντικαθιστούν το σύγχρονο πρόγραμμα οδήγησης γραφικών.¦Bibliotecas opcionales heredadas; no sustituyen a tu controlador gráfico moderno.
+2128¦Εξομοιωτής πολλών συστημάτων όπου η ρύθμιση εξόδου ήχου μπορεί να έχει σημασία.¦Emulador multisistema en el que la configuración de la salida de audio puede importar.
+2129¦Ρυθμίστε τα backends ήχου αν ένα παιχνίδι έχει προβλήματα ήχου.¦Configura los motores de audio si un juego tiene problemas de sonido.
+2130¦Έχετε υπόψη τις ρυθμίσεις ήχου του εξομοιωτή και τις διορθώσεις ανά παιχνίδι.¦Ten en cuenta los ajustes de audio del emulador y las correcciones de cada juego.
+2131¦Ρύθμιση και αντιμετώπιση προβλημάτων της υλοποίησης OpenAL.¦Configuración y solución de problemas de la implementación de OpenAL.
+2132¦Προαιρετική παρακολούθηση και ρύθμιση επιδόσεων· αποφύγετε επικαλύψεις που συγκρούονται.¦Supervisión y ajuste opcionales del rendimiento; evita superposiciones que se pisen.
+2133¦Συνοδευτικό frametime και επικάλυψης για συμβατά παιχνίδια.¦Complemento de tiempos de fotograma y superposición para juegos compatibles.
+2134¦Εξετάστε μοντέλο GPU, αισθητήρες και πληροφορίες προγράμματος οδήγησης.¦Revisa el modelo de GPU, los sensores y la información del controlador.
+2135¦Εφέ ήχου/βίντεο με AI σε υποστηριζόμενες GPU NVIDIA.¦Efectos de audio y vídeo con IA en GPU NVIDIA compatibles.
+2136¦Λεπτομερής παρακολούθηση αισθητήρων και διάγνωση υλικού.¦Supervisión detallada de sensores y diagnóstico del hardware.
+2137¦Προαιρετική επικάλυψη στο παιχνίδι και εργαλεία ρυθμού καρέ.¦Superposición opcional en el juego y herramientas de ritmo de fotogramas.
+2138¦Μετρήστε frametime και συγκρίνετε τις επιδόσεις στο παιχνίδι.¦Mide tiempos de fotograma y compara el rendimiento en juegos.
+2139¦Ρυθμίστε ανεξάρτητα υποστηριζόμενους ελεγκτές ανεμιστήρων συστήματος.¦Configura por separado los controladores de ventiladores compatibles.
+2140¦Εξετάστε αναγνωριστικά συσκευών και λεπτομέρειες προγραμμάτων οδήγησης/αισθητήρων υλικού.¦Revisa identificadores de dispositivos y detalles de controladores y sensores.
+2141¦Αναγνωρίστε CPU, μητρική και μνήμη πριν αντιμετωπίσετε προβλήματα προγραμμάτων οδήγησης.¦Identifica la CPU, la placa y la memoria antes de solucionar problemas de controladores.
+2142¦Αναγνωρίστε την κάρτα γραφικών και την εγκατεστημένη έκδοση προγράμματος οδήγησης.¦Identifica el adaptador gráfico y la versión del controlador instalada.
+2143¦Χρησιμοποιήστε τις επίσημες σελίδες εντοπισμού και υποστήριξης της Intel· για φορητούς ίσως προτιμώνται τα προγράμματα οδήγησης του κατασκευαστή.¦Usa las páginas oficiales de detección y soporte de Intel; en portátiles pueden ser preferibles los controladores del fabricante.
+2144¦Το επίσημο πρόγραμμα που τροποποιεί το Vencord· κρατήστε έναν τρόπο επαναφοράς χωρίς τροποποιήσεις.¦El cliente oficial que modifica Vencord; conserva una vía de recuperación sin modificar.
+2145¦Επίσημες οδηγίες αντιμετώπισης προβλημάτων και απεγκατάστασης.¦Instrucciones oficiales de solución de problemas y desinstalación.
+2146¦Διαβάστε τις περιγραφές και τον κώδικα των πρόσθετων πριν ενεργοποιήσετε οτιδήποτε.¦Revisa las descripciones y el código de los complementos antes de activar nada.
+2147¦Περιηγηθείτε σε θέματα εικονιδίων γραμμής εργαλείων. Κατεβάστε ένα αρχείο θέματος και ανοίξτε το στο WinRAR για εγκατάσταση, μετά επιλέξτε Options → Themes.¦Explora temas de iconos para la barra de herramientas. Descarga un archivo de tema y ábrelo en WinRAR para instalarlo; después elige Options → Themes.
+2148¦ΠΡΟΣΑΡΜΟΓΗ¦PERSONALIZACIÓN
+2149¦Οδηγός της RARLAB για τη μορφή πακέτου .theme.rar και τα γραφικά γραμμής εργαλείων για δικό σας θέμα WinRAR.¦Guía de RARLAB sobre el formato .theme.rar y los gráficos de la barra de herramientas para crear tu propio tema de WinRAR.
+2150¦ΔΗΜΙΟΥΡΓΙΑ ΘΕΜΑΤΩΝ¦CREACIÓN DE TEMAS
+2151¦Επίσημοι γλωσσικοί πόροι, εργαλεία UnRAR, βιβλιοθήκες για προγραμματιστές και τεκμηρίωση της μορφής RAR. Αποφύγετε εκτελέσιμα από χρήστες: η RARLAB προειδοποιεί ότι ορισμένα μπορεί να είναι παλιά και χωρίς διορθώσεις ασφαλείας.¦Recursos de idioma oficiales, herramientas UnRAR, bibliotecas para desarrolladores y documentación del formato RAR. Evita los binarios aportados por usuarios: RARLAB advierte que algunos pueden estar desactualizados y sin parches de seguridad.
+2152¦ΕΠΙΣΗΜΑ ΠΡΟΣΘΕΤΑ¦EXTRAS OFICIALES
+2153¦Επιλέξτε μια επίσημη τοπικοποιημένη σταθερή ή beta έκδοση στη γλώσσα που προτιμάτε.¦Elige una versión oficial traducida, estable o beta, en tu idioma preferido.
+2154¦ΓΛΩΣΣΕΣ¦IDIOMAS
+2155¦Διαβάστε τους όρους άδειας της RARLAB, μαζί με τη δοκιμαστική περίοδο 40 ημερών και την άδεια που απαιτείται για συνέχιση της χρήσης.¦Lee las condiciones de licencia de RARLAB, incluido el periodo de prueba de 40 días y la licencia necesaria para seguir usándolo.
+2156¦ΑΔΕΙΟΔΟΤΗΣΗ¦LICENCIAS
+2157¦Βιβλία, ήχος & βίντεο¦Libros, audio y vídeo
