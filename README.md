@@ -259,7 +259,7 @@ Contributions, suggestions and constructive feedback are welcome.
 
 ## License
 
-OpenCrate is released under the MIT License.
+OpenCrate is released under the OpenCrate Proprietary Freeware License.
 
 See [LICENSE](LICENSE) for details.
 
