@@ -1,4 +1,4 @@
-# OpenCrate 1.5.6 — Quick Start
+# OpenCrate 1.5.7 — Quick Start
 
 Welcome to OpenCrate!
 
@@ -27,10 +27,10 @@ Choose one of the Windows x64 installers:
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.5.6, the expected filenames are:
+For version 1.5.7, the expected filenames are:
 
-- `OpenCrate-1.5.6-x64.exe`
-- `OpenCrate-1.5.6-x64.msi`
+- `OpenCrate-1.5.7-x64.exe`
+- `OpenCrate-1.5.7-x64.msi`
 
 ### Installation steps
 
@@ -380,4 +380,4 @@ Do not post passwords, license keys, private files or personal information.
 
 ---
 
-**OpenCrate 1.5.6 — Discover, install and maintain your Windows software in one place.**
+**OpenCrate 1.5.7 — Discover, install and maintain your Windows software in one place.**

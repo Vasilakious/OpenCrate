@@ -1,0 +1,30 @@
+3196¦ΕΝΗΜΕΡΩΣΗ OPENCRATE¦ACTUALIZACIÓN DE OPENCRATE
+3197¦Ενημέρωση OpenCrate¦Actualizar OpenCrate
+3198¦Λήψη¦Descarga
+3199¦Έλεγχος¦Verificación
+3200¦Εγκατάσταση¦Instalación
+3201¦Επανεκκίνηση¦Reapertura
+3202¦Όχι τώρα¦Ahora no
+3146¦Ενημέρωση τώρα¦Actualizar ahora
+3203¦Η τελευταία προσπάθεια εγκατάστασης αυτής της ενημέρωσης δεν ολοκληρώθηκε. Το αρχείο καταγραφής του προγράμματος εγκατάστασης φαίνεται παρακάτω. Μπορείτε να δοκιμάσετε ξανά ή να κατεβάσετε το πρόγραμμα εγκατάστασης από τη σελίδα της έκδοσης.¦El último intento de instalar esta actualización no terminó. Debajo está el registro del instalador. Puedes volver a intentarlo o descargar el instalador desde la página de la versión.
+3204¦Δοκιμή ξανά¦Reintentar
+3205¦Η ενημέρωση κατέβηκε και επαληθεύτηκε. Το OpenCrate θα κλείσει, το πρόγραμμα εγκατάστασης θα δείξει την πρόοδο και το OpenCrate θα ανοίξει ξανά όταν τελειώσει.¦La actualización está descargada y verificada. OpenCrate se cerrará, el instalador mostrará su progreso y OpenCrate se volverá a abrir al terminar.
+3206¦Εγκατάσταση τώρα¦Instalar ahora
+3207¦Το OpenCrate θα κατεβάσει το πρόγραμμα εγκατάστασης από το GitHub ({0}), θα ελέγξει το αποτύπωμα SHA-256 και μετά θα κλείσει, θα ενημερωθεί και θα ανοίξει ξανά. Ολοκληρώστε πρώτα τυχόν εγκαταστάσεις σε εξέλιξη.¦OpenCrate descargará el instalador desde GitHub ({0}), comprobará su huella SHA-256 y después se cerrará, se actualizará y se volverá a abrir. Termina primero las instalaciones en curso.
+3208¦Λήψη — {0} από {1}{2}¦Descargando: {0} de {1}{2}
+3209¦Απόκρυψη¦Ocultar
+3210¦Έλεγχος του προγράμματος εγκατάστασης με το αποτύπωμα SHA-256 που δημοσιεύει το GitHub…¦Comprobando el instalador con la huella SHA-256 publicada en GitHub…
+3211¦Έναρξη λήψης…¦Iniciando la descarga…
+3212¦Το OpenCrate κλείνει και ξεκινά το πρόγραμμα εγκατάστασης, που δείχνει τη δική του πρόοδο. Το OpenCrate θα ανοίξει ξανά αυτόματα όταν τελειώσει.¦Cerrando OpenCrate e iniciando el instalador, que muestra su propio progreso. OpenCrate se volverá a abrir automáticamente al terminar.
+3214¦Το OpenCrate {0} δεν εγκαταστάθηκε. Ανοίξτε Ρυθμίσεις → Ενημερώσεις OpenCrate για να δείτε τον λόγο και να δοκιμάσετε ξανά.¦OpenCrate {0} no se instaló. Abre Ajustes → Actualizaciones de OpenCrate para ver el motivo y volver a intentarlo.
+3217¦Το πρόγραμμα εγκατάστασης που κατέβηκε δεν βρίσκεται στον φάκελο ενημερώσεων του OpenCrate.¦El instalador descargado no está en la carpeta de actualizaciones de OpenCrate.
+3218¦Δεν ήταν δυνατή η ανάγνωση του προγράμματος εγκατάστασης: {0}¦No se pudo leer el instalador descargado: {0}
+3219¦Το πρόγραμμα εγκατάστασης άλλαξε μετά την επαλήθευση, οπότε διαγράφηκε. Κατεβάστε ξανά την ενημέρωση.¦El instalador cambió después de verificarse, así que se eliminó. Vuelve a descargar la actualización.
+3221¦Τα Windows δεν μπόρεσαν να ξεκινήσουν το πρόγραμμα εγκατάστασης: {0}¦Windows no pudo iniciar el instalador: {0}
+3213¦Το OpenCrate έπρεπε να κλείσει για να τρέξει το πρόγραμμα εγκατάστασης. Κλείστε το OpenCrate μόνοι σας για να συνεχίσει, ή δοκιμάστε ξανά.¦OpenCrate debería haberse cerrado para que se ejecute el instalador. Ciérralo tú para continuar o vuelve a intentarlo.
+3220¦Verified {0} (SHA-256 {1}…); it starts as OpenCrate {2} closes, to update to {3}.¦Verified {0} (SHA-256 {1}…); it starts as OpenCrate {2} closes, to update to {3}.
+3222¦Started {0} {1}¦Started {0} {1}
+3223¦{0}Το OpenCrate {1} είναι ακόμη εγκατεστημένο, οπότε το πρόγραμμα εγκατάστασης δεν ολοκληρώθηκε — ίσως ακυρώθηκε, μπλοκαρίστηκε από λογισμικό ασφαλείας ή δεν μπόρεσε να αντικαταστήσει αρχεία σε χρήση.¦{0}OpenCrate {1} sigue instalado, así que el instalador no terminó: puede que se cancelara, que lo bloqueara el software de seguridad o que no pudiera reemplazar archivos en uso.
+3195¦OpenCrate 1.5.7¦OpenCrate 1.5.7
+3215¦OpenCrate/1.5.7 (verified qBittorrent package download)¦OpenCrate/1.5.7 (verified qBittorrent package download)
+3216¦OpenCrate/1.5.7 (qBittorrent signing-key verification)¦OpenCrate/1.5.7 (qBittorrent signing-key verification)

@@ -14911,7 +14911,7 @@
  },
  {
   "id": 3061,
-  "origin": "renderer.js",
+  "origin": "index.html",
   "text": "Open release page ↗"
  },
  {
@@ -14950,29 +14950,9 @@
   "text": "Update to OpenCrate {0}"
  },
  {
-  "id": 3069,
-  "origin": "renderer.js",
-  "text": "OpenCrate will download the installer from GitHub ({0}), check it against the published SHA-256 fingerprint, then close, update and reopen.\n\nUnfinished installs should be completed first."
- },
- {
   "id": 3070,
   "origin": "renderer.js",
   "text": "The update could not be downloaded."
- },
- {
-  "id": 3071,
-  "origin": "renderer.js",
-  "text": "Install OpenCrate {0}"
- },
- {
-  "id": 3072,
-  "origin": "renderer.js",
-  "text": "OpenCrate will close, install the verified update and reopen. This takes about a minute."
- },
- {
-  "id": 3073,
-  "origin": "renderer.js",
-  "text": "Restart & install"
  },
  {
   "id": 3074,
@@ -15140,11 +15120,6 @@
   "text": "No verified update is ready to install."
  },
  {
-  "id": 3109,
-  "origin": "main.js",
-  "text": ", '--force-run'"
- },
- {
   "id": 3110,
   "origin": "main.js",
   "text": "Wait for the current installs or updates to finish, then restart to update."
@@ -15163,11 +15138,6 @@
   "id": 3113,
   "origin": "index.html",
   "text": "Search installed apps…"
- },
- {
-  "id": 3114,
-  "origin": "index.html",
-  "text": "OpenCrate 1.5.6"
  },
  {
   "id": 3115,
@@ -15326,7 +15296,7 @@
  },
  {
   "id": 3146,
-  "origin": "renderer.js",
+  "origin": "index.html",
   "text": "Update now"
  },
  {
@@ -15433,16 +15403,6 @@
   "id": 3167,
   "origin": "renderer.js",
   "text": "every day"
- },
- {
-  "id": 3168,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.6 (verified qBittorrent package download)"
- },
- {
-  "id": 3169,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.6 (qBittorrent signing-key verification)"
  },
  {
   "id": 3170,
@@ -15568,5 +15528,150 @@
   "id": 3194,
   "origin": "renderer.js",
   "text": "Delete “{0}”?"
+ },
+ {
+  "id": 3195,
+  "origin": "index.html",
+  "text": "OpenCrate 1.5.7"
+ },
+ {
+  "id": 3196,
+  "origin": "index.html",
+  "text": "OPENCRATE UPDATE"
+ },
+ {
+  "id": 3197,
+  "origin": "index.html",
+  "text": "Update OpenCrate"
+ },
+ {
+  "id": 3198,
+  "origin": "index.html",
+  "text": "Download"
+ },
+ {
+  "id": 3199,
+  "origin": "index.html",
+  "text": "Verify"
+ },
+ {
+  "id": 3200,
+  "origin": "index.html",
+  "text": "Install"
+ },
+ {
+  "id": 3201,
+  "origin": "index.html",
+  "text": "Reopen"
+ },
+ {
+  "id": 3202,
+  "origin": "index.html",
+  "text": "Not now"
+ },
+ {
+  "id": 3203,
+  "origin": "renderer.js",
+  "text": "The last attempt to install this update did not finish. The installer log is below. You can try again, or download the installer from the release page."
+ },
+ {
+  "id": 3204,
+  "origin": "renderer.js",
+  "text": "Try again"
+ },
+ {
+  "id": 3205,
+  "origin": "renderer.js",
+  "text": "The update is downloaded and verified. OpenCrate will close, the installer shows its progress, and OpenCrate reopens when it is done."
+ },
+ {
+  "id": 3206,
+  "origin": "renderer.js",
+  "text": "Install now"
+ },
+ {
+  "id": 3207,
+  "origin": "renderer.js",
+  "text": "OpenCrate will download the installer from GitHub ({0}), check its SHA-256 fingerprint, then close, update and reopen. Finish any running installs first."
+ },
+ {
+  "id": 3208,
+  "origin": "renderer.js",
+  "text": "Downloading — {0} of {1}{2}"
+ },
+ {
+  "id": 3209,
+  "origin": "renderer.js",
+  "text": "Hide"
+ },
+ {
+  "id": 3210,
+  "origin": "renderer.js",
+  "text": "Checking the installer against the SHA-256 fingerprint published on GitHub…"
+ },
+ {
+  "id": 3211,
+  "origin": "renderer.js",
+  "text": "Starting the download…"
+ },
+ {
+  "id": 3212,
+  "origin": "renderer.js",
+  "text": "Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes."
+ },
+ {
+  "id": 3213,
+  "origin": "renderer.js",
+  "text": "OpenCrate should have closed to let the installer run. Close OpenCrate yourself to continue, or try again."
+ },
+ {
+  "id": 3214,
+  "origin": "renderer.js",
+  "text": "OpenCrate {0} was not installed. Open Settings → OpenCrate updates to see why and try again."
+ },
+ {
+  "id": 3215,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.7 (verified qBittorrent package download)"
+ },
+ {
+  "id": 3216,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.7 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 3217,
+  "origin": "main.js",
+  "text": "The downloaded installer is not in OpenCrate’s update folder."
+ },
+ {
+  "id": 3218,
+  "origin": "main.js",
+  "text": "The downloaded installer could not be read: {0}"
+ },
+ {
+  "id": 3219,
+  "origin": "main.js",
+  "text": "The downloaded installer changed after it was verified, so it was deleted. Download the update again."
+ },
+ {
+  "id": 3220,
+  "origin": "main.js",
+  "text": "Verified {0} (SHA-256 {1}…); it starts as OpenCrate {2} closes, to update to {3}."
+ },
+ {
+  "id": 3221,
+  "origin": "main.js",
+  "text": "Windows could not start the installer: {0}"
+ },
+ {
+  "id": 3222,
+  "origin": "main.js",
+  "text": "Started {0} {1}"
+ },
+ {
+  "id": 3223,
+  "origin": "main.js",
+  "text": "{0}OpenCrate {1} is still installed, so the installer did not finish — it may have been cancelled, blocked by security software, or could not replace files in use."
  }
 ]

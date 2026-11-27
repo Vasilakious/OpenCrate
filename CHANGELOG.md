@@ -1,3 +1,13 @@
+## 1.5.7 — Built-in updates fixed, update progress window
+
+- **Built-in updates now install properly.** The 1.5.5/1.5.6 updater handed the downloaded installer to a hidden PowerShell started with an encoded command. Antivirus tools commonly block that pattern, so OpenCrate closed and nothing was installed. It also ran the installer silently, without update mode.
+  - OpenCrate now re-checks the installer's SHA-256 and, as it quits, starts the installer itself in update mode, the same way electron-builder's own updater does. No PowerShell, scripts or console windows are involved.
+  - The installer waits for OpenCrate to close, shows its progress window, updates the existing installation in place and reopens OpenCrate.
+  - Each attempt is logged in `updates\update-log.txt`.
+  - Tested by updating from the fixed 1.5.5 build to 1.5.6.
+- **Update window** with Download → Verify → Install → Reopen and a live progress bar for the download and verification steps. The topbar update button opens it directly.
+- **Failed installs are reported.** If an install doesn't finish, the next start says so. The update window then shows the log, with *Try again* (no new download) and *Open release page*. If OpenCrate somehow doesn't close within 20 seconds, the window explains what to do instead of leaving you waiting.
+
 ## 1.5.6 — New logo, auto-update groups, background mode, clearer tune-up warnings
 
 - **New logo** across the app, the window and taskbar icon, the installer, the notifications and the README image. The small icon sizes (16–48 px) use a tighter crop so the C and the box stay readable in the taskbar.

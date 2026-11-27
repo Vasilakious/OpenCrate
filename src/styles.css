@@ -1135,3 +1135,33 @@ html[data-theme="light"] .group-app:hover { background:rgba(0,0,0,.04); }
 html[data-theme="light"] .group-app.checked, html[data-theme="light"] .group-app:has(input:checked) { background:rgba(84,139,36,.1); }
 html[data-theme="light"] .auto-group-meta { color:#3f6d18; }
 .group-app input[type="checkbox"], .update-pick input[type="checkbox"] { accent-color:var(--green2); }
+
+/* Update window: download → verify → install → reopen */
+.update-dialog-backdrop { position:fixed; inset:0; z-index:320; display:grid; place-items:center; padding:24px; background:rgba(5,8,12,.7); backdrop-filter:blur(5px); }
+.update-dialog-backdrop.hidden { display:none; }
+.update-dialog { width:min(520px,100%); padding:26px 28px 24px; border:1px solid var(--line2); border-radius:20px; background:var(--panel); box-shadow:0 30px 80px rgba(0,0,0,.45); text-align:center; }
+.update-dialog-icon { width:52px; height:52px; margin:0 auto 12px; border-radius:15px; display:grid; place-items:center; font-size:26px; color:var(--green); background:rgba(147,214,75,.12); }
+.update-dialog-backdrop.is-busy .update-dialog-icon { animation:update-spin 1.4s linear infinite; }
+@keyframes update-spin { to { transform:rotate(360deg); } }
+.update-dialog .kicker { font:10px 'DM Mono',Consolas,monospace; letter-spacing:.18em; color:var(--green); }
+.update-dialog h2 { margin:6px 0 16px; font-size:21px; }
+.update-steps { display:flex; justify-content:space-between; gap:6px; list-style:none; margin:0 0 14px; padding:0; counter-reset:step; }
+.update-steps li { flex:1; position:relative; padding-top:26px; font-size:11px; color:var(--muted2); counter-increment:step; }
+.update-steps li::before { content:counter(step); position:absolute; top:0; left:50%; transform:translateX(-50%); width:20px; height:20px; border-radius:50%; display:grid; place-items:center; font-size:10px; font-weight:700; border:1px solid var(--line2); color:var(--muted); background:var(--panel2); }
+.update-steps li.active { color:var(--text); font-weight:650; }
+.update-steps li.active::before { border-color:var(--green); color:var(--green); box-shadow:0 0 0 3px rgba(147,214,75,.18); }
+.update-steps li.done { color:var(--green); }
+.update-steps li.done::before { content:"✓"; background:var(--green); border-color:var(--green); color:#0b0e14; }
+.update-dialog-bar { position:relative; height:8px; border-radius:99px; background:var(--line); overflow:hidden; }
+.update-dialog-bar span { display:block; height:100%; width:0; border-radius:99px; background:var(--green); transition:width .25s; }
+.update-dialog-bar.indeterminate span { position:absolute; width:35% !important; animation:update-slide 1.2s ease-in-out infinite; }
+@keyframes update-slide { from { left:-35%; } to { left:100%; } }
+.update-dialog-status { min-height:40px; margin:14px 0 4px; color:var(--muted); font-size:12.5px; line-height:1.55; }
+.update-dialog-backdrop.is-error .update-dialog-status { color:var(--orange); }
+.update-dialog-backdrop.is-error .update-dialog-icon { color:var(--orange); background:rgba(255,183,121,.12); }
+.update-dialog-log { max-height:150px; overflow:auto; margin:6px 0 4px; padding:10px 12px; text-align:left; border-radius:10px; border:1px solid var(--line); background:var(--panel2); color:var(--muted); font:11px 'DM Mono',Consolas,monospace; white-space:pre-wrap; }
+.update-dialog-log.hidden { display:none; }
+.update-dialog-actions { display:flex; justify-content:center; gap:8px; margin-top:14px; }
+.update-dialog-actions .hidden { display:none; }
+html[data-theme="light"] .update-dialog-backdrop { background:rgba(30,40,50,.35); }
+html[data-theme="light"] .update-steps li.done::before { color:#fff; background:#548b24; border-color:#548b24; }

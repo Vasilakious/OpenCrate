@@ -2070,6 +2070,7 @@ function renderAppUpdateButtons() {
 }
 function renderAppUpdateState(value) {
   state.appUpdateState = value || {};
+  updateDialogFromState(state.appUpdateState);
   const st = state.appUpdateState; const bar = $('#app-update-progress');
   if (st.phase === 'downloading') {
     bar.classList.remove('hidden');
@@ -2081,27 +2082,74 @@ function renderAppUpdateState(value) {
   if (st.phase === 'error' && st.message) $('#app-update-status').textContent = st.message;
   renderAppUpdateButtons();
 }
+// ---- Update window (progress for download → verify → install → reopen) ----
+const UPDATE_STEPS = ['download', 'verify', 'install', 'reopen'];
+function setUpdateDialog({ step = null, done = [], percent = null, status = '', error = false, log = '', go = null, close = 'Not now', page = false, busy = false } = {}) {
+  const dlg = $('#update-dialog');
+  dlg.classList.toggle('is-error', error); dlg.classList.toggle('is-busy', busy);
+  $$('#update-steps li').forEach((li) => { const name = li.dataset.step; li.classList.toggle('active', name === step); li.classList.toggle('done', done.includes(name)); });
+  const bar = $('#update-dialog-bar');
+  bar.classList.toggle('indeterminate', percent === null && busy && !error);
+  $('#update-dialog-fill').style.width = percent === null ? (busy && !error ? '' : '0%') : `${Math.max(0, Math.min(100, percent))}%`;
+  $('#update-dialog-status').textContent = status;
+  $('#update-dialog-log').classList.toggle('hidden', !log); $('#update-dialog-log').textContent = log;
+  const goBtn = $('#update-dialog-go'); goBtn.classList.toggle('hidden', !go); if (go) goBtn.textContent = go;
+  $('#update-dialog-close').textContent = close; $('#update-dialog-close').classList.toggle('hidden', busy && step === 'install');
+  $('#update-dialog-page').classList.toggle('hidden', !page);
+}
+async function openUpdateDialog() {
+  try { const fresh = await api.getAppUpdateState(); if (fresh) state.appUpdateState = { ...(state.appUpdateState || {}), ...fresh }; } catch { /* use what we have */ }
+  const info = state.appUpdate || {}; const st = state.appUpdateState || {};
+  const version = st.readyVersion || info.latestVersion || st.latestVersion || '';
+  $('#update-dialog-title').textContent = version ? `Update to OpenCrate ${version}` : 'Update OpenCrate';
+  state.updateDialogOpen = true;
+  $('#update-dialog').classList.remove('hidden');
+  if (st.lastIssue && st.lastIssue.version === version) {
+    setUpdateDialog({ step: 'install', done: ['download', 'verify'], error: true, status: 'The last attempt to install this update did not finish. The installer log is below. You can try again, or download the installer from the release page.', log: st.lastIssue.log, go: 'Try again', close: 'Close', page: true });
+  } else if (st.ready) {
+    setUpdateDialog({ step: 'install', done: ['download', 'verify'], percent: 100, status: 'The update is downloaded and verified. OpenCrate will close, the installer shows its progress, and OpenCrate reopens when it is done.', go: 'Install now' });
+  } else {
+    setUpdateDialog({ step: 'download', status: `OpenCrate will download the installer from GitHub (${formatBytes(info.assetSize || 0)}), check its SHA-256 fingerprint, then close, update and reopen. Finish any running installs first.`, go: 'Update now' });
+  }
+}
+function closeUpdateDialog() { state.updateDialogOpen = false; $('#update-dialog').classList.add('hidden'); }
+// Live progress pushed from the main process while the dialog is open.
+function updateDialogFromState(st) {
+  if (!state.updateDialogOpen || !st) return;
+  if (st.phase === 'downloading') {
+    const pct = st.total ? Math.round((st.received / st.total) * 100) : null;
+    setUpdateDialog({ step: 'download', percent: pct, busy: true, status: `Downloading — ${formatBytes(st.received || 0)} of ${formatBytes(st.total || 0)}${pct === null ? '' : ` (${pct}%)`}`, close: 'Hide' });
+  } else if (st.phase === 'verifying') {
+    setUpdateDialog({ step: 'verify', done: ['download'], percent: null, busy: true, status: 'Checking the installer against the SHA-256 fingerprint published on GitHub…', close: 'Hide' });
+  } else if (st.phase === 'error' && st.message) {
+    setUpdateDialog({ step: 'download', error: true, status: st.message, go: 'Try again', close: 'Close', page: true });
+  }
+}
+async function runUpdateDialog() {
+  const info = state.appUpdate || {};
+  if (!state.appUpdateState?.ready || state.appUpdateState?.lastIssue) {
+    if (!state.appUpdateState?.ready) {
+      setUpdateDialog({ step: 'download', percent: 0, busy: true, status: 'Starting the download…', close: 'Hide' });
+      const r = await api.downloadAppUpdate();
+      if (!r?.ok) { setUpdateDialog({ step: 'download', error: true, status: r?.message || 'The update could not be downloaded.', go: 'Try again', close: 'Close', page: true }); return; }
+    }
+  }
+  setUpdateDialog({ step: 'install', done: ['download', 'verify'], percent: null, busy: true, status: 'Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes.' });
+  await new Promise((resolve) => window.setTimeout(resolve, 1200));
+  const result = await api.installAppUpdate();
+  if (!result?.ok) { setUpdateDialog({ step: 'install', done: ['download', 'verify'], error: true, status: result?.message || 'The update could not be started.', go: 'Try again', close: 'Close', page: true }); return; }
+  // OpenCrate normally closes within a second. If it is somehow still open, never leave the user stuck.
+  window.setTimeout(() => { if (state.updateDialogOpen) setUpdateDialog({ step: 'install', done: ['download', 'verify'], error: true, status: 'OpenCrate should have closed to let the installer run. Close OpenCrate yourself to continue, or try again.', go: 'Try again', close: 'Close', page: true }); }, 20000);
+}
 async function downloadAndInstallUpdate() {
   const info = state.appUpdate;
   if ($('#app-update-install').dataset.mode === 'page' && info?.releaseUrl) { openLink(info.releaseUrl); return; }
-  if (!state.appUpdateState?.ready) {
-    const ok = await askModal({ title: `Update to OpenCrate ${info?.latestVersion || ''}`.trim(), body: `OpenCrate will download the installer from GitHub (${formatBytes(info?.assetSize || 0)}), check it against the published SHA-256 fingerprint, then close, update and reopen.\n\nUnfinished installs should be completed first.`, confirmText: 'Download & install', icon: '⬇' });
-    if (!ok) return;
-    $('#app-update-install').disabled = true;
-    const r = await api.downloadAppUpdate();
-    $('#app-update-install').disabled = false;
-    if (!r?.ok) { notify(r?.message || 'The update could not be downloaded.', 'error'); $('#app-update-status').textContent = r?.message || ''; return; }
-  } else {
-    const ok = await askModal({ title: `Install OpenCrate ${state.appUpdateState.readyVersion || ''}`.trim(), body: 'OpenCrate will close, install the verified update and reopen. This takes about a minute.', confirmText: 'Restart & install', icon: '↻' });
-    if (!ok) return;
-  }
-  const result = await api.installAppUpdate();
-  if (!result?.ok) notify(result?.message || 'The update could not be started.', 'error');
-  else notify(result.message, 'info');
+  openUpdateDialog();
 }
 async function startupAppUpdateCheck() {
   try {
     renderAppUpdateState(await api.getAppUpdateState());
+    if (state.appUpdateState?.lastIssue) notify(`OpenCrate ${state.appUpdateState.lastIssue.version} was not installed. Open Settings → OpenCrate updates to see why and try again.`, 'warning');
     const mode = state.settings.appUpdates || 'notify';
     if (mode === 'off') return;
     const last = Date.parse(state.settings.lastAppUpdateCheckAt || '') || 0;
@@ -2732,8 +2780,11 @@ function attachEvents() {
   });
   $('#category-filters').addEventListener('click', (e) => { if (e.target.closest('#more-categories')) { e.stopPropagation(); state.showAllCategories = !state.showAllCategories; renderCategories(); } }, true);
   $('#app-update-install').addEventListener('click', downloadAndInstallUpdate);
+  $('#update-dialog-go').addEventListener('click', () => { runUpdateDialog().catch((error) => setUpdateDialog({ error: true, status: error.message, close: 'Close', page: true })); });
+  $('#update-dialog-close').addEventListener('click', closeUpdateDialog);
+  $('#update-dialog-page').addEventListener('click', () => { if (state.appUpdate?.releaseUrl) openLink(state.appUpdate.releaseUrl); else openLink('https://github.com/Vasilakious/OpenCrate/releases'); });
   $('#app-update-notes').addEventListener('click', () => { if (state.appUpdate?.releaseUrl) openLink(state.appUpdate.releaseUrl); });
-  $('#app-update-pill').addEventListener('click', () => { if (state.appUpdateState?.ready) downloadAndInstallUpdate(); else { setView('settings'); window.setTimeout(() => $('#app-update-card')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 120); } });
+  $('#app-update-pill').addEventListener('click', () => { if (state.appUpdateState?.ready || (state.appUpdate?.updateAvailable && state.appUpdate?.canSelfUpdate)) downloadAndInstallUpdate(); else { setView('settings'); window.setTimeout(() => $('#app-update-card')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 120); } });
   $('#app-update-mode').addEventListener('change', async (e) => { const r = await api.setAppUpdates({ mode: e.target.value }); if (r?.ok) { state.settings.appUpdates = r.mode; notify(r.mode === 'auto' ? 'OpenCrate will download and install its updates automatically.' : r.mode === 'notify' ? 'OpenCrate will tell you when an update is ready to install.' : 'OpenCrate only checks for updates when you ask.', 'success'); } });
   $('#app-update-beta').addEventListener('change', async (e) => { const r = await api.setAppUpdates({ includeBeta: e.target.checked }); if (r?.ok) state.settings.includeBetaUpdates = r.includeBeta; });
   $$('#experience-backdrop [data-experience]').forEach((b) => b.addEventListener('click', () => { const resolve = state.experienceResolve; state.experienceResolve = null; saveExperience(b.dataset.experience, { quiet: true }).finally(() => { $('#experience-backdrop').classList.add('hidden'); resolve?.(); }); }));

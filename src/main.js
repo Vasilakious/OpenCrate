@@ -266,6 +266,7 @@ function loadStore() {
     if (!['auto', 'notify', 'off'].includes(store.preferences.appUpdates)) store.preferences.appUpdates = 'notify';
     store.preferences.includeBetaUpdates = store.preferences.includeBetaUpdates === true;
     if (!isPlainObject(store.pendingAppUpdate)) store.pendingAppUpdate = null;
+    if (!isPlainObject(store.lastUpdateIssue)) store.lastUpdateIssue = null;
     if (!['quit', 'tray'].includes(store.preferences.closeAction)) store.preferences.closeAction = 'quit';
     store.preferences.startHiddenInTray = store.preferences.startHiddenInTray !== false;
     store.autoUpdateGroups = Array.isArray(loaded.autoUpdateGroups) ? loaded.autoUpdateGroups.map(sanitizeAutoUpdateGroup).filter(Boolean).slice(0, 30) : [];
@@ -626,7 +627,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.5.6 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.5.7 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -703,7 +704,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.6 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.7 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -2956,7 +2957,8 @@ function publicUpdateState() {
     latestVersion: appUpdateState.release?.version || pending?.version || null,
     ready: Boolean(pending && pending.verified && fs.existsSync(pending.file || '')),
     readyVersion: pending?.version || null,
-    mode: store.preferences.appUpdates, installKind: appInstallKind()
+    mode: store.preferences.appUpdates, installKind: appInstallKind(),
+    lastIssue: isPlainObject(store.lastUpdateIssue) ? store.lastUpdateIssue : null
   };
 }
 function httpsGetFollow(url, onResponse, redirects = 0) {
@@ -3061,6 +3063,7 @@ handleIpc('app:update-download', async () => {
       });
     });
     if (!downloaded.ok) { try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ } sendUpdateState({ phase: 'error', message: downloaded.message }); return downloaded; }
+    sendUpdateState({ phase: 'verifying', received });
     const digest = hash.digest('hex');
     const head = Buffer.alloc(8); try { const fd = fs.openSync(partPath, 'r'); fs.readSync(fd, head, 0, 8, 0); fs.closeSync(fd); } catch { /* checked below */ }
     const magicOk = kind === 'msi' ? head.subarray(0, 4).equals(Buffer.from([0xd0, 0xcf, 0x11, 0xe0])) : head[0] === 0x4d && head[1] === 0x5a;
@@ -3078,32 +3081,66 @@ handleIpc('app:update-download', async () => {
   })();
   try { return await appUpdateDownload; } finally { appUpdateDownload = null; }
 });
-// Starts the verified installer once OpenCrate has exited. A small hidden PowerShell waits for
-// this process to close, re-checks the file's SHA-256, then runs the installer silently.
-function buildInstallerLauncherScript(pending, relaunch, pid, exe) {
-  // exe comes from the parameter
-  const run = pending.kind === 'msi'
-    ? `$p = Start-Process -FilePath 'msiexec.exe' -ArgumentList @('/i', ('"' + $f + '"'), '/passive', '/norestart') -Wait -PassThru; ${relaunch ? `if ($p.ExitCode -eq 0 -or $p.ExitCode -eq 3010) { Start-Process -FilePath ${powershellLiteral(exe)} }` : ''}`
-    : `Start-Process -FilePath $f -ArgumentList @('/S', '--updated'${relaunch ? ", '--force-run'" : ''})`;
-  return `$ErrorActionPreference = 'Stop'
-$f = ${powershellLiteral(pending.file)}
-try { Wait-Process -Id ${Number(pid)} -Timeout 90 -ErrorAction SilentlyContinue } catch { }
-Start-Sleep -Milliseconds 600
-if ((Get-FileHash -Algorithm SHA256 -LiteralPath $f).Hash.ToLowerInvariant() -ne ${powershellLiteral(pending.sha256)}) { exit 87 }
-${run}`;
+// Hands over to the verified installer when OpenCrate quits.
+// History: 1.5.5 first used a hidden PowerShell with an encoded command (commonly blocked by
+// antivirus), then a batch file — but a detached cmd has no console, so every console tool
+// it ran (tasklist, find, ping) popped up its own console window and could hang. Now, like
+// electron-builder's own updater, OpenCrate starts the installer .exe directly (a windowed
+// program: no console), detached, as OpenCrate quits. The installer waits for OpenCrate to
+// close by itself in update mode, shows its progress, and reopens OpenCrate when it is done.
+const UPDATE_LOG_FILE = 'update-log.txt';
+let pendingInstallerLaunch = null;
+function sha256FileSync(file) {
+  const hash = createHash('sha256'); const fd = fs.openSync(file, 'r'); const buffer = Buffer.alloc(1024 * 1024);
+  try { let n; while ((n = fs.readSync(fd, buffer, 0, buffer.length, null)) > 0) hash.update(buffer.subarray(0, n)); } finally { fs.closeSync(fd); }
+  return hash.digest('hex');
+}
+function appendUpdateLog(line) {
+  try { fs.mkdirSync(updatesDirectory(), { recursive: true }); fs.appendFileSync(path.join(updatesDirectory(), UPDATE_LOG_FILE), `[${new Date().toISOString()}] ${line}\r\n`); } catch { /* logging is best effort */ }
+}
+function installerCommand(pending, relaunch) {
+  // NSIS (electron-builder): --updated = update the existing install in place (skips the setup
+  // pages, waits for the running app); without /S its progress window is shown and the app is
+  // started again when it finishes. Silent (/S) is only used for install-on-quit.
+  if (pending.kind === 'msi') {
+    const system = process.env.SystemRoot || 'C:\\Windows';
+    return { file: path.join(system, 'System32', 'msiexec.exe'), args: ['/i', pending.file, relaunch ? '/passive' : '/quiet', '/norestart'] };
+  }
+  return { file: pending.file, args: relaunch ? ['--updated', '--force-run'] : ['--updated', '/S'] };
 }
 function launchPendingInstaller({ relaunch }) {
   const pending = store.pendingAppUpdate;
   if (!pending || !pending.verified || !fs.existsSync(pending.file || '')) return { ok: false, message: 'No verified update is ready to install.' };
-  const script = buildInstallerLauncherScript(pending, relaunch, process.pid, process.execPath);
-  const encoded = Buffer.from(script, 'utf16le').toString('base64');
-  const child = spawn('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-WindowStyle', 'Hidden', '-EncodedCommand', encoded], { detached: true, stdio: 'ignore', windowsHide: true });
-  child.on('error', () => { /* powershell.exe missing: nothing was launched */ });
-  child.unref();
+  const dir = updatesDirectory();
+  if (path.dirname(path.resolve(pending.file)) !== path.resolve(dir)) return { ok: false, message: 'The downloaded installer is not in OpenCrate’s update folder.' };
+  // Re-check the fingerprint immediately before handing over.
+  let actual = '';
+  try { actual = sha256FileSync(pending.file); } catch (error) { return { ok: false, message: `The downloaded installer could not be read: ${error.message}` }; }
+  if (actual !== pending.sha256) {
+    try { fs.rmSync(pending.file, { force: true }); } catch { /* ignore */ }
+    store.pendingAppUpdate = null; saveStore();
+    return { ok: false, message: 'The downloaded installer changed after it was verified, so it was deleted. Download the update again.' };
+  }
+  pendingInstallerLaunch = installerCommand(pending, relaunch);
+  appendUpdateLog(`Verified ${path.basename(pending.file)} (SHA-256 ${actual.slice(0, 16)}…); it starts as OpenCrate ${app.getVersion()} closes, to update to ${pending.version}.`);
   store.pendingAppUpdate = { ...pending, launchedAt: new Date().toISOString() };
+  store.lastUpdateIssue = null;
   saveStore();
   return { ok: true };
 }
+// Runs during quit, after the windows have closed (the same moment electron-builder's updater uses).
+function startPendingInstallerNow() {
+  const command = pendingInstallerLaunch; pendingInstallerLaunch = null;
+  if (!command) return false;
+  try {
+    const child = spawn(command.file, command.args, { detached: true, stdio: 'ignore', windowsHide: false });
+    child.on('error', (error) => appendUpdateLog(`Windows could not start the installer: ${error.message}`));
+    child.unref();
+    appendUpdateLog(`Started ${path.basename(command.file)} ${command.args.filter((a) => a !== store.pendingAppUpdate?.file).join(' ')}`);
+    return true;
+  } catch (error) { appendUpdateLog(`Windows could not start the installer: ${error.message}`); return false; }
+}
+app.on('quit', () => { startPendingInstallerNow(); });
 let installingUpdateOnQuit = false;
 handleIpc('app:update-install', async () => {
   const kind = appInstallKind();
@@ -3112,7 +3149,8 @@ handleIpc('app:update-install', async () => {
   const started = launchPendingInstaller({ relaunch: true });
   if (!started.ok) return started;
   installingUpdateOnQuit = true;
-  setTimeout(() => app.quit(), 250);
+  sendUpdateState({ phase: 'installing' });
+  setTimeout(() => app.quit(), 900);
   return { ok: true, message: 'OpenCrate will close, update and reopen.' };
 });
 handleIpc('settings:set-app-updates', (_event, payload = {}) => {
@@ -3140,9 +3178,13 @@ function cleanupInstalledUpdate() {
   if (!pending) return;
   if (compareVersions(pending.version, app.getVersion()) <= 0 || !fs.existsSync(pending.file || '')) {
     try { fs.rmSync(updatesDirectory(), { recursive: true, force: true }); } catch { /* ignore */ }
-    store.pendingAppUpdate = null; saveStore();
+    store.pendingAppUpdate = null; store.lastUpdateIssue = null; saveStore();
   } else if (pending.launchedAt) {
-    // The installer was started but this is still the old version: allow another attempt.
+    // The installer was started but this is still the old version: keep the log so the
+    // reason can be shown, and allow another attempt.
+    let log = '';
+    try { log = fs.readFileSync(path.join(updatesDirectory(), UPDATE_LOG_FILE), 'utf8').split(/\r?\n/).filter(Boolean).slice(-8).join('\n'); } catch { /* no log written */ }
+    store.lastUpdateIssue = { version: pending.version, at: pending.launchedAt, log: `${log ? `${log}\n` : ''}OpenCrate ${app.getVersion()} is still installed, so the installer did not finish — it may have been cancelled, blocked by security software, or could not replace files in use.` };
     store.pendingAppUpdate = { ...pending, launchedAt: null }; saveStore();
   }
 }
