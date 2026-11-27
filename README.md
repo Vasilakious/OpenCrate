@@ -58,6 +58,8 @@ OpenCrate is designed to make setting up and maintaining a Windows PC more organ
 
 Explore a curated catalogue of Windows applications organized into categories.
 
+<img width="2399" height="1407" alt="image" src="https://github.com/user-attachments/assets/3fc18966-60da-4bfb-8aef-0cff435de623" />
+
 - Search applications by name, publisher and tags.
 - Filter by multiple categories.
 - Build an installation plan containing the applications you choose.
@@ -71,6 +73,8 @@ Supported package installations use Windows Package Manager (WinGet). Some entri
 
 OpenCrate can scan your system and help manage detected applications.
 
+<img width="1628" height="1154" alt="image" src="https://github.com/user-attachments/assets/1ee5f87b-d667-48dd-9be4-c226f03389ee" />
+
 - View applications detected on your PC.
 - Review available application updates before installing them.
 - Choose which applications to update.
@@ -80,23 +84,34 @@ OpenCrate can scan your system and help manage detected applications.
 
 Updates are reviewed before execution. OpenCrate does not silently update every application without your selection.
 
+<img width="1629" height="982" alt="image" src="https://github.com/user-attachments/assets/88ded1bc-666b-440a-ad00-1d6ef63d00ba" />
+
 ### 3. Windows Tune-up
 
 Access practical Windows maintenance and customization features.
 
 **Clean up & free space**
+
+<img width="2011" height="1212" alt="image" src="https://github.com/user-attachments/assets/f606161d-3da8-4c6a-9dad-9fa01df61e5b" />
+
 - Scan supported temporary-file locations.
 - Review the amount of reclaimable space.
 - Select which locations to clean.
 - Skip files that are in use and avoid following symbolic links and junctions.
 
 **Customize Windows**
+
+<img width="2033" height="1062" alt="image" src="https://github.com/user-attachments/assets/cab41cc7-4091-4a57-9e0c-10131e272c5a" />
+
 - Manage supported Windows preferences.
 - Configure display, taskbar, input and system options.
 - Choose DNS providers.
 - Review optional Windows settings and applications.
 
 **Windows tweaks**
+
+<img width="2039" height="1320" alt="image" src="https://github.com/user-attachments/assets/de87e845-6e69-4a21-8d48-121033854da6" />
+
 - Apply selected system-level tweaks.
 - Review administrator, risk and restart requirements.
 - Save previous settings for supported reversible changes.
@@ -105,6 +120,8 @@ Access practical Windows maintenance and customization features.
 Some operations require administrator approval. Certain application removals are not automatically reversible. Always review descriptions and warnings before applying changes.
 
 ### 4. Drivers, components and useful tools
+
+<img width="1625" height="244" alt="image" src="https://github.com/user-attachments/assets/00b24af3-de9f-495f-baf9-c2c1b3d85f2d" />
 
 Discover utilities for:
 
@@ -119,6 +136,8 @@ OpenCrate provides a catalogue and installation guidance. Third-party applicatio
 
 ### 5. Guides and Free & Open Library
 
+<img width="2020" height="685" alt="image" src="https://github.com/user-attachments/assets/ac38e037-76d4-4e19-a833-025077cd51c8" />
+
 OpenCrate includes practical guides and links to useful free and open resources.
 
 Examples include:
@@ -129,6 +148,8 @@ Examples include:
 - Learning about Windows configuration and maintenance.
 
 ### 6. Personalization
+
+<img width="2369" height="1411" alt="image" src="https://github.com/user-attachments/assets/1a8d6f82-f07e-4d0d-be71-3c37305a8d0f" />
 
 Choose how OpenCrate looks and behaves.
 
