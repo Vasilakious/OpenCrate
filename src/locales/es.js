@@ -428,6 +428,7 @@ window.OPENCRATE_LOCALES.es = {
  "Clipboard unavailable.": "El portapapeles no está disponible.",
  "Close": "Cerrar",
  "Close console": "Cerrar consola",
+ "Closing OpenCrate and opening the installer. Click Install, then Finish with “Run OpenCrate” ticked to reopen it.": "Cerrando OpenCrate y abriendo el instalador. Pulsa «Install» y después «Finish» con «Run OpenCrate» marcado para volver a abrirlo.",
  "Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes.": "Cerrando OpenCrate e iniciando el instalador, que muestra su propio progreso. OpenCrate se volverá a abrir automáticamente al terminar.",
  "Closing OpenCrate now keeps it running in the hidden icons area.": "Al cerrar OpenCrate, ahora sigue ejecutándose en los iconos ocultos.",
  "Closing OpenCrate now quits it completely.": "Al cerrar OpenCrate, ahora se cierra por completo.",

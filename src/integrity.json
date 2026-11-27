@@ -2,16 +2,16 @@
   "version": "1.5.7",
   "algorithm": "sha256",
   "files": {
-    "main.js": "63996df0fd3c3956ea0d2ec8491427436e2d270a5a7c64fa1e5f5fd1e47eeda3",
+    "main.js": "f53d04e70292c2898a5c7158538b5721f775632bd3306ab27e73d51f9e0962eb",
     "preload.js": "09266cd2eca37f677a5241d29e092ea880254812367eb4da31fbf59dc9197b50",
-    "renderer.js": "6ef22c6112a87a0da9cdabaf465bf02f84085068913764baff15ed109b44d971",
+    "renderer.js": "02c5777f539fc4b7585b068b2d06b1ed1da8b2437a71f54be17267dd4c647ee6",
     "index.html": "a06c985694692ab7bb647692e5402a96c24eb43fa32fb5e8ef8e3c19e1f5fb0a",
     "styles.css": "c1d2c49e4ddac1f80672d33e6d2ffcb2754b3ad33e8d540c2f10e18bf5f4dce1",
     "catalog.json": "cd2d6021e17e8374f33dcb4238496165c6127af99955f1bcf6f704fdd4e9df59",
-    "../package.json": "7b0a135470377bfb1faff3576dbdf90143c65ba18fcfccdb60545267705ca818",
+    "../package.json": "d29bae1343ff8556471677e712df0c912ad0f717bae1acd32fc2bd9397f9bc0f",
     "i18n.js": "40bd6c2f8ba28f1f2d422f5ac35816fb59ceca917d68df557cf86126580d8486",
-    "locales/el.js": "8584d3d501e63cb936ad4662c964327d41b5d65ec767fa1e708e4c477b24eca9",
-    "locales/es.js": "0041fa66ef94c7c09aec80f475d1a3d223c73dd126efa1c7c75ccdf09d2451a7",
+    "locales/el.js": "025dcec98cada4d00b63f0d6c26b6b469141c28643be031bbda708fe95446dd4",
+    "locales/es.js": "3088197ddbd60616db63af315fdc396d5008575377605db53ffb74271a9e09d5",
     "assets/opencrate.ico": "ac2a4b868ff99fcdcf33548405e5d3dd16a09eaaab5434c0c75cbedc54574f49",
     "assets/opencrate.png": "561604309e9f56dda994d4579f1ca4879c2086ab81ec289c06381ad753be91eb",
     "assets/opencrate-64.png": "4f196ed41348efe6ff3d3bea6dd8754f09d79c4573af70cf0e89536762bfb5d2",
@@ -30,11 +30,12 @@
     "../assets/opencrate.png": "e41023b2de29c6a9af9b416b202bf0f309ca5c208ba1c72739eb1f1d80c11eef",
     "../README.md": "1d87968fcae67dfdae41b24da038382808ede87d12c99963bbe8e438c9b8a85c",
     "../QUICKSTART.md": "d5897c39b245c3ca7d1dd9d2083bde0cd2fb83097bc76bb08c0d0f905548d8e0",
-    "../CHANGELOG.md": "4fd6b397d4f71e7c8c39a6205f2371c7234fc57286b1b0181f519dd2573f115d",
+    "../CHANGELOG.md": "cca8efc95145688e2dcdceba523d85238442a111e438db2c2f2b666447ec1eba",
     "../CATALOG-SOURCES.md": "c655ee6964dd64e513e79dd1ba92fbfe2a4c3c7173feba0022341db25cd0b50f",
     "../RELEASE-GUIDE.md": "3b3d478a70fb14d7b56fa596693ccee36a4452e130a0fc3c7e56a0c531fd5726",
     "../PACKAGE-DOWNLOAD-RELIABILITY.md": "94c90c2c5d01043af390c9aa0e67200c137e228841d772583aae1890db17b8c8",
     "../WINDOWS-RELIABILITY-TESTS.md": "f5054a422c2b2ca5d57f916fa7b9761cd3c6099577a005717656b24e3c053d9c",
-    "../LICENSE": "99d70062d46da8d81cf1a8a97bcaa6c17966320f45aa9de3646994c3b68197c1"
+    "../LICENSE": "99d70062d46da8d81cf1a8a97bcaa6c17966320f45aa9de3646994c3b68197c1",
+    "../build/installer.nsh": "a6d0e355542f4e751cf92093d3965303075ba776679cc30614dd8e96ee65b818"
   }
 }

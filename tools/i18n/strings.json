@@ -15673,5 +15673,10 @@
   "id": 3223,
   "origin": "main.js",
   "text": "{0}OpenCrate {1} is still installed, so the installer did not finish — it may have been cancelled, blocked by security software, or could not replace files in use."
+ },
+ {
+  "id": 3224,
+  "origin": "renderer.js",
+  "text": "Closing OpenCrate and opening the installer. Click Install, then Finish with “Run OpenCrate” ticked to reopen it."
  }
 ]

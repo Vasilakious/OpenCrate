@@ -40,7 +40,8 @@
       "shortcutName": "OpenCrate",
       "uninstallDisplayName": "OpenCrate",
       "allowElevation": true,
-      "selectPerMachineByDefault": false
+      "selectPerMachineByDefault": false,
+      "include": "build/installer.nsh"
     },
     "msi": {
       "oneClick": false,

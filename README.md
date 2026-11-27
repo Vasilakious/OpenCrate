@@ -35,7 +35,7 @@
     <img src="https://img.shields.io/badge/version-1.5.7-16a34a" alt="Version 1.5.7">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
-    <img src="https://img.shields.io/badge/license-MIT-green" alt="OpenCrate Proprietary Freeware License">
+    <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
   </p>
 
 </div>

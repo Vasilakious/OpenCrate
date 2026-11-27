@@ -2134,7 +2134,7 @@ async function runUpdateDialog() {
       if (!r?.ok) { setUpdateDialog({ step: 'download', error: true, status: r?.message || 'The update could not be downloaded.', go: 'Try again', close: 'Close', page: true }); return; }
     }
   }
-  setUpdateDialog({ step: 'install', done: ['download', 'verify'], percent: null, busy: true, status: 'Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes.' });
+  setUpdateDialog({ step: 'install', done: ['download', 'verify'], percent: null, busy: true, status: state.appUpdateState?.installKind === 'msi' ? 'Closing OpenCrate and opening the installer. Click Install, then Finish with “Run OpenCrate” ticked to reopen it.' : 'Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes.' });
   await new Promise((resolve) => window.setTimeout(resolve, 1200));
   const result = await api.installAppUpdate();
   if (!result?.ok) { setUpdateDialog({ step: 'install', done: ['download', 'verify'], error: true, status: result?.message || 'The update could not be started.', go: 'Try again', close: 'Close', page: true }); return; }

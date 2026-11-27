@@ -28,3 +28,4 @@
 3195¦OpenCrate 1.5.7¦OpenCrate 1.5.7
 3215¦OpenCrate/1.5.7 (verified qBittorrent package download)¦OpenCrate/1.5.7 (verified qBittorrent package download)
 3216¦OpenCrate/1.5.7 (qBittorrent signing-key verification)¦OpenCrate/1.5.7 (qBittorrent signing-key verification)
+3224¦Το OpenCrate κλείνει και ανοίγει το πρόγραμμα εγκατάστασης. Πατήστε «Install» και μετά «Finish» με επιλεγμένο το «Run OpenCrate» για να ανοίξει ξανά.¦Cerrando OpenCrate y abriendo el instalador. Pulsa «Install» y después «Finish» con «Run OpenCrate» marcado para volver a abrirlo.

@@ -5,6 +5,7 @@
   - The installer waits for OpenCrate to close, shows its progress window, updates the existing installation in place and reopens OpenCrate.
   - Each attempt is logged in `updates\update-log.txt`.
   - Tested by updating from the fixed 1.5.5 build to 1.5.6.
+- **OpenCrate reopens after updating.** electron-builder's installer only honours "run after install" in silent mode, so after a visible update OpenCrate stayed closed. A small installer hook (`build/installer.nsh`) now reopens OpenCrate as the signed-in user when the installer is started by OpenCrate's updater. Normal installs and silent install-on-quit are unaffected. MSI updates open the MSI wizard, whose last page has "Run OpenCrate" ticked.
 - **Update window** with Download → Verify → Install → Reopen and a live progress bar for the download and verification steps. The topbar update button opens it directly.
 - **Failed installs are reported.** If an install doesn't finish, the next start says so. The update window then shows the log, with *Try again* (no new download) and *Open release page*. If OpenCrate somehow doesn't close within 20 seconds, the window explains what to do instead of leaving you waiting.
 

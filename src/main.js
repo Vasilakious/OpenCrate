@@ -1386,7 +1386,7 @@ handleIpc('app:repair', async () => {
   checks.push(repairCheck('Integrity manifest format', manifestFormatOk, manifestFormatOk ? `SHA-256 manifest for OpenCrate ${manifest.version}.` : 'Manifest version, algorithm or file map is invalid. Extract a fresh release ZIP.'));
   const checkedFiles = { ...(manifest?.files || {}) };
   if (!app.isPackaged) Object.assign(checkedFiles, manifest?.sourceFiles || {});
-  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE'];
+  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../build/installer.nsh', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE'];
   const missingManifestEntries = expectedRuntimeFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(checkedFiles, relative));
   const missingSourceManifestEntries = !app.isPackaged ? expectedSourceFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(manifest?.sourceFiles || {}, relative)) : [];
   checks.push(repairCheck('Integrity coverage', missingManifestEntries.length === 0 && missingSourceManifestEntries.length === 0, [...missingManifestEntries, ...missingSourceManifestEntries].length ? `Files are not covered by the manifest: ${[...missingManifestEntries, ...missingSourceManifestEntries].join(', ')}.` : `${expectedRuntimeFiles.length} runtime files${app.isPackaged ? '' : ` and ${expectedSourceFiles.length} source support files`} are covered by SHA-256 checks.`));
@@ -3104,9 +3104,12 @@ function installerCommand(pending, relaunch) {
   // started again when it finishes. Silent (/S) is only used for install-on-quit.
   if (pending.kind === 'msi') {
     const system = process.env.SystemRoot || 'C:\\Windows';
-    return { file: path.join(system, 'System32', 'msiexec.exe'), args: ['/i', pending.file, relaunch ? '/passive' : '/quiet', '/norestart'] };
+    // MSI: the full wizard (its last page has "Run OpenCrate" ticked) — /passive cannot reopen the app.
+    return { file: path.join(system, 'System32', 'msiexec.exe'), args: relaunch ? ['/i', pending.file] : ['/i', pending.file, '/quiet', '/norestart'] };
   }
-  return { file: pending.file, args: relaunch ? ['--updated', '--force-run'] : ['--updated', '/S'] };
+  // --opencrate-relaunch is handled by build/installer.nsh (customInstall): electron-builder's assisted
+  // installer ignores --force-run unless silent, so OpenCrate's own hook reopens the app.
+  return { file: pending.file, args: relaunch ? ['--updated', '--force-run', '--opencrate-relaunch'] : ['--updated', '/S'] };
 }
 function launchPendingInstaller({ relaunch }) {
   const pending = store.pendingAppUpdate;

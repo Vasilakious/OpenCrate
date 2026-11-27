@@ -438,6 +438,7 @@ window.OPENCRATE_LOCALES.el = {
  "Clipboard unavailable.": "Το πρόχειρο δεν είναι διαθέσιμο.",
  "Close": "Κλείσιμο",
  "Close console": "Κλείσιμο κονσόλας",
+ "Closing OpenCrate and opening the installer. Click Install, then Finish with “Run OpenCrate” ticked to reopen it.": "Το OpenCrate κλείνει και ανοίγει το πρόγραμμα εγκατάστασης. Πατήστε «Install» και μετά «Finish» με επιλεγμένο το «Run OpenCrate» για να ανοίξει ξανά.",
  "Closing OpenCrate and starting the installer, which shows its own progress. OpenCrate reopens automatically when it finishes.": "Το OpenCrate κλείνει και ξεκινά το πρόγραμμα εγκατάστασης, που δείχνει τη δική του πρόοδο. Το OpenCrate θα ανοίξει ξανά αυτόματα όταν τελειώσει.",
  "Closing OpenCrate now keeps it running in the hidden icons area.": "Το κλείσιμο του OpenCrate πλέον το κρατά σε λειτουργία στα κρυφά εικονίδια.",
  "Closing OpenCrate now quits it completely.": "Το κλείσιμο του OpenCrate πλέον το τερματίζει πλήρως.",
