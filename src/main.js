@@ -1,4 +1,4 @@
-const { app, BrowserWindow, ipcMain, shell, dialog, Notification } = require('electron');
+const { app, BrowserWindow, ipcMain, shell, dialog, Notification, Tray, Menu, nativeImage } = require('electron');
 const path = require('node:path');
 const fs = require('node:fs');
 const { fileURLToPath } = require('node:url');
@@ -13,7 +13,10 @@ const catalog = require('./catalog.json');
 
 const SHORTCUT_ACTIONS = ['search', 'explore', 'tuneup', 'library', 'guides', 'settings', 'plan', 'install'];
 const SHORTCUT_PATTERN = /^(?:(?:Ctrl\+)?(?:Alt\+)?(?:Shift\+)?(?:[A-Z0-9]|F(?:[1-9]|1[0-2])|Comma|Period|Slash|Enter|Space)|)$/;
-const APP_ICON_PATH = path.join(__dirname, '..', 'assets', process.platform === 'win32' ? 'opencrate.ico' : 'opencrate.png');
+// Bundled inside src/ so it is present in the packaged app (electron-builder only packages src/** —
+// the old ../assets path did not exist in installed builds, so the window had no icon of its own).
+const APP_ICON_PATH = path.join(__dirname, 'assets', process.platform === 'win32' ? 'opencrate.ico' : 'opencrate.png');
+const TRAY_ICON_PATH = path.join(__dirname, 'assets', process.platform === 'win32' ? 'opencrate.ico' : 'opencrate-tray.png');
 let mainWindow;
 let storePath;
 let store;
@@ -110,12 +113,7 @@ const hasSingleInstanceLock = app.requestSingleInstanceLock();
 if (!hasSingleInstanceLock) {
   app.quit();
 } else {
-  app.on('second-instance', () => {
-    if (!mainWindow || mainWindow.isDestroyed()) return;
-    if (mainWindow.isMinimized()) mainWindow.restore();
-    mainWindow.show();
-    mainWindow.focus();
-  });
+  app.on('second-instance', () => showMainWindow());
 }
 
 
@@ -211,6 +209,18 @@ function defaultStore() {
       chimeOnComplete: true,
       // Small pop-up messages in the bottom-right corner ("… added to your plan").
       toastsEnabled: true,
+      // Interface level chosen on first start: 'basic' (simplified) or 'advanced'. null = not chosen yet.
+      experienceLevel: null,
+      // Show Chocolatey community download counts on app cards.
+      showDownloadCounts: true,
+      // OpenCrate self-updates: 'auto' (download + install), 'notify' (ask), 'off' (only when I check).
+      appUpdates: 'notify',
+      // What the window's X does: 'quit' (default) or 'tray' (keep running in the hidden-icons area).
+      closeAction: 'quit',
+      startHiddenInTray: true,
+      trayHintShown: false,
+      includeBetaUpdates: false,
+      lastAppUpdateCheckAt: null,
       // Custom keyboard shortcuts: { actionId: 'Ctrl+F' }; missing ids use the defaults.
       shortcuts: {},
       // Periodic cleanup of safe temp/cache locations: 'off' | 'weekly' | 'monthly'.
@@ -220,7 +230,10 @@ function defaultStore() {
     },
     historyGroups: [],
     debloatState: {},
-    versionHistory: {}
+    versionHistory: {},
+    pendingAppUpdate: null,
+    autoUpdateGroups: [],
+    downloadStats: { fetchedAt: null, counts: {} }
   };
 }
 
@@ -245,6 +258,18 @@ function loadStore() {
     store.preferences.appearance = { ...defaults.preferences.appearance, ...(isPlainObject(loadedPreferences.appearance) ? loadedPreferences.appearance : {}) };
     if (!['off', 'weekly', 'monthly'].includes(store.preferences.autoCleanup)) store.preferences.autoCleanup = 'off';
     store.preferences.shortcuts = sanitizeShortcuts(store.preferences.shortcuts);
+    if (!['basic', 'advanced'].includes(store.preferences.experienceLevel)) {
+      // People upgrading from an earlier version already know the full interface.
+      store.preferences.experienceLevel = store.preferences.welcomeGuideCompleted ? 'advanced' : null;
+    }
+    store.preferences.showDownloadCounts = store.preferences.showDownloadCounts !== false;
+    if (!['auto', 'notify', 'off'].includes(store.preferences.appUpdates)) store.preferences.appUpdates = 'notify';
+    store.preferences.includeBetaUpdates = store.preferences.includeBetaUpdates === true;
+    if (!isPlainObject(store.pendingAppUpdate)) store.pendingAppUpdate = null;
+    if (!['quit', 'tray'].includes(store.preferences.closeAction)) store.preferences.closeAction = 'quit';
+    store.preferences.startHiddenInTray = store.preferences.startHiddenInTray !== false;
+    store.autoUpdateGroups = Array.isArray(loaded.autoUpdateGroups) ? loaded.autoUpdateGroups.map(sanitizeAutoUpdateGroup).filter(Boolean).slice(0, 30) : [];
+    if (!isPlainObject(store.downloadStats)) store.downloadStats = { fetchedAt: null, counts: {} };
     if (typeof store.preferences.lastAutoCleanupAt !== 'string') store.preferences.lastAutoCleanupAt = null;
     store.preferences.ultimatePlanGuids = Array.isArray(store.preferences.ultimatePlanGuids) ? store.preferences.ultimatePlanGuids.filter((g) => /^[0-9a-f-]{36}$/i.test(String(g))) : [];
     // Drop malformed history records instead of failing later inside an install
@@ -328,7 +353,20 @@ function createWindow() {
   mainWindow.on('focus', () => { if (!mainWindow.isDestroyed()) mainWindow.flashFrame(false); });
   mainWindow.removeMenu();
   mainWindow.loadFile(INDEX_HTML_PATH);
-  mainWindow.once('ready-to-show', () => mainWindow.show());
+  // Started by Windows at sign-in while "keep running in the background" is on: stay in the
+  // hidden-icons area instead of popping up a window.
+  const startHidden = process.argv.includes('--opencrate-startup-check') && store.preferences.closeAction === 'tray' && store.preferences.startHiddenInTray !== false;
+  mainWindow.once('ready-to-show', () => { if (!startHidden) mainWindow.show(); });
+  mainWindow.on('close', (event) => {
+    if (appIsQuitting || store.preferences.closeAction !== 'tray' || !tray) return;
+    event.preventDefault();
+    mainWindow.hide();
+    if (!store.preferences.trayHintShown) {
+      store.preferences.trayHintShown = true; saveStore();
+      showTrayHint();
+    }
+  });
+  if (store.preferences.closeAction === 'tray') ensureTray();
   mainWindow.on('closed', () => { mainWindow = null; });
   mainWindow.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   // The privileged preload API must only ever be exposed to OpenCrate's own page.
@@ -588,7 +626,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.5.4 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.5.6 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -665,7 +703,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.4 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.6 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -969,7 +1007,7 @@ function compareVersions(a, b) {
   return 0;
 }
 
-function fetchLatestGitHubRelease() {
+function fetchLatestGitHubRelease(options = {}) {
   return new Promise((resolve) => {
     const { owner, repo } = OPENCRATE_GITHUB;
     const endpoint = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/releases?per_page=100`;
@@ -992,6 +1030,7 @@ function fetchLatestGitHubRelease() {
           if (!Array.isArray(releases)) return resolve({ ok: false, message: 'GitHub returned an unexpected release-list response.' });
           const candidates = releases
             .filter((release) => !release.draft && release.tag_name && parseSemver(release.tag_name))
+            .filter((release) => options.includePrerelease !== false || !release.prerelease)
             .sort((a, b) => compareVersions(b.tag_name, a.tag_name));
           if (!candidates.length) return resolve({ ok: false, message: 'No published semantic-version release has been found yet. Once a release is published on GitHub, Check for Updates will detect it.' });
           const release = candidates[0];
@@ -1001,7 +1040,11 @@ function fetchLatestGitHubRelease() {
             url: release.html_url,
             publishedAt: release.published_at || null,
             body: String(release.body || '').slice(0, 12000),
-            prerelease: Boolean(release.prerelease)
+            prerelease: Boolean(release.prerelease),
+            assets: (Array.isArray(release.assets) ? release.assets : []).map((asset) => ({
+              name: String(asset.name || ''), size: Number(asset.size) || 0,
+              url: String(asset.browser_download_url || ''), digest: String(asset.digest || '')
+            })).filter((asset) => asset.name && asset.url)
           } });
         } catch { resolve({ ok: false, message: 'GitHub returned an unreadable release response.' }); }
       });
@@ -1337,12 +1380,12 @@ handleIpc('app:repair', async () => {
   let manifest = null;
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); checks.push(repairCheck('Integrity manifest', true, 'SHA-256 manifest is present and readable.')); }
   catch (error) { checks.push(repairCheck('Integrity manifest', false, `Missing or unreadable: ${error.message}`)); }
-  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', '../package.json'];
+  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', 'assets/opencrate.ico', 'assets/opencrate.png', 'assets/opencrate-64.png', 'assets/opencrate-tray.png', '../package.json'];
   const manifestFormatOk = Boolean(manifest && manifest.algorithm === 'sha256' && manifest.version === app.getVersion() && manifest.files && typeof manifest.files === 'object');
   checks.push(repairCheck('Integrity manifest format', manifestFormatOk, manifestFormatOk ? `SHA-256 manifest for OpenCrate ${manifest.version}.` : 'Manifest version, algorithm or file map is invalid. Extract a fresh release ZIP.'));
   const checkedFiles = { ...(manifest?.files || {}) };
   if (!app.isPackaged) Object.assign(checkedFiles, manifest?.sourceFiles || {});
-  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CHANGELOG-1.2.4.md', '../CHANGELOG-1.2.5.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE'];
+  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE'];
   const missingManifestEntries = expectedRuntimeFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(checkedFiles, relative));
   const missingSourceManifestEntries = !app.isPackaged ? expectedSourceFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(manifest?.sourceFiles || {}, relative)) : [];
   checks.push(repairCheck('Integrity coverage', missingManifestEntries.length === 0 && missingSourceManifestEntries.length === 0, [...missingManifestEntries, ...missingSourceManifestEntries].length ? `Files are not covered by the manifest: ${[...missingManifestEntries, ...missingSourceManifestEntries].join(', ')}.` : `${expectedRuntimeFiles.length} runtime files${app.isPackaged ? '' : ` and ${expectedSourceFiles.length} source support files`} are covered by SHA-256 checks.`));
@@ -1394,7 +1437,7 @@ handleIpc('app:repair', async () => {
     const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
     const foundIds = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
     const duplicates = foundIds.filter((id, index) => foundIds.indexOf(id) !== index);
-    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs'];
+    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'experience-select', 'download-counts-toggle', 'app-update-mode', 'app-update-install', 'experience-backdrop', 'close-action-select', 'auto-groups', 'auto-group-new', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs'];
     const missing = required.filter((id) => !foundIds.includes(id));
     checks.push(repairCheck('Interface wiring', duplicates.length === 0 && missing.length === 0, `${duplicates.length} duplicate HTML ID(s) · ${missing.length} required control(s) missing${missing.length ? `: ${missing.join(', ')}` : ''}.`));
   } catch (error) { checks.push(repairCheck('Interface wiring', false, error.message)); }
@@ -2587,6 +2630,242 @@ handleIpc('settings:set-shortcuts', (_event, payload = {}) => {
   saveStore();
   return { ok: true, shortcuts: clean };
 });
+// ---- Background mode: tray icon and close-button behaviour (1.5.6) ----
+let tray = null;
+let appIsQuitting = false;
+function showMainWindow() {
+  if (!mainWindow || mainWindow.isDestroyed()) { createWindow(); return; }
+  if (mainWindow.isMinimized()) mainWindow.restore();
+  mainWindow.show(); mainWindow.focus();
+}
+function trayMenu() {
+  const running = autoUpdateRun !== null;
+  return Menu.buildFromTemplate([
+    { label: 'Open OpenCrate', click: showMainWindow },
+    { type: 'separator' },
+    { label: running ? 'Auto-updating apps…' : 'Run auto-update groups now', enabled: !running && store.autoUpdateGroups.some((g) => g.enabled && g.packages.length), click: () => { runDueAutoUpdateGroups({ force: true }).catch(() => {}); } },
+    { type: 'separator' },
+    { label: 'Quit OpenCrate', click: () => { appIsQuitting = true; app.quit(); } }
+  ]);
+}
+function ensureTray() {
+  if (tray || !app.isReady()) return tray;
+  try {
+    const image = nativeImage.createFromPath(TRAY_ICON_PATH);
+    tray = new Tray(image.isEmpty() ? nativeImage.createEmpty() : image);
+    tray.setToolTip('OpenCrate');
+    tray.setContextMenu(trayMenu());
+    tray.on('click', showMainWindow);
+    tray.on('double-click', showMainWindow);
+  } catch { tray = null; }
+  return tray;
+}
+function refreshTrayMenu() { if (tray) { try { tray.setContextMenu(trayMenu()); } catch { /* tray gone */ } } }
+function destroyTray() { if (tray) { try { tray.destroy(); } catch { /* already gone */ } tray = null; } }
+function showTrayHint() {
+  if (!tray) return;
+  try {
+    if (process.platform === 'win32' && typeof tray.displayBalloon === 'function') {
+      tray.displayBalloon({ iconType: 'info', title: 'OpenCrate is still running', content: 'It keeps working in the hidden icons area. Right-click the icon to open or quit OpenCrate.' });
+    }
+  } catch { /* balloons are optional */ }
+}
+handleIpc('settings:set-window-behavior', (_event, payload = {}) => {
+  const options = isPlainObject(payload) ? payload : {};
+  if (['quit', 'tray'].includes(options.closeAction)) store.preferences.closeAction = options.closeAction;
+  if (typeof options.startHiddenInTray === 'boolean') store.preferences.startHiddenInTray = options.startHiddenInTray;
+  saveStore();
+  if (store.preferences.closeAction === 'tray') ensureTray(); else destroyTray();
+  return { ok: true, closeAction: store.preferences.closeAction, startHiddenInTray: store.preferences.startHiddenInTray, trayActive: Boolean(tray) };
+});
+
+// ---- Auto-update groups (1.5.6) ----
+// A group is a named set of WinGet package IDs that OpenCrate updates on its own, daily or
+// weekly, while it is running (including in the background). Updates run silently through
+// the same WinGet path as manual updates; nothing is installed that is not already installed.
+const AUTO_UPDATE_FREQUENCIES = { daily: 24 * 60 * 60 * 1000, weekly: 7 * 24 * 60 * 60 * 1000 };
+let autoUpdateRun = null;
+let autoUpdateTimer = null;
+function sanitizeAutoUpdateGroup(value) {
+  if (!isPlainObject(value)) return null;
+  const id = typeof value.id === 'string' && /^[a-z0-9-]{6,40}$/.test(value.id) ? value.id : null;
+  const name = String(value.name || '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 60);
+  if (!id || !name) return null;
+  const seen = new Set();
+  const packages = (Array.isArray(value.packages) ? value.packages : [])
+    .filter((p) => isPlainObject(p) && typeof p.id === 'string' && /^[A-Za-z0-9][A-Za-z0-9._+\-]{1,159}$/.test(p.id))
+    .filter((p) => { const k = p.id.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
+    .slice(0, 150)
+    .map((p) => ({ id: p.id, name: String(p.name || p.id).replace(/[\u0000-\u001f]/g, ' ').slice(0, 120), catalogId: typeof p.catalogId === 'string' ? p.catalogId.slice(0, 80) : null }));
+  return {
+    id, name, packages,
+    frequency: Object.prototype.hasOwnProperty.call(AUTO_UPDATE_FREQUENCIES, value.frequency) ? value.frequency : 'daily',
+    enabled: value.enabled !== false,
+    lastRunAt: typeof value.lastRunAt === 'string' ? value.lastRunAt : null,
+    lastResult: isPlainObject(value.lastResult) ? { updated: Number(value.lastResult.updated) || 0, failed: Number(value.lastResult.failed) || 0, upToDate: Number(value.lastResult.upToDate) || 0, message: String(value.lastResult.message || '').slice(0, 300) } : null
+  };
+}
+function autoUpdateGroupDue(group, now = Date.now()) {
+  if (!group.enabled || !group.packages.length) return false;
+  const last = Date.parse(group.lastRunAt || '') || 0;
+  return now - last >= AUTO_UPDATE_FREQUENCIES[group.frequency];
+}
+function sendAutoUpdateStatus(patch) {
+  if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send('auto-update:status', { running: autoUpdateRun !== null, groups: store.autoUpdateGroups, ...patch });
+}
+async function runAutoUpdateGroups(groups) {
+  if (process.platform !== 'win32' || !groups.length) return { ok: false, message: 'Nothing to update.' };
+  if (activeProcesses.size || activeDownloads.size) return { ok: false, busy: true, message: 'Another install or update is running. Auto-update will try again shortly.' };
+  const scan = await scanWingetShared('updates');
+  if (!scan?.ok) return { ok: false, message: scan?.message || 'WinGet could not check for updates.' };
+  const available = new Map((scan.items || []).filter((item) => item.id).map((item) => [String(item.id).toLowerCase(), item]));
+  const summary = [];
+  for (const group of groups) {
+    let updated = 0; let failed = 0; let upToDate = 0; const names = [];
+    for (const pkg of group.packages) {
+      const candidate = available.get(pkg.id.toLowerCase());
+      if (!candidate) { upToDate++; continue; }
+      if (activeProcesses.size) { failed++; continue; }
+      sendAutoUpdateStatus({ current: { group: group.name, app: pkg.name } });
+      let result;
+      try { result = await runWingetPackageAction('update', candidate.id, { catalogId: pkg.catalogId }, null); } catch (error) { result = { ok: false, message: error.message }; }
+      if (result?.ok) { updated++; names.push(pkg.name); available.delete(pkg.id.toLowerCase()); } else failed++;
+    }
+    group.lastRunAt = new Date().toISOString();
+    group.lastResult = { updated, failed, upToDate, message: updated ? `Updated ${names.slice(0, 6).join(', ')}${names.length > 6 ? '…' : ''}` : (failed ? 'Some updates could not be installed.' : 'Everything was already up to date.') };
+    summary.push({ group: group.name, updated, failed, names });
+  }
+  saveStore();
+  const totalUpdated = summary.reduce((n, s) => n + s.updated, 0); const totalFailed = summary.reduce((n, s) => n + s.failed, 0);
+  if ((totalUpdated || totalFailed) && store.preferences.notifyOnComplete !== false && Notification.isSupported()) {
+    try {
+      const body = totalUpdated ? `${totalUpdated} app(s) updated automatically: ${summary.flatMap((s) => s.names).slice(0, 5).join(', ')}${totalFailed ? ` · ${totalFailed} could not be updated` : ''}` : `${totalFailed} automatic update(s) could not be installed. Open OpenCrate to review.`;
+      const note = new Notification({ title: 'OpenCrate auto-update', body, silent: true, ...(fs.existsSync(APP_ICON_PATH) ? { icon: APP_ICON_PATH } : {}) });
+      note.on('click', showMainWindow); lastCompletionNotification = note; note.show();
+    } catch { /* notifications are optional */ }
+  }
+  return { ok: true, summary, updated: totalUpdated, failed: totalFailed };
+}
+async function runDueAutoUpdateGroups({ force = false, groupId = null } = {}) {
+  if (autoUpdateRun) return autoUpdateRun;
+  const groups = store.autoUpdateGroups.filter((g) => (groupId ? g.id === groupId : true) && g.enabled && g.packages.length && (force || autoUpdateGroupDue(g)));
+  if (!groups.length) return { ok: true, summary: [], updated: 0, failed: 0, message: 'No group is due.' };
+  autoUpdateRun = runAutoUpdateGroups(groups);
+  refreshTrayMenu(); sendAutoUpdateStatus({});
+  try { return await autoUpdateRun; } finally { autoUpdateRun = null; refreshTrayMenu(); sendAutoUpdateStatus({ current: null }); }
+}
+function startAutoUpdateScheduler() {
+  if (autoUpdateTimer || process.platform !== 'win32') return;
+  setTimeout(() => runDueAutoUpdateGroups().catch(() => {}), 3 * 60 * 1000).unref?.();
+  autoUpdateTimer = setInterval(() => runDueAutoUpdateGroups().catch(() => {}), 20 * 60 * 1000);
+  autoUpdateTimer.unref?.();
+}
+handleIpc('autoupdate:get', () => ({ ok: true, groups: store.autoUpdateGroups, running: autoUpdateRun !== null, closeAction: store.preferences.closeAction }));
+handleIpc('autoupdate:save', (_event, payload = {}) => {
+  const input = isPlainObject(payload) && isPlainObject(payload.group) ? payload.group : {};
+  const existing = typeof input.id === 'string' ? store.autoUpdateGroups.find((g) => g.id === input.id) : null;
+  const id = existing ? existing.id : `grp-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+  const group = sanitizeAutoUpdateGroup({ ...(existing || {}), ...input, id });
+  if (!group) return { ok: false, message: 'Please give the group a name.' };
+  if (!group.packages.length) return { ok: false, message: 'Choose at least one app for the group.' };
+  if (!existing && store.autoUpdateGroups.length >= 30) return { ok: false, message: 'You can create up to 30 groups.' };
+  if (existing) Object.assign(existing, group); else store.autoUpdateGroups.push(group);
+  saveStore();
+  return { ok: true, group, groups: store.autoUpdateGroups };
+});
+handleIpc('autoupdate:delete', (_event, payload = {}) => {
+  const id = isPlainObject(payload) ? String(payload.id || '') : '';
+  const before = store.autoUpdateGroups.length;
+  store.autoUpdateGroups = store.autoUpdateGroups.filter((g) => g.id !== id);
+  if (store.autoUpdateGroups.length === before) return { ok: false, message: 'Group not found.' };
+  saveStore();
+  return { ok: true, groups: store.autoUpdateGroups };
+});
+handleIpc('autoupdate:run', async (_event, payload = {}) => {
+  ensureWindows();
+  const id = isPlainObject(payload) && typeof payload.id === 'string' ? payload.id : null;
+  const result = await runDueAutoUpdateGroups({ force: true, groupId: id });
+  return { ...result, groups: store.autoUpdateGroups };
+});
+
+// ---- Display preferences: interface level and download counts (1.5.5) ----
+handleIpc('settings:set-display', (_event, payload = {}) => {
+  const options = isPlainObject(payload) ? payload : {};
+  if (['basic', 'advanced'].includes(options.experienceLevel)) store.preferences.experienceLevel = options.experienceLevel;
+  if (typeof options.showDownloadCounts === 'boolean') store.preferences.showDownloadCounts = options.showDownloadCounts;
+  saveStore();
+  return { ok: true, experienceLevel: store.preferences.experienceLevel, showDownloadCounts: store.preferences.showDownloadCounts };
+});
+
+// ---- Download counts (1.5.5) ----
+// WinGet does not publish download numbers. The Chocolatey community repository does, for
+// each package (all versions combined), so apps the catalog maps to a Chocolatey package
+// (chocoId) show that figure, labelled as Chocolatey downloads. Counts are cached for 7 days.
+// A count is only kept when the package title matches the app, so a wrong mapping shows nothing.
+const DOWNLOAD_STATS_TTL = 7 * 24 * 60 * 60 * 1000;
+let downloadStatsRefresh = null;
+function normalizeTitle(value) { return String(value || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim(); }
+function chocoTitleMatches(appItem, title) {
+  // Compare against the app's own name only: a wrongly mapped package would always match its own id.
+  const t = normalizeTitle(title); const n = normalizeTitle(appItem.name);
+  if (!t) return false;
+  if (t.includes(n) || n.includes(t)) return true;
+  const words = (text) => text.split(' ').filter((w) => w.length >= 3 && !['the', 'for', 'and', 'app', 'desktop', 'player', 'install', 'client', 'windows'].includes(w));
+  const appWords = new Set(words(n));
+  return words(t).some((w) => appWords.has(w));
+}
+async function fetchChocolateyPackage(chocoId) {
+  // Every version entry carries the package-wide DownloadCount, so the unfiltered query is a safe fallback.
+  return (await fetchChocolateyEntry(chocoId, true)) || fetchChocolateyEntry(chocoId, false);
+}
+function parseChocolateyFeed(body) {
+  const start = body.indexOf('<entry'); if (start < 0) return null;
+  const entry = body.slice(start);
+  const count = /<d:DownloadCount[^>]*>(\d+)<\/d:DownloadCount>/.exec(entry);
+  const title = /<d:Title[^>]*>([^<]*)<\/d:Title>/.exec(entry) || /<title[^>]*>([^<]*)<\/title>/.exec(entry);
+  return count ? { count: Number(count[1]), title: title ? title[1].replace(/&amp;/g, '&') : '' } : null;
+}
+function fetchChocolateyEntry(chocoId, latestOnly) {
+  return new Promise((resolve) => {
+    const url = `https://community.chocolatey.org/api/v2/FindPackagesById()?id=%27${encodeURIComponent(chocoId)}%27${latestOnly ? '&$filter=IsLatestVersion' : ''}`;
+    const request = https.get(url, { headers: { 'User-Agent': `OpenCrate/${app.getVersion()} (download counts)`, Accept: 'application/atom+xml' }, timeout: 15000 }, (response) => {
+      if (response.statusCode !== 200) { response.resume(); resolve(null); return; }
+      let body = ''; response.setEncoding('utf8');
+      response.on('data', (chunk) => { body += chunk; if (body.length > 512 * 1024) request.destroy(); });
+      response.on('end', () => resolve(parseChocolateyFeed(body)));
+      response.on('error', () => resolve(null));
+    });
+    request.on('timeout', () => request.destroy());
+    request.on('error', () => resolve(null));
+  });
+}
+async function refreshDownloadStats() {
+  const apps = catalog.apps.filter((item) => typeof item.chocoId === 'string' && /^[a-z0-9][a-z0-9.+_-]{0,99}$/i.test(item.chocoId));
+  const counts = {}; let index = 0;
+  const worker = async () => {
+    while (index < apps.length) {
+      const item = apps[index++];
+      const found = await fetchChocolateyPackage(item.chocoId);
+      if (found && found.count > 0 && chocoTitleMatches(item, found.title, item.chocoId)) counts[item.id] = { count: found.count, source: 'chocolatey', packageId: item.chocoId };
+      await new Promise((r) => setTimeout(r, 120));
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  if (Object.keys(counts).length) { store.downloadStats = { fetchedAt: new Date().toISOString(), counts }; saveStore(); }
+  return store.downloadStats;
+}
+handleIpc('stats:downloads', async (_event, payload = {}) => {
+  if (store.preferences.showDownloadCounts === false) return { ok: true, enabled: false, counts: {} };
+  const cached = store.downloadStats || { fetchedAt: null, counts: {} };
+  const stale = !cached.fetchedAt || Date.now() - Date.parse(cached.fetchedAt) > DOWNLOAD_STATS_TTL;
+  if (isPlainObject(payload) && payload.refresh && stale) {
+    if (!downloadStatsRefresh) downloadStatsRefresh = refreshDownloadStats().finally(() => { downloadStatsRefresh = null; });
+    const fresh = await downloadStatsRefresh;
+    return { ok: true, enabled: true, counts: fresh.counts || {}, fetchedAt: fresh.fetchedAt, refreshed: true };
+  }
+  return { ok: true, enabled: true, counts: cached.counts || {}, fetchedAt: cached.fetchedAt, stale };
+});
+
 handleIpc('settings:set-auto-cleanup', (_event, payload = {}) => {
   const value = ['off', 'weekly', 'monthly'].includes(payload.value) ? payload.value : 'off';
   store.preferences.autoCleanup = value;
@@ -2641,30 +2920,232 @@ handleIpc('settings:save', (_event, payload = {}) => {
   saveStore();
   return { ok: true, appearance: store.preferences.appearance };
 });
-handleIpc('app:check-update', async () => {
+// ---- OpenCrate self-update (1.5.5) ----
+// The installer is downloaded from the release on GitHub, checked against the SHA-256 digest
+// GitHub reports for the asset (or the release's SHA256SUMS.txt), and run silently after
+// OpenCrate closes; the NSIS installer relaunches OpenCrate when it finishes.
+const UPDATE_DOWNLOAD_HOSTS = new Set(['github.com', 'objects.githubusercontent.com', 'release-assets.githubusercontent.com', 'github-releases.githubusercontent.com']);
+const UPDATE_MODES = ['auto', 'notify', 'off'];
+let appUpdateState = { phase: 'idle', release: null, received: 0, total: 0, message: '' };
+let appUpdateDownload = null;
+function updatesDirectory() { return path.join(app.getPath('userData'), 'updates'); }
+function appInstallKind() {
+  if (!app.isPackaged) return 'source';
+  if (process.platform !== 'win32') return 'unsupported';
+  const dir = path.dirname(process.execPath);
+  if (fs.existsSync(path.join(dir, `Uninstall ${app.getName()}.exe`)) || fs.existsSync(path.join(dir, 'Uninstall OpenCrate.exe'))) return 'nsis';
+  return 'msi';
+}
+function pickUpdateAsset(release, kind) {
+  const ext = kind === 'msi' ? 'msi' : 'exe';
+  const pattern = new RegExp(`^OpenCrate-[0-9][0-9A-Za-z.+-]*-x64\\.${ext}$`, 'i');
+  return (release.assets || []).find((asset) => pattern.test(asset.name)) || null;
+}
+function includePrereleaseUpdates() {
+  return store.preferences.includeBetaUpdates === true || Boolean(parseSemver(app.getVersion())?.prerelease.length);
+}
+function sendUpdateState(patch = {}) {
+  appUpdateState = { ...appUpdateState, ...patch };
+  if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send('app-update-state', publicUpdateState());
+}
+function publicUpdateState() {
+  const pending = store.pendingAppUpdate;
+  return {
+    phase: appUpdateState.phase, message: appUpdateState.message,
+    received: appUpdateState.received, total: appUpdateState.total,
+    latestVersion: appUpdateState.release?.version || pending?.version || null,
+    ready: Boolean(pending && pending.verified && fs.existsSync(pending.file || '')),
+    readyVersion: pending?.version || null,
+    mode: store.preferences.appUpdates, installKind: appInstallKind()
+  };
+}
+function httpsGetFollow(url, onResponse, redirects = 0) {
+  let parsed;
+  try { parsed = new URL(url); } catch { onResponse(new Error('Invalid download address.')); return null; }
+  if (parsed.protocol !== 'https:' || !UPDATE_DOWNLOAD_HOSTS.has(parsed.hostname)) { onResponse(new Error(`Refusing to download from ${parsed.hostname}.`)); return null; }
+  const request = https.get(parsed, { headers: { 'User-Agent': `OpenCrate/${app.getVersion()} (self-update)`, Accept: 'application/octet-stream' }, timeout: 30000 }, (response) => {
+    if ([301, 302, 303, 307, 308].includes(response.statusCode) && response.headers.location) {
+      response.resume();
+      if (redirects >= 6) { onResponse(new Error('Too many redirects while downloading the update.')); return; }
+      httpsGetFollow(new URL(response.headers.location, parsed).toString(), onResponse, redirects + 1);
+      return;
+    }
+    if (response.statusCode !== 200) { response.resume(); onResponse(new Error(`GitHub returned HTTP ${response.statusCode} for the installer.`)); return; }
+    onResponse(null, response);
+  });
+  request.on('timeout', () => request.destroy(new Error('The update download stalled.')));
+  request.on('error', (error) => onResponse(error));
+  return request;
+}
+function fetchSmallText(url, limit = 65536) {
+  return new Promise((resolve) => {
+    httpsGetFollow(url, (error, response) => {
+      if (error) { resolve(null); return; }
+      let body = ''; response.setEncoding('utf8');
+      response.on('data', (chunk) => { body += chunk; if (body.length > limit) response.destroy(); });
+      response.on('end', () => resolve(body)); response.on('error', () => resolve(null));
+    });
+  });
+}
+async function expectedUpdateDigest(release, asset) {
+  const fromApi = /^sha256:([0-9a-f]{64})$/i.exec(asset.digest || '');
+  if (fromApi) return { sha256: fromApi[1].toLowerCase(), source: 'GitHub asset digest' };
+  const sums = (release.assets || []).find((a) => /^SHA256SUMS(\.txt)?$/i.test(a.name));
+  if (!sums) return null;
+  const text = await fetchSmallText(sums.url);
+  if (!text) return null;
+  for (const line of text.split(/\r?\n/)) {
+    const match = /^([0-9a-f]{64})\s+\*?(.+)$/i.exec(line.trim());
+    if (match && match[2].trim() === asset.name) return { sha256: match[1].toLowerCase(), source: 'SHA256SUMS.txt' };
+  }
+  return null;
+}
+async function checkAppUpdate() {
   const currentVersion = app.getVersion();
-  const result = await fetchLatestGitHubRelease();
+  const result = await fetchLatestGitHubRelease({ includePrerelease: includePrereleaseUpdates() });
+  store.preferences.lastAppUpdateCheckAt = new Date().toISOString(); saveStore();
   if (!result.ok) return { ok: false, configured: true, currentVersion, repositoryUrl: OPENCRATE_REPOSITORY_URL, message: result.message };
   const latest = result.release;
   const updateAvailable = compareVersions(latest.version, currentVersion) > 0;
+  const kind = appInstallKind();
+  const asset = updateAvailable ? pickUpdateAsset(latest, kind) : null;
+  appUpdateState.release = updateAvailable ? latest : null;
   const channel = latest.prerelease ? 'beta prerelease' : 'stable release';
+  const canSelfUpdate = Boolean(asset) && (kind === 'nsis' || kind === 'msi');
+  const pending = store.pendingAppUpdate;
+  sendUpdateState({ phase: updateAvailable ? (pending?.version === latest.version && pending.verified ? 'ready' : 'available') : 'current', message: '' });
   return {
-    ok: true,
-    configured: true,
-    currentVersion,
-    repositoryUrl: OPENCRATE_REPOSITORY_URL,
-    latestVersion: latest.version,
-    releaseName: latest.name,
-    releaseUrl: latest.url,
-    publishedAt: latest.publishedAt,
-    releaseNotes: latest.body,
-    prerelease: latest.prerelease,
-    updateAvailable,
+    ok: true, configured: true, currentVersion, repositoryUrl: OPENCRATE_REPOSITORY_URL,
+    latestVersion: latest.version, releaseName: latest.name, releaseUrl: latest.url, publishedAt: latest.publishedAt,
+    releaseNotes: latest.body, prerelease: latest.prerelease, updateAvailable,
+    canSelfUpdate, installKind: kind, assetName: asset?.name || null, assetSize: asset?.size || 0,
+    ready: Boolean(pending && pending.verified && pending.version === latest.version && fs.existsSync(pending.file || '')),
     message: updateAvailable
-      ? `OpenCrate ${latest.version} (${channel}) is available.`
+      ? `OpenCrate ${latest.version} (${channel}) is available.${kind === 'source' ? ' You are running OpenCrate from source, so update it with git or download the new release.' : (!asset ? ' This release has no installer for your installation type yet.' : '')}`
       : `You are using the latest published release (${currentVersion}).`
   };
+}
+handleIpc('app:check-update', async () => checkAppUpdate());
+handleIpc('app:update-download', async () => {
+  if (appUpdateDownload) return appUpdateDownload;
+  appUpdateDownload = (async () => {
+    const kind = appInstallKind();
+    if (kind !== 'nsis' && kind !== 'msi') return { ok: false, message: kind === 'source' ? 'OpenCrate is running from source. Update it with git or install the release instead.' : 'Automatic updates are only available for the installed Windows app.' };
+    let release = appUpdateState.release;
+    if (!release) { const check = await checkAppUpdate(); if (!check.ok || !check.updateAvailable) return { ok: false, message: check.message }; release = appUpdateState.release; }
+    const pending = store.pendingAppUpdate;
+    if (pending && pending.verified && pending.version === release.version && fs.existsSync(pending.file || '')) { sendUpdateState({ phase: 'ready' }); return { ok: true, ready: true, version: release.version }; }
+    const asset = pickUpdateAsset(release, kind);
+    if (!asset) return { ok: false, message: 'This release does not include an installer for your installation type.' };
+    if (!asset.size || asset.size > 600 * 1024 * 1024) return { ok: false, message: 'The installer size reported by GitHub is not valid.' };
+    const expected = await expectedUpdateDigest(release, asset);
+    if (!expected) return { ok: false, message: 'GitHub did not provide a SHA-256 fingerprint for this installer, so OpenCrate will not install it automatically. You can download it from the release page instead.' };
+    const dir = updatesDirectory(); fs.mkdirSync(dir, { recursive: true });
+    const finalPath = path.join(dir, asset.name); const partPath = `${finalPath}.download`;
+    try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ }
+    sendUpdateState({ phase: 'downloading', received: 0, total: asset.size, message: '' });
+    const hash = createHash('sha256'); let received = 0; let lastSent = 0;
+    const downloaded = await new Promise((resolve) => {
+      const out = fs.createWriteStream(partPath, { mode: 0o600 });
+      out.on('error', (error) => resolve({ ok: false, message: `Could not save the installer: ${error.message}` }));
+      httpsGetFollow(asset.url, (error, response) => {
+        if (error) { out.destroy(); resolve({ ok: false, message: error.message }); return; }
+        response.on('data', (chunk) => {
+          received += chunk.length; hash.update(chunk);
+          if (received > asset.size) { response.destroy(new Error('The download is larger than GitHub reported.')); return; }
+          const now = Date.now(); if (now - lastSent > 250) { lastSent = now; sendUpdateState({ received }); }
+        });
+        response.on('error', (err) => { out.destroy(); resolve({ ok: false, message: err.message }); });
+        response.pipe(out);
+        out.on('finish', () => resolve({ ok: true }));
+      });
+    });
+    if (!downloaded.ok) { try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ } sendUpdateState({ phase: 'error', message: downloaded.message }); return downloaded; }
+    const digest = hash.digest('hex');
+    const head = Buffer.alloc(8); try { const fd = fs.openSync(partPath, 'r'); fs.readSync(fd, head, 0, 8, 0); fs.closeSync(fd); } catch { /* checked below */ }
+    const magicOk = kind === 'msi' ? head.subarray(0, 4).equals(Buffer.from([0xd0, 0xcf, 0x11, 0xe0])) : head[0] === 0x4d && head[1] === 0x5a;
+    if (received !== asset.size || digest !== expected.sha256 || !magicOk) {
+      try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ }
+      const message = 'The downloaded installer did not match the fingerprint published on GitHub, so it was deleted and nothing was installed.';
+      sendUpdateState({ phase: 'error', message }); return { ok: false, message };
+    }
+    for (const name of fs.readdirSync(dir)) if (name !== path.basename(partPath)) { try { fs.rmSync(path.join(dir, name), { force: true }); } catch { /* ignore */ } }
+    fs.renameSync(partPath, finalPath);
+    store.pendingAppUpdate = { version: release.version, file: finalPath, sha256: digest, kind, verified: true, source: expected.source, downloadedAt: new Date().toISOString() };
+    saveStore();
+    sendUpdateState({ phase: 'ready', received, message: '' });
+    return { ok: true, ready: true, version: release.version, verifiedBy: expected.source };
+  })();
+  try { return await appUpdateDownload; } finally { appUpdateDownload = null; }
 });
+// Starts the verified installer once OpenCrate has exited. A small hidden PowerShell waits for
+// this process to close, re-checks the file's SHA-256, then runs the installer silently.
+function buildInstallerLauncherScript(pending, relaunch, pid, exe) {
+  // exe comes from the parameter
+  const run = pending.kind === 'msi'
+    ? `$p = Start-Process -FilePath 'msiexec.exe' -ArgumentList @('/i', ('"' + $f + '"'), '/passive', '/norestart') -Wait -PassThru; ${relaunch ? `if ($p.ExitCode -eq 0 -or $p.ExitCode -eq 3010) { Start-Process -FilePath ${powershellLiteral(exe)} }` : ''}`
+    : `Start-Process -FilePath $f -ArgumentList @('/S', '--updated'${relaunch ? ", '--force-run'" : ''})`;
+  return `$ErrorActionPreference = 'Stop'
+$f = ${powershellLiteral(pending.file)}
+try { Wait-Process -Id ${Number(pid)} -Timeout 90 -ErrorAction SilentlyContinue } catch { }
+Start-Sleep -Milliseconds 600
+if ((Get-FileHash -Algorithm SHA256 -LiteralPath $f).Hash.ToLowerInvariant() -ne ${powershellLiteral(pending.sha256)}) { exit 87 }
+${run}`;
+}
+function launchPendingInstaller({ relaunch }) {
+  const pending = store.pendingAppUpdate;
+  if (!pending || !pending.verified || !fs.existsSync(pending.file || '')) return { ok: false, message: 'No verified update is ready to install.' };
+  const script = buildInstallerLauncherScript(pending, relaunch, process.pid, process.execPath);
+  const encoded = Buffer.from(script, 'utf16le').toString('base64');
+  const child = spawn('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-WindowStyle', 'Hidden', '-EncodedCommand', encoded], { detached: true, stdio: 'ignore', windowsHide: true });
+  child.on('error', () => { /* powershell.exe missing: nothing was launched */ });
+  child.unref();
+  store.pendingAppUpdate = { ...pending, launchedAt: new Date().toISOString() };
+  saveStore();
+  return { ok: true };
+}
+let installingUpdateOnQuit = false;
+handleIpc('app:update-install', async () => {
+  const kind = appInstallKind();
+  if (kind !== 'nsis' && kind !== 'msi') return { ok: false, message: 'Automatic updates are only available for the installed Windows app.' };
+  if (activeProcesses.size || activeDownloads.size) return { ok: false, message: 'Wait for the current installs or updates to finish, then restart to update.' };
+  const started = launchPendingInstaller({ relaunch: true });
+  if (!started.ok) return started;
+  installingUpdateOnQuit = true;
+  setTimeout(() => app.quit(), 250);
+  return { ok: true, message: 'OpenCrate will close, update and reopen.' };
+});
+handleIpc('settings:set-app-updates', (_event, payload = {}) => {
+  const options = isPlainObject(payload) ? payload : {};
+  if (UPDATE_MODES.includes(options.mode)) store.preferences.appUpdates = options.mode;
+  if (typeof options.includeBeta === 'boolean') store.preferences.includeBetaUpdates = options.includeBeta;
+  saveStore();
+  return { ok: true, mode: store.preferences.appUpdates, includeBeta: store.preferences.includeBetaUpdates === true, state: publicUpdateState() };
+});
+handleIpc('app:update-state', () => publicUpdateState());
+// In "download and install automatically" mode, a verified update that was not installed
+// with "Restart to update" is installed silently when OpenCrate is closed.
+app.on('will-quit', () => {
+  if (installingUpdateOnQuit) return;
+  if (store.preferences.appUpdates !== 'auto') return;
+  const pending = store.pendingAppUpdate;
+  if (!pending || !pending.verified || pending.launchedAt || compareVersions(pending.version, app.getVersion()) <= 0) return;
+  if (appInstallKind() !== 'nsis' && appInstallKind() !== 'msi') return;
+  installingUpdateOnQuit = true;
+  try { launchPendingInstaller({ relaunch: false }); } catch { /* best effort */ }
+});
+// After an update (or when a downloaded update is no longer newer), remove the old installer.
+function cleanupInstalledUpdate() {
+  const pending = store.pendingAppUpdate;
+  if (!pending) return;
+  if (compareVersions(pending.version, app.getVersion()) <= 0 || !fs.existsSync(pending.file || '')) {
+    try { fs.rmSync(updatesDirectory(), { recursive: true, force: true }); } catch { /* ignore */ }
+    store.pendingAppUpdate = null; saveStore();
+  } else if (pending.launchedAt) {
+    // The installer was started but this is still the old version: allow another attempt.
+    store.pendingAppUpdate = { ...pending, launchedAt: null }; saveStore();
+  }
+}
 handleIpc('settings:set-startup', (_event, enabled) => {
   const value = Boolean(enabled);
   store.preferences.startupUpdateCheckEnabled = value;
@@ -3689,6 +4170,7 @@ function removeStaleTemporaryDownloads() {
 }
 
 app.on('before-quit', () => {
+  appIsQuitting = true;
   // Stop network downloads so their partial temporary files are discarded.
   for (const download of [...activeDownloads.values()]) { try { download.cancel(); } catch { /* already finished */ } }
 });
@@ -3718,9 +4200,11 @@ app.whenReady().then(() => {
   try { fs.writeFileSync(path.join(activeDataRoot, '.opencrate-data-root'), 'OpenCrate user data root\n', { flag: 'wx' }); } catch { /* marker already exists */ }
   storePath = path.join(activeDataRoot, 'opencrate-data.json');
   loadStore();
+  try { cleanupInstalledUpdate(); } catch { /* best effort */ }
   createWindow();
   setTimeout(removeStaleTemporaryDownloads, 15000).unref?.();
   setTimeout(maybeRunAutoCleanup, 30000).unref?.();
+  startAutoUpdateScheduler();
 }).catch((error) => {
   dialog.showErrorBox('OpenCrate could not start', `OpenCrate could not prepare its data folder:\n\n${error?.message || error}`);
   app.quit();

@@ -20,13 +20,23 @@ jobs:
         with:
           node-version: 22
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
       - name: Install Electron runtime
         run: npx install-electron --no
       - name: Build NSIS EXE installer
         run: npm run dist:win:nsis
       - name: Build MSI installer
         run: npm run dist:win:msi
+      - name: Write SHA256SUMS.txt
+        shell: pwsh
+        run: |
+          # OpenCrate's built-in updater checks the downloaded installer against these
+          # fingerprints (and against the digest GitHub reports for each asset).
+          $files = Get-ChildItem dist -File | Where-Object { $_.Name -match '^OpenCrate-.*\.(exe|msi)$' }
+          if (-not $files) { throw 'No OpenCrate installers were found in dist.' }
+          $lines = foreach ($f in $files) { '{0}  {1}' -f (Get-FileHash -Algorithm SHA256 $f.FullName).Hash.ToLowerInvariant(), $f.Name }
+          Set-Content -Path dist/SHA256SUMS.txt -Value $lines -Encoding ascii
+          Get-Content dist/SHA256SUMS.txt
       - name: Publish GitHub prerelease assets
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
@@ -34,8 +44,9 @@ jobs:
           prerelease: ${{ contains(github.ref_name, '-') }}
           generate_release_notes: true
           files: |
-            dist/*.exe
-            dist/*.msi
+            dist/OpenCrate-*.exe
+            dist/OpenCrate-*.msi
+            dist/SHA256SUMS.txt
 
       - name: Retain installers for manual workflow runs
         if: github.event_name == 'workflow_dispatch'
@@ -43,5 +54,6 @@ jobs:
         with:
           name: OpenCrate-Windows-Installers
           path: |
-            dist/*.exe
-            dist/*.msi
+            dist/OpenCrate-*.exe
+            dist/OpenCrate-*.msi
+            dist/SHA256SUMS.txt

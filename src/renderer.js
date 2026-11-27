@@ -2,7 +2,7 @@
 const api = window.opencrate;
 const state = {
   catalog: null, view: 'apps', category: 'all', search: '', resourceSearch: '', companionSearch: '', debloatSearch: '', guideSearch: '', settingsSearch: '', plan: [], installing: false, companionSelections: {},
-  activeGuide: null, tuneupTab: 'tweaks', systemStatus: null, installed: [], installedScanned: false, updates: [], history: [], installedTab: 'apps', updateSelection: new Set(),
+  activeGuide: null, tuneupTab: 'tweaks', autoGroups: [], autoGroupsRunning: false, autoGroupsOpen: false, groupEditor: null, showAdvancedTweaks: false, downloadCounts: {}, showAllCategories: false, appUpdate: null, appUpdateState: null, systemStatus: null, installed: [], installedScanned: false, updates: [], history: [], installedTab: 'apps', updateSelection: new Set(),
   debloat: [], debloatSelection: new Set(), prefs: [], prefsLoaded: false, prefsBusy: new Set(), pickedCategories: new Set(), cleanup: [], cleanupSelection: new Set(), cleanupSizes: {}, cleanupScanning: false, cleanupRunning: false, installFolderGroups: [], installFolderNextIndex: 0, individualPaths: {}, scanning: false,
   operationId: null, cancelRequested: false, paused: false, pauseWaiters: [], modalCancelHandler: null,
   settings: { startupUpdateCheckEnabled: false, acceptUpdateRestartRisk: false, welcomeGuideCompleted: false, appearance: { theme: 'dark', uiScale: 110, textSize: 'normal', density: 'comfortable', language: 'en', layout: 'classic' } },
@@ -230,9 +230,13 @@ function renderCategories() {
   $('#category-filters').innerHTML = installedChip + state.catalog.categories.map((cat) => {
     const count = cat.id === 'all' ? total : cat.id === 'browser-extensions' ? (state.catalog.browserExtensions || []).length : state.catalog.apps.filter((item) => item.category === cat.id).length;
     const active = isCategoryActive(cat.id);
-    return `<button class="filter-chip ${active ? 'selected' : ''}" data-category="${escapeHtml(cat.id)}" aria-pressed="${active}">${escapeHtml(cat.label)}${count ? `<b>${count}</b>` : ''}</button>`;
-  }).join('');
+    const extra = !SIMPLE_CATEGORIES.has(cat.id) && !active;
+    return `<button class="filter-chip ${active ? 'selected' : ''}${extra ? ' chip-extra' : ''}" data-category="${escapeHtml(cat.id)}" aria-pressed="${active}">${escapeHtml(cat.label)}${count ? `<b>${count}</b>` : ''}</button>`;
+  }).join('') + `<button class="filter-chip chip-more" type="button" id="more-categories" aria-expanded="${state.showAllCategories ? 'true' : 'false'}">${state.showAllCategories ? 'Fewer categories' : 'More categories'}</button>`;
+  $('#category-filters').classList.toggle('show-all', Boolean(state.showAllCategories));
 }
+// Simple mode shows these categories up front; the rest sit behind "More categories".
+const SIMPLE_CATEGORIES = new Set(['all', 'essentials', 'communication', 'media', 'privacy', 'creative', 'music', 'gaming']);
 function selectCategory(id) {
   // Selecting a single category resets any multiselection to just that one (unless it is a special mode).
   state.pickedCategories = id === 'all' || id === 'installed' ? new Set() : new Set([id]);
@@ -381,7 +385,7 @@ function renderAppCard(item) {
     const foot = installed
       ? renderInstalledCardFoot(item, installed)
       : `<div class="card-foot"><span class="source-label"><i></i>${item.installId && !item.manual ? 'WINGET PACKAGE' : 'PUBLISHER LINK'}</span><span class="plan-state">${added ? '✓ In your plan' : 'Click to add'}</span></div>`;
-    return `<article class="app-card${added ? ' in-plan' : ''}${installed ? ' is-installed' : ''}" tabindex="0" data-card-app="${escapeHtml(item.id)}"${installed ? ' data-card-installed="1"' : ''} aria-label="${label}"${installed ? '' : ` aria-pressed="${added}"`}><div class="card-head">${appIconMarkup(item)}<span class="app-kind">${escapeHtml(item.kind)}</span><button class="more-button" data-open-site="${escapeHtml(item.id)}" title="Publisher website">↗</button></div><h3>${escapeHtml(item.name)}</h3><div class="publisher">BY ${escapeHtml((item.publisher || '').toUpperCase())}</div><p class="app-description">${escapeHtml(item.description)}</p>${item.strength ? `<div class="strength-note"><strong>Strength:</strong> ${escapeHtml(item.strength)}</div>` : ''}<div class="tag-row">${tags}</div>${item.notice ? `<div class="card-notice">ⓘ ${escapeHtml(item.notice)}</div>` : ''}<div class="card-spacer"></div>${renderCompanionPanel(item)}${foot}</article>`;
+    return `<article class="app-card${added ? ' in-plan' : ''}${installed ? ' is-installed' : ''}" tabindex="0" data-card-app="${escapeHtml(item.id)}"${installed ? ' data-card-installed="1"' : ''} aria-label="${label}"${installed ? '' : ` aria-pressed="${added}"`}><div class="card-head">${appIconMarkup(item)}<span class="app-kind">${escapeHtml(item.kind)}</span><button class="more-button" data-open-site="${escapeHtml(item.id)}" title="Publisher website">↗</button></div><h3>${escapeHtml(item.name)}</h3><div class="publisher">BY ${escapeHtml((item.publisher || '').toUpperCase())}${downloadBadge(item)}</div><p class="app-description">${escapeHtml(item.description)}</p>${item.strength ? `<div class="strength-note"><strong>Strength:</strong> ${escapeHtml(item.strength)}</div>` : ''}<div class="tag-row">${tags}</div>${item.notice ? `<div class="card-notice">ⓘ ${escapeHtml(item.notice)}</div>` : ''}<div class="card-spacer"></div>${renderCompanionPanel(item)}${foot}</article>`;
 }
 function addSelectedCompanionApps(appId) {
   if (isPlanLocked()) { notify('Finish the current package operation before changing the installation plan.', 'warning'); return; }
@@ -1791,7 +1795,17 @@ function renderDebloat() {
   const visible = state.debloat.filter((item) => [item.title, item.description, item.category, item.risk].join(' ').toLowerCase().includes(q));
   const essential = visible.filter((x) => x.tier !== 'advanced'); const advanced = visible.filter((x) => x.tier === 'advanced');
   const section = (title, sub, items, cls) => items.length ? `<div class="debloat-tier ${cls}"><div class="debloat-tier-head"><h3>${title}</h3><span>${sub}</span></div><div class="debloat-tier-grid">${items.map(debloatCard).join('')}</div></div>` : '';
-  $('#debloat-grid').innerHTML = (section('Essential tweaks', 'Safe for most PCs', essential, 'tier-essential') + section('Advanced tweaks — caution', 'Read each description before applying', advanced, 'tier-advanced')) || '<div class="empty-panel">No tune-up options match your search.</div>';
+  const simple = isSimpleMode();
+  // Advanced tweaks always sit under a distinct warning. In Simple mode the warning stands in
+  // for the list (filling the right-hand column) until the user chooses to show them.
+  const advancedWarning = `<div class="advanced-warning" role="note"><div class="advanced-warning-icon" aria-hidden="true">⚠</div><div><strong>Advanced tweaks — for experienced users</strong><p>These change deeper Windows behaviour, remove built-in apps or need administrator rights. Some cannot be undone with one click. Only apply what you understand, and create a restore point first.</p></div></div>`;
+  const collapsed = simple && !state.showAdvancedTweaks;
+  const advancedSection = !advanced.length ? '' : collapsed
+    ? `<div class="debloat-tier tier-advanced tier-advanced-collapsed"><div class="debloat-tier-head"><h3>Advanced tweaks — caution</h3><span>${escapeHtml(`${advanced.length} hidden in Simple mode`)}</span></div>${advancedWarning}<button class="button button-quiet advanced-reveal" type="button" id="advanced-reveal">${escapeHtml(`Show ${advanced.length} advanced tweaks anyway`)}</button></div>`
+    : `<div class="debloat-tier tier-advanced"><div class="debloat-tier-head"><h3>Advanced tweaks — caution</h3><span>Read each description before applying</span></div>${advancedWarning}<div class="debloat-tier-grid">${advanced.map(debloatCard).join('')}</div>${simple ? '<button class="button button-quiet advanced-reveal" type="button" id="advanced-hide">Hide advanced tweaks</button>' : ''}</div>`;
+  $('#debloat-grid').innerHTML = (section('Essential tweaks', 'Safe for most PCs', essential, 'tier-essential') + advancedSection) || '<div class="empty-panel">No tune-up options match your search.</div>';
+  $('#advanced-reveal')?.addEventListener('click', () => { state.showAdvancedTweaks = true; renderDebloat(); });
+  $('#advanced-hide')?.addEventListener('click', () => { state.showAdvancedTweaks = false; renderDebloat(); });
 }
 function selectTweakPreset(name) {
   const ids = state.catalog?.tweakPresets?.[name] || [];
@@ -1989,6 +2003,15 @@ async function loadSettings() {
   $('#notify-complete-toggle').checked = state.settings.notifyOnComplete;
   $('#chime-complete-toggle').checked = state.settings.chimeOnComplete;
   state.settings.toastsEnabled = state.settings.toastsEnabled !== false;
+  if (!['basic', 'advanced'].includes(state.settings.experienceLevel)) state.settings.experienceLevel = state.settings.welcomeGuideCompleted ? 'advanced' : null;
+  applyExperience(state.settings.experienceLevel);
+  $('#experience-select').value = state.settings.experienceLevel || 'advanced';
+  state.settings.showDownloadCounts = state.settings.showDownloadCounts !== false;
+  $('#download-counts-toggle').checked = state.settings.showDownloadCounts;
+  $('#app-update-mode').value = ['auto', 'notify', 'off'].includes(state.settings.appUpdates) ? state.settings.appUpdates : 'notify';
+  $('#app-update-beta').checked = state.settings.includeBetaUpdates === true;
+  $('#close-action-select').value = state.settings.closeAction === 'tray' ? 'tray' : 'quit';
+  $('#start-hidden-toggle').checked = state.settings.startHiddenInTray !== false;
   $('#toasts-toggle').checked = state.settings.toastsEnabled;
   applyShortcutSettings(state.settings.shortcuts);
   { const v = ($('.version-line span')?.textContent || '').replace(/^v/i, ''); if (v && $('#about-version')) $('#about-version').textContent = v; }
@@ -2012,18 +2035,238 @@ async function loadSettings() {
   $('#app-update-status').textContent = 'Ready to check the official OpenCrate GitHub releases.';
 }
 async function checkOpenCrateUpdate() {
-  $('#app-update-check').disabled = true; $('#app-update-status').textContent = 'Checking OpenCrate beta and stable releases on GitHub…';
+  $('#app-update-check').disabled = true; $('#app-update-status').textContent = 'Checking OpenCrate releases on GitHub…';
   try {
     const result = await api.checkAppUpdate();
+    state.appUpdate = result;
     $('#app-update-status').textContent = result.message || 'Update check finished.';
-    if (!result.ok) { notify(result.message || 'Could not check GitHub releases.', 'warning'); return; }
-    if (result.updateAvailable) {
-      notify(`OpenCrate ${result.latestVersion} is available.`, 'success');
-      const open = await askModal({ title: `OpenCrate ${result.latestVersion} is available`, body: `Installed version: ${result.currentVersion}.\nLatest published release: ${result.latestVersion}${result.prerelease ? ' (beta prerelease)' : ''}.\n\nOpen the GitHub release page to review its notes and download the installer. OpenCrate does not silently replace its own program files.`, confirmText: 'Open GitHub release', icon: '⬆' });
-      if (open && result.releaseUrl) openLink(result.releaseUrl);
-    } else notify(result.message, 'success');
-  } catch (error) { $('#app-update-status').textContent = error.message; notify(error.message, 'error'); }
+    if (!result.ok) { notify(result.message || 'Could not check GitHub releases.', 'warning'); return result; }
+    renderAppUpdateButtons();
+    if (result.updateAvailable) notify(`OpenCrate ${result.latestVersion} is available.`, 'success');
+    else notify(result.message, 'success');
+    return result;
+  } catch (error) { $('#app-update-status').textContent = error.message; notify(error.message, 'error'); return null; }
   finally { $('#app-update-check').disabled = false; }
+}
+// ---- OpenCrate self-update UI (1.5.5) ----
+function renderAppUpdateButtons() {
+  const info = state.appUpdate; const st = state.appUpdateState || {};
+  const install = $('#app-update-install'); const notes = $('#app-update-notes');
+  const available = Boolean(info?.updateAvailable);
+  $('#app-update-check').classList.toggle('button-primary', !available && !st.ready);
+  $('#app-update-check').classList.toggle('button-quiet', available || Boolean(st.ready));
+  notes.classList.toggle('hidden', !available || !info.releaseUrl);
+  if (available && !info.canSelfUpdate) {
+    install.classList.remove('hidden'); install.textContent = 'Open release page ↗'; install.dataset.mode = 'page';
+  } else if (available || st.ready) {
+    install.classList.remove('hidden'); install.dataset.mode = 'install';
+    install.textContent = st.ready ? `Restart & install ${st.readyVersion || info?.latestVersion || ''}`.trim() : `Download & install ${info?.latestVersion || ''}`.trim();
+    install.disabled = st.phase === 'downloading';
+  } else install.classList.add('hidden');
+  const pill = $('#app-update-pill');
+  pill.classList.toggle('hidden', !(st.ready || available));
+  pill.classList.toggle('is-ready', Boolean(st.ready));
+  $('#app-update-pill-label').textContent = st.ready ? 'Restart to update' : `Update ${info?.latestVersion || ''} available`.replace(/\s+available$/, ' available');
+}
+function renderAppUpdateState(value) {
+  state.appUpdateState = value || {};
+  const st = state.appUpdateState; const bar = $('#app-update-progress');
+  if (st.phase === 'downloading') {
+    bar.classList.remove('hidden');
+    const pct = st.total ? Math.min(100, Math.round((st.received / st.total) * 100)) : 0;
+    $('#app-update-bar-fill').style.width = `${pct}%`;
+    $('#app-update-progress-label').textContent = `Downloading OpenCrate ${st.latestVersion || ''} — ${formatBytes(st.received || 0)} of ${formatBytes(st.total || 0)} (${pct}%)`;
+  } else bar.classList.add('hidden');
+  if (st.phase === 'ready') $('#app-update-status').textContent = `OpenCrate ${st.readyVersion || st.latestVersion} is downloaded and verified. Restart to install it.`;
+  if (st.phase === 'error' && st.message) $('#app-update-status').textContent = st.message;
+  renderAppUpdateButtons();
+}
+async function downloadAndInstallUpdate() {
+  const info = state.appUpdate;
+  if ($('#app-update-install').dataset.mode === 'page' && info?.releaseUrl) { openLink(info.releaseUrl); return; }
+  if (!state.appUpdateState?.ready) {
+    const ok = await askModal({ title: `Update to OpenCrate ${info?.latestVersion || ''}`.trim(), body: `OpenCrate will download the installer from GitHub (${formatBytes(info?.assetSize || 0)}), check it against the published SHA-256 fingerprint, then close, update and reopen.\n\nUnfinished installs should be completed first.`, confirmText: 'Download & install', icon: '⬇' });
+    if (!ok) return;
+    $('#app-update-install').disabled = true;
+    const r = await api.downloadAppUpdate();
+    $('#app-update-install').disabled = false;
+    if (!r?.ok) { notify(r?.message || 'The update could not be downloaded.', 'error'); $('#app-update-status').textContent = r?.message || ''; return; }
+  } else {
+    const ok = await askModal({ title: `Install OpenCrate ${state.appUpdateState.readyVersion || ''}`.trim(), body: 'OpenCrate will close, install the verified update and reopen. This takes about a minute.', confirmText: 'Restart & install', icon: '↻' });
+    if (!ok) return;
+  }
+  const result = await api.installAppUpdate();
+  if (!result?.ok) notify(result?.message || 'The update could not be started.', 'error');
+  else notify(result.message, 'info');
+}
+async function startupAppUpdateCheck() {
+  try {
+    renderAppUpdateState(await api.getAppUpdateState());
+    const mode = state.settings.appUpdates || 'notify';
+    if (mode === 'off') return;
+    const last = Date.parse(state.settings.lastAppUpdateCheckAt || '') || 0;
+    if (Date.now() - last < 12 * 60 * 60 * 1000 && !state.appUpdateState?.ready) return;
+    const result = await api.checkAppUpdate();
+    state.appUpdate = result; renderAppUpdateButtons();
+    if (!result?.ok || !result.updateAvailable) return;
+    if (mode === 'auto' && result.canSelfUpdate && !result.ready) {
+      const r = await api.downloadAppUpdate();
+      if (r?.ok) notify(`OpenCrate ${result.latestVersion} is ready. Restart to update, or it installs when you close OpenCrate.`, 'success');
+    } else notify(`OpenCrate ${result.latestVersion} is available. Use the update button at the top to install it.`, 'info');
+  } catch { /* the update check is best-effort at startup */ }
+}
+// ---- Auto-update groups (1.5.6) ----
+async function loadAutoGroups() {
+  try { const r = await api.getAutoUpdateGroups(); if (r?.ok) { state.autoGroups = r.groups || []; state.autoGroupsRunning = Boolean(r.running); if (state.autoGroups.length && !state.autoGroupsTouched) state.autoGroupsOpen = true; renderAutoGroups(); } } catch { /* optional */ }
+}
+function relativeTime(iso) {
+  const t = Date.parse(iso || ''); if (!t) return 'never';
+  const mins = Math.round((Date.now() - t) / 60000);
+  if (mins < 1) return 'just now'; if (mins < 60) return `${mins} min ago`;
+  const hours = Math.round(mins / 60); if (hours < 24) return `${hours} h ago`;
+  return new Date(t).toLocaleDateString(state.settings?.appearance?.language || 'en');
+}
+function renderAutoGroups() {
+  const section = $('#auto-groups'); if (!section) return;
+  const groups = state.autoGroups || [];
+  section.classList.toggle('hidden', !state.autoGroupsOpen);
+  $('#auto-groups-toggle').setAttribute('aria-expanded', state.autoGroupsOpen ? 'true' : 'false');
+  $('#auto-groups-toggle').classList.toggle('active', state.autoGroupsOpen);
+  const enabled = groups.filter((g) => g.enabled).length;
+  $('#auto-groups-count').textContent = groups.length ? String(enabled) : '';
+  const host = $('#auto-groups-list');
+  if (!groups.length) host.innerHTML = '<div class="empty-panel auto-groups-empty"><strong>No groups yet</strong><p>Create a group such as “Browsers” or “Gaming”, choose its apps and how often to update them.</p></div>';
+  else host.innerHTML = groups.map((g) => {
+    const running = state.autoGroupsRunning && state.autoGroupsCurrent?.group === g.name;
+    // Values inserted into a sentence are translated on their own (the page translator handles the outer template).
+    const tx = (text) => (window.OpenCrateI18n?.translate ? window.OpenCrateI18n.translate(text) : text);
+    const last = g.lastRunAt ? `Last run ${tx(relativeTime(g.lastRunAt))}${g.lastResult?.message ? ` · ${tx(g.lastResult.message)}` : ''}` : 'Not run yet';
+    const preview = g.packages.slice(0, 5).map((p) => escapeHtml(p.name)).join(', ') + (g.packages.length > 5 ? ` +${g.packages.length - 5}` : '');
+    return `<article class="auto-group${g.enabled ? '' : ' is-paused'}${running ? ' is-running' : ''}" data-group-id="${escapeHtml(g.id)}">
+      <label class="switch auto-group-switch" title="${g.enabled ? 'Pause this group' : 'Resume this group'}"><input type="checkbox" data-group-toggle ${g.enabled ? 'checked' : ''}><span class="switch-slider"></span></label>
+      <div class="auto-group-copy"><strong>${escapeHtml(g.name)}</strong><span class="auto-group-meta">${escapeHtml(g.frequency === 'weekly' ? 'Every week' : 'Every day')} · ${g.packages.length} app(s)</span><small>${preview}</small><small class="auto-group-last">${running ? escapeHtml(`Updating ${state.autoGroupsCurrent.app}…`) : escapeHtml(last)}</small></div>
+      <div class="auto-group-actions"><button class="button button-quiet" data-group-run ${state.autoGroupsRunning || !g.packages.length ? 'disabled' : ''}>Update now</button><button class="button button-quiet" data-group-edit>Edit</button><button class="button button-quiet auto-group-delete" data-group-delete aria-label="${escapeHtml(`Delete ${g.name}`)}">Delete</button></div></article>`;
+  }).join('');
+  $('#auto-groups-hint').textContent = state.settings?.closeAction === 'tray'
+    ? 'OpenCrate keeps running in the hidden icons area after you close it, so groups update on schedule.'
+    : 'Groups update while OpenCrate is open. To keep them updating after you close OpenCrate, choose “Keep running in the background” in Settings → Background.';
+}
+async function onAutoGroupAction(event) {
+  const card = event.target.closest('[data-group-id]'); if (!card) return;
+  const group = state.autoGroups.find((g) => g.id === card.dataset.groupId); if (!group) return;
+  if (event.type === 'change' && event.target.matches('[data-group-toggle]')) {
+    const r = await api.saveAutoUpdateGroup({ group: { ...group, enabled: event.target.checked } });
+    if (r?.ok) { state.autoGroups = r.groups; renderAutoGroups(); notify(event.target.checked ? `“${group.name}” will update automatically.` : `“${group.name}” is paused.`, 'info'); }
+    return;
+  }
+  if (event.type !== 'click') return;
+  if (event.target.closest('[data-group-edit]')) openGroupEditor(group);
+  else if (event.target.closest('[data-group-delete]')) {
+    const ok = await askModal({ title: `Delete “${group.name}”?`, body: 'The apps stay installed; OpenCrate just stops updating them automatically as a group.', confirmText: 'Delete group', confirmDanger: true, icon: '🗑' });
+    if (!ok) return;
+    const r = await api.deleteAutoUpdateGroup({ id: group.id }); if (r?.ok) { state.autoGroups = r.groups; renderAutoGroups(); }
+  } else if (event.target.closest('[data-group-run]')) {
+    if (state.operationId) { notify('Wait for the current install or update to finish.', 'warning'); return; }
+    state.autoGroupsRunning = true; state.autoGroupsCurrent = { group: group.name, app: '…' }; renderAutoGroups();
+    try {
+      const r = await api.runAutoUpdateGroup({ id: group.id });
+      if (r?.groups) state.autoGroups = r.groups;
+      if (r?.busy || r?.ok === false) notify(r.message || 'The group could not be updated right now.', 'warning');
+      else notify(r.updated ? `${r.updated} app(s) in “${group.name}” were updated.` : (r.failed ? `${r.failed} update(s) in “${group.name}” could not be installed.` : `Everything in “${group.name}” is already up to date.`), r.failed ? 'warning' : 'success');
+    } catch (error) { notify(error.message, 'error'); }
+    finally { state.autoGroupsRunning = false; state.autoGroupsCurrent = null; renderAutoGroups(); }
+  }
+}
+function groupEditorCandidates() {
+  const valid = /^[A-Za-z0-9][A-Za-z0-9._+\-]{1,159}$/;
+  const map = new Map();
+  const add = (id, name, catalogId) => { if (!id || !valid.test(id)) return; const k = id.toLowerCase(); if (!map.has(k)) map.set(k, { id, name: name || id, catalogId: catalogId || null }); };
+  for (const entry of state.installed || []) { const app = catalogAppForEntry(entry); add(entry.id, app?.name || entry.name, app?.id); }
+  for (const u of state.updates || []) add(u.id, u.name, u.catalogId);
+  for (const g of state.autoGroups || []) for (const p of g.packages) add(p.id, p.name, p.catalogId);
+  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name));
+}
+function openGroupEditor(group) {
+  const picked = new Map();
+  if (group) for (const p of group.packages) picked.set(p.id.toLowerCase(), { ...p });
+  else for (const u of state.updates || []) if (state.updateSelection.has(updateKey(u))) { const app = catalogAppForEntry(inventoryEntryForUpdate(u)); picked.set(String(u.id).toLowerCase(), { id: u.id, name: app?.name || u.name || u.id, catalogId: app?.id || u.catalogId || null }); }
+  state.groupEditor = { id: group?.id || null, picked };
+  $('#group-editor-title').textContent = group ? `Edit “${group.name}”` : 'New auto-update group';
+  $('#group-name').value = group?.name || '';
+  $('#group-frequency').value = group?.frequency || 'daily';
+  $('#group-search').value = '';
+  $('#group-picked-count').textContent = String(picked.size);
+  renderGroupEditorApps();
+  $('#group-editor-backdrop').classList.remove('hidden');
+  window.setTimeout(() => $('#group-name').focus(), 40);
+  if (!state.installedScanned && !state.scanning && state.systemStatus?.winget) scanInstalled().then(renderGroupEditorApps).catch(() => {});
+}
+function renderGroupEditorApps() {
+  if (!state.groupEditor) return;
+  const q = $('#group-search').value.trim().toLowerCase();
+  const items = groupEditorCandidates().filter((c) => !q || `${c.name} ${c.id}`.toLowerCase().includes(q));
+  const host = $('#group-app-list');
+  if (!items.length) { host.innerHTML = `<div class="empty-panel">${state.scanning ? 'Scanning this PC for installed apps…' : (q ? 'No installed apps match your search.' : 'No WinGet-managed apps found yet. Scan your installed apps first.')}</div>`; return; }
+  host.innerHTML = items.map((c) => { const app = c.catalogId ? appById(c.catalogId) : null; const checked = state.groupEditor.picked.has(c.id.toLowerCase());
+    return `<label class="group-app${checked ? ' checked' : ''}"><input type="checkbox" data-group-pkg="${escapeHtml(c.id)}" data-name="${escapeHtml(c.name)}" data-catalog="${escapeHtml(c.catalogId || '')}" ${checked ? 'checked' : ''}>${app ? appIconMarkup(app, true) : `<span class="app-mark app-mark-compact"><span class="app-mark-fallback">${escapeHtml(c.name.charAt(0).toUpperCase())}</span></span>`}<span><strong>${escapeHtml(c.name)}</strong><small>${escapeHtml(c.id)}</small></span></label>`; }).join('');
+  wireAppIcons(host);
+}
+function closeGroupEditor() { state.groupEditor = null; $('#group-editor-backdrop').classList.add('hidden'); }
+async function saveGroupEditor() {
+  const ed = state.groupEditor; if (!ed) return;
+  const name = $('#group-name').value.trim();
+  if (!name) { notify('Please give the group a name.', 'warning'); $('#group-name').focus(); return; }
+  if (!ed.picked.size) { notify('Choose at least one app for the group.', 'warning'); return; }
+  const existing = state.autoGroups.find((g) => g.id === ed.id);
+  const r = await api.saveAutoUpdateGroup({ group: { ...(existing || {}), id: ed.id || undefined, name, frequency: $('#group-frequency').value, enabled: existing ? existing.enabled : true, packages: [...ed.picked.values()] } });
+  if (!r?.ok) { notify(r?.message || 'The group could not be saved.', 'error'); return; }
+  state.autoGroups = r.groups; state.autoGroupsOpen = true; state.autoGroupsTouched = true; closeGroupEditor(); renderAutoGroups();
+  notify(`“${r.group.name}” saved — ${r.group.packages.length} app(s), ${r.group.frequency === 'weekly' ? 'every week' : 'every day'}.`, 'success');
+}
+// ---- Interface level (1.5.5) ----
+function isSimpleMode() { return state.settings?.experienceLevel === 'basic'; }
+function applyExperience(level) {
+  document.documentElement.dataset.experience = level === 'basic' ? 'basic' : 'advanced';
+  if (state.catalog) { renderCategories(); renderApps(); }
+  if (state.debloat?.length) renderDebloat();
+}
+async function saveExperience(level, { quiet = false } = {}) {
+  const previous = state.settings.experienceLevel;
+  state.settings.experienceLevel = level; applyExperience(level);
+  try {
+    const r = await api.setDisplay({ experienceLevel: level });
+    if (!r?.ok) throw new Error('Could not save the interface mode.');
+    $('#experience-select').value = level;
+    if (!quiet) notify(level === 'basic' ? 'Simple mode is on.' : 'Advanced mode is on — every detail is shown.', 'success');
+  } catch (error) { state.settings.experienceLevel = previous; applyExperience(previous); $('#experience-select').value = previous || 'advanced'; notify(error.message, 'error'); }
+}
+function chooseExperienceLevel() {
+  return new Promise((resolve) => {
+    state.experienceResolve = resolve;
+    $('#experience-backdrop').classList.remove('hidden');
+    window.setTimeout(() => $('#experience-backdrop [data-experience="basic"]')?.focus(), 60);
+  });
+}
+// ---- Download counts (1.5.5) ----
+function formatCount(n) {
+  try { return new Intl.NumberFormat(state.settings?.appearance?.language || 'en', { notation: 'compact', maximumFractionDigits: 1 }).format(n); } catch { return String(n); }
+}
+function downloadBadge(item) {
+  if (state.settings?.showDownloadCounts === false) return '';
+  const entry = state.downloadCounts?.[item.id]; if (!entry || !entry.count) return '';
+  const full = Number(entry.count).toLocaleString(state.settings?.appearance?.language || 'en');
+  return `<span class="download-count" title="${escapeHtml(`${full} downloads of the “${entry.packageId}” package on the Chocolatey community repository (all versions). Not the app’s total downloads.`)}">⬇ ${escapeHtml(formatCount(entry.count))}</span>`;
+}
+async function loadDownloadCounts() {
+  if (state.settings?.showDownloadCounts === false) return;
+  try {
+    const cached = await api.getDownloadStats();
+    if (cached?.enabled) { state.downloadCounts = cached.counts || {}; renderApps(); }
+    if (cached?.stale !== false) {
+      const fresh = await api.getDownloadStats({ refresh: true });
+      if (fresh?.enabled && fresh.refreshed) { state.downloadCounts = fresh.counts || {}; renderApps(); }
+    }
+  } catch { /* counts are optional */ }
 }
 async function leaveSettingsWithoutSaving() {
   const target = state.pendingView;
@@ -2146,15 +2389,16 @@ async function startupCheckIfNeeded() {
   if (accepted) await runUpdateQueue(targets);
 }
 
-const WELCOME_TOUR_STEPS = [
+const ALL_WELCOME_TOUR_STEPS = [
   { view: 'apps', category: 'all', selector: '#category-filters .filter-chip:not(.chip-installed)', icon: '▦', kicker: 'EXPLORE TOOLS', title: 'Find tools by category', body: 'Browse software by what you want to do. One search box under the categories searches everything shown here.' },
   { view: 'apps', category: 'all', selector: '.explore-search', icon: '⌕', kicker: 'SEARCH', title: 'Search everything', body: () => `Search apps, publishers, tags, companion picks and your history. Press ${comboLabel(shortcutFor('search'))} from anywhere to jump straight here.` },
-  { view: 'apps', category: 'all', selector: '#apps-grid .companion-panel', icon: '✦', kicker: 'PERSONALIZE YOUR SETUP', title: 'Explore companion picks', body: 'Open this highlighted section on an app card to discover related tools, add-ons, browser extensions and integrations. Tick only the options you want.' },
+  { advanced: true, view: 'apps', category: 'all', selector: '#apps-grid .companion-panel', icon: '✦', kicker: 'PERSONALIZE YOUR SETUP', title: 'Explore companion picks', body: 'Open this highlighted section on an app card to discover related tools, add-ons, browser extensions and integrations. Tick only the options you want.' },
   { view: 'apps', category: 'all', openPlan: true, selector: '#plan-panel', icon: '＋', kicker: 'YOUR SETUP', title: 'Your installation plan', body: 'Apps you add are collected here. Remove one with its ×, clear the whole list with Remove all, then choose install options when you are ready.' },
   { view: 'apps', category: 'installed', selector: '#category-filters .chip-installed', icon: '▣', kicker: 'YOUR SOFTWARE', title: 'Installed apps', body: 'The highlighted Installed category shows the software detected on this PC. Its tabs show your apps, available updates (pick which ones to install), companion picks for your apps and your installation history.' },
   { view: 'debloat', tuneupTab: 'tweaks', selector: '#tuneup-tabs', icon: '🛠', kicker: 'WINDOWS TUNE-UP', title: 'Three tune-up sections', body: 'Clean up & free space, Optional settings & apps, and Customize preferences each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone.' },
   { view: 'settings', selector: '#view-settings .appearance-settings', icon: '⚙', kicker: 'MAKE IT YOURS', title: 'Appearance', body: 'Set your theme, layout, scale, text size, spacing and language. Appearance changes stay pending until you save them.' },
-  { view: 'settings', selector: '#shortcuts-card', icon: '⌨', kicker: 'INTERFACE', title: 'Shortcuts and pop-ups', body: 'Change any keyboard shortcut here, and turn the small pop-up messages in the corner on or off.' },
+  { view: 'settings', selector: '#experience-card', simple: true, icon: '☺', kicker: 'INTERFACE', title: 'Simple or Advanced', body: 'OpenCrate is in Simple mode. Switch to Advanced here whenever you want every detail, tweak and setting.' },
+  { advanced: true, view: 'settings', selector: '#shortcuts-card', icon: '⌨', kicker: 'INTERFACE', title: 'Shortcuts and pop-ups', body: 'Change any keyboard shortcut here, and turn the small pop-up messages in the corner on or off.' },
   { view: 'about', selector: '#about-guide', icon: '◉', kicker: 'HELP & COMMUNITY', title: 'Come back any time', body: 'Replay this guide from About OpenCrate. You will also find the GitHub repository and the Discord community there for questions and tool suggestions.' },
 ];
 function welcomeTourZoom() {
@@ -2237,7 +2481,8 @@ function placeWelcomeTour() {
     const above = rect.top - margin;
     if (below >= popupHeight + gap) top = rect.bottom + gap;
     else if (above >= popupHeight + gap) top = rect.top - popupHeight - gap;
-    else top = (viewportHeight - popupHeight) / 2;
+    // Neither gap fits: use the roomier side so the dialog covers as little of the target as possible.
+    else top = below >= above ? viewportHeight - popupHeight - margin : margin;
   } else if (rightSpace >= popupVisualWidth + gap) {
     left = rect.right + gap;
     top = rect.top;
@@ -2250,7 +2495,8 @@ function placeWelcomeTour() {
     const above = rect.top - margin;
     if (below >= popupHeight + gap) top = rect.bottom + gap;
     else if (above >= popupHeight + gap) top = rect.top - popupHeight - gap;
-    else top = (viewportHeight - popupHeight) / 2;
+    // Neither gap fits: use the roomier side so the dialog covers as little of the target as possible.
+    else top = below >= above ? viewportHeight - popupHeight - margin : margin;
   }
   setDialogPosition(left, top);
 }
@@ -2287,7 +2533,10 @@ function showWelcomeTourStep() {
   if (target) scrollTourTargetIntoView(target);
   window.requestAnimationFrame(() => { placeWelcomeTour(); $('#welcome-tour-next').focus(); });
 }
+let WELCOME_TOUR_STEPS = ALL_WELCOME_TOUR_STEPS;
 function startWelcomeTour() {
+  const simple = isSimpleMode();
+  WELCOME_TOUR_STEPS = ALL_WELCOME_TOUR_STEPS.filter((step) => (simple ? !step.advanced : !step.simple));
   if (state.view === 'settings' && appearanceIsDirty()) {
     state.pendingWelcomeGuideStart = true;
     setView('apps');
@@ -2474,6 +2723,46 @@ function attachEvents() {
     finally { box.disabled = false; }
   });
   $('#shortcuts-reset').addEventListener('click', () => saveShortcuts({}));
+  $('#experience-select').addEventListener('change', (e) => saveExperience(e.target.value));
+  $('#download-counts-toggle').addEventListener('change', async (e) => {
+    const box = e.target; const requested = box.checked; box.disabled = true;
+    try { const r = await api.setDisplay({ showDownloadCounts: requested }); if (!r?.ok) throw new Error('Could not save this setting.'); state.settings.showDownloadCounts = requested; if (requested) loadDownloadCounts(); else { state.downloadCounts = {}; renderApps(); } }
+    catch (error) { box.checked = !requested; notify(error.message, 'error'); }
+    finally { box.disabled = false; }
+  });
+  $('#category-filters').addEventListener('click', (e) => { if (e.target.closest('#more-categories')) { e.stopPropagation(); state.showAllCategories = !state.showAllCategories; renderCategories(); } }, true);
+  $('#app-update-install').addEventListener('click', downloadAndInstallUpdate);
+  $('#app-update-notes').addEventListener('click', () => { if (state.appUpdate?.releaseUrl) openLink(state.appUpdate.releaseUrl); });
+  $('#app-update-pill').addEventListener('click', () => { if (state.appUpdateState?.ready) downloadAndInstallUpdate(); else { setView('settings'); window.setTimeout(() => $('#app-update-card')?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 120); } });
+  $('#app-update-mode').addEventListener('change', async (e) => { const r = await api.setAppUpdates({ mode: e.target.value }); if (r?.ok) { state.settings.appUpdates = r.mode; notify(r.mode === 'auto' ? 'OpenCrate will download and install its updates automatically.' : r.mode === 'notify' ? 'OpenCrate will tell you when an update is ready to install.' : 'OpenCrate only checks for updates when you ask.', 'success'); } });
+  $('#app-update-beta').addEventListener('change', async (e) => { const r = await api.setAppUpdates({ includeBeta: e.target.checked }); if (r?.ok) state.settings.includeBetaUpdates = r.includeBeta; });
+  $$('#experience-backdrop [data-experience]').forEach((b) => b.addEventListener('click', () => { const resolve = state.experienceResolve; state.experienceResolve = null; saveExperience(b.dataset.experience, { quiet: true }).finally(() => { $('#experience-backdrop').classList.add('hidden'); resolve?.(); }); }));
+  api.onAppUpdateState?.((value) => renderAppUpdateState(value));
+  $('#close-action-select').addEventListener('change', async (e) => {
+    const value = e.target.value; const r = await api.setWindowBehavior({ closeAction: value });
+    if (!r?.ok) { e.target.value = state.settings.closeAction || 'quit'; return; }
+    state.settings.closeAction = r.closeAction;
+    notify(r.closeAction === 'tray' ? 'Closing OpenCrate now keeps it running in the hidden icons area.' : 'Closing OpenCrate now quits it completely.', 'success');
+    renderAutoGroups();
+  });
+  $('#start-hidden-toggle').addEventListener('change', async (e) => { const r = await api.setWindowBehavior({ startHiddenInTray: e.target.checked }); if (r?.ok) state.settings.startHiddenInTray = r.startHiddenInTray; });
+  $('#auto-groups-toggle').addEventListener('click', () => { state.autoGroupsOpen = !state.autoGroupsOpen; state.autoGroupsTouched = true; renderAutoGroups(); });
+  $('#auto-group-new').addEventListener('click', () => openGroupEditor(null));
+  $('#auto-groups-list').addEventListener('click', onAutoGroupAction);
+  $('#auto-groups-list').addEventListener('change', onAutoGroupAction);
+  $('#group-editor-close').addEventListener('click', closeGroupEditor);
+  $('#group-editor-cancel').addEventListener('click', closeGroupEditor);
+  $('#group-editor-save').addEventListener('click', saveGroupEditor);
+  $('#group-search').addEventListener('input', renderGroupEditorApps);
+  $('#group-app-list').addEventListener('change', (e) => { const box = e.target.closest('[data-group-pkg]'); if (!box || !state.groupEditor) return; const id = box.dataset.groupPkg; if (box.checked) state.groupEditor.picked.set(id.toLowerCase(), { id, name: box.dataset.name, catalogId: box.dataset.catalog || null }); else state.groupEditor.picked.delete(id.toLowerCase()); $('#group-picked-count').textContent = String(state.groupEditor.picked.size); });
+  api.onAutoUpdateStatus?.((value) => {
+    const wasRunning = state.autoGroupsRunning;
+    state.autoGroups = value?.groups || state.autoGroups; state.autoGroupsRunning = Boolean(value?.running);
+    state.autoGroupsCurrent = value?.current || null;
+    renderAutoGroups();
+    if (wasRunning && !state.autoGroupsRunning) { loadHistory().catch(() => {}); if (state.updatesChecked) scanUpdates({ quiet: true }).catch(() => {}); }
+  });
+  loadAutoGroups();
   $('#shortcut-list').addEventListener('click', (e) => { const b = e.target.closest('[data-shortcut-action]'); if (b) beginShortcutCapture(b.dataset.shortcutAction); });
   $('#auto-cleanup-select').addEventListener('change', async (e) => {
     const value = e.target.value;
@@ -2486,7 +2775,7 @@ function attachEvents() {
   document.addEventListener('click', (e) => {
     if ($('.sidebar').classList.contains('profiles-open') && !e.target.closest('#profile-list, #profiles-toggle')) setProfilesOpen(false);
   });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setProfilesOpen(false); setBasketOpen(false); } });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { setProfilesOpen(false); setBasketOpen(false); if (state.groupEditor) closeGroupEditor(); } });
   let fitTimer = 0; window.addEventListener('resize', () => { window.clearTimeout(fitTimer); fitTimer = window.setTimeout(fitDockNav, 120); });
   $$('input[name="layout-choice"]').forEach((input) => input.addEventListener('change', updateAppearanceSaveState));
   $('#cancel-operation').addEventListener('click', cancelCurrentOperation);
@@ -2641,7 +2930,9 @@ async function init() {
     if (startup && state.settings.startupUpdateCheckEnabled) await startupCheckIfNeeded();
     // Initial inventory so catalog apps already on this PC show Repair / Update / Remove.
     else if (state.systemStatus.winget) scanInstalled().then(() => (state.installedScanned ? scanUpdates({ quiet: true }) : null)).catch(() => {});
-    if (!state.settings.welcomeGuideCompleted && !state.welcomeGuideActive) window.setTimeout(() => { if (!state.welcomeGuideActive) startWelcomeTour(); }, 650);
+    if (!state.settings.experienceLevel) window.setTimeout(async () => { await chooseExperienceLevel(); if (!state.settings.welcomeGuideCompleted && !state.welcomeGuideActive) startWelcomeTour(); }, 450);
+    else if (!state.settings.welcomeGuideCompleted && !state.welcomeGuideActive) window.setTimeout(() => { if (!state.welcomeGuideActive) startWelcomeTour(); }, 650);
+    window.setTimeout(() => { loadDownloadCounts(); startupAppUpdateCheck(); }, 1500);
   } catch (e) { console.error(e); notify(`OpenCrate failed to initialize: ${e.message}`, 'error'); }
 }
 init();

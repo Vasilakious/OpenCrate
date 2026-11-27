@@ -1,3 +1,48 @@
+## 1.5.6 — New logo, auto-update groups, background mode, clearer tune-up warnings
+
+- **New logo** across the app, the window and taskbar icon, the installer, the notifications and the README image. The small icon sizes (16–48 px) use a tighter crop so the C and the box stay readable in the taskbar.
+- **Taskbar icon fix.** OpenCrate looked for its window icon in `assets/`, outside `src/`. Installed builds only package `src/`, so the window had no icon of its own. The icon now ships inside `src/assets/`, and Health Check covers it.
+- **Auto-update groups** (Installed → Updates → *Auto-update groups*).
+  - Create named groups of installed apps (for example "Browsers" or "Gaming") that update on their own, daily or weekly.
+  - Each group can be paused, edited, deleted or run with *Update now*, and shows when it last ran and what it updated.
+  - Updates run silently through WinGet in the background, never installing anything new, and are skipped if another install is running.
+  - A Windows notification summarises what was updated.
+- **Keep running in the background** (Settings → Background → *When I close the window*).
+  - The default is still quit. With *Keep running in the background*, the × button hides OpenCrate in the hidden icons area of the taskbar.
+  - Its icon there opens OpenCrate, runs the groups now, or quits.
+  - When OpenCrate starts with Windows in this mode, it can stay hidden (*Start hidden when Windows starts*, default on).
+- **Windows tune-up warnings.**
+  - Advanced tweaks now sit under a distinct warning.
+  - In Simple mode, that warning fills the Advanced column, with a *Show advanced tweaks anyway* button, instead of leaving it empty.
+  - "Before you apply" is shorter, calmer, and has its title centred beside the text.
+- **Installer (.exe) lets you choose where to install.** The NSIS installer is now assisted: you can pick installing for yourself or for everyone, and the install folder. Built-in updates pass `--updated`, so an existing installation is updated in place. The MSI keeps its current wizard; electron-builder's MSI target has no folder-selection page.
+
+## 1.5.5 — Simple mode, download counts, built-in updates
+
+- **Simple or Advanced, chosen on first start.** Before the welcome guide, OpenCrate asks how much it should show. You can switch any time in Settings → Interface. People upgrading from an earlier version start in Advanced, which is what they already know.
+  - Simple mode shows eight core categories (the rest sit behind **More categories**). App cards show only the icon, name, a two-line description, the download count and Add.
+  - It hides "Strength" notes, tags, companion picks, package labels, the WinGet badge and breadcrumbs.
+  - It drops Free & open library and the Discord shortcut from the sidebar, and shows only four quick profiles.
+  - Windows tune-up shows the Essential tweaks only, with a note saying how many more Advanced mode has.
+  - Settings shows only the everyday options.
+  - The welcome guide adapts: Simple mode gets 8 steps, Advanced gets 9.
+- **Download counts.** App cards can show a download count (for example "⬇ 9.9M"). WinGet doesn't publish download numbers, so the figure is the app's Chocolatey community package downloads, all versions combined. Hovering the badge says exactly that.
+  - 134 apps are mapped to their Chocolatey package. A count is only shown when the package title matches the app.
+  - Counts are refreshed weekly in the background and cached. You can turn them off in Settings → Interface (default: on).
+- **Built-in OpenCrate updates.** OpenCrate now downloads and installs its own updates; you don't need to visit GitHub.
+  - The installer is fetched from the official GitHub release, only over HTTPS from GitHub's download hosts. It is checked against the SHA-256 digest GitHub reports for the asset, or against the release's new `SHA256SUMS.txt`.
+  - A mismatched or unverifiable installer is deleted and never run. The fingerprint is checked again right before the installer starts.
+  - OpenCrate then closes, updates silently and reopens. The .exe installer is used for .exe installs and the .msi for .msi installs.
+  - New setting **Automatic OpenCrate updates**:
+    - *Download and install automatically*: downloads in the background. Use "Restart to update", or it installs when you close OpenCrate.
+    - *Notify me, then install with one click* (default).
+    - *Only when I check*.
+  - Beta releases are opt-in.
+  - A **Restart to update** / **Update available** button appears at the top of the window.
+  - Running from source still points you to git or the release page.
+- **Release workflow.** It now publishes `SHA256SUMS.txt` with each release, and uploads only the OpenCrate installers (not electron-builder's internal uninstaller .exe).
+- The welcome guide now places its dialog on the roomier side when a highlighted area leaves no gap, so it no longer covers the last step in longer languages.
+
 ## 1.5.4 — Scrollable dock plan, keyboard shortcuts, pop-up toggle, refreshed guide
 
 - **Dock layout plan:**

@@ -103,7 +103,8 @@
         "extensions"
       ],
       "featured": true,
-      "mark": "F"
+      "mark": "F",
+      "chocoId": "firefox"
     },
     {
       "id": "chrome",
@@ -121,7 +122,8 @@
         "sync"
       ],
       "featured": false,
-      "mark": "G"
+      "mark": "G",
+      "chocoId": "googlechrome"
     },
     {
       "id": "brave",
@@ -139,7 +141,8 @@
         "ad blocking"
       ],
       "featured": true,
-      "mark": "B"
+      "mark": "B",
+      "chocoId": "brave"
     },
     {
       "id": "vivaldi",
@@ -157,7 +160,8 @@
         "customization"
       ],
       "featured": false,
-      "mark": "V"
+      "mark": "V",
+      "chocoId": "vivaldi"
     },
     {
       "id": "opera",
@@ -175,7 +179,8 @@
         "sidebar"
       ],
       "featured": false,
-      "mark": "O"
+      "mark": "O",
+      "chocoId": "opera"
     },
     {
       "id": "7zip",
@@ -193,7 +198,8 @@
         "zip"
       ],
       "featured": true,
-      "mark": "7"
+      "mark": "7",
+      "chocoId": "7zip"
     },
     {
       "id": "peazip",
@@ -211,7 +217,8 @@
         "compression"
       ],
       "featured": false,
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "peazip"
     },
     {
       "id": "winrar",
@@ -233,7 +240,8 @@
       "featured": false,
       "mark": "W",
       "manual": true,
-      "notice": "Trialware: RARLAB lists WinRAR 7.23 as the stable release and 7.30 beta 2 as the current beta. A paid licence is required after the 40-day trial. Choose the build you want on the official download page."
+      "notice": "Trialware: RARLAB lists WinRAR 7.23 as the stable release and 7.30 beta 2 as the current beta. A paid licence is required after the 40-day trial. Choose the build you want on the official download page.",
+      "chocoId": "winrar"
     },
     {
       "id": "powertoys",
@@ -251,7 +259,8 @@
         "utility"
       ],
       "featured": true,
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "powertoys"
     },
     {
       "id": "everything",
@@ -269,7 +278,8 @@
         "index"
       ],
       "featured": true,
-      "mark": "E"
+      "mark": "E",
+      "chocoId": "everything"
     },
     {
       "id": "sharex",
@@ -287,7 +297,8 @@
         "recording"
       ],
       "featured": false,
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "sharex"
     },
     {
       "id": "bcuninstaller",
@@ -305,7 +316,8 @@
         "open source"
       ],
       "featured": false,
-      "mark": "B"
+      "mark": "B",
+      "chocoId": "bulk-crap-uninstaller"
     },
     {
       "id": "wiztree",
@@ -323,7 +335,8 @@
         "analyzer"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "wiztree"
     },
     {
       "id": "windirstat",
@@ -341,7 +354,8 @@
         "open source"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "windirstat"
     },
     {
       "id": "crystaldiskinfo",
@@ -359,7 +373,8 @@
         "health"
       ],
       "featured": false,
-      "mark": "C"
+      "mark": "C",
+      "chocoId": "crystaldiskinfo"
     },
     {
       "id": "rufus",
@@ -377,7 +392,8 @@
         "iso"
       ],
       "featured": false,
-      "mark": "R"
+      "mark": "R",
+      "chocoId": "rufus"
     },
     {
       "id": "ventoy",
@@ -395,7 +411,8 @@
         "iso"
       ],
       "featured": false,
-      "mark": "V"
+      "mark": "V",
+      "chocoId": "ventoy"
     },
     {
       "id": "wireshark",
@@ -413,7 +430,8 @@
         "diagnostics"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "wireshark"
     },
     {
       "id": "rustdesk",
@@ -431,7 +449,8 @@
         "support"
       ],
       "featured": false,
-      "mark": "R"
+      "mark": "R",
+      "chocoId": "rustdesk"
     },
     {
       "id": "tailscale",
@@ -449,7 +468,8 @@
         "network"
       ],
       "featured": false,
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "tailscale"
     },
     {
       "id": "eset-home-security-essential",
@@ -505,7 +525,8 @@
         "protocol"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "wireguard"
     },
     {
       "id": "discord",
@@ -523,7 +544,8 @@
         "communities"
       ],
       "featured": false,
-      "mark": "D"
+      "mark": "D",
+      "chocoId": "discord"
     },
     {
       "id": "telegram",
@@ -541,7 +563,8 @@
         "groups"
       ],
       "featured": false,
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "telegram"
     },
     {
       "id": "whatsapp",
@@ -559,7 +582,8 @@
         "calls"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "whatsapp"
     },
     {
       "id": "zoom",
@@ -577,7 +601,8 @@
         "work"
       ],
       "featured": false,
-      "mark": "Z"
+      "mark": "Z",
+      "chocoId": "zoom"
     },
     {
       "id": "thunderbird",
@@ -595,7 +620,8 @@
         "open source"
       ],
       "featured": false,
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "thunderbird"
     },
     {
       "id": "vlc",
@@ -614,7 +640,8 @@
       ],
       "featured": true,
       "mark": "V",
-      "notice": "MKV is a container, not a codec. VLC includes its own demuxers/decoders; AC3Filter is not a general VLC requirement. Use MediaInfo to inspect troublesome tracks."
+      "notice": "MKV is a container, not a codec. VLC includes its own demuxers/decoders; AC3Filter is not a general VLC requirement. Use MediaInfo to inspect troublesome tracks.",
+      "chocoId": "vlc"
     },
     {
       "id": "mpchc",
@@ -632,7 +659,8 @@
         "lightweight"
       ],
       "featured": false,
-      "mark": "M"
+      "mark": "M",
+      "chocoId": "mpc-hc-clsid2"
     },
     {
       "id": "kodi",
@@ -650,7 +678,8 @@
         "htpc"
       ],
       "featured": false,
-      "mark": "K"
+      "mark": "K",
+      "chocoId": "kodi"
     },
     {
       "id": "jellyfin-player",
@@ -668,7 +697,8 @@
         "client"
       ],
       "featured": false,
-      "mark": "J"
+      "mark": "J",
+      "chocoId": "jellyfin-media-player"
     },
     {
       "id": "handbrake",
@@ -686,7 +716,8 @@
         "encoding"
       ],
       "featured": false,
-      "mark": "H"
+      "mark": "H",
+      "chocoId": "handbrake"
     },
     {
       "id": "obs",
@@ -704,7 +735,8 @@
         "video"
       ],
       "featured": true,
-      "mark": "O"
+      "mark": "O",
+      "chocoId": "obs-studio"
     },
     {
       "id": "audacity",
@@ -722,7 +754,8 @@
         "recording"
       ],
       "featured": false,
-      "mark": "A"
+      "mark": "A",
+      "chocoId": "audacity"
     },
     {
       "id": "calibre",
@@ -742,7 +775,8 @@
         "reading"
       ],
       "featured": false,
-      "mark": "C"
+      "mark": "C",
+      "chocoId": "calibre"
     },
     {
       "id": "foobar2000",
@@ -760,7 +794,8 @@
         "music"
       ],
       "featured": false,
-      "mark": "F"
+      "mark": "F",
+      "chocoId": "foobar2000"
     },
     {
       "id": "protonvpn",
@@ -778,7 +813,8 @@
         "manual install"
       ],
       "notice": "Manual publisher download. A VPN does not make copyright infringement lawful or guarantee anonymity.",
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "protonvpn"
     },
     {
       "id": "mullvad",
@@ -796,7 +832,8 @@
         "manual install"
       ],
       "notice": "Manual publisher download. A VPN does not make copyright infringement lawful or guarantee anonymity.",
-      "mark": "M"
+      "mark": "M",
+      "chocoId": "mullvad-app"
     },
     {
       "id": "bitwarden",
@@ -814,7 +851,8 @@
         "vault"
       ],
       "featured": true,
-      "mark": "B"
+      "mark": "B",
+      "chocoId": "bitwarden"
     },
     {
       "id": "keepassxc",
@@ -832,7 +870,8 @@
         "open source"
       ],
       "featured": false,
-      "mark": "K"
+      "mark": "K",
+      "chocoId": "keepassxc"
     },
     {
       "id": "cryptomator",
@@ -850,7 +889,8 @@
         "privacy"
       ],
       "featured": false,
-      "mark": "C"
+      "mark": "C",
+      "chocoId": "cryptomator"
     },
     {
       "id": "signal",
@@ -868,7 +908,8 @@
         "privacy"
       ],
       "featured": false,
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "signal"
     },
     {
       "id": "torbrowser",
@@ -886,7 +927,8 @@
         "tor"
       ],
       "featured": false,
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "tor-browser"
     },
     {
       "id": "ublock",
@@ -923,7 +965,8 @@
       ],
       "featured": true,
       "mark": "q",
-      "notice": "Use only for files you own or are authorized to download and share."
+      "notice": "Use only for files you own or are authorized to download and share.",
+      "chocoId": "qbittorrent"
     },
     {
       "id": "deluge",
@@ -942,7 +985,8 @@
       ],
       "featured": false,
       "mark": "D",
-      "notice": "Use only for files you own or are authorized to download and share."
+      "notice": "Use only for files you own or are authorized to download and share.",
+      "chocoId": "deluge"
     },
     {
       "id": "transmission",
@@ -961,7 +1005,8 @@
       ],
       "featured": false,
       "mark": "T",
-      "notice": "Use only for files you own or are authorized to download and share."
+      "notice": "Use only for files you own or are authorized to download and share.",
+      "chocoId": "transmission"
     },
     {
       "id": "biglybt",
@@ -999,7 +1044,8 @@
       ],
       "featured": false,
       "mark": "P",
-      "notice": "Use only for files you own or are authorized to download and share."
+      "notice": "Use only for files you own or are authorized to download and share.",
+      "chocoId": "picotorrent"
     },
     {
       "id": "tixati",
@@ -1017,7 +1063,8 @@
         "statistics"
       ],
       "notice": "Manual publisher download. Use only for files you own or are authorized to download and share.",
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "tixati"
     },
     {
       "id": "motrix",
@@ -1036,7 +1083,8 @@
       ],
       "featured": false,
       "mark": "M",
-      "notice": "Use only with authorized download URLs and files."
+      "notice": "Use only with authorized download URLs and files.",
+      "chocoId": "motrix"
     },
     {
       "id": "jdownloader",
@@ -1055,7 +1103,8 @@
       ],
       "featured": false,
       "mark": "J",
-      "notice": "Use only with content and services you are authorized to access."
+      "notice": "Use only with content and services you are authorized to access.",
+      "chocoId": "jdownloader"
     },
     {
       "id": "freedownloadmanager",
@@ -1074,7 +1123,8 @@
       ],
       "featured": false,
       "mark": "F",
-      "notice": "Use only with authorized download URLs and files."
+      "notice": "Use only with authorized download URLs and files.",
+      "chocoId": "freedownloadmanager"
     },
     {
       "id": "blender",
@@ -1093,7 +1143,8 @@
       ],
       "featured": true,
       "mark": "B",
-      "iconTone": "dark"
+      "iconTone": "dark",
+      "chocoId": "blender"
     },
     {
       "id": "gimp",
@@ -1111,7 +1162,8 @@
         "open source"
       ],
       "featured": false,
-      "mark": "G"
+      "mark": "G",
+      "chocoId": "gimp"
     },
     {
       "id": "inkscape",
@@ -1129,7 +1181,8 @@
         "design"
       ],
       "featured": false,
-      "mark": "I"
+      "mark": "I",
+      "chocoId": "inkscape"
     },
     {
       "id": "krita",
@@ -1147,7 +1200,8 @@
         "creative"
       ],
       "featured": false,
-      "mark": "K"
+      "mark": "K",
+      "chocoId": "krita"
     },
     {
       "id": "paintnet",
@@ -1165,7 +1219,8 @@
         "windows"
       ],
       "featured": false,
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "paint.net"
     },
     {
       "id": "steam",
@@ -1183,7 +1238,8 @@
         "library"
       ],
       "featured": false,
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "steam"
     },
     {
       "id": "epic",
@@ -1201,7 +1257,8 @@
         "launcher"
       ],
       "featured": false,
-      "mark": "E"
+      "mark": "E",
+      "chocoId": "epicgameslauncher"
     },
     {
       "id": "retroarch",
@@ -1220,7 +1277,8 @@
       ],
       "featured": false,
       "mark": "R",
-      "notice": "Use game images, firmware and BIOS files only where you have the rights to use them."
+      "notice": "Use game images, firmware and BIOS files only where you have the rights to use them.",
+      "chocoId": "retroarch"
     },
     {
       "id": "dolphin",
@@ -1239,7 +1297,8 @@
       ],
       "featured": false,
       "mark": "D",
-      "notice": "Use game images and firmware only where you have the rights to use them."
+      "notice": "Use game images and firmware only where you have the rights to use them.",
+      "chocoId": "dolphin"
     },
     {
       "id": "pcsx2",
@@ -1258,7 +1317,8 @@
       ],
       "featured": false,
       "mark": "P",
-      "notice": "Use game images and firmware only where you have the rights to use them."
+      "notice": "Use game images and firmware only where you have the rights to use them.",
+      "chocoId": "pcsx2"
     },
     {
       "id": "ppsspp",
@@ -1277,7 +1337,8 @@
       ],
       "featured": false,
       "mark": "P",
-      "notice": "Use game images and firmware only where you have the rights to use them."
+      "notice": "Use game images and firmware only where you have the rights to use them.",
+      "chocoId": "ppsspp"
     },
     {
       "id": "vscode",
@@ -1295,7 +1356,8 @@
         "development"
       ],
       "featured": false,
-      "mark": "V"
+      "mark": "V",
+      "chocoId": "vscode"
     },
     {
       "id": "git",
@@ -1313,7 +1375,8 @@
         "developer"
       ],
       "featured": false,
-      "mark": "G"
+      "mark": "G",
+      "chocoId": "git"
     },
     {
       "id": "githubdesktop",
@@ -1331,7 +1394,8 @@
         "developer"
       ],
       "featured": false,
-      "mark": "G"
+      "mark": "G",
+      "chocoId": "github-desktop"
     },
     {
       "id": "python",
@@ -1349,7 +1413,8 @@
         "automation"
       ],
       "featured": false,
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "python"
     },
     {
       "id": "nodejs",
@@ -1367,7 +1432,8 @@
         "development"
       ],
       "featured": false,
-      "mark": "N"
+      "mark": "N",
+      "chocoId": "nodejs-lts"
     },
     {
       "id": "docker",
@@ -1385,7 +1451,8 @@
         "development"
       ],
       "featured": false,
-      "mark": "D"
+      "mark": "D",
+      "chocoId": "docker-desktop"
     },
     {
       "id": "windows-terminal",
@@ -1403,7 +1470,8 @@
         "windows"
       ],
       "featured": false,
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "microsoft-windows-terminal"
     },
     {
       "id": "libreoffice",
@@ -1420,7 +1488,8 @@
         "documents",
         "open source"
       ],
-      "mark": "L"
+      "mark": "L",
+      "chocoId": "libreoffice-fresh"
     },
     {
       "id": "sumatrapdf",
@@ -1440,7 +1509,8 @@
         "reading",
         "library"
       ],
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "sumatrapdf"
     },
     {
       "id": "notepadpp",
@@ -1457,7 +1527,8 @@
         "code",
         "text"
       ],
-      "mark": "N"
+      "mark": "N",
+      "chocoId": "notepadplusplus"
     },
     {
       "id": "winscp",
@@ -1474,7 +1545,8 @@
         "ftp",
         "file transfer"
       ],
-      "mark": "W"
+      "mark": "W",
+      "chocoId": "winscp"
     },
     {
       "id": "syncthing",
@@ -1491,7 +1563,8 @@
         "files",
         "open source"
       ],
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "syncthing"
     },
     {
       "id": "veracrypt",
@@ -1508,7 +1581,8 @@
         "privacy",
         "storage"
       ],
-      "mark": "V"
+      "mark": "V",
+      "chocoId": "veracrypt"
     },
     {
       "id": "oo-shutup10",
@@ -1527,7 +1601,8 @@
         "windows",
         "portable"
       ],
-      "mark": "O"
+      "mark": "O",
+      "chocoId": "shutup10"
     },
     {
       "id": "mpcbe",
@@ -1544,7 +1619,8 @@
         "audio",
         "player"
       ],
-      "mark": "M"
+      "mark": "M",
+      "chocoId": "mpc-be"
     },
     {
       "id": "frostwire",
@@ -1562,7 +1638,8 @@
         "download manager",
         "p2p"
       ],
-      "mark": "F"
+      "mark": "F",
+      "chocoId": "frostwire"
     },
     {
       "id": "tribler",
@@ -1616,7 +1693,8 @@
         "http",
         "torrent"
       ],
-      "mark": "A"
+      "mark": "A",
+      "chocoId": "aria2"
     },
     {
       "id": "syncthingtray",
@@ -1634,7 +1712,8 @@
         "tray",
         "utility"
       ],
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "syncthingtray"
     },
     {
       "id": "musicbee",
@@ -1653,7 +1732,8 @@
       ],
       "mark": "M",
       "manual": true,
-      "notice": "Publisher download route; no one-click WinGet package verified for this release."
+      "notice": "Publisher download route; no one-click WinGet package verified for this release.",
+      "chocoId": "musicbee"
     },
     {
       "id": "teracopy",
@@ -1670,7 +1750,8 @@
         "files",
         "verification"
       ],
-      "mark": "T"
+      "mark": "T",
+      "chocoId": "teracopy"
     },
     {
       "id": "hwinfo",
@@ -1687,7 +1768,8 @@
         "sensors",
         "diagnostics"
       ],
-      "mark": "H"
+      "mark": "H",
+      "chocoId": "hwinfo"
     },
     {
       "id": "microsoft-edge",
@@ -1705,7 +1787,8 @@
       ],
       "featured": false,
       "mark": "ME",
-      "manual": true
+      "manual": true,
+      "chocoId": "microsoft-edge"
     },
     {
       "id": "librewolf",
@@ -1724,7 +1807,8 @@
       "featured": false,
       "mark": "L",
       "manual": true,
-      "notice": "Review the stricter defaults before relying on site compatibility or password-sync features."
+      "notice": "Review the stricter defaults before relying on site compatibility or password-sync features.",
+      "chocoId": "librewolf"
     },
     {
       "id": "floorp",
@@ -1742,7 +1826,8 @@
       ],
       "featured": false,
       "mark": "FB",
-      "manual": true
+      "manual": true,
+      "chocoId": "floorp"
     },
     {
       "id": "stremio",
@@ -1761,7 +1846,8 @@
       "featured": true,
       "mark": "S",
       "manual": true,
-      "notice": "Community add-ons are independent third-party services. OpenCrate only preselects official Stremio add-ons and legal discovery options."
+      "notice": "Community add-ons are independent third-party services. OpenCrate only preselects official Stremio add-ons and legal discovery options.",
+      "chocoId": "stremio"
     },
     {
       "id": "dxbi-stremio",
@@ -1855,7 +1941,8 @@
       ],
       "featured": false,
       "mark": "M",
-      "manual": true
+      "manual": true,
+      "chocoId": "mpv"
     },
     {
       "id": "potplayer",
@@ -1874,7 +1961,8 @@
       "featured": false,
       "mark": "P",
       "manual": true,
-      "notice": "Optional components and bundled offers can vary by installer; review each setup screen."
+      "notice": "Optional components and bundled offers can vary by installer; review each setup screen.",
+      "chocoId": "potplayer"
     },
     {
       "id": "subtitle-edit",
@@ -1892,7 +1980,8 @@
       ],
       "featured": false,
       "mark": "SE",
-      "manual": true
+      "manual": true,
+      "chocoId": "subtitleedit"
     },
     {
       "id": "mkvtoolnix",
@@ -1911,7 +2000,8 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "MKVToolNix changes container tracks/metadata; it does not install codecs or make unsupported audio decoders available."
+      "notice": "MKVToolNix changes container tracks/metadata; it does not install codecs or make unsupported audio decoders available.",
+      "chocoId": "mkvtoolnix"
     },
     {
       "id": "spotify",
@@ -1930,7 +2020,8 @@
       "featured": true,
       "mark": "S",
       "manual": true,
-      "notice": "OpenCrate does not install modified Spotify clients, ad-removal patches or DRM/payment bypasses."
+      "notice": "OpenCrate does not install modified Spotify clients, ad-removal patches or DRM/payment bypasses.",
+      "chocoId": "spotify"
     },
     {
       "id": "tidal",
@@ -1967,7 +2058,8 @@
       ],
       "featured": false,
       "mark": "A",
-      "manual": true
+      "manual": true,
+      "chocoId": "aimp"
     },
     {
       "id": "strawberry",
@@ -1985,7 +2077,8 @@
       ],
       "featured": false,
       "mark": "SM",
-      "manual": true
+      "manual": true,
+      "chocoId": "strawberrymusicplayer"
     },
     {
       "id": "picard",
@@ -2003,7 +2096,8 @@
       ],
       "featured": false,
       "mark": "MP",
-      "manual": true
+      "manual": true,
+      "chocoId": "picard"
     },
     {
       "id": "mp3tag",
@@ -2022,7 +2116,8 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Freeware with separate licensing terms; not open source."
+      "notice": "Freeware with separate licensing terms; not open source.",
+      "chocoId": "mp3tag"
     },
     {
       "id": "equalizer-apo",
@@ -2041,7 +2136,8 @@
       "featured": false,
       "mark": "EA",
       "manual": true,
-      "notice": "Requires selecting the audio devices during setup and may require a restart."
+      "notice": "Requires selecting the audio devices during setup and may require a restart.",
+      "chocoId": "equalizerapo"
     },
     {
       "id": "peace-equalizer",
@@ -2078,7 +2174,8 @@
       ],
       "featured": false,
       "mark": "F",
-      "manual": true
+      "manual": true,
+      "chocoId": "fxsound"
     },
     {
       "id": "playnite",
@@ -2096,7 +2193,8 @@
       ],
       "featured": false,
       "mark": "P",
-      "manual": true
+      "manual": true,
+      "chocoId": "playnite"
     },
     {
       "id": "vortex",
@@ -2171,7 +2269,8 @@
       ],
       "featured": false,
       "mark": "PL",
-      "manual": true
+      "manual": true,
+      "chocoId": "prismlauncher"
     },
     {
       "id": "curseforge",
@@ -2342,7 +2441,8 @@
       "featured": false,
       "mark": "S",
       "manual": true,
-      "notice": "Use strong account credentials and avoid exposing the management interface to the public internet."
+      "notice": "Use strong account credentials and avoid exposing the management interface to the public internet.",
+      "chocoId": "sunshine"
     },
     {
       "id": "moonlight",
@@ -2360,7 +2460,8 @@
       ],
       "featured": false,
       "mark": "M",
-      "manual": true
+      "manual": true,
+      "chocoId": "moonlight-qt"
     },
     {
       "id": "msi-afterburner",
@@ -2379,7 +2480,8 @@
       "featured": false,
       "mark": "MA",
       "manual": true,
-      "notice": "Overclocking can cause instability or hardware damage. Change settings gradually and understand the risks."
+      "notice": "Overclocking can cause instability or hardware damage. Change settings gradually and understand the risks.",
+      "chocoId": "msiafterburner"
     },
     {
       "id": "fancontrol",
@@ -2416,7 +2518,8 @@
       ],
       "featured": false,
       "mark": "C",
-      "manual": true
+      "manual": true,
+      "chocoId": "cpu-z"
     },
     {
       "id": "gpuz",
@@ -2434,7 +2537,8 @@
       ],
       "featured": false,
       "mark": "G",
-      "manual": true
+      "manual": true,
+      "chocoId": "gpu-z"
     },
     {
       "id": "gog-galaxy",
@@ -2452,7 +2556,8 @@
       ],
       "featured": false,
       "mark": "GG",
-      "manual": true
+      "manual": true,
+      "chocoId": "goggalaxy"
     },
     {
       "id": "ea-app",
@@ -2470,7 +2575,8 @@
       ],
       "featured": false,
       "mark": "EA",
-      "manual": true
+      "manual": true,
+      "chocoId": "ea-app"
     },
     {
       "id": "ubisoft-connect",
@@ -2488,7 +2594,8 @@
       ],
       "featured": false,
       "mark": "UC",
-      "manual": true
+      "manual": true,
+      "chocoId": "ubisoft-connect"
     },
     {
       "id": "battlenet",
@@ -2525,7 +2632,8 @@
       ],
       "featured": false,
       "mark": "HG",
-      "manual": true
+      "manual": true,
+      "chocoId": "heroic-games-launcher"
     },
     {
       "id": "gamesave-manager",
@@ -2676,7 +2784,8 @@
       "featured": false,
       "mark": "RGB",
       "notice": "Hardware support varies. Check the device compatibility list and use elevated access only when required.",
-      "manual": true
+      "manual": true,
+      "chocoId": "openrgb"
     },
     {
       "id": "rtss",
@@ -2696,7 +2805,8 @@
       "featured": false,
       "mark": "RT",
       "notice": "Use the Guru3D distribution source; avoid lookalike download sites.",
-      "manual": true
+      "manual": true,
+      "chocoId": "rtss"
     },
     {
       "id": "thorium-reader",
@@ -2760,7 +2870,8 @@
         "store",
         "reader"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "kindle"
     },
     {
       "id": "koodo-reader",
@@ -2792,7 +2903,8 @@
         "audio tracks",
         "subtitles"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "mediainfo"
     },
     {
       "id": "lav-filters",
@@ -2825,7 +2937,8 @@
         "remux",
         "CLI"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "ffmpeg"
     },
     {
       "id": "vc-redist",
@@ -2840,7 +2953,8 @@
         "Visual C++",
         "dependencies"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "vcredist-all"
     },
     {
       "id": "dotnet-desktop-runtime",
@@ -2855,7 +2969,8 @@
         "runtime",
         "dependencies"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "dotnet-desktopruntime"
     },
     {
       "id": "directx-legacy-runtime",
@@ -2870,7 +2985,8 @@
         "legacy games",
         "XAudio"
       ],
-      "manual": true
+      "manual": true,
+      "chocoId": "directx"
     },
     {
       "id": "openal-soft",
@@ -2951,7 +3067,8 @@
         "open source",
         "hardware"
       ],
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "sdio"
     },
     {
       "id": "vencord",
@@ -2986,7 +3103,8 @@
         "productivity",
         "plugins"
       ],
-      "mark": "F"
+      "mark": "F",
+      "chocoId": "flow-launcher"
     },
     {
       "id": "eartrumpet",
@@ -3004,7 +3122,8 @@
         "utility"
       ],
       "mark": "E",
-      "installId": "File-New-Project.EarTrumpet"
+      "installId": "File-New-Project.EarTrumpet",
+      "chocoId": "eartrumpet"
     },
     {
       "id": "ditto",
@@ -3021,7 +3140,8 @@
         "productivity"
       ],
       "mark": "D",
-      "installId": "Ditto.Ditto"
+      "installId": "Ditto.Ditto",
+      "chocoId": "ditto"
     },
     {
       "id": "localsend",
@@ -3039,7 +3159,8 @@
         "privacy"
       ],
       "mark": "L",
-      "installId": "LocalSend.LocalSend"
+      "installId": "LocalSend.LocalSend",
+      "chocoId": "localsend"
     },
     {
       "id": "quicklook",
@@ -3056,7 +3177,8 @@
         "explorer",
         "productivity"
       ],
-      "mark": "Q"
+      "mark": "Q",
+      "chocoId": "quicklook"
     },
     {
       "id": "files-app",
@@ -3092,7 +3214,8 @@
         "tasks",
         "knowledge"
       ],
-      "mark": "J"
+      "mark": "J",
+      "chocoId": "joplin"
     },
     {
       "id": "obsidian",
@@ -3110,7 +3233,8 @@
         "plugins"
       ],
       "mark": "O",
-      "installId": "Obsidian.Obsidian"
+      "installId": "Obsidian.Obsidian",
+      "chocoId": "obsidian"
     },
     {
       "id": "pdf24-creator",
@@ -3128,7 +3252,8 @@
         "conversion",
         "office"
       ],
-      "mark": "P"
+      "mark": "P",
+      "chocoId": "pdf24"
     },
     {
       "id": "screentogif",
@@ -3146,7 +3271,8 @@
         "tutorials",
         "capture"
       ],
-      "mark": "S"
+      "mark": "S",
+      "chocoId": "screentogif"
     },
     {
       "id": "freefilesync",
@@ -3165,7 +3291,8 @@
         "storage"
       ],
       "mark": "F",
-      "notice": "Review sync direction and deletion settings carefully before running a mirror job; keep a separate backup for important data."
+      "notice": "Review sync direction and deletion settings carefully before running a mirror job; keep a separate backup for important data.",
+      "chocoId": "freefilesync"
     },
     {
       "id": "kde-connect",
@@ -3183,7 +3310,8 @@
         "notifications",
         "file sharing"
       ],
-      "mark": "K"
+      "mark": "K",
+      "chocoId": "kdeconnect-kde"
     },
     {
       "id": "bleachbit",
@@ -3203,7 +3331,8 @@
         "open source",
         "maintenance"
       ],
-      "mark": "B"
+      "mark": "B",
+      "chocoId": "bleachbit"
     },
     {
       "id": "xemu",
@@ -3262,7 +3391,8 @@
       "featured": false,
       "mark": "R",
       "manual": true,
-      "notice": "Requires official PS3 system software and legally obtained game files. Download firmware only from Sony and follow RPCS3 setup instructions."
+      "notice": "Requires official PS3 system software and legally obtained game files. Download firmware only from Sony and follow RPCS3 setup instructions.",
+      "chocoId": "rpcs3"
     },
     {
       "id": "cemu",
@@ -3282,7 +3412,8 @@
       "featured": false,
       "mark": "C",
       "manual": true,
-      "notice": "Use game images, keys and system files only where you have the rights to use them. OpenCrate does not provide games or keys."
+      "notice": "Use game images, keys and system files only where you have the rights to use them. OpenCrate does not provide games or keys.",
+      "chocoId": "cemu"
     },
     {
       "id": "azahar",
@@ -3360,7 +3491,8 @@
       "featured": false,
       "mark": "D",
       "manual": true,
-      "notice": "A PlayStation BIOS image is required. Dump it from your own console; OpenCrate does not provide BIOS files or games."
+      "notice": "A PlayStation BIOS image is required. Dump it from your own console; OpenCrate does not provide BIOS files or games.",
+      "chocoId": "duckstation"
     },
     {
       "id": "bluestacks",
@@ -3380,7 +3512,8 @@
       "featured": false,
       "mark": "B",
       "manual": true,
-      "notice": "Game availability, Android instance versions and hardware virtualization requirements vary. Download only from the official BlueStacks site."
+      "notice": "Game availability, Android instance versions and hardware virtualization requirements vary. Download only from the official BlueStacks site.",
+      "chocoId": "bluestacks"
     },
     {
       "id": "google-play-games-pc",
@@ -3766,7 +3899,8 @@
       "featured": false,
       "mark": "A",
       "manual": true,
-      "notice": "Developer-focused and resource intensive. Google recommends 16 GB RAM for a comfortable Android Emulator setup; install virtual device images through Android Studio’s SDK Manager."
+      "notice": "Developer-focused and resource intensive. Google recommends 16 GB RAM for a comfortable Android Emulator setup; install virtual device images through Android Studio’s SDK Manager.",
+      "chocoId": "androidstudio"
     }
   ],
   "resources": [

@@ -78,6 +78,8 @@ c.resources.forEach((x) => pick(x, ['category', 'description', 'kind', 'badge', 
 c.guides.forEach((x) => { pick(x, ['title', 'summary', 'time']); (x.steps || []).forEach((t) => add(t, 'catalog')); });
 c.debloat.forEach((x) => pick(x, ['title', 'description', 'category', 'risk']));
 add('BY {0}', 'renderer.js'); // card publisher line
+// Short template fragments the prose filter cannot recognise on its own.
+['Updating {0}…', '{0} h ago', 'Delete “{0}”?'].forEach((t) => add(t, 'renderer.js'));
 // Catalog tags are lowercase single words; they were added above regardless of the prose filter.
 // Keep the ids of strings already in the output file so existing translations stay aligned.
 let previous = []; try { previous = JSON.parse(fs.readFileSync(process.argv[3], 'utf8')); } catch { /* first run */ }

@@ -1,0 +1,83 @@
+3112¦Για παράδειγμα: Παιχνίδια, Εργασία, Προγράμματα περιήγησης¦Por ejemplo: Juegos, Trabajo, Navegadores
+3113¦Αναζήτηση εγκατεστημένων εφαρμογών…¦Buscar aplicaciones instaladas…
+3114¦OpenCrate 1.5.6¦OpenCrate 1.5.6
+3115¦⟳ Ομάδες αυτόματης ενημέρωσης¦⟳ Grupos de actualización automática
+3116¦Ομάδες αυτόματης ενημέρωσης¦Grupos de actualización automática
+3117¦Κρατήστε μια οικογένεια εφαρμογών ενημερωμένη αυτόματα. Το OpenCrate ελέγχει κάθε ομάδα καθημερινά ή εβδομαδιαία όσο εκτελείται — και στο παρασκήνιο — και εγκαθιστά αθόρυβα όσες ενημερώσεις υπάρχουν.¦Mantén una familia de aplicaciones al día por sí sola. OpenCrate revisa cada grupo a diario o cada semana mientras está abierto —también en segundo plano— e instala en silencio las actualizaciones disponibles.
+3118¦＋ Νέα ομάδα¦＋ Nuevo grupo
+3119¦Οι αναστρέψιμες ρυθμίσεις μπορούν να αναιρεθούν. Όσα έχουν σήμανση admin ζητούν έγκριση από τα Windows μία φορά, και οι αφαιρέσεις εφαρμογών αφορούν μόνο τον χρήστη σας. Το OpenCrate δεν απενεργοποιεί ποτέ το Windows Update, το Defender ή το τείχος προστασίας — προσθέστε «Δημιουργία σημείου επαναφοράς» για επιπλέον ασφάλεια.¦Los ajustes reversibles se pueden deshacer. Los marcados como admin piden aprobación a Windows una vez, y las eliminaciones de aplicaciones solo afectan a tu usuario. OpenCrate nunca desactiva Windows Update, Defender ni el firewall: añade «Crear un punto de restauración» para más seguridad.
+3120¦ΠΑΡΑΣΚΗΝΙΟ¦SEGUNDO PLANO
+3121¦Όταν κλείνω το παράθυρο¦Al cerrar la ventana
+3122¦Επιλέξτε τι κάνει το κουμπί × του παραθύρου.¦Elige qué hace el botón × de la ventana.
+3123¦Συνέχιση εκτέλεσης στο παρασκήνιο¦Seguir ejecutándose en segundo plano
+3124¦κρύβει το OpenCrate στα κρυφά εικονίδια της γραμμής εργασιών, ώστε οι ομάδες αυτόματης ενημέρωσης να συνεχίζουν να λειτουργούν· κάντε δεξί κλικ στο εικονίδιό του εκεί για άνοιγμα ή έξοδο. Ενεργοποιήστε επίσης τον «Έλεγχο για ενημερώσεις κατά την εκκίνηση των Windows» αν θέλετε το OpenCrate να ξεκινά και μετά τη σύνδεσή σας. Προεπιλογή: έξοδος.¦oculta OpenCrate en los iconos ocultos de la barra de tareas para que los grupos de actualización automática sigan funcionando; haz clic derecho en su icono allí para abrirlo o salir. Activa también «Buscar actualizaciones al iniciar Windows» si quieres que OpenCrate se inicie al iniciar sesión. Predeterminado: salir.
+3125¦Έξοδος από το OpenCrate¦Salir de OpenCrate
+3126¦Κρυφή εκκίνηση μαζί με τα Windows¦Iniciar oculto con Windows
+3127¦Όταν το OpenCrate ξεκινά κατά τη σύνδεση και εκτελείται στο παρασκήνιο, το παράθυρο μένει κρυφό μέχρι να το ανοίξετε από τα κρυφά εικονίδια. Προεπιλογή: ενεργό.¦Cuando OpenCrate se inicia al iniciar sesión y se ejecuta en segundo plano, la ventana permanece oculta hasta que la abras desde los iconos ocultos. Predeterminado: activado.
+3128¦Νέα ομάδα αυτόματης ενημέρωσης¦Nuevo grupo de actualización automática
+3129¦Όνομα ομάδας¦Nombre del grupo
+3130¦Συχνότητα¦Frecuencia
+3131¦Κάθε μέρα¦Cada día
+3132¦Κάθε εβδομάδα¦Cada semana
+3133¦Εφαρμογές σε αυτή την ομάδα¦Aplicaciones de este grupo
+3134¦Αποθήκευση ομάδας¦Guardar grupo
+3135¦Ρυθμίσεις για προχωρημένους — για έμπειρους χρήστες¦Ajustes avanzados: para usuarios con experiencia
+3136¦Αλλάζουν βαθύτερες λειτουργίες των Windows, αφαιρούν ενσωματωμένες εφαρμογές ή χρειάζονται δικαιώματα διαχειριστή. Ορισμένες δεν αναιρούνται με ένα κλικ. Εφαρμόστε μόνο ό,τι καταλαβαίνετε και δημιουργήστε πρώτα σημείο επαναφοράς.¦Cambian el comportamiento profundo de Windows, eliminan aplicaciones integradas o necesitan permisos de administrador. Algunos no se pueden deshacer con un clic. Aplica solo lo que entiendas y crea antes un punto de restauración.
+3137¦{0} κρυμμένες στην απλή λειτουργία¦{0} ocultos en el modo simple
+3138¦Εμφάνιση {0} ρυθμίσεων για προχωρημένους¦Mostrar igualmente {0} ajustes avanzados
+3139¦Απόκρυψη ρυθμίσεων για προχωρημένους¦Ocultar ajustes avanzados
+3140¦μόλις τώρα¦ahora mismo
+3141¦πριν από {0} λεπτά¦hace {0} min
+3142¦Δεν υπάρχουν ακόμη ομάδες¦Aún no hay grupos
+3143¦Δημιουργήστε μια ομάδα, π.χ. «Προγράμματα περιήγησης» ή «Παιχνίδια», επιλέξτε τις εφαρμογές της και πόσο συχνά θα ενημερώνονται.¦Crea un grupo como «Navegadores» o «Juegos», elige sus aplicaciones y cada cuánto se actualizan.
+3144¦Τελευταία εκτέλεση {0}{1}¦Última ejecución {0}{1}
+3145¦Δεν έχει εκτελεστεί ακόμη¦Aún no se ha ejecutado
+3146¦Ενημέρωση τώρα¦Actualizar ahora
+3147¦Επεξεργασία¦Editar
+3148¦Παύση αυτής της ομάδας¦Pausar este grupo
+3149¦Συνέχιση αυτής της ομάδας¦Reanudar este grupo
+3150¦Διαγραφή {0}¦Eliminar {0}
+3151¦Η ομάδα «{0}» θα ενημερώνεται αυτόματα.¦«{0}» se actualizará automáticamente.
+3152¦Η ομάδα «{0}» είναι σε παύση.¦«{0}» está en pausa.
+3153¦Οι εφαρμογές παραμένουν εγκατεστημένες· το OpenCrate απλώς σταματά να τις ενημερώνει αυτόματα ως ομάδα.¦Las aplicaciones siguen instaladas; OpenCrate solo deja de actualizarlas automáticamente como grupo.
+3154¦Διαγραφή ομάδας¦Eliminar grupo
+3155¦Περιμένετε να ολοκληρωθεί η τρέχουσα εγκατάσταση ή ενημέρωση.¦Espera a que termine la instalación o actualización en curso.
+3156¦Η ομάδα δεν μπόρεσε να ενημερωθεί αυτή τη στιγμή.¦No se pudo actualizar el grupo en este momento.
+3157¦Ενημερώθηκαν {0} εφαρμογές στην ομάδα «{1}».¦Se actualizaron {0} aplicaciones de «{1}».
+3158¦{0} ενημερώσεις στην ομάδα «{1}» δεν εγκαταστάθηκαν.¦{0} actualizaciones de «{1}» no se pudieron instalar.
+3159¦Όλα στην ομάδα «{0}» είναι ήδη ενημερωμένα.¦Todo en «{0}» ya está al día.
+3160¦Καμία εγκατεστημένη εφαρμογή δεν ταιριάζει με την αναζήτηση.¦Ninguna aplicación instalada coincide con la búsqueda.
+3161¦Δεν βρέθηκαν ακόμη εφαρμογές που διαχειρίζεται το WinGet. Σαρώστε πρώτα τις εγκατεστημένες εφαρμογές.¦Aún no se encontraron aplicaciones gestionadas por WinGet. Analiza primero las aplicaciones instaladas.
+3162¦Δώστε ένα όνομα στην ομάδα.¦Ponle un nombre al grupo.
+3163¦Επιλέξτε τουλάχιστον μία εφαρμογή για την ομάδα.¦Elige al menos una aplicación para el grupo.
+3164¦Δεν ήταν δυνατή η αποθήκευση της ομάδας.¦No se pudo guardar el grupo.
+3165¦Η ομάδα «{0}» αποθηκεύτηκε — {1} εφαρμογές, {2}.¦«{0}» guardado: {1} aplicaciones, {2}.
+3166¦κάθε εβδομάδα¦cada semana
+3167¦κάθε μέρα¦cada día
+3168¦OpenCrate/1.5.6 (verified qBittorrent package download)¦OpenCrate/1.5.6 (verified qBittorrent package download)
+3169¦OpenCrate/1.5.6 (qBittorrent signing-key verification)¦OpenCrate/1.5.6 (qBittorrent signing-key verification)
+3170¦Άνοιγμα OpenCrate¦Abrir OpenCrate
+3171¦Αυτόματη ενημέρωση εφαρμογών…¦Actualizando aplicaciones…
+3172¦Εκτέλεση ομάδων αυτόματης ενημέρωσης τώρα¦Ejecutar ahora los grupos de actualización
+3173¦Το OpenCrate εξακολουθεί να εκτελείται¦OpenCrate sigue en ejecución
+3174¦Συνεχίζει να λειτουργεί στα κρυφά εικονίδια. Κάντε δεξί κλικ στο εικονίδιο για άνοιγμα ή έξοδο από το OpenCrate.¦Sigue funcionando en los iconos ocultos. Haz clic derecho en el icono para abrir o salir de OpenCrate.
+3175¦Τίποτα για ενημέρωση.¦Nada que actualizar.
+3176¦Εκτελείται άλλη εγκατάσταση ή ενημέρωση. Η αυτόματη ενημέρωση θα δοκιμάσει ξανά σε λίγο.¦Hay otra instalación o actualización en curso. La actualización automática lo intentará de nuevo en breve.
+3177¦Το WinGet δεν μπόρεσε να ελέγξει για ενημερώσεις.¦WinGet no pudo buscar actualizaciones.
+3178¦Ενημερώθηκαν: {0}{1}¦Actualizado: {0}{1}
+3179¦Ορισμένες ενημερώσεις δεν εγκαταστάθηκαν.¦Algunas actualizaciones no se pudieron instalar.
+3180¦Όλα ήταν ήδη ενημερωμένα.¦Todo estaba ya al día.
+3181¦{0} εφαρμογές ενημερώθηκαν αυτόματα: {1}{2}¦{0} aplicaciones actualizadas automáticamente: {1}{2}
+3182¦· {0} δεν ενημερώθηκαν¦· {0} no se pudieron actualizar
+3183¦{0} αυτόματες ενημερώσεις δεν εγκαταστάθηκαν. Ανοίξτε το OpenCrate για έλεγχο.¦{0} actualizaciones automáticas no se pudieron instalar. Abre OpenCrate para revisarlas.
+3184¦Αυτόματη ενημέρωση OpenCrate¦Actualización automática de OpenCrate
+3185¦Καμία ομάδα δεν είναι προγραμματισμένη τώρα.¦Ningún grupo toca ahora.
+3186¦Μπορείτε να δημιουργήσετε έως 30 ομάδες.¦Puedes crear hasta 30 grupos.
+3187¦Η ομάδα δεν βρέθηκε.¦No se encontró el grupo.
+3188¦Το OpenCrate συνεχίζει να εκτελείται στα κρυφά εικονίδια αφού το κλείσετε, ώστε οι ομάδες να ενημερώνονται κανονικά.¦OpenCrate sigue ejecutándose en los iconos ocultos después de cerrarlo, así que los grupos se actualizan según lo previsto.
+3189¦Οι ομάδες ενημερώνονται όσο το OpenCrate είναι ανοιχτό. Για να συνεχίζουν και αφού κλείσετε το OpenCrate, επιλέξτε «Συνέχιση εκτέλεσης στο παρασκήνιο» στις Ρυθμίσεις → Παρασκήνιο.¦Los grupos se actualizan mientras OpenCrate está abierto. Para que sigan actualizándose después de cerrar OpenCrate, elige «Seguir ejecutándose en segundo plano» en Ajustes → Segundo plano.
+3190¦Το κλείσιμο του OpenCrate πλέον το κρατά σε λειτουργία στα κρυφά εικονίδια.¦Al cerrar OpenCrate, ahora sigue ejecutándose en los iconos ocultos.
+3191¦Το κλείσιμο του OpenCrate πλέον το τερματίζει πλήρως.¦Al cerrar OpenCrate, ahora se cierra por completo.
+3192¦Ενημέρωση {0}…¦Actualizando {0}…
+3193¦πριν από {0} ώρες¦hace {0} h
+3194¦Διαγραφή «{0}»;¦¿Eliminar «{0}»?

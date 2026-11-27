@@ -1,0 +1,83 @@
+3029¦OpenCrate 1.5.5¦OpenCrate 1.5.5
+3030¦Διαθέσιμη ενημέρωση¦Actualización disponible
+3031¦Λειτουργία διεπαφής¦Modo de interfaz
+3032¦Απλή¦Simple
+3033¦δείχνει τα βασικά: λιγότερες κατηγορίες, συντομότερες κάρτες εφαρμογών και μόνο τις καθημερινές ρυθμίσεις.¦muestra lo esencial: menos categorías, tarjetas de aplicaciones más cortas y solo los ajustes del día a día.
+3034¦Για προχωρημένους¦Avanzado
+3035¦δείχνει κάθε λεπτομέρεια, εργαλείο και ρύθμιση. Μπορείτε να αλλάξετε όποτε θέλετε.¦muestra cada detalle, herramienta y ajuste. Puedes cambiarlo cuando quieras.
+3036¦Εμφάνιση αριθμού λήψεων¦Mostrar número de descargas
+3037¦Δείχνει πόσες φορές έχει κατέβει κάθε εφαρμογή μέσω του κοινοτικού αποθετηρίου Chocolatey — ένδειξη δημοτικότητας, όχι οι συνολικές λήψεις της εφαρμογής (το WinGet δεν δημοσιεύει αριθμούς λήψεων). Οι αριθμοί ανανεώνονται κάθε εβδομάδα από το chocolatey.org. Προεπιλογή: ενεργό.¦Muestra cuántas veces se ha descargado cada aplicación a través del repositorio comunitario de Chocolatey: una señal de popularidad, no el total de descargas de la aplicación (WinGet no publica cifras de descargas). Las cifras se actualizan cada semana desde chocolatey.org. Predeterminado: activado.
+3038¦Ενημερώσεις OpenCrate¦Actualizaciones de OpenCrate
+3039¦Το OpenCrate κατεβάζει νέες εκδόσεις από τις επίσημες εκδόσεις του στο GitHub, ελέγχει το πρόγραμμα εγκατάστασης με το αποτύπωμα SHA-256 που δημοσιεύει το GitHub και το εγκαθιστά για εσάς — χωρίς να χρειάζεται να επισκεφθείτε το GitHub. Η εγκατάσταση κλείνει για λίγο το OpenCrate και το ανοίγει ξανά.¦OpenCrate descarga las nuevas versiones desde sus publicaciones oficiales en GitHub, comprueba el instalador con la huella SHA-256 que publica GitHub y lo instala por ti, sin tener que visitar GitHub. La instalación cierra OpenCrate un momento y lo vuelve a abrir.
+3040¦Λήψη & εγκατάσταση¦Descargar e instalar
+3041¦Σημειώσεις έκδοσης ↗¦Notas de la versión ↗
+3042¦Αυτόματες ενημερώσεις OpenCrate¦Actualizaciones automáticas de OpenCrate
+3043¦Επιλέξτε τι γίνεται όταν δημοσιεύεται νέα έκδοση του OpenCrate. Το OpenCrate ελέγχει το πολύ δύο φορές την ημέρα, όταν ξεκινά. Προεπιλογή: ειδοποίηση.¦Elige qué ocurre cuando se publica una nueva versión de OpenCrate. OpenCrate comprueba como mucho dos veces al día, al iniciarse. Predeterminado: avisarme.
+3044¦Λήψη και εγκατάσταση αυτόματα¦Descargar e instalar automáticamente
+3045¦Ειδοποίηση και εγκατάσταση με ένα κλικ¦Avisarme e instalar con un clic
+3046¦Μόνο όταν κάνω έλεγχο¦Solo cuando lo compruebe yo
+3047¦Συμπερίληψη εκδόσεων beta¦Incluir versiones beta
+3048¦Προσφέρει και προ-εκδόσεις (beta). Αποκτούν πρώτες τις νέες λειτουργίες, αλλά μπορεί να έχουν ατέλειες. Προεπιλογή: ανενεργό.¦Ofrece también versiones preliminares (beta). Reciben antes las novedades, pero pueden tener detalles por pulir. Predeterminado: desactivado.
+3049¦ΚΑΛΩΣ ΗΡΘΑΤΕ ΣΤΟ OPENCRATE¦BIENVENIDO A OPENCRATE
+3050¦Πώς θέλετε να φαίνεται το OpenCrate;¦¿Cómo quieres que se vea OpenCrate?
+3051¦Επιλέξτε ό,τι σας ταιριάζει. Μπορείτε να το αλλάξετε όποτε θέλετε στις Ρυθμίσεις → Διεπαφή.¦Elige lo que mejor te encaje. Puedes cambiarlo cuando quieras en Ajustes → Interfaz.
+3052¦Απλά και καθαρά¦Mantenlo sencillo
+3053¦Προτείνεται για τους περισσότερους. Λιγότερες επιλογές, σύντομες περιγραφές εφαρμογών και μόνο οι καθημερινές ρυθμίσεις.¦Recomendado para la mayoría. Menos opciones, descripciones cortas de las aplicaciones y solo los ajustes del día a día.
+3054¦Προτείνεται¦Recomendado
+3055¦Δείξε μου τα πάντα¦Muéstramelo todo
+3056¦Για έμπειρους χρήστες. Κάθε κατηγορία, λεπτομέρεια εφαρμογής, συνοδευτική επιλογή, ρύθμιση και βελτιστοποίηση.¦Para usuarios con experiencia. Cada categoría, detalle de aplicación, sugerencia complementaria, ajuste y optimización.
+3057¦Λιγότερες κατηγορίες¦Menos categorías
+3058¦Περισσότερες κατηγορίες¦Más categorías
+3059¦Άλλες {0} προχωρημένες ρυθμίσεις είναι διαθέσιμες στη λειτουργία Για προχωρημένους (Ρυθμίσεις → Διεπαφή).¦Hay {0} ajustes avanzados más disponibles en el modo Avanzado (Ajustes → Interfaz).
+3060¦Έλεγχος εκδόσεων OpenCrate στο GitHub…¦Comprobando las versiones de OpenCrate en GitHub…
+3061¦Άνοιγμα σελίδας έκδοσης ↗¦Abrir la página de la versión ↗
+3062¦Επανεκκίνηση & εγκατάσταση {0}¦Reiniciar e instalar {0}
+3063¦Λήψη & εγκατάσταση {0}¦Descargar e instalar {0}
+3064¦Επανεκκίνηση για ενημέρωση¦Reiniciar para actualizar
+3065¦Διαθέσιμη η ενημέρωση {0}¦Actualización {0} disponible
+3066¦Λήψη OpenCrate {0} — {1} από {2} ({3}%)¦Descargando OpenCrate {0}: {1} de {2} ({3} %)
+3067¦Το OpenCrate {0} κατέβηκε και επαληθεύτηκε. Κάντε επανεκκίνηση για να εγκατασταθεί.¦OpenCrate {0} se ha descargado y verificado. Reinicia para instalarlo.
+3068¦Ενημέρωση σε OpenCrate {0}¦Actualizar a OpenCrate {0}
+3069¦Το OpenCrate θα κατεβάσει το πρόγραμμα εγκατάστασης από το GitHub ({0}), θα το ελέγξει με το δημοσιευμένο αποτύπωμα SHA-256 και μετά θα κλείσει, θα ενημερωθεί και θα ανοίξει ξανά.\n\nΟλοκληρώστε πρώτα τυχόν εγκαταστάσεις σε εξέλιξη.¦OpenCrate descargará el instalador desde GitHub ({0}), lo comprobará con la huella SHA-256 publicada y después se cerrará, se actualizará y se volverá a abrir.\n\nTermina primero las instalaciones en curso.
+3070¦Δεν ήταν δυνατή η λήψη της ενημέρωσης.¦No se pudo descargar la actualización.
+3071¦Εγκατάσταση OpenCrate {0}¦Instalar OpenCrate {0}
+3072¦Το OpenCrate θα κλείσει, θα εγκαταστήσει την επαληθευμένη ενημέρωση και θα ανοίξει ξανά. Διαρκεί περίπου ένα λεπτό.¦OpenCrate se cerrará, instalará la actualización verificada y se volverá a abrir. Tarda alrededor de un minuto.
+3073¦Επανεκκίνηση & εγκατάσταση¦Reiniciar e instalar
+3074¦Δεν ήταν δυνατή η έναρξη της ενημέρωσης.¦No se pudo iniciar la actualización.
+3075¦Το OpenCrate {0} είναι έτοιμο. Κάντε επανεκκίνηση για ενημέρωση ή θα εγκατασταθεί όταν κλείσετε το OpenCrate.¦OpenCrate {0} está listo. Reinicia para actualizar o se instalará al cerrar OpenCrate.
+3076¦Το OpenCrate {0} είναι διαθέσιμο. Χρησιμοποιήστε το κουμπί ενημέρωσης επάνω για να το εγκαταστήσετε.¦OpenCrate {0} está disponible. Usa el botón de actualización de arriba para instalarlo.
+3077¦Δεν ήταν δυνατή η αποθήκευση της λειτουργίας διεπαφής.¦No se pudo guardar el modo de interfaz.
+3078¦Η απλή λειτουργία είναι ενεργή.¦El modo simple está activado.
+3079¦Η λειτουργία για προχωρημένους είναι ενεργή — εμφανίζονται όλες οι λεπτομέρειες.¦El modo avanzado está activado: se muestran todos los detalles.
+3080¦{0} λήψεις του πακέτου «{1}» στο κοινοτικό αποθετήριο Chocolatey (όλες οι εκδόσεις). Δεν είναι οι συνολικές λήψεις της εφαρμογής.¦{0} descargas del paquete «{1}» en el repositorio comunitario de Chocolatey (todas las versiones). No es el total de descargas de la aplicación.
+3081¦Απλή ή για προχωρημένους¦Simple o avanzado
+3082¦Το OpenCrate είναι σε απλή λειτουργία. Αλλάξτε σε λειτουργία για προχωρημένους εδώ όποτε θέλετε κάθε λεπτομέρεια, ρύθμιση και επιλογή.¦OpenCrate está en modo simple. Cambia aquí al modo avanzado cuando quieras ver cada detalle, ajuste y opción.
+3083¦Το OpenCrate θα κατεβάζει και θα εγκαθιστά αυτόματα τις ενημερώσεις του.¦OpenCrate descargará e instalará sus actualizaciones automáticamente.
+3084¦Το OpenCrate θα σας ειδοποιεί όταν μια ενημέρωση είναι έτοιμη για εγκατάσταση.¦OpenCrate te avisará cuando haya una actualización lista para instalar.
+3085¦Το OpenCrate ελέγχει για ενημερώσεις μόνο όταν το ζητάτε.¦OpenCrate solo busca actualizaciones cuando se lo pides.
+3086¦OpenCrate/1.5.5 (verified qBittorrent package download)¦OpenCrate/1.5.5 (verified qBittorrent package download)
+3087¦OpenCrate/1.5.5 (qBittorrent signing-key verification)¦OpenCrate/1.5.5 (qBittorrent signing-key verification)
+3088¦OpenCrate/{0} (download counts)¦OpenCrate/{0} (download counts)
+3089¦Uninstall {0}.exe¦Uninstall {0}.exe
+3090¦Uninstall OpenCrate.exe¦Uninstall OpenCrate.exe
+3091¦Μη έγκυρη διεύθυνση λήψης.¦Dirección de descarga no válida.
+3092¦Άρνηση λήψης από {0}.¦Se rechazó la descarga desde {0}.
+3093¦OpenCrate/{0} (self-update)¦OpenCrate/{0} (self-update)
+3094¦Πάρα πολλές ανακατευθύνσεις κατά τη λήψη της ενημέρωσης.¦Demasiadas redirecciones al descargar la actualización.
+3095¦Το GitHub επέστρεψε HTTP {0} για το πρόγραμμα εγκατάστασης.¦GitHub devolvió HTTP {0} para el instalador.
+3096¦Η λήψη της ενημέρωσης σταμάτησε.¦La descarga de la actualización se detuvo.
+3097¦Αποτύπωμα αρχείου GitHub¦Huella del archivo en GitHub
+3098¦Το OpenCrate {0} ({1}) είναι διαθέσιμο.{2}¦OpenCrate {0} ({1}) está disponible.{2}
+3099¦Εκτελείτε το OpenCrate από τον πηγαίο κώδικα, οπότε ενημερώστε το με git ή κατεβάστε τη νέα έκδοση.¦Estás ejecutando OpenCrate desde el código fuente, así que actualízalo con git o descarga la nueva versión.
+3100¦Αυτή η έκδοση δεν έχει ακόμη πρόγραμμα εγκατάστασης για τον τύπο εγκατάστασής σας.¦Esta versión aún no tiene instalador para tu tipo de instalación.
+3101¦Το OpenCrate εκτελείται από τον πηγαίο κώδικα. Ενημερώστε το με git ή εγκαταστήστε την έκδοση.¦OpenCrate se está ejecutando desde el código fuente. Actualízalo con git o instala la versión publicada.
+3102¦Οι αυτόματες ενημερώσεις είναι διαθέσιμες μόνο για την εγκατεστημένη εφαρμογή Windows.¦Las actualizaciones automáticas solo están disponibles para la aplicación instalada de Windows.
+3103¦Αυτή η έκδοση δεν περιλαμβάνει πρόγραμμα εγκατάστασης για τον τύπο εγκατάστασής σας.¦Esta versión no incluye un instalador para tu tipo de instalación.
+3104¦Το μέγεθος του προγράμματος εγκατάστασης που ανέφερε το GitHub δεν είναι έγκυρο.¦El tamaño del instalador que indica GitHub no es válido.
+3105¦Το GitHub δεν παρείχε αποτύπωμα SHA-256 για αυτό το πρόγραμμα εγκατάστασης, οπότε το OpenCrate δεν θα το εγκαταστήσει αυτόματα. Μπορείτε να το κατεβάσετε από τη σελίδα της έκδοσης.¦GitHub no proporcionó una huella SHA-256 para este instalador, así que OpenCrate no lo instalará automáticamente. Puedes descargarlo desde la página de la versión.
+3106¦Η λήψη είναι μεγαλύτερη από όσο ανέφερε το GitHub.¦La descarga es mayor de lo que indicó GitHub.
+3107¦Το πρόγραμμα εγκατάστασης που κατέβηκε δεν ταίριαζε με το αποτύπωμα που δημοσιεύει το GitHub, οπότε διαγράφηκε και δεν εγκαταστάθηκε τίποτα.¦El instalador descargado no coincidía con la huella publicada en GitHub, así que se eliminó y no se instaló nada.
+3108¦Δεν υπάρχει επαληθευμένη ενημέρωση έτοιμη για εγκατάσταση.¦No hay ninguna actualización verificada lista para instalar.
+3109¦, '--force-run'¦, '--force-run'
+3110¦Περιμένετε να ολοκληρωθούν οι τρέχουσες εγκαταστάσεις ή ενημερώσεις και μετά κάντε επανεκκίνηση για ενημέρωση.¦Espera a que terminen las instalaciones o actualizaciones en curso y después reinicia para actualizar.
+3111¦Το OpenCrate θα κλείσει, θα ενημερωθεί και θα ανοίξει ξανά.¦OpenCrate se cerrará, se actualizará y se volverá a abrir.

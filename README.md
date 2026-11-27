@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.4/OpenCrate-1.5.4-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.6/OpenCrate-1.5.6-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.4/OpenCrate-1.5.4-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.6/OpenCrate-1.5.6-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
   </p>
@@ -32,7 +32,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.5.4-16a34a" alt="Version 1.5.4">
+    <img src="https://img.shields.io/badge/version-1.5.6-16a34a" alt="Version 1.5.6">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
@@ -155,13 +155,13 @@ The published installer includes the OpenCrate runtime. You do not need Node.js 
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.5.4 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.4/OpenCrate-1.5.4-x64.exe)
+[Download OpenCrate 1.5.6 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.6/OpenCrate-1.5.6-x64.exe)
 
 The EXE installer provides a one-click installation for the current Windows user and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.5.4 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.4/OpenCrate-1.5.4-x64.msi)
+[Download OpenCrate 1.5.6 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.6/OpenCrate-1.5.6-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It also installs for the current Windows user.
 

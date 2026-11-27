@@ -1,6 +1,6 @@
 {
   "name": "opencrate",
-  "version": "1.5.4",
+  "version": "1.5.6",
   "description": "A curated Windows software discovery, setup, health-check and maintenance manager.",
   "main": "src/main.js",
   "author": "Vasilakious",
@@ -30,15 +30,17 @@
       "icon": "assets/opencrate.ico"
     },
     "nsis": {
-      "oneClick": true,
+      "oneClick": false,
       "perMachine": false,
-      "allowToChangeInstallationDirectory": false,
+      "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "runAfterFinish": true,
       "deleteAppDataOnUninstall": false,
       "shortcutName": "OpenCrate",
-      "uninstallDisplayName": "OpenCrate"
+      "uninstallDisplayName": "OpenCrate",
+      "allowElevation": true,
+      "selectPerMachineByDefault": false
     },
     "msi": {
       "oneClick": false,

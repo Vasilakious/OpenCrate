@@ -157,3 +157,14 @@ Verify the installed-app scan on Windows, test group uninstall with at least two
 - Package recovery: install two versions side by side; verify exact-version uninstall uses `--version`, the explicit all-versions choice uses `--all-versions`, residual entries are rescanned/cleaned and user cancellation stops further uninstallers.
 - Repair recovery: remove a recorded app directory, make the normal repair fail and verify OpenCrate re-downloads the same available version with `install --force --version`; ensure a multi-version repair never receives an ambiguous saved install path.
 - Windows-only end-to-end validation remains required for WinGet, publisher repair/reinstall behavior and vendor installer destination support.
+
+## 1.5.5 built-in updater: release requirements
+
+OpenCrate 1.5.5 and later install their own updates. For that to work, each release must meet four conditions:
+
+1. **Tag:** the release is tagged `vX.Y.Z`. Tags containing `-` (for example `v1.6.0-beta.1`) are published as prereleases, and only users who opt into beta releases are offered them.
+2. **Installer names:** the installers keep the electron-builder names `OpenCrate-X.Y.Z-x64.exe` and `OpenCrate-X.Y.Z-x64.msi`. The updater picks the .exe for NSIS installs and the .msi for MSI installs.
+3. **Fingerprints:** the workflow uploads `SHA256SUMS.txt`. The updater first uses the SHA-256 digest GitHub reports for each asset and falls back to this file. If neither is available, it refuses to install automatically.
+4. **No edits after publishing:** don't re-upload or edit installer assets after users may have downloaded them. Publish a new version instead.
+
+Signing the installers with a code-signing certificate is recommended. It removes SmartScreen warnings and adds a second, independent check on top of the SHA-256 verification.

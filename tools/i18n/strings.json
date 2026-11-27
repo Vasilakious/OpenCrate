@@ -375,16 +375,6 @@
   "text": "When enabled, OpenCrate skips per-app update confirmations. It still asks once before an update batch; selecting Update for a single app starts that update immediately. A publisher may still request or trigger a device restart that OpenCrate cannot reliably intercept. Save your work before updating."
  },
  {
-  "id": 85,
-  "origin": "index.html",
-  "text": "Check for OpenCrate updates"
- },
- {
-  "id": 86,
-  "origin": "index.html",
-  "text": "Checks the official OpenCrate GitHub repository for published beta and stable releases. When an update is available, OpenCrate opens the release page so you can review notes and download the installer."
- },
- {
   "id": 87,
   "origin": "index.html",
   "text": "Ready to check the official OpenCrate GitHub releases."
@@ -2410,11 +2400,6 @@
   "text": "Appearance settings saved and applied."
  },
  {
-  "id": 508,
-  "origin": "renderer.js",
-  "text": "Checking OpenCrate beta and stable releases on GitHub…"
- },
- {
   "id": 509,
   "origin": "renderer.js",
   "text": "Update check finished."
@@ -2428,26 +2413,6 @@
   "id": 511,
   "origin": "renderer.js",
   "text": "OpenCrate {0} is available."
- },
- {
-  "id": 512,
-  "origin": "renderer.js",
-  "text": "OpenCrate {0} is available"
- },
- {
-  "id": 513,
-  "origin": "renderer.js",
-  "text": "Installed version: {0}.\nLatest published release: {1}{2}.\n\nOpen the GitHub release page to review its notes and download the installer. OpenCrate does not silently replace its own program files."
- },
- {
-  "id": 514,
-  "origin": "renderer.js",
-  "text": "(beta prerelease)"
- },
- {
-  "id": 515,
-  "origin": "renderer.js",
-  "text": "Open GitHub release"
  },
  {
   "id": 516,
@@ -12620,11 +12585,6 @@
   "text": "{0}: {1} Open the publisher page to check for a replacement installer."
  },
  {
-  "id": 2560,
-  "origin": "main.js",
-  "text": "OpenCrate {0} ({1}) is available."
- },
- {
   "id": 2561,
   "origin": "main.js",
   "text": "You are using the latest published release ({0})."
@@ -13408,11 +13368,6 @@
   "id": 2740,
   "origin": "index.html",
   "text": "Clean up disk space, apply individual Windows tweaks and optional app removals, and switch everyday preferences. Nothing in the tweak list changes until you select items and press Apply selected."
- },
- {
-  "id": 2741,
-  "origin": "index.html",
-  "text": "Reversible tweaks save the previous registry values and service start types and show an Undo action. Items marked admin change system-wide settings and ask once for administrator approval. Inbox-app removals affect only the current Windows user and must be reinstalled separately. OpenCrate never disables Windows Update, Microsoft Defender or the firewall; the only services it changes (telemetry, error reporting, location) are named in each description. Include \"Create a restore point\" for an extra safety net."
  },
  {
   "id": 2742,
@@ -14565,11 +14520,6 @@
   "text": "No app is registered for {0}: links."
  },
  {
-  "id": 2978,
-  "origin": "index.html",
-  "text": "OpenCrate 1.5.4"
- },
- {
   "id": 2979,
   "origin": "index.html",
   "text": "Ctrl F"
@@ -14810,13 +14760,813 @@
   "text": "Pop-up messages are on."
  },
  {
-  "id": 3027,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.4 (verified qBittorrent package download)"
+  "id": 3030,
+  "origin": "index.html",
+  "text": "Update available"
  },
  {
-  "id": 3028,
+  "id": 3031,
+  "origin": "index.html",
+  "text": "Interface mode"
+ },
+ {
+  "id": 3032,
+  "origin": "index.html",
+  "text": "Simple"
+ },
+ {
+  "id": 3033,
+  "origin": "index.html",
+  "text": "shows the essentials: fewer categories, shorter app cards and only the everyday settings."
+ },
+ {
+  "id": 3034,
+  "origin": "index.html",
+  "text": "Advanced"
+ },
+ {
+  "id": 3035,
+  "origin": "index.html",
+  "text": "shows every detail, tool and setting. You can switch any time."
+ },
+ {
+  "id": 3036,
+  "origin": "index.html",
+  "text": "Show download counts"
+ },
+ {
+  "id": 3037,
+  "origin": "index.html",
+  "text": "Show how many times each app has been downloaded through the Chocolatey community repository — a popularity signal, not the app’s total downloads (WinGet does not publish download numbers). Counts are refreshed weekly from chocolatey.org. Default: on."
+ },
+ {
+  "id": 3038,
+  "origin": "index.html",
+  "text": "OpenCrate updates"
+ },
+ {
+  "id": 3039,
+  "origin": "index.html",
+  "text": "OpenCrate downloads new versions from its official GitHub releases, checks the installer against the SHA-256 fingerprint GitHub publishes for it, and installs it for you — no need to visit GitHub. Installing closes OpenCrate briefly and reopens it."
+ },
+ {
+  "id": 3040,
+  "origin": "index.html",
+  "text": "Download & install"
+ },
+ {
+  "id": 3041,
+  "origin": "index.html",
+  "text": "Release notes ↗"
+ },
+ {
+  "id": 3042,
+  "origin": "index.html",
+  "text": "Automatic OpenCrate updates"
+ },
+ {
+  "id": 3043,
+  "origin": "index.html",
+  "text": "Choose what happens when a new OpenCrate version is published. OpenCrate checks at most twice a day, when it starts. Default: notify me."
+ },
+ {
+  "id": 3044,
+  "origin": "index.html",
+  "text": "Download and install automatically"
+ },
+ {
+  "id": 3045,
+  "origin": "index.html",
+  "text": "Notify me, then install with one click"
+ },
+ {
+  "id": 3046,
+  "origin": "index.html",
+  "text": "Only when I check"
+ },
+ {
+  "id": 3047,
+  "origin": "index.html",
+  "text": "Include beta releases"
+ },
+ {
+  "id": 3048,
+  "origin": "index.html",
+  "text": "Also offer prerelease (beta) versions. They get new features first but may have rough edges. Default: off."
+ },
+ {
+  "id": 3049,
+  "origin": "index.html",
+  "text": "WELCOME TO OPENCRATE"
+ },
+ {
+  "id": 3050,
+  "origin": "index.html",
+  "text": "How would you like OpenCrate to look?"
+ },
+ {
+  "id": 3051,
+  "origin": "index.html",
+  "text": "Pick what suits you. You can change this any time in Settings → Interface."
+ },
+ {
+  "id": 3052,
+  "origin": "index.html",
+  "text": "Keep it simple"
+ },
+ {
+  "id": 3053,
+  "origin": "index.html",
+  "text": "Recommended for most people. Fewer options, short app descriptions and only the everyday settings."
+ },
+ {
+  "id": 3054,
+  "origin": "index.html",
+  "text": "Recommended"
+ },
+ {
+  "id": 3055,
+  "origin": "index.html",
+  "text": "Show me everything"
+ },
+ {
+  "id": 3056,
+  "origin": "index.html",
+  "text": "For experienced users. Every category, app detail, companion pick, tweak and setting."
+ },
+ {
+  "id": 3057,
+  "origin": "renderer.js",
+  "text": "Fewer categories"
+ },
+ {
+  "id": 3058,
+  "origin": "renderer.js",
+  "text": "More categories"
+ },
+ {
+  "id": 3060,
+  "origin": "renderer.js",
+  "text": "Checking OpenCrate releases on GitHub…"
+ },
+ {
+  "id": 3061,
+  "origin": "renderer.js",
+  "text": "Open release page ↗"
+ },
+ {
+  "id": 3062,
+  "origin": "renderer.js",
+  "text": "Restart & install {0}"
+ },
+ {
+  "id": 3063,
+  "origin": "renderer.js",
+  "text": "Download & install {0}"
+ },
+ {
+  "id": 3064,
+  "origin": "renderer.js",
+  "text": "Restart to update"
+ },
+ {
+  "id": 3065,
+  "origin": "renderer.js",
+  "text": "Update {0} available"
+ },
+ {
+  "id": 3066,
+  "origin": "renderer.js",
+  "text": "Downloading OpenCrate {0} — {1} of {2} ({3}%)"
+ },
+ {
+  "id": 3067,
+  "origin": "renderer.js",
+  "text": "OpenCrate {0} is downloaded and verified. Restart to install it."
+ },
+ {
+  "id": 3068,
+  "origin": "renderer.js",
+  "text": "Update to OpenCrate {0}"
+ },
+ {
+  "id": 3069,
+  "origin": "renderer.js",
+  "text": "OpenCrate will download the installer from GitHub ({0}), check it against the published SHA-256 fingerprint, then close, update and reopen.\n\nUnfinished installs should be completed first."
+ },
+ {
+  "id": 3070,
+  "origin": "renderer.js",
+  "text": "The update could not be downloaded."
+ },
+ {
+  "id": 3071,
+  "origin": "renderer.js",
+  "text": "Install OpenCrate {0}"
+ },
+ {
+  "id": 3072,
+  "origin": "renderer.js",
+  "text": "OpenCrate will close, install the verified update and reopen. This takes about a minute."
+ },
+ {
+  "id": 3073,
+  "origin": "renderer.js",
+  "text": "Restart & install"
+ },
+ {
+  "id": 3074,
+  "origin": "renderer.js",
+  "text": "The update could not be started."
+ },
+ {
+  "id": 3075,
+  "origin": "renderer.js",
+  "text": "OpenCrate {0} is ready. Restart to update, or it installs when you close OpenCrate."
+ },
+ {
+  "id": 3076,
+  "origin": "renderer.js",
+  "text": "OpenCrate {0} is available. Use the update button at the top to install it."
+ },
+ {
+  "id": 3077,
+  "origin": "renderer.js",
+  "text": "Could not save the interface mode."
+ },
+ {
+  "id": 3078,
+  "origin": "renderer.js",
+  "text": "Simple mode is on."
+ },
+ {
+  "id": 3079,
+  "origin": "renderer.js",
+  "text": "Advanced mode is on — every detail is shown."
+ },
+ {
+  "id": 3080,
+  "origin": "renderer.js",
+  "text": "{0} downloads of the “{1}” package on the Chocolatey community repository (all versions). Not the app’s total downloads."
+ },
+ {
+  "id": 3081,
+  "origin": "renderer.js",
+  "text": "Simple or Advanced"
+ },
+ {
+  "id": 3082,
+  "origin": "renderer.js",
+  "text": "OpenCrate is in Simple mode. Switch to Advanced here whenever you want every detail, tweak and setting."
+ },
+ {
+  "id": 3083,
+  "origin": "renderer.js",
+  "text": "OpenCrate will download and install its updates automatically."
+ },
+ {
+  "id": 3084,
+  "origin": "renderer.js",
+  "text": "OpenCrate will tell you when an update is ready to install."
+ },
+ {
+  "id": 3085,
+  "origin": "renderer.js",
+  "text": "OpenCrate only checks for updates when you ask."
+ },
+ {
+  "id": 3088,
   "origin": "main.js",
-  "text": "OpenCrate/1.5.4 (qBittorrent signing-key verification)"
+  "text": "OpenCrate/{0} (download counts)"
+ },
+ {
+  "id": 3089,
+  "origin": "main.js",
+  "text": "Uninstall {0}.exe"
+ },
+ {
+  "id": 3090,
+  "origin": "main.js",
+  "text": "Uninstall OpenCrate.exe"
+ },
+ {
+  "id": 3091,
+  "origin": "main.js",
+  "text": "Invalid download address."
+ },
+ {
+  "id": 3092,
+  "origin": "main.js",
+  "text": "Refusing to download from {0}."
+ },
+ {
+  "id": 3093,
+  "origin": "main.js",
+  "text": "OpenCrate/{0} (self-update)"
+ },
+ {
+  "id": 3094,
+  "origin": "main.js",
+  "text": "Too many redirects while downloading the update."
+ },
+ {
+  "id": 3095,
+  "origin": "main.js",
+  "text": "GitHub returned HTTP {0} for the installer."
+ },
+ {
+  "id": 3096,
+  "origin": "main.js",
+  "text": "The update download stalled."
+ },
+ {
+  "id": 3097,
+  "origin": "main.js",
+  "text": "GitHub asset digest"
+ },
+ {
+  "id": 3098,
+  "origin": "main.js",
+  "text": "OpenCrate {0} ({1}) is available.{2}"
+ },
+ {
+  "id": 3099,
+  "origin": "main.js",
+  "text": "You are running OpenCrate from source, so update it with git or download the new release."
+ },
+ {
+  "id": 3100,
+  "origin": "main.js",
+  "text": "This release has no installer for your installation type yet."
+ },
+ {
+  "id": 3101,
+  "origin": "main.js",
+  "text": "OpenCrate is running from source. Update it with git or install the release instead."
+ },
+ {
+  "id": 3102,
+  "origin": "main.js",
+  "text": "Automatic updates are only available for the installed Windows app."
+ },
+ {
+  "id": 3103,
+  "origin": "main.js",
+  "text": "This release does not include an installer for your installation type."
+ },
+ {
+  "id": 3104,
+  "origin": "main.js",
+  "text": "The installer size reported by GitHub is not valid."
+ },
+ {
+  "id": 3105,
+  "origin": "main.js",
+  "text": "GitHub did not provide a SHA-256 fingerprint for this installer, so OpenCrate will not install it automatically. You can download it from the release page instead."
+ },
+ {
+  "id": 3106,
+  "origin": "main.js",
+  "text": "The download is larger than GitHub reported."
+ },
+ {
+  "id": 3107,
+  "origin": "main.js",
+  "text": "The downloaded installer did not match the fingerprint published on GitHub, so it was deleted and nothing was installed."
+ },
+ {
+  "id": 3108,
+  "origin": "main.js",
+  "text": "No verified update is ready to install."
+ },
+ {
+  "id": 3109,
+  "origin": "main.js",
+  "text": ", '--force-run'"
+ },
+ {
+  "id": 3110,
+  "origin": "main.js",
+  "text": "Wait for the current installs or updates to finish, then restart to update."
+ },
+ {
+  "id": 3111,
+  "origin": "main.js",
+  "text": "OpenCrate will close, update and reopen."
+ },
+ {
+  "id": 3112,
+  "origin": "index.html",
+  "text": "For example: Gaming, Work apps, Browsers"
+ },
+ {
+  "id": 3113,
+  "origin": "index.html",
+  "text": "Search installed apps…"
+ },
+ {
+  "id": 3114,
+  "origin": "index.html",
+  "text": "OpenCrate 1.5.6"
+ },
+ {
+  "id": 3115,
+  "origin": "index.html",
+  "text": "⟳ Auto-update groups"
+ },
+ {
+  "id": 3116,
+  "origin": "index.html",
+  "text": "Auto-update groups"
+ },
+ {
+  "id": 3117,
+  "origin": "index.html",
+  "text": "Keep a family of apps up to date on its own. OpenCrate checks each group daily or weekly while it is running — also in the background — and installs any available updates silently."
+ },
+ {
+  "id": 3118,
+  "origin": "index.html",
+  "text": "＋ New group"
+ },
+ {
+  "id": 3119,
+  "origin": "index.html",
+  "text": "Reversible tweaks can be undone. Items marked admin ask Windows for approval once, and app removals affect only your user. OpenCrate never turns off Windows Update, Defender or the firewall — add “Create a restore point” for extra safety."
+ },
+ {
+  "id": 3120,
+  "origin": "index.html",
+  "text": "BACKGROUND"
+ },
+ {
+  "id": 3121,
+  "origin": "index.html",
+  "text": "When I close the window"
+ },
+ {
+  "id": 3122,
+  "origin": "index.html",
+  "text": "Choose what the window’s × button does."
+ },
+ {
+  "id": 3123,
+  "origin": "index.html",
+  "text": "Keep running in the background"
+ },
+ {
+  "id": 3124,
+  "origin": "index.html",
+  "text": "hides OpenCrate in the hidden icons area of the taskbar, so auto-update groups keep working; right-click its icon there to open or quit it. Turn on “Check for updates at Windows startup” as well if OpenCrate should also start after you sign in. Default: quit."
+ },
+ {
+  "id": 3125,
+  "origin": "index.html",
+  "text": "Quit OpenCrate"
+ },
+ {
+  "id": 3126,
+  "origin": "index.html",
+  "text": "Start hidden when Windows starts"
+ },
+ {
+  "id": 3127,
+  "origin": "index.html",
+  "text": "When OpenCrate starts at sign-in and runs in the background, keep the window hidden until you open it from the hidden icons area. Default: on."
+ },
+ {
+  "id": 3128,
+  "origin": "index.html",
+  "text": "New auto-update group"
+ },
+ {
+  "id": 3129,
+  "origin": "index.html",
+  "text": "Group name"
+ },
+ {
+  "id": 3130,
+  "origin": "index.html",
+  "text": "How often"
+ },
+ {
+  "id": 3131,
+  "origin": "index.html",
+  "text": "Every day"
+ },
+ {
+  "id": 3132,
+  "origin": "index.html",
+  "text": "Every week"
+ },
+ {
+  "id": 3133,
+  "origin": "index.html",
+  "text": "Apps in this group"
+ },
+ {
+  "id": 3134,
+  "origin": "index.html",
+  "text": "Save group"
+ },
+ {
+  "id": 3135,
+  "origin": "renderer.js",
+  "text": "Advanced tweaks — for experienced users"
+ },
+ {
+  "id": 3136,
+  "origin": "renderer.js",
+  "text": "These change deeper Windows behaviour, remove built-in apps or need administrator rights. Some cannot be undone with one click. Only apply what you understand, and create a restore point first."
+ },
+ {
+  "id": 3137,
+  "origin": "renderer.js",
+  "text": "{0} hidden in Simple mode"
+ },
+ {
+  "id": 3138,
+  "origin": "renderer.js",
+  "text": "Show {0} advanced tweaks anyway"
+ },
+ {
+  "id": 3139,
+  "origin": "renderer.js",
+  "text": "Hide advanced tweaks"
+ },
+ {
+  "id": 3140,
+  "origin": "renderer.js",
+  "text": "just now"
+ },
+ {
+  "id": 3141,
+  "origin": "renderer.js",
+  "text": "{0} min ago"
+ },
+ {
+  "id": 3142,
+  "origin": "renderer.js",
+  "text": "No groups yet"
+ },
+ {
+  "id": 3143,
+  "origin": "renderer.js",
+  "text": "Create a group such as “Browsers” or “Gaming”, choose its apps and how often to update them."
+ },
+ {
+  "id": 3144,
+  "origin": "renderer.js",
+  "text": "Last run {0}{1}"
+ },
+ {
+  "id": 3145,
+  "origin": "renderer.js",
+  "text": "Not run yet"
+ },
+ {
+  "id": 3146,
+  "origin": "renderer.js",
+  "text": "Update now"
+ },
+ {
+  "id": 3147,
+  "origin": "renderer.js",
+  "text": "Edit"
+ },
+ {
+  "id": 3148,
+  "origin": "renderer.js",
+  "text": "Pause this group"
+ },
+ {
+  "id": 3149,
+  "origin": "renderer.js",
+  "text": "Resume this group"
+ },
+ {
+  "id": 3150,
+  "origin": "renderer.js",
+  "text": "Delete {0}"
+ },
+ {
+  "id": 3151,
+  "origin": "renderer.js",
+  "text": "“{0}” will update automatically."
+ },
+ {
+  "id": 3152,
+  "origin": "renderer.js",
+  "text": "“{0}” is paused."
+ },
+ {
+  "id": 3153,
+  "origin": "renderer.js",
+  "text": "The apps stay installed; OpenCrate just stops updating them automatically as a group."
+ },
+ {
+  "id": 3154,
+  "origin": "renderer.js",
+  "text": "Delete group"
+ },
+ {
+  "id": 3155,
+  "origin": "renderer.js",
+  "text": "Wait for the current install or update to finish."
+ },
+ {
+  "id": 3156,
+  "origin": "renderer.js",
+  "text": "The group could not be updated right now."
+ },
+ {
+  "id": 3157,
+  "origin": "renderer.js",
+  "text": "{0} app(s) in “{1}” were updated."
+ },
+ {
+  "id": 3158,
+  "origin": "renderer.js",
+  "text": "{0} update(s) in “{1}” could not be installed."
+ },
+ {
+  "id": 3159,
+  "origin": "renderer.js",
+  "text": "Everything in “{0}” is already up to date."
+ },
+ {
+  "id": 3160,
+  "origin": "renderer.js",
+  "text": "No installed apps match your search."
+ },
+ {
+  "id": 3161,
+  "origin": "renderer.js",
+  "text": "No WinGet-managed apps found yet. Scan your installed apps first."
+ },
+ {
+  "id": 3162,
+  "origin": "renderer.js",
+  "text": "Please give the group a name."
+ },
+ {
+  "id": 3163,
+  "origin": "renderer.js",
+  "text": "Choose at least one app for the group."
+ },
+ {
+  "id": 3164,
+  "origin": "renderer.js",
+  "text": "The group could not be saved."
+ },
+ {
+  "id": 3165,
+  "origin": "renderer.js",
+  "text": "“{0}” saved — {1} app(s), {2}."
+ },
+ {
+  "id": 3166,
+  "origin": "renderer.js",
+  "text": "every week"
+ },
+ {
+  "id": 3167,
+  "origin": "renderer.js",
+  "text": "every day"
+ },
+ {
+  "id": 3168,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.6 (verified qBittorrent package download)"
+ },
+ {
+  "id": 3169,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.6 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 3170,
+  "origin": "main.js",
+  "text": "Open OpenCrate"
+ },
+ {
+  "id": 3171,
+  "origin": "main.js",
+  "text": "Auto-updating apps…"
+ },
+ {
+  "id": 3172,
+  "origin": "main.js",
+  "text": "Run auto-update groups now"
+ },
+ {
+  "id": 3173,
+  "origin": "main.js",
+  "text": "OpenCrate is still running"
+ },
+ {
+  "id": 3174,
+  "origin": "main.js",
+  "text": "It keeps working in the hidden icons area. Right-click the icon to open or quit OpenCrate."
+ },
+ {
+  "id": 3175,
+  "origin": "main.js",
+  "text": "Nothing to update."
+ },
+ {
+  "id": 3176,
+  "origin": "main.js",
+  "text": "Another install or update is running. Auto-update will try again shortly."
+ },
+ {
+  "id": 3177,
+  "origin": "main.js",
+  "text": "WinGet could not check for updates."
+ },
+ {
+  "id": 3178,
+  "origin": "main.js",
+  "text": "Updated {0}{1}"
+ },
+ {
+  "id": 3179,
+  "origin": "main.js",
+  "text": "Some updates could not be installed."
+ },
+ {
+  "id": 3180,
+  "origin": "main.js",
+  "text": "Everything was already up to date."
+ },
+ {
+  "id": 3181,
+  "origin": "main.js",
+  "text": "{0} app(s) updated automatically: {1}{2}"
+ },
+ {
+  "id": 3182,
+  "origin": "main.js",
+  "text": "· {0} could not be updated"
+ },
+ {
+  "id": 3183,
+  "origin": "main.js",
+  "text": "{0} automatic update(s) could not be installed. Open OpenCrate to review."
+ },
+ {
+  "id": 3184,
+  "origin": "main.js",
+  "text": "OpenCrate auto-update"
+ },
+ {
+  "id": 3185,
+  "origin": "main.js",
+  "text": "No group is due."
+ },
+ {
+  "id": 3186,
+  "origin": "main.js",
+  "text": "You can create up to 30 groups."
+ },
+ {
+  "id": 3187,
+  "origin": "main.js",
+  "text": "Group not found."
+ },
+ {
+  "id": 3188,
+  "origin": "renderer.js",
+  "text": "OpenCrate keeps running in the hidden icons area after you close it, so groups update on schedule."
+ },
+ {
+  "id": 3189,
+  "origin": "renderer.js",
+  "text": "Groups update while OpenCrate is open. To keep them updating after you close OpenCrate, choose “Keep running in the background” in Settings → Background."
+ },
+ {
+  "id": 3190,
+  "origin": "renderer.js",
+  "text": "Closing OpenCrate now keeps it running in the hidden icons area."
+ },
+ {
+  "id": 3191,
+  "origin": "renderer.js",
+  "text": "Closing OpenCrate now quits it completely."
+ },
+ {
+  "id": 3192,
+  "origin": "renderer.js",
+  "text": "Updating {0}…"
+ },
+ {
+  "id": 3193,
+  "origin": "renderer.js",
+  "text": "{0} h ago"
+ },
+ {
+  "id": 3194,
+  "origin": "renderer.js",
+  "text": "Delete “{0}”?"
  }
 ]
