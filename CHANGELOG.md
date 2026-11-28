@@ -1,5 +1,69 @@
+## 1.5.9 — Trust & safety for downloads, sorting & filters, focus from the install list, 113 new apps
+
+### Why Windows warns about OpenCrate, and what changed
+
+The blue **"Windows protected your PC"** screen appears because OpenCrate's installers are **not code-signed**. Microsoft Defender SmartScreen then has no publisher to go by, and every new release starts with no reputation. It is a "we don't know this file yet" warning, not a virus detection. Since 2024, no certificate type gets an instant pass, but signed releases build reputation for the publisher across versions. Smart App Control on Windows 11 **blocks** unsigned apps outright. Full details and options: `docs/WINDOWS-TRUST.md`.
+
+- **Signing-ready release pipeline.** GitHub Actions signs the installers, OpenCrate.exe, the uninstaller and the bundled DLLs as soon as signing secrets are added: Azure Artifact Signing, or a certificate file.
+  - When signing is configured, a release with any unsigned or untimestamped file is stopped before publishing.
+  - Without secrets, builds still work and show a clear "unsigned build" warning.
+- **`npm run dist:win:signed`** builds and signs on your own PC with a certificate from the Windows certificate store, such as a cloud signing certificate or USB token. It checks every signature, writes `SHA256SUMS.txt`, and with `-Publish` uploads to the GitHub release.
+- **The updater checks signatures.** Once your copy of OpenCrate is signed, an update must be signed by the same publisher; anything else is deleted before it can run. Unsigned copies keep the existing SHA-256 check.
+- **Health Check: Code signature** shows whether OpenCrate.exe is signed and by whom, and fails only if a signature is broken (an altered file).
+- **WinGet manifests** for OpenCrate are generated with every release (`Vasilakious.OpenCrate`). Once listed, `winget install Vasilakious.OpenCrate` installs with no SmartScreen prompt.
+- **Release notes and README** now explain the warning in plain words: how to continue safely, how to check the fingerprint, VirusTotal, and Smart App Control.
+- Executable details now include copyright and trademark fields. `package.json` no longer wrongly says "MIT"; it points to the real proprietary freeware LICENSE.
+- **README "Updating OpenCrate"** described manual updates; it now describes the built-in updater.
+
+### Sorting and filters
+
+- **Sort the catalogue** next to the search box: *Most popular* (default), *Chocolatey downloads*, *Name*, *Publisher* or *Category*. The arrow button reverses the order (high → low / low → high, A → Z / Z → A).
+  - *Most popular* uses OpenCrate's own researched estimate of how widely each of the 344 apps and plugins is used. Well-known apps without Chocolatey statistics, such as Chrome, Steam or WhatsApp, still rank where they belong. Ties fall back to Chocolatey downloads, then name.
+  - The order holds in every category and every combination of categories. For example, Gaming + Media starts with Steam, then VLC.
+  - *Chocolatey downloads* puts apps without a Chocolatey package last in both directions. It is unavailable while download counts are turned off in Settings.
+- **Filters** (with a count badge) combine with categories and search:
+  - **Price & licence:** open source, free, free with paid extras, paid or trial.
+  - **How it installs:** one-click, publisher download, browser plugins.
+  - **Show:** no account needed; hide apps already on this PC; hide apps with a caution note.
+  - *Reset filters* and the empty-list *Clear filters* button undo them.
+- Your sort and filters are remembered. The Installed view keeps its own list and hides these controls.
+
+### Safety and stability checks
+
+- **Memory:** a new stress test repeats everyday actions 40 times: views, categories, search, focus view, the plan, a flooded console and toasts. Heap, page elements and event listeners stayed flat. The background process was also called 1,000+ times per handler with no growth.
+  - Long-running installs are now bounded so they never grow without limit: install history (newest 200 groups / 500 items each), the update log (trimmed past 256 KB) and the signature cache.
+- **Fixed: a quoting weakness in PowerShell commands.** PowerShell also treats typographic quotes (‘ ’ ‚ ‛) as quote marks. A program whose name contained one could end a quoted value early in commands OpenCrate runs, such as uninstall and leftover scans. All such quotes are now escaped.
+- **Security fuzz test:** all 80 background requests were called about 5,000 times with hostile input: PowerShell/cmd injection, path traversal, unusual URLs and huge strings. No hostile text reached a command line, no file outside OpenCrate's data was touched, and requests from anything other than OpenCrate's own page are refused.
+- **Display safety test:** hostile program names, versions, release notes, history and leftover paths are shown as plain text; nothing from them runs.
+- **Hardened packaged app (Electron fuses):** the signed OpenCrate.exe can no longer be used as a general script runner. `ELECTRON_RUN_AS_NODE`, `NODE_OPTIONS` and `--inspect` are disabled, and the app only loads from its own package. This matters once releases are signed: malware sometimes abuses signed Electron apps this way, which would damage OpenCrate's reputation.
+- The page's Content Security Policy now also blocks frames, form submissions and workers.
+
+### Other changes
+
+- **Settings cards are always fully rounded.** Previously, cards in a section joined into one box. When Simple mode or the settings search hid some of them, cards in Interface, Updates & automation and Background were left with only their top or bottom corners rounded. Each card is now its own rounded box with a small gap.
+- **Simple mode has no top header.** It only held the "?" button; guides are in the sidebar. The pages now use the full height. The header comes back only while it has something to show: an installed-apps scan, a hidden installation plan, or an OpenCrate update.
+- **Installation list → focus view.** Clicking an app's icon in the installation list opens its card in focus view, in every layout, so you can look it over again without leaving your list. Starting an install or update from a focus window closes it, so the progress console is visible.
+- **113 new apps** (313 in total), every WinGet ID checked against the WinGet package index:
+  - **PC essentials:** Zen Browser, Mullvad Browser, Waterfox, ONLYOFFICE Desktop Editors, NanaZip, Notion, Logseq.
+  - **System utilities:** UniGetUI, Revo Uninstaller, Autoruns, Process Explorer, Greenshot, Flameshot, AutoHotkey, Open-Shell, ExplorerPatcher, Windhawk, Twinkle Tray, TranslucentTB, f.lux, Lively Wallpaper, HWMonitor, CrystalDiskMark, Czkawka, LockHunter, Process Lasso, AnyDesk, Recuva, MEGA Desktop App, NAPS2.
+  - **Privacy & security:** Malwarebytes, simplewall, Portmaster, Proton Pass, Proton Drive, Gpg4win, privacy.sexy, Ente Auth, Windscribe, Sandboxie-Plus.
+  - **Communication:** Slack, Element, Ferdium, Mumble, TeamSpeak 3, Mattermost, Viber, Proton Mail, Betterbird, eM Client, Mailspring.
+  - **Media players & libraries:** mpv.net, XnView MP, ImageGlass, IrfanView.
+  - **Creative tools:** Shotcut, Kdenlive, DaVinci Resolve, darktable, RawTherapee, FreeCAD, Figma, Upscayl.
+  - **Developer tools:** JetBrains Toolbox, Cursor, VSCodium, Zed, Sublime Text, Postman, Bruno, DBeaver Community, HeidiSQL, PuTTY, Neovim, PowerShell 7, Windows Subsystem for Linux, Rust (rustup), Java JDK 21 (Temurin), Podman Desktop, Ollama, LM Studio, Godot Engine, Unity Hub.
+  - **Streaming & media servers:** Plex Desktop, Plex HTPC, Streamlabs Desktop.
+  - **Music & audio:** Deezer, Plexamp, MuseScore Studio, LMMS, REAPER, Exact Audio Copy, SoundSwitch, Voicemeeter Banana.
+  - **Gaming & modding:** itch, Amazon Games, GeForce NOW, Minecraft Launcher, Parsec.
+  - **Emulators & Android:** ScummVM, DOSBox Staging, mGBA, ES-DE.
+  - **Books & reading:** Zotero, Sigil, Okular.
+  - **P2P & downloads:** Nicotine+.
+  - **Drivers & components:** Display Driver Uninstaller, NVCleanstall, K-Lite Codec Pack Standard, Java Runtime 21 (Temurin), Microsoft Edge WebView2 Runtime, Visual C++ 2013 Redistributable (x64).
+- Plex's existing catalogue entry now installs Plex Media Server through WinGet instead of a manual download.
+
 ## 1.5.8 — Broken app entries, leftover cleanup, compact tune-up, browser plugins, Monkey mode
 
+- **Fixed: some installed apps were not recognised.** Catalogue apps were matched only by WinGet ID or by an exactly equal name, so older or differently named copies — "WinDirStat 1.1.2", "WinRAR 7.23 (64-bit)", "CPUID CPU-Z 2.10" — showed as not installed when WinGet could not link them to a package (common for old versions, or when WinGet is unavailable). Matching now ignores version numbers, architecture tags, bracketed text and a leading publisher name; names shared by two catalogue apps are never matched this way.
+- **Portable copies.** Apps with no uninstall entry are now found through their Start-menu shortcut (only when the program file exists). Their cards say *Portable · found in Start menu* and offer **Run**.
 - **Apps that are listed but not really installed.** Windows lists programs from their uninstall entries, so deleted apps and half-finished uninstalls leave entries that "could not find the uninstaller".
   - The installed scan now checks every entry: is the uninstaller file still there, does Windows Installer still know the MSI product, is its cached `.msi` in `C:\Windows\Installer` still present? Broken ones are marked **Broken entry**.
   - **Remove** on a broken entry clears it — the uninstall key and, for MSI programs, Windows Installer's product, feature, upgrade-code and per-user records (what Microsoft's Program Install and Uninstall troubleshooter cleans). Every key is exported to a `.reg` backup first; program files are not touched. Then OpenCrate offers its leftover scan.

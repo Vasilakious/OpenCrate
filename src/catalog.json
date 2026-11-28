@@ -104,7 +104,9 @@
       ],
       "featured": true,
       "mark": "F",
-      "chocoId": "firefox"
+      "chocoId": "firefox",
+      "popularity": 88,
+      "license": "open-source"
     },
     {
       "id": "chrome",
@@ -123,7 +125,9 @@
       ],
       "featured": false,
       "mark": "G",
-      "chocoId": "googlechrome"
+      "chocoId": "googlechrome",
+      "popularity": 100,
+      "license": "free"
     },
     {
       "id": "brave",
@@ -142,7 +146,9 @@
       ],
       "featured": true,
       "mark": "B",
-      "chocoId": "brave"
+      "chocoId": "brave",
+      "popularity": 78,
+      "license": "open-source"
     },
     {
       "id": "vivaldi",
@@ -161,7 +167,9 @@
       ],
       "featured": false,
       "mark": "V",
-      "chocoId": "vivaldi"
+      "chocoId": "vivaldi",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "opera",
@@ -180,7 +188,9 @@
       ],
       "featured": false,
       "mark": "O",
-      "chocoId": "opera"
+      "chocoId": "opera",
+      "popularity": 75,
+      "license": "free"
     },
     {
       "id": "7zip",
@@ -199,7 +209,9 @@
       ],
       "featured": true,
       "mark": "7",
-      "chocoId": "7zip"
+      "chocoId": "7zip",
+      "popularity": 90,
+      "license": "open-source"
     },
     {
       "id": "peazip",
@@ -218,7 +230,9 @@
       ],
       "featured": false,
       "mark": "P",
-      "chocoId": "peazip"
+      "chocoId": "peazip",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "winrar",
@@ -241,7 +255,9 @@
       "mark": "W",
       "manual": true,
       "notice": "Trialware: RARLAB lists WinRAR 7.23 as the stable release and 7.30 beta 2 as the current beta. A paid licence is required after the 40-day trial. Choose the build you want on the official download page.",
-      "chocoId": "winrar"
+      "chocoId": "winrar",
+      "popularity": 88,
+      "license": "paid"
     },
     {
       "id": "powertoys",
@@ -260,7 +276,9 @@
       ],
       "featured": true,
       "mark": "P",
-      "chocoId": "powertoys"
+      "chocoId": "powertoys",
+      "popularity": 82,
+      "license": "open-source"
     },
     {
       "id": "everything",
@@ -279,7 +297,9 @@
       ],
       "featured": true,
       "mark": "E",
-      "chocoId": "everything"
+      "chocoId": "everything",
+      "popularity": 78,
+      "license": "free"
     },
     {
       "id": "sharex",
@@ -298,7 +318,9 @@
       ],
       "featured": false,
       "mark": "S",
-      "chocoId": "sharex"
+      "chocoId": "sharex",
+      "popularity": 72,
+      "license": "open-source"
     },
     {
       "id": "bcuninstaller",
@@ -317,7 +339,9 @@
       ],
       "featured": false,
       "mark": "B",
-      "chocoId": "bulk-crap-uninstaller"
+      "chocoId": "bulk-crap-uninstaller",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "wiztree",
@@ -336,7 +360,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "wiztree"
+      "chocoId": "wiztree",
+      "popularity": 62,
+      "license": "freemium"
     },
     {
       "id": "windirstat",
@@ -355,7 +381,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "windirstat"
+      "chocoId": "windirstat",
+      "popularity": 65,
+      "license": "open-source"
     },
     {
       "id": "crystaldiskinfo",
@@ -374,7 +402,9 @@
       ],
       "featured": false,
       "mark": "C",
-      "chocoId": "crystaldiskinfo"
+      "chocoId": "crystaldiskinfo",
+      "popularity": 78,
+      "license": "open-source"
     },
     {
       "id": "rufus",
@@ -393,7 +423,9 @@
       ],
       "featured": false,
       "mark": "R",
-      "chocoId": "rufus"
+      "chocoId": "rufus",
+      "popularity": 85,
+      "license": "open-source"
     },
     {
       "id": "ventoy",
@@ -412,7 +444,9 @@
       ],
       "featured": false,
       "mark": "V",
-      "chocoId": "ventoy"
+      "chocoId": "ventoy",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "wireshark",
@@ -431,7 +465,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "wireshark"
+      "chocoId": "wireshark",
+      "popularity": 75,
+      "license": "open-source"
     },
     {
       "id": "rustdesk",
@@ -450,7 +486,9 @@
       ],
       "featured": false,
       "mark": "R",
-      "chocoId": "rustdesk"
+      "chocoId": "rustdesk",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "tailscale",
@@ -469,7 +507,10 @@
       ],
       "featured": false,
       "mark": "T",
-      "chocoId": "tailscale"
+      "chocoId": "tailscale",
+      "popularity": 60,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "eset-home-security-essential",
@@ -488,7 +529,10 @@
       ],
       "featured": false,
       "mark": "E",
-      "notice": "Publisher download only. Paid subscription required. Review renewal and account terms before purchase; ESET HOME Security Essential is the recommended entry tier."
+      "notice": "Publisher download only. Paid subscription required. Review renewal and account terms before purchase; ESET HOME Security Essential is the recommended entry tier.",
+      "popularity": 55,
+      "license": "paid",
+      "needsAccount": true
     },
     {
       "id": "bitdefender-total-security",
@@ -507,7 +551,10 @@
       ],
       "featured": false,
       "mark": "B",
-      "notice": "Publisher download only. Paid subscription required. In Bitdefender Settings → General, turn off Special offers and Recommendation notifications. Expiry and trial notices may still appear."
+      "notice": "Publisher download only. Paid subscription required. In Bitdefender Settings → General, turn off Special offers and Recommendation notifications. Expiry and trial notices may still appear.",
+      "popularity": 65,
+      "license": "paid",
+      "needsAccount": true
     },
     {
       "id": "wireguard",
@@ -526,7 +573,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "wireguard"
+      "chocoId": "wireguard",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "discord",
@@ -545,7 +594,10 @@
       ],
       "featured": false,
       "mark": "D",
-      "chocoId": "discord"
+      "chocoId": "discord",
+      "popularity": 90,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "telegram",
@@ -564,7 +616,10 @@
       ],
       "featured": false,
       "mark": "T",
-      "chocoId": "telegram"
+      "chocoId": "telegram",
+      "popularity": 85,
+      "license": "open-source",
+      "needsAccount": true
     },
     {
       "id": "whatsapp",
@@ -583,7 +638,10 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "whatsapp"
+      "chocoId": "whatsapp",
+      "popularity": 92,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "zoom",
@@ -602,7 +660,10 @@
       ],
       "featured": false,
       "mark": "Z",
-      "chocoId": "zoom"
+      "chocoId": "zoom",
+      "popularity": 88,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "thunderbird",
@@ -621,7 +682,9 @@
       ],
       "featured": false,
       "mark": "T",
-      "chocoId": "thunderbird"
+      "chocoId": "thunderbird",
+      "popularity": 75,
+      "license": "open-source"
     },
     {
       "id": "vlc",
@@ -641,7 +704,9 @@
       "featured": true,
       "mark": "V",
       "notice": "MKV is a container, not a codec. VLC includes its own demuxers/decoders; AC3Filter is not a general VLC requirement. Use MediaInfo to inspect troublesome tracks.",
-      "chocoId": "vlc"
+      "chocoId": "vlc",
+      "popularity": 95,
+      "license": "open-source"
     },
     {
       "id": "mpchc",
@@ -660,7 +725,9 @@
       ],
       "featured": false,
       "mark": "M",
-      "chocoId": "mpc-hc-clsid2"
+      "chocoId": "mpc-hc-clsid2",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "kodi",
@@ -679,7 +746,9 @@
       ],
       "featured": false,
       "mark": "K",
-      "chocoId": "kodi"
+      "chocoId": "kodi",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "jellyfin-player",
@@ -698,7 +767,9 @@
       ],
       "featured": false,
       "mark": "J",
-      "chocoId": "jellyfin-media-player"
+      "chocoId": "jellyfin-media-player",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "handbrake",
@@ -717,7 +788,9 @@
       ],
       "featured": false,
       "mark": "H",
-      "chocoId": "handbrake"
+      "chocoId": "handbrake",
+      "popularity": 72,
+      "license": "open-source"
     },
     {
       "id": "obs",
@@ -736,7 +809,9 @@
       ],
       "featured": true,
       "mark": "O",
-      "chocoId": "obs-studio"
+      "chocoId": "obs-studio",
+      "popularity": 85,
+      "license": "open-source"
     },
     {
       "id": "audacity",
@@ -755,7 +830,9 @@
       ],
       "featured": false,
       "mark": "A",
-      "chocoId": "audacity"
+      "chocoId": "audacity",
+      "popularity": 82,
+      "license": "open-source"
     },
     {
       "id": "calibre",
@@ -776,7 +853,9 @@
       ],
       "featured": false,
       "mark": "C",
-      "chocoId": "calibre"
+      "chocoId": "calibre",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "foobar2000",
@@ -795,7 +874,9 @@
       ],
       "featured": false,
       "mark": "F",
-      "chocoId": "foobar2000"
+      "chocoId": "foobar2000",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "protonvpn",
@@ -814,7 +895,10 @@
       ],
       "notice": "Manual publisher download. A VPN does not make copyright infringement lawful or guarantee anonymity.",
       "mark": "P",
-      "chocoId": "protonvpn"
+      "chocoId": "protonvpn",
+      "popularity": 65,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "mullvad",
@@ -833,7 +917,10 @@
       ],
       "notice": "Manual publisher download. A VPN does not make copyright infringement lawful or guarantee anonymity.",
       "mark": "M",
-      "chocoId": "mullvad-app"
+      "chocoId": "mullvad-app",
+      "popularity": 50,
+      "license": "paid",
+      "needsAccount": true
     },
     {
       "id": "bitwarden",
@@ -852,7 +939,10 @@
       ],
       "featured": true,
       "mark": "B",
-      "chocoId": "bitwarden"
+      "chocoId": "bitwarden",
+      "popularity": 75,
+      "license": "open-source",
+      "needsAccount": true
     },
     {
       "id": "keepassxc",
@@ -871,7 +961,9 @@
       ],
       "featured": false,
       "mark": "K",
-      "chocoId": "keepassxc"
+      "chocoId": "keepassxc",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "cryptomator",
@@ -890,7 +982,9 @@
       ],
       "featured": false,
       "mark": "C",
-      "chocoId": "cryptomator"
+      "chocoId": "cryptomator",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "signal",
@@ -909,7 +1003,10 @@
       ],
       "featured": false,
       "mark": "S",
-      "chocoId": "signal"
+      "chocoId": "signal",
+      "popularity": 75,
+      "license": "open-source",
+      "needsAccount": true
     },
     {
       "id": "torbrowser",
@@ -928,7 +1025,9 @@
       ],
       "featured": false,
       "mark": "T",
-      "chocoId": "tor-browser"
+      "chocoId": "tor-browser",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "ublock",
@@ -946,7 +1045,9 @@
         "privacy"
       ],
       "notice": "Choose the publisher's official extension store listing for your browser.",
-      "mark": "u"
+      "mark": "u",
+      "popularity": 85,
+      "license": "open-source"
     },
     {
       "id": "qbittorrent",
@@ -966,7 +1067,9 @@
       "featured": true,
       "mark": "q",
       "notice": "Use only for files you own or are authorized to download and share.",
-      "chocoId": "qbittorrent"
+      "chocoId": "qbittorrent",
+      "popularity": 85,
+      "license": "open-source"
     },
     {
       "id": "deluge",
@@ -986,7 +1089,9 @@
       "featured": false,
       "mark": "D",
       "notice": "Use only for files you own or are authorized to download and share.",
-      "chocoId": "deluge"
+      "chocoId": "deluge",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "transmission",
@@ -1006,7 +1111,9 @@
       "featured": false,
       "mark": "T",
       "notice": "Use only for files you own or are authorized to download and share.",
-      "chocoId": "transmission"
+      "chocoId": "transmission",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "biglybt",
@@ -1025,7 +1132,9 @@
       ],
       "featured": false,
       "mark": "B",
-      "notice": "Use only for files you own or are authorized to download and share."
+      "notice": "Use only for files you own or are authorized to download and share.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "picotorrent",
@@ -1045,7 +1154,9 @@
       "featured": false,
       "mark": "P",
       "notice": "Use only for files you own or are authorized to download and share.",
-      "chocoId": "picotorrent"
+      "chocoId": "picotorrent",
+      "popularity": 20,
+      "license": "open-source"
     },
     {
       "id": "tixati",
@@ -1064,7 +1175,9 @@
       ],
       "notice": "Manual publisher download. Use only for files you own or are authorized to download and share.",
       "mark": "T",
-      "chocoId": "tixati"
+      "chocoId": "tixati",
+      "popularity": 30,
+      "license": "free"
     },
     {
       "id": "motrix",
@@ -1084,7 +1197,9 @@
       "featured": false,
       "mark": "M",
       "notice": "Use only with authorized download URLs and files.",
-      "chocoId": "motrix"
+      "chocoId": "motrix",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "jdownloader",
@@ -1104,7 +1219,9 @@
       "featured": false,
       "mark": "J",
       "notice": "Use only with content and services you are authorized to access.",
-      "chocoId": "jdownloader"
+      "chocoId": "jdownloader",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "freedownloadmanager",
@@ -1124,7 +1241,9 @@
       "featured": false,
       "mark": "F",
       "notice": "Use only with authorized download URLs and files.",
-      "chocoId": "freedownloadmanager"
+      "chocoId": "freedownloadmanager",
+      "popularity": 65,
+      "license": "free"
     },
     {
       "id": "blender",
@@ -1144,7 +1263,9 @@
       "featured": true,
       "mark": "B",
       "iconTone": "dark",
-      "chocoId": "blender"
+      "chocoId": "blender",
+      "popularity": 78,
+      "license": "open-source"
     },
     {
       "id": "gimp",
@@ -1163,7 +1284,9 @@
       ],
       "featured": false,
       "mark": "G",
-      "chocoId": "gimp"
+      "chocoId": "gimp",
+      "popularity": 75,
+      "license": "open-source"
     },
     {
       "id": "inkscape",
@@ -1182,7 +1305,9 @@
       ],
       "featured": false,
       "mark": "I",
-      "chocoId": "inkscape"
+      "chocoId": "inkscape",
+      "popularity": 68,
+      "license": "open-source"
     },
     {
       "id": "krita",
@@ -1201,7 +1326,9 @@
       ],
       "featured": false,
       "mark": "K",
-      "chocoId": "krita"
+      "chocoId": "krita",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "paintnet",
@@ -1220,7 +1347,9 @@
       ],
       "featured": false,
       "mark": "P",
-      "chocoId": "paint.net"
+      "chocoId": "paint.net",
+      "popularity": 72,
+      "license": "free"
     },
     {
       "id": "steam",
@@ -1239,7 +1368,10 @@
       ],
       "featured": false,
       "mark": "S",
-      "chocoId": "steam"
+      "chocoId": "steam",
+      "popularity": 96,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "epic",
@@ -1258,7 +1390,10 @@
       ],
       "featured": false,
       "mark": "E",
-      "chocoId": "epicgameslauncher"
+      "chocoId": "epicgameslauncher",
+      "popularity": 85,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "retroarch",
@@ -1278,7 +1413,9 @@
       "featured": false,
       "mark": "R",
       "notice": "Use game images, firmware and BIOS files only where you have the rights to use them.",
-      "chocoId": "retroarch"
+      "chocoId": "retroarch",
+      "popularity": 65,
+      "license": "open-source"
     },
     {
       "id": "dolphin",
@@ -1298,7 +1435,9 @@
       "featured": false,
       "mark": "D",
       "notice": "Use game images and firmware only where you have the rights to use them.",
-      "chocoId": "dolphin"
+      "chocoId": "dolphin",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "pcsx2",
@@ -1318,7 +1457,9 @@
       "featured": false,
       "mark": "P",
       "notice": "Use game images and firmware only where you have the rights to use them.",
-      "chocoId": "pcsx2"
+      "chocoId": "pcsx2",
+      "popularity": 58,
+      "license": "open-source"
     },
     {
       "id": "ppsspp",
@@ -1338,7 +1479,9 @@
       "featured": false,
       "mark": "P",
       "notice": "Use game images and firmware only where you have the rights to use them.",
-      "chocoId": "ppsspp"
+      "chocoId": "ppsspp",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "vscode",
@@ -1357,7 +1500,9 @@
       ],
       "featured": false,
       "mark": "V",
-      "chocoId": "vscode"
+      "chocoId": "vscode",
+      "popularity": 92,
+      "license": "free"
     },
     {
       "id": "git",
@@ -1376,7 +1521,9 @@
       ],
       "featured": false,
       "mark": "G",
-      "chocoId": "git"
+      "chocoId": "git",
+      "popularity": 90,
+      "license": "open-source"
     },
     {
       "id": "githubdesktop",
@@ -1395,7 +1542,9 @@
       ],
       "featured": false,
       "mark": "G",
-      "chocoId": "github-desktop"
+      "chocoId": "github-desktop",
+      "popularity": 65,
+      "license": "open-source"
     },
     {
       "id": "python",
@@ -1414,7 +1563,9 @@
       ],
       "featured": false,
       "mark": "P",
-      "chocoId": "python"
+      "chocoId": "python",
+      "popularity": 89,
+      "license": "open-source"
     },
     {
       "id": "nodejs",
@@ -1433,7 +1584,9 @@
       ],
       "featured": false,
       "mark": "N",
-      "chocoId": "nodejs-lts"
+      "chocoId": "nodejs-lts",
+      "popularity": 87,
+      "license": "open-source"
     },
     {
       "id": "docker",
@@ -1452,7 +1605,9 @@
       ],
       "featured": false,
       "mark": "D",
-      "chocoId": "docker-desktop"
+      "chocoId": "docker-desktop",
+      "popularity": 82,
+      "license": "freemium"
     },
     {
       "id": "windows-terminal",
@@ -1471,7 +1626,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "chocoId": "microsoft-windows-terminal"
+      "chocoId": "microsoft-windows-terminal",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "libreoffice",
@@ -1489,7 +1646,9 @@
         "open source"
       ],
       "mark": "L",
-      "chocoId": "libreoffice-fresh"
+      "chocoId": "libreoffice-fresh",
+      "popularity": 80,
+      "license": "open-source"
     },
     {
       "id": "sumatrapdf",
@@ -1510,7 +1669,9 @@
         "library"
       ],
       "mark": "S",
-      "chocoId": "sumatrapdf"
+      "chocoId": "sumatrapdf",
+      "popularity": 66,
+      "license": "open-source"
     },
     {
       "id": "notepadpp",
@@ -1528,7 +1689,9 @@
         "text"
       ],
       "mark": "N",
-      "chocoId": "notepadplusplus"
+      "chocoId": "notepadplusplus",
+      "popularity": 85,
+      "license": "open-source"
     },
     {
       "id": "winscp",
@@ -1546,7 +1709,9 @@
         "file transfer"
       ],
       "mark": "W",
-      "chocoId": "winscp"
+      "chocoId": "winscp",
+      "popularity": 75,
+      "license": "open-source"
     },
     {
       "id": "syncthing",
@@ -1564,7 +1729,9 @@
         "open source"
       ],
       "mark": "S",
-      "chocoId": "syncthing"
+      "chocoId": "syncthing",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "veracrypt",
@@ -1582,7 +1749,9 @@
         "storage"
       ],
       "mark": "V",
-      "chocoId": "veracrypt"
+      "chocoId": "veracrypt",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "oo-shutup10",
@@ -1602,7 +1771,9 @@
         "portable"
       ],
       "mark": "O",
-      "chocoId": "shutup10"
+      "chocoId": "shutup10",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "mpcbe",
@@ -1620,7 +1791,9 @@
         "player"
       ],
       "mark": "M",
-      "chocoId": "mpc-be"
+      "chocoId": "mpc-be",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "frostwire",
@@ -1639,7 +1812,9 @@
         "p2p"
       ],
       "mark": "F",
-      "chocoId": "frostwire"
+      "chocoId": "frostwire",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "tribler",
@@ -1657,7 +1832,9 @@
         "decentralized",
         "research"
       ],
-      "mark": "T"
+      "mark": "T",
+      "popularity": 25,
+      "license": "open-source"
     },
     {
       "id": "qbittorrent-enhanced",
@@ -1676,7 +1853,9 @@
         "community fork"
       ],
       "mark": "Q",
-      "notice": "Community fork; not the official qBittorrent release."
+      "notice": "Community fork; not the official qBittorrent release.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "aria2",
@@ -1694,7 +1873,9 @@
         "torrent"
       ],
       "mark": "A",
-      "chocoId": "aria2"
+      "chocoId": "aria2",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "yt-dlp",
@@ -1713,7 +1894,9 @@
       ],
       "mark": "Y",
       "notice": "Download only content you have the right to save; respect each site’s terms.",
-      "chocoId": "yt-dlp"
+      "chocoId": "yt-dlp",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "syncthingtray",
@@ -1732,7 +1915,9 @@
         "utility"
       ],
       "mark": "S",
-      "chocoId": "syncthingtray"
+      "chocoId": "syncthingtray",
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "musicbee",
@@ -1752,7 +1937,9 @@
       "mark": "M",
       "manual": true,
       "notice": "Publisher download route; no one-click WinGet package verified for this release.",
-      "chocoId": "musicbee"
+      "chocoId": "musicbee",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "teracopy",
@@ -1770,7 +1957,9 @@
         "verification"
       ],
       "mark": "T",
-      "chocoId": "teracopy"
+      "chocoId": "teracopy",
+      "popularity": 60,
+      "license": "freemium"
     },
     {
       "id": "hwinfo",
@@ -1788,7 +1977,9 @@
         "diagnostics"
       ],
       "mark": "H",
-      "chocoId": "hwinfo"
+      "chocoId": "hwinfo",
+      "popularity": 75,
+      "license": "freemium"
     },
     {
       "id": "microsoft-edge",
@@ -1807,7 +1998,9 @@
       "featured": false,
       "mark": "ME",
       "manual": true,
-      "chocoId": "microsoft-edge"
+      "chocoId": "microsoft-edge",
+      "popularity": 95,
+      "license": "free"
     },
     {
       "id": "librewolf",
@@ -1827,7 +2020,9 @@
       "mark": "L",
       "manual": true,
       "notice": "Review the stricter defaults before relying on site compatibility or password-sync features.",
-      "chocoId": "librewolf"
+      "chocoId": "librewolf",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "floorp",
@@ -1846,7 +2041,9 @@
       "featured": false,
       "mark": "FB",
       "manual": true,
-      "chocoId": "floorp"
+      "chocoId": "floorp",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "stremio",
@@ -1866,7 +2063,9 @@
       "mark": "S",
       "manual": true,
       "notice": "Community add-ons are independent third-party services. OpenCrate only preselects official Stremio add-ons and legal discovery options.",
-      "chocoId": "stremio"
+      "chocoId": "stremio",
+      "popularity": 65,
+      "license": "free"
     },
     {
       "id": "dxbi-stremio",
@@ -1885,14 +2084,16 @@
       "featured": false,
       "mark": "DF",
       "manual": true,
-      "notice": "Third-party community project, not affiliated with Stremio. Review its releases and permissions before installing."
+      "notice": "Third-party community project, not affiliated with Stremio. Review its releases and permissions before installing.",
+      "popularity": 25,
+      "license": "free"
     },
     {
       "id": "plex",
-      "name": "Plex",
+      "name": "Plex Media Server",
       "publisher": "Plex",
       "category": "streaming",
-      "kind": "Media server & client",
+      "kind": "Media server",
       "description": "Organize and stream your own media library to supported devices; optional online services are separate.",
       "strength": "Polished multi-device library experience with remote-access options.",
       "website": "https://www.plex.tv/media-server-downloads/",
@@ -1903,8 +2104,11 @@
       ],
       "featured": false,
       "mark": "P",
-      "manual": true,
-      "notice": "Use with media you own or are authorized to access. Some Plex features require a paid plan."
+      "notice": "Use with media you own or are authorized to access. Some Plex features require a paid plan.",
+      "installId": "Plex.PlexMediaServer",
+      "popularity": 80,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "emby-theater",
@@ -1923,7 +2127,10 @@
       "featured": false,
       "mark": "ET",
       "manual": true,
-      "notice": "Some features require an Emby Premiere subscription."
+      "notice": "Some features require an Emby Premiere subscription.",
+      "popularity": 35,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "jellyfin-server",
@@ -1942,7 +2149,9 @@
       "featured": false,
       "mark": "JS",
       "manual": true,
-      "notice": "Server setup requires choosing a media library folder and securing remote access."
+      "notice": "Server setup requires choosing a media library folder and securing remote access.",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "mpv",
@@ -1961,7 +2170,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "chocoId": "mpv"
+      "chocoId": "mpv",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "potplayer",
@@ -1981,7 +2192,9 @@
       "mark": "P",
       "manual": true,
       "notice": "Optional components and bundled offers can vary by installer; review each setup screen.",
-      "chocoId": "potplayer"
+      "chocoId": "potplayer",
+      "popularity": 72,
+      "license": "free"
     },
     {
       "id": "subtitle-edit",
@@ -2000,7 +2213,9 @@
       "featured": false,
       "mark": "SE",
       "manual": true,
-      "chocoId": "subtitleedit"
+      "chocoId": "subtitleedit",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "mkvtoolnix",
@@ -2020,7 +2235,9 @@
       "mark": "M",
       "manual": true,
       "notice": "MKVToolNix changes container tracks/metadata; it does not install codecs or make unsupported audio decoders available.",
-      "chocoId": "mkvtoolnix"
+      "chocoId": "mkvtoolnix",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "spotify",
@@ -2040,7 +2257,10 @@
       "mark": "S",
       "manual": true,
       "notice": "OpenCrate does not install modified Spotify clients, ad-removal patches or DRM/payment bypasses.",
-      "chocoId": "spotify"
+      "chocoId": "spotify",
+      "popularity": 93,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "tidal",
@@ -2059,7 +2279,10 @@
       "featured": false,
       "mark": "T",
       "manual": true,
-      "notice": "Subscription and catalogue availability vary by country and plan."
+      "notice": "Subscription and catalogue availability vary by country and plan.",
+      "popularity": 50,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "aimp",
@@ -2078,7 +2301,9 @@
       "featured": false,
       "mark": "A",
       "manual": true,
-      "chocoId": "aimp"
+      "chocoId": "aimp",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "strawberry",
@@ -2097,7 +2322,9 @@
       "featured": false,
       "mark": "SM",
       "manual": true,
-      "chocoId": "strawberrymusicplayer"
+      "chocoId": "strawberrymusicplayer",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "picard",
@@ -2116,7 +2343,9 @@
       "featured": false,
       "mark": "MP",
       "manual": true,
-      "chocoId": "picard"
+      "chocoId": "picard",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "mp3tag",
@@ -2136,7 +2365,9 @@
       "mark": "M",
       "manual": true,
       "notice": "Freeware with separate licensing terms; not open source.",
-      "chocoId": "mp3tag"
+      "chocoId": "mp3tag",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "equalizer-apo",
@@ -2156,7 +2387,9 @@
       "mark": "EA",
       "manual": true,
       "notice": "Requires selecting the audio devices during setup and may require a restart.",
-      "chocoId": "equalizerapo"
+      "chocoId": "equalizerapo",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "peace-equalizer",
@@ -2175,7 +2408,9 @@
       "featured": false,
       "mark": "PE",
       "manual": true,
-      "notice": "Requires Equalizer APO; install the base equalizer first."
+      "notice": "Requires Equalizer APO; install the base equalizer first.",
+      "popularity": 45,
+      "license": "free"
     },
     {
       "id": "fxsound",
@@ -2194,7 +2429,9 @@
       "featured": false,
       "mark": "F",
       "manual": true,
-      "chocoId": "fxsound"
+      "chocoId": "fxsound",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "playnite",
@@ -2213,7 +2450,9 @@
       "featured": false,
       "mark": "P",
       "manual": true,
-      "chocoId": "playnite"
+      "chocoId": "playnite",
+      "popularity": 52,
+      "license": "open-source"
     },
     {
       "id": "vortex",
@@ -2232,7 +2471,9 @@
       "featured": false,
       "mark": "VM",
       "manual": true,
-      "notice": "Check each game’s modding rules and use the correct game-specific setup guide."
+      "notice": "Check each game’s modding rules and use the correct game-specific setup guide.",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "mod-organizer-2",
@@ -2251,7 +2492,9 @@
       "featured": false,
       "mark": "MO",
       "manual": true,
-      "notice": "Windows 10 1809+ / Windows 11 and Microsoft Visual C++ runtime requirements may apply. Game Store versions can be unsupported."
+      "notice": "Windows 10 1809+ / Windows 11 and Microsoft Visual C++ runtime requirements may apply. Game Store versions can be unsupported.",
+      "popularity": 52,
+      "license": "open-source"
     },
     {
       "id": "modrinth",
@@ -2270,7 +2513,9 @@
       "featured": false,
       "mark": "MA",
       "manual": true,
-      "notice": "The desktop app may be marked beta on the publisher website."
+      "notice": "The desktop app may be marked beta on the publisher website.",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "prism-launcher",
@@ -2289,7 +2534,9 @@
       "featured": false,
       "mark": "PL",
       "manual": true,
-      "chocoId": "prismlauncher"
+      "chocoId": "prismlauncher",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "curseforge",
@@ -2308,7 +2555,9 @@
       "featured": false,
       "mark": "CA",
       "manual": true,
-      "notice": "Review the optional Overwolf components and each modpack’s permissions."
+      "notice": "Review the optional Overwolf components and each modpack’s permissions.",
+      "popularity": 65,
+      "license": "free"
     },
     {
       "id": "thunderstore",
@@ -2327,7 +2576,9 @@
       "featured": false,
       "mark": "TM",
       "manual": true,
-      "notice": "Use only with supported games and respect multiplayer/anti-cheat rules."
+      "notice": "Use only with supported games and respect multiplayer/anti-cheat rules.",
+      "popularity": 40,
+      "license": "free"
     },
     {
       "id": "r2modman",
@@ -2346,7 +2597,9 @@
       "featured": false,
       "mark": "R",
       "manual": true,
-      "notice": "Project warns about fake third-party download sites; use only its GitHub or Thunderstore releases."
+      "notice": "Project warns about fake third-party download sites; use only its GitHub or Thunderstore releases.",
+      "popularity": 42,
+      "license": "open-source"
     },
     {
       "id": "loot",
@@ -2365,7 +2618,9 @@
       "featured": false,
       "mark": "L",
       "manual": true,
-      "notice": "Load-order suggestions are not a substitute for reading the instructions of a mod list."
+      "notice": "Load-order suggestions are not a substitute for reading the instructions of a mod list.",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "xedit",
@@ -2384,7 +2639,9 @@
       "featured": false,
       "mark": "X",
       "manual": true,
-      "notice": "Advanced tool. Back up saves and plugin files before making edits."
+      "notice": "Advanced tool. Back up saves and plugin files before making edits.",
+      "popularity": 38,
+      "license": "open-source"
     },
     {
       "id": "bepinex",
@@ -2403,7 +2660,9 @@
       "featured": false,
       "mark": "B",
       "manual": true,
-      "notice": "Install the build that matches the game architecture and scripting backend."
+      "notice": "Install the build that matches the game architecture and scripting backend.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "melonloader",
@@ -2422,7 +2681,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Compatibility varies by game version; avoid using mods in anti-cheat protected online play."
+      "notice": "Compatibility varies by game version; avoid using mods in anti-cheat protected online play.",
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "reshade",
@@ -2441,7 +2702,9 @@
       "featured": false,
       "mark": "R",
       "manual": true,
-      "notice": "Some anti-cheat systems prohibit injectors. Check the game publisher’s rules before using it online."
+      "notice": "Some anti-cheat systems prohibit injectors. Check the game publisher’s rules before using it online.",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "sunshine",
@@ -2461,7 +2724,9 @@
       "mark": "S",
       "manual": true,
       "notice": "Use strong account credentials and avoid exposing the management interface to the public internet.",
-      "chocoId": "sunshine"
+      "chocoId": "sunshine",
+      "popularity": 42,
+      "license": "open-source"
     },
     {
       "id": "moonlight",
@@ -2480,7 +2745,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "chocoId": "moonlight-qt"
+      "chocoId": "moonlight-qt",
+      "popularity": 48,
+      "license": "open-source"
     },
     {
       "id": "msi-afterburner",
@@ -2500,7 +2767,9 @@
       "mark": "MA",
       "manual": true,
       "notice": "Overclocking can cause instability or hardware damage. Change settings gradually and understand the risks.",
-      "chocoId": "msiafterburner"
+      "chocoId": "msiafterburner",
+      "popularity": 80,
+      "license": "free"
     },
     {
       "id": "fancontrol",
@@ -2519,7 +2788,9 @@
       "featured": false,
       "mark": "FC",
       "manual": true,
-      "notice": "Hardware and motherboard support varies; keep a safe fallback fan curve."
+      "notice": "Hardware and motherboard support varies; keep a safe fallback fan curve.",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "cpuz",
@@ -2538,7 +2809,9 @@
       "featured": false,
       "mark": "C",
       "manual": true,
-      "chocoId": "cpu-z"
+      "chocoId": "cpu-z",
+      "popularity": 80,
+      "license": "free"
     },
     {
       "id": "gpuz",
@@ -2557,7 +2830,9 @@
       "featured": false,
       "mark": "G",
       "manual": true,
-      "chocoId": "gpu-z"
+      "chocoId": "gpu-z",
+      "popularity": 75,
+      "license": "free"
     },
     {
       "id": "gog-galaxy",
@@ -2576,7 +2851,10 @@
       "featured": false,
       "mark": "GG",
       "manual": true,
-      "chocoId": "goggalaxy"
+      "chocoId": "goggalaxy",
+      "popularity": 68,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "ea-app",
@@ -2595,7 +2873,10 @@
       "featured": false,
       "mark": "EA",
       "manual": true,
-      "chocoId": "ea-app"
+      "chocoId": "ea-app",
+      "popularity": 75,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "ubisoft-connect",
@@ -2614,7 +2895,10 @@
       "featured": false,
       "mark": "UC",
       "manual": true,
-      "chocoId": "ubisoft-connect"
+      "chocoId": "ubisoft-connect",
+      "popularity": 72,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "battlenet",
@@ -2633,7 +2917,10 @@
       "featured": false,
       "mark": "B",
       "manual": true,
-      "iconTone": "dark"
+      "iconTone": "dark",
+      "popularity": 78,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "heroic",
@@ -2652,7 +2939,9 @@
       "featured": false,
       "mark": "HG",
       "manual": true,
-      "chocoId": "heroic-games-launcher"
+      "chocoId": "heroic-games-launcher",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "gamesave-manager",
@@ -2671,7 +2960,9 @@
       "featured": false,
       "mark": "GM",
       "manual": true,
-      "notice": "Check supported game paths and test a restore before relying on a backup."
+      "notice": "Check supported game paths and test a restore before relying on a backup.",
+      "popularity": 25,
+      "license": "free"
     },
     {
       "id": "nvidia-broadcast",
@@ -2690,7 +2981,9 @@
       "featured": false,
       "mark": "NB",
       "manual": true,
-      "notice": "Requires supported NVIDIA RTX hardware and driver versions."
+      "notice": "Requires supported NVIDIA RTX hardware and driver versions.",
+      "popularity": 45,
+      "license": "free"
     },
     {
       "id": "torbox",
@@ -2709,7 +3002,10 @@
       "featured": false,
       "mark": "T",
       "manual": true,
-      "notice": "TorBox terms prohibit copyright infringement. Registration and any paid plan are completed on the official site; OpenCrate never handles your credentials or API keys."
+      "notice": "TorBox terms prohibit copyright infringement. Registration and any paid plan are completed on the official site; OpenCrate never handles your credentials or API keys.",
+      "popularity": 25,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "wabbajack",
@@ -2728,7 +3024,9 @@
       ],
       "featured": false,
       "mark": "W",
-      "manual": true
+      "manual": true,
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "atlauncher",
@@ -2746,7 +3044,9 @@
       ],
       "featured": false,
       "mark": "AT",
-      "manual": true
+      "manual": true,
+      "popularity": 32,
+      "license": "open-source"
     },
     {
       "id": "stardrop",
@@ -2765,7 +3065,9 @@
       "featured": false,
       "mark": "SD",
       "notice": "Use the official GitHub releases and review each mod’s compatibility with your Stardew Valley and SMAPI versions.",
-      "manual": true
+      "manual": true,
+      "popularity": 25,
+      "license": "open-source"
     },
     {
       "id": "capframex",
@@ -2784,7 +3086,9 @@
       ],
       "featured": false,
       "mark": "CF",
-      "manual": true
+      "manual": true,
+      "popularity": 28,
+      "license": "open-source"
     },
     {
       "id": "openrgb",
@@ -2804,7 +3108,9 @@
       "mark": "RGB",
       "notice": "Hardware support varies. Check the device compatibility list and use elevated access only when required.",
       "manual": true,
-      "chocoId": "openrgb"
+      "chocoId": "openrgb",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "rtss",
@@ -2825,7 +3131,9 @@
       "mark": "RT",
       "notice": "Use the Guru3D distribution source; avoid lookalike download sites.",
       "manual": true,
-      "chocoId": "rtss"
+      "chocoId": "rtss",
+      "popularity": 70,
+      "license": "free"
     },
     {
       "id": "thorium-reader",
@@ -2842,7 +3150,9 @@
         "comics",
         "accessibility"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "fbreader",
@@ -2858,7 +3168,9 @@
         "reader",
         "library"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 28,
+      "license": "freemium"
     },
     {
       "id": "koreader",
@@ -2874,7 +3186,9 @@
         "reader",
         "open source"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 22,
+      "license": "open-source"
     },
     {
       "id": "kindle-for-pc",
@@ -2890,7 +3204,10 @@
         "reader"
       ],
       "manual": true,
-      "chocoId": "kindle"
+      "chocoId": "kindle",
+      "popularity": 60,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "koodo-reader",
@@ -2906,7 +3223,9 @@
         "library",
         "open source"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "mediainfo",
@@ -2923,7 +3242,9 @@
         "subtitles"
       ],
       "manual": true,
-      "chocoId": "mediainfo"
+      "chocoId": "mediainfo",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "lav-filters",
@@ -2940,7 +3261,9 @@
         "MKV"
       ],
       "manual": true,
-      "notice": "Optional component for DirectShow-based players. VLC already includes its own demuxers and decoders; do not install codec packs just because a file ends in .mkv."
+      "notice": "Optional component for DirectShow-based players. VLC already includes its own demuxers and decoders; do not install codec packs just because a file ends in .mkv.",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "ffmpeg",
@@ -2957,7 +3280,9 @@
         "CLI"
       ],
       "manual": true,
-      "chocoId": "ffmpeg"
+      "chocoId": "ffmpeg",
+      "popularity": 80,
+      "license": "open-source"
     },
     {
       "id": "vc-redist",
@@ -2973,7 +3298,9 @@
         "dependencies"
       ],
       "manual": true,
-      "chocoId": "vcredist-all"
+      "chocoId": "vcredist-all",
+      "popularity": 95,
+      "license": "free"
     },
     {
       "id": "dotnet-desktop-runtime",
@@ -2989,7 +3316,9 @@
         "dependencies"
       ],
       "manual": true,
-      "chocoId": "dotnet-desktopruntime"
+      "chocoId": "dotnet-desktopruntime",
+      "popularity": 90,
+      "license": "open-source"
     },
     {
       "id": "directx-legacy-runtime",
@@ -3005,7 +3334,9 @@
         "XAudio"
       ],
       "manual": true,
-      "chocoId": "directx"
+      "chocoId": "directx",
+      "popularity": 85,
+      "license": "free"
     },
     {
       "id": "openal-soft",
@@ -3020,7 +3351,9 @@
         "3D audio",
         "games"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "nvidia-app",
@@ -3035,7 +3368,9 @@
         "GeForce",
         "graphics"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 85,
+      "license": "free"
     },
     {
       "id": "amd-adrenalin",
@@ -3050,7 +3385,9 @@
         "Radeon",
         "graphics"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 75,
+      "license": "free"
     },
     {
       "id": "intel-driver-assistant",
@@ -3066,7 +3403,9 @@
         "chipset",
         "graphics"
       ],
-      "manual": true
+      "manual": true,
+      "popularity": 65,
+      "license": "free"
     },
     {
       "id": "snappy-driver-installer-origin",
@@ -3087,7 +3426,9 @@
         "hardware"
       ],
       "mark": "S",
-      "chocoId": "sdio"
+      "chocoId": "sdio",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "vencord",
@@ -3104,7 +3445,9 @@
         "advanced"
       ],
       "manual": true,
-      "notice": "Advanced / unsupported by Discord: Discord’s Terms prohibit modifying its client. Using client mods may carry account or compatibility risk. Open the project documentation and decide for yourself."
+      "notice": "Advanced / unsupported by Discord: Discord’s Terms prohibit modifying its client. Using client mods may carry account or compatibility risk. Open the project documentation and decide for yourself.",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "flow-launcher",
@@ -3123,7 +3466,9 @@
         "plugins"
       ],
       "mark": "F",
-      "chocoId": "flow-launcher"
+      "chocoId": "flow-launcher",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "eartrumpet",
@@ -3142,7 +3487,9 @@
       ],
       "mark": "E",
       "installId": "File-New-Project.EarTrumpet",
-      "chocoId": "eartrumpet"
+      "chocoId": "eartrumpet",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "ditto",
@@ -3160,7 +3507,9 @@
       ],
       "mark": "D",
       "installId": "Ditto.Ditto",
-      "chocoId": "ditto"
+      "chocoId": "ditto",
+      "popularity": 52,
+      "license": "open-source"
     },
     {
       "id": "localsend",
@@ -3179,7 +3528,9 @@
       ],
       "mark": "L",
       "installId": "LocalSend.LocalSend",
-      "chocoId": "localsend"
+      "chocoId": "localsend",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "quicklook",
@@ -3197,7 +3548,9 @@
         "productivity"
       ],
       "mark": "Q",
-      "chocoId": "quicklook"
+      "chocoId": "quicklook",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "files-app",
@@ -3215,7 +3568,9 @@
         "tabs",
         "productivity"
       ],
-      "mark": "F"
+      "mark": "F",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "joplin",
@@ -3234,7 +3589,9 @@
         "knowledge"
       ],
       "mark": "J",
-      "chocoId": "joplin"
+      "chocoId": "joplin",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "obsidian",
@@ -3253,7 +3610,9 @@
       ],
       "mark": "O",
       "installId": "Obsidian.Obsidian",
-      "chocoId": "obsidian"
+      "chocoId": "obsidian",
+      "popularity": 70,
+      "license": "freemium"
     },
     {
       "id": "pdf24-creator",
@@ -3272,7 +3631,9 @@
         "office"
       ],
       "mark": "P",
-      "chocoId": "pdf24"
+      "chocoId": "pdf24",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "screentogif",
@@ -3291,7 +3652,9 @@
         "capture"
       ],
       "mark": "S",
-      "chocoId": "screentogif"
+      "chocoId": "screentogif",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "freefilesync",
@@ -3311,7 +3674,9 @@
       ],
       "mark": "F",
       "notice": "Review sync direction and deletion settings carefully before running a mirror job; keep a separate backup for important data.",
-      "chocoId": "freefilesync"
+      "chocoId": "freefilesync",
+      "popularity": 60,
+      "license": "open-source"
     },
     {
       "id": "kde-connect",
@@ -3330,7 +3695,9 @@
         "file sharing"
       ],
       "mark": "K",
-      "chocoId": "kdeconnect-kde"
+      "chocoId": "kdeconnect-kde",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "bleachbit",
@@ -3351,7 +3718,9 @@
         "maintenance"
       ],
       "mark": "B",
-      "chocoId": "bleachbit"
+      "chocoId": "bleachbit",
+      "popularity": 52,
+      "license": "open-source"
     },
     {
       "id": "xemu",
@@ -3371,7 +3740,9 @@
       "featured": false,
       "mark": "X",
       "manual": true,
-      "notice": "Original Xbox BIOS, MCPX boot ROM and hard-disk image are not included. Use files dumped from hardware you own and legally obtained game media."
+      "notice": "Original Xbox BIOS, MCPX boot ROM and hard-disk image are not included. Use files dumped from hardware you own and legally obtained game media.",
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "xenia",
@@ -3391,7 +3762,9 @@
       "featured": false,
       "mark": "X",
       "manual": true,
-      "notice": "Xbox 360 emulation is experimental and compatibility varies by game and PC. Use game files from your own legally acquired media; no games or firmware are included."
+      "notice": "Xbox 360 emulation is experimental and compatibility varies by game and PC. Use game files from your own legally acquired media; no games or firmware are included.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "rpcs3",
@@ -3411,7 +3784,9 @@
       "mark": "R",
       "manual": true,
       "notice": "Requires official PS3 system software and legally obtained game files. Download firmware only from Sony and follow RPCS3 setup instructions.",
-      "chocoId": "rpcs3"
+      "chocoId": "rpcs3",
+      "popularity": 52,
+      "license": "open-source"
     },
     {
       "id": "cemu",
@@ -3432,7 +3807,9 @@
       "mark": "C",
       "manual": true,
       "notice": "Use game images, keys and system files only where you have the rights to use them. OpenCrate does not provide games or keys.",
-      "chocoId": "cemu"
+      "chocoId": "cemu",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "azahar",
@@ -3451,7 +3828,9 @@
       "featured": false,
       "mark": "A",
       "manual": true,
-      "notice": "Use legally obtained game dumps and system data from hardware you own. Azahar is independent and is not endorsed by Nintendo."
+      "notice": "Use legally obtained game dumps and system data from hardware you own. Azahar is independent and is not endorsed by Nintendo.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "melonds",
@@ -3470,7 +3849,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Some features may require firmware or BIOS files. Use files dumped from your own device and legally obtained game media."
+      "notice": "Some features may require firmware or BIOS files. Use files dumped from your own device and legally obtained game media.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "vita3k",
@@ -3490,7 +3871,9 @@
       "featured": false,
       "mark": "V",
       "manual": true,
-      "notice": "Experimental compatibility varies. Follow the project guide and use legally obtained game and system files."
+      "notice": "Experimental compatibility varies. Follow the project guide and use legally obtained game and system files.",
+      "popularity": 28,
+      "license": "open-source"
     },
     {
       "id": "duckstation",
@@ -3511,7 +3894,9 @@
       "mark": "D",
       "manual": true,
       "notice": "A PlayStation BIOS image is required. Dump it from your own console; OpenCrate does not provide BIOS files or games.",
-      "chocoId": "duckstation"
+      "chocoId": "duckstation",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "bluestacks",
@@ -3532,7 +3917,9 @@
       "mark": "B",
       "manual": true,
       "notice": "Game availability, Android instance versions and hardware virtualization requirements vary. Download only from the official BlueStacks site.",
-      "chocoId": "bluestacks"
+      "chocoId": "bluestacks",
+      "popularity": 80,
+      "license": "free"
     },
     {
       "id": "google-play-games-pc",
@@ -3552,7 +3939,10 @@
       "featured": false,
       "mark": "G",
       "manual": true,
-      "notice": "Availability is limited to supported markets and games. Current minimum requirements include Windows 10 v2004, SSD storage, 8 GB RAM and hardware virtualization."
+      "notice": "Availability is limited to supported markets and games. Current minimum requirements include Windows 10 v2004, SSD storage, 8 GB RAM and hardware virtualization.",
+      "popularity": 65,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "ldplayer",
@@ -3572,7 +3962,9 @@
       "featured": false,
       "mark": "L",
       "manual": true,
-      "notice": "Check the installer screens and publisher privacy/security information before accepting optional offers or settings."
+      "notice": "Check the installer screens and publisher privacy/security information before accepting optional offers or settings.",
+      "popularity": 60,
+      "license": "free"
     },
     {
       "id": "mumu-player",
@@ -3592,7 +3984,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Windows ARM is marked beta by the publisher. Game compatibility and feature support vary by build."
+      "notice": "Windows ARM is marked beta by the publisher. Game compatibility and feature support vary by build.",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "steamvr",
@@ -3612,7 +4006,10 @@
       "featured": false,
       "mark": "S",
       "manual": true,
-      "notice": "Requires the Steam desktop client and compatible VR hardware. OpenCrate opens the Steam page; it does not install Steam library applications directly."
+      "notice": "Requires the Steam desktop client and compatible VR hardware. OpenCrate opens the Steam page; it does not install Steam library applications directly.",
+      "popularity": 70,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "meta-quest-link",
@@ -3632,7 +4029,10 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Requires a supported Quest headset and a PC that meets Meta’s current hardware requirements. Review compatibility before installing."
+      "notice": "Requires a supported Quest headset and a PC that meets Meta’s current hardware requirements. Review compatibility before installing.",
+      "popularity": 70,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "sidequest",
@@ -3652,7 +4052,9 @@
       "featured": false,
       "mark": "S",
       "manual": true,
-      "notice": "Headset setup requires supported hardware, developer mode where required, a USB data connection and approval of the USB debugging prompt. This desktop download does not itself install headset apps."
+      "notice": "Headset setup requires supported hardware, developer mode where required, a USB data connection and approval of the USB debugging prompt. This desktop download does not itself install headset apps.",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "virtual-desktop-streamer",
@@ -3673,7 +4075,9 @@
       "featured": false,
       "mark": "V",
       "manual": true,
-      "notice": "This is the free Windows Streamer component. The standalone Virtual Desktop headset app is a separate purchase from the headset’s official store; a suitable Wi-Fi network and VR-ready PC are required for PCVR."
+      "notice": "This is the free Windows Streamer component. The standalone Virtual Desktop headset app is a separate purchase from the headset’s official store; a suitable Wi-Fi network and VR-ready PC are required for PCVR.",
+      "popularity": 55,
+      "license": "paid"
     },
     {
       "id": "alvr",
@@ -3693,7 +4097,9 @@
       "featured": false,
       "mark": "A",
       "manual": true,
-      "notice": "The Windows streamer and headset client must use compatible versions. Install the headset client separately and review the current compatibility list before setup."
+      "notice": "The Windows streamer and headset client must use compatible versions. Install the headset client separately and review the current compatibility list before setup.",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "meta-vr-developer-hub",
@@ -3713,7 +4119,10 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "Developer-focused. Some device features require a Meta developer account, developer mode, a supported headset and USB debugging approval."
+      "notice": "Developer-focused. Some device features require a Meta developer account, developer mode, a supported headset and USB debugging approval.",
+      "popularity": 35,
+      "license": "free",
+      "needsAccount": true
     },
     {
       "id": "openvr-advanced-settings",
@@ -3733,7 +4142,9 @@
       "featured": false,
       "mark": "O",
       "manual": true,
-      "notice": "Advanced settings can change playspace and tracking behavior. Read the project documentation before changing room-scale configuration."
+      "notice": "Advanced settings can change playspace and tracking behavior. Read the project documentation before changing room-scale configuration.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "fpsvr",
@@ -3753,7 +4164,9 @@
       "featured": false,
       "mark": "F",
       "manual": true,
-      "notice": "Paid software sold through Steam. OpenCrate opens its store page; purchase and installation are handled by Steam."
+      "notice": "Paid software sold through Steam. OpenCrate opens its store page; purchase and installation are handled by Steam.",
+      "popularity": 40,
+      "license": "paid"
     },
     {
       "id": "xsoverlay",
@@ -3773,7 +4186,9 @@
       "featured": false,
       "mark": "X",
       "manual": true,
-      "notice": "Paid Steam application for Windows PCVR. Requires a compatible SteamVR setup; purchase and installation are handled by Steam."
+      "notice": "Paid Steam application for Windows PCVR. Requires a compatible SteamVR setup; purchase and installation are handled by Steam.",
+      "popularity": 40,
+      "license": "paid"
     },
     {
       "id": "liv",
@@ -3793,7 +4208,9 @@
       "featured": false,
       "mark": "L",
       "manual": true,
-      "notice": "Requires a SteamVR-compatible PC headset and a game with LIV SDK support for integrated capture. It does not capture every VR game automatically."
+      "notice": "Requires a SteamVR-compatible PC headset and a game with LIV SDK support for integrated capture. It does not capture every VR game automatically.",
+      "popularity": 30,
+      "license": "free"
     },
     {
       "id": "vrchat-creator-companion",
@@ -3813,7 +4230,9 @@
       "featured": false,
       "mark": "V",
       "manual": true,
-      "notice": "Creator-focused rather than a game launcher. Requires Unity Hub and a Unity version compatible with the VRChat SDK."
+      "notice": "Creator-focused rather than a game launcher. Requires Unity Hub and a Unity version compatible with the VRChat SDK.",
+      "popularity": 40,
+      "license": "free"
     },
     {
       "id": "eden-switch",
@@ -3834,7 +4253,9 @@
       "featured": false,
       "mark": "E",
       "manual": true,
-      "notice": "Experimental and rapidly evolving. Download only from the linked upstream project release page; Windows packages are ZIP archives, and ARM64 builds are marked experimental. Use only your own legally obtained game dumps and console data."
+      "notice": "Experimental and rapidly evolving. Download only from the linked upstream project release page; Windows packages are ZIP archives, and ARM64 builds are marked experimental. Use only your own legally obtained game dumps and console data.",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "gameloop",
@@ -3855,7 +4276,9 @@
       "featured": false,
       "mark": "G",
       "manual": true,
-      "notice": "A game-focused environment with a supported catalogue, not a complete general-purpose Android device emulator. Check each game’s current compatibility and publisher terms."
+      "notice": "A game-focused environment with a supported catalogue, not a complete general-purpose Android device emulator. Check each game’s current compatibility and publisher terms.",
+      "popularity": 62,
+      "license": "free"
     },
     {
       "id": "memu-play",
@@ -3875,7 +4298,9 @@
       "featured": false,
       "mark": "M",
       "manual": true,
-      "notice": "The publisher states that the free software may contain advertisements. Review installer choices and privacy settings before proceeding."
+      "notice": "The publisher states that the free software may contain advertisements. Review installer choices and privacy settings before proceeding.",
+      "popularity": 50,
+      "license": "free"
     },
     {
       "id": "noxplayer",
@@ -3896,7 +4321,9 @@
       "featured": false,
       "mark": "N",
       "manual": true,
-      "notice": "Use only the publisher domain shown here. The publisher’s setup guidance says optional offers may appear during installation; decline anything you do not want. Do not disable Windows security features to make an emulator run."
+      "notice": "Use only the publisher domain shown here. The publisher’s setup guidance says optional offers may appear during installation; decline anything you do not want. Do not disable Windows security features to make an emulator run.",
+      "popularity": 58,
+      "license": "free"
     },
     {
       "id": "android-studio",
@@ -3919,7 +4346,2414 @@
       "mark": "A",
       "manual": true,
       "notice": "Developer-focused and resource intensive. Google recommends 16 GB RAM for a comfortable Android Emulator setup; install virtual device images through Android Studio’s SDK Manager.",
-      "chocoId": "androidstudio"
+      "chocoId": "androidstudio",
+      "popularity": 70,
+      "license": "free"
+    },
+    {
+      "id": "zen-browser",
+      "name": "Zen Browser",
+      "publisher": "Zen Team",
+      "category": "essentials",
+      "kind": "Web browser",
+      "description": "Firefox-based browser built around vertical tabs, split view and workspaces, with a calm, minimal interface.",
+      "strength": "A polished Arc-style workflow on Firefox's engine, with Firefox add-ons and sync.",
+      "installId": "Zen-Team.Zen-Browser",
+      "website": "https://zen-browser.app/",
+      "tags": [
+        "browser",
+        "firefox-based",
+        "privacy",
+        "vertical tabs"
+      ],
+      "featured": false,
+      "mark": "ZB",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "mullvad-browser",
+      "name": "Mullvad Browser",
+      "publisher": "Mullvad VPN AB",
+      "category": "essentials",
+      "kind": "Privacy browser",
+      "description": "Privacy browser developed with the Tor Project that uses Tor Browser's anti-fingerprinting protections without the Tor network.",
+      "strength": "Makes you look like every other user to trackers; works with any VPN or none.",
+      "installId": "MullvadVPN.MullvadBrowser",
+      "website": "https://mullvad.net/browser",
+      "tags": [
+        "browser",
+        "privacy",
+        "anti-fingerprinting"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Strict privacy defaults can break some sites and logins; that is the trade-off.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "waterfox",
+      "name": "Waterfox",
+      "publisher": "Waterfox Ltd",
+      "category": "essentials",
+      "kind": "Web browser",
+      "description": "Independent Firefox-based browser with privacy-leaning defaults and no telemetry.",
+      "strength": "Familiar Firefox experience without Mozilla's telemetry and sponsored content.",
+      "installId": "Waterfox.Waterfox",
+      "website": "https://www.waterfox.net/",
+      "tags": [
+        "browser",
+        "firefox-based",
+        "privacy"
+      ],
+      "featured": false,
+      "mark": "W",
+      "popularity": 40,
+      "license": "open-source"
+    },
+    {
+      "id": "onlyoffice",
+      "name": "ONLYOFFICE Desktop Editors",
+      "publisher": "Ascensio System SIA",
+      "category": "essentials",
+      "kind": "Office suite",
+      "description": "Free office suite for documents, spreadsheets, presentations and PDF forms with a tabbed, Microsoft Office-like interface.",
+      "strength": "Very high compatibility with Word, Excel and PowerPoint files.",
+      "installId": "ONLYOFFICE.DesktopEditors",
+      "website": "https://www.onlyoffice.com/desktop.aspx",
+      "tags": [
+        "office",
+        "documents",
+        "spreadsheets",
+        "presentations"
+      ],
+      "featured": false,
+      "mark": "O",
+      "popularity": 55,
+      "license": "open-source"
+    },
+    {
+      "id": "nanazip",
+      "name": "NanaZip",
+      "publisher": "M2-Team",
+      "category": "essentials",
+      "kind": "File archiver",
+      "description": "Modern fork of 7-Zip that adds the Windows 11 right-click menu, dark mode and extra formats.",
+      "strength": "7-Zip's engine with proper Windows 11 integration.",
+      "installId": "M2Team.NanaZip",
+      "website": "https://github.com/M2Team/NanaZip",
+      "tags": [
+        "archive",
+        "7-zip",
+        "compression",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "N",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "publisher": "Notion Labs",
+      "category": "essentials",
+      "kind": "Notes & workspace",
+      "description": "All-in-one workspace for notes, documents, wikis, databases and project tracking.",
+      "strength": "Flexible pages and databases that scale from a personal planner to a team wiki.",
+      "installId": "Notion.Notion",
+      "website": "https://www.notion.com/",
+      "tags": [
+        "notes",
+        "wiki",
+        "tasks",
+        "productivity"
+      ],
+      "featured": false,
+      "mark": "N",
+      "notice": "Requires a Notion account; notes are stored in Notion's cloud.",
+      "popularity": 80,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "publisher": "Logseq",
+      "category": "essentials",
+      "kind": "Notes & knowledge base",
+      "description": "Privacy-first, open-source outliner for linked notes and journals, stored as plain Markdown files on your PC.",
+      "strength": "Daily journals and backlinks without lock-in: your notes stay as local files.",
+      "installId": "Logseq.Logseq",
+      "website": "https://logseq.com/",
+      "tags": [
+        "notes",
+        "outliner",
+        "knowledge base",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "L",
+      "popularity": 45,
+      "license": "open-source"
+    },
+    {
+      "id": "unigetui",
+      "name": "UniGetUI",
+      "publisher": "Martí Climent",
+      "category": "utilities",
+      "kind": "Package manager front-end",
+      "description": "Graphical front-end for WinGet, Scoop, Chocolatey, pip and npm that lists, installs and updates packages in one place.",
+      "strength": "Handy for power users who also use Scoop, Chocolatey or developer package managers.",
+      "installId": "MartiCliment.UniGetUI",
+      "website": "https://www.marticliment.com/unigetui/",
+      "tags": [
+        "winget",
+        "scoop",
+        "chocolatey",
+        "updates"
+      ],
+      "featured": false,
+      "mark": "U",
+      "popularity": 55,
+      "license": "open-source"
+    },
+    {
+      "id": "revo-uninstaller",
+      "name": "Revo Uninstaller",
+      "publisher": "VS Revo Group",
+      "category": "utilities",
+      "kind": "Uninstaller",
+      "description": "Uninstaller that runs a program's own uninstaller and then scans for leftover files and registry entries.",
+      "strength": "A long-standing favourite for thoroughly removing stubborn programs.",
+      "installId": "RevoUninstaller.RevoUninstaller",
+      "website": "https://www.revouninstaller.com/",
+      "tags": [
+        "uninstall",
+        "leftovers",
+        "cleanup"
+      ],
+      "featured": false,
+      "mark": "R",
+      "notice": "The free edition covers most needs; Revo Uninstaller Pro is a separate paid product.",
+      "popularity": 75,
+      "license": "freemium"
+    },
+    {
+      "id": "autoruns",
+      "name": "Autoruns",
+      "publisher": "Microsoft Sysinternals",
+      "category": "utilities",
+      "kind": "Startup manager",
+      "description": "Shows everything that starts automatically with Windows: programs, services, drivers, scheduled tasks and Explorer add-ons.",
+      "strength": "The most complete view of what runs at startup, from Microsoft itself.",
+      "installId": "Microsoft.Sysinternals.Autoruns",
+      "website": "https://learn.microsoft.com/sysinternals/downloads/autoruns",
+      "tags": [
+        "startup",
+        "services",
+        "sysinternals",
+        "diagnostics"
+      ],
+      "featured": false,
+      "mark": "A",
+      "notice": "Expert tool: disabling the wrong entry can break drivers or Windows features. Untick rather than delete.",
+      "popularity": 65,
+      "license": "free"
+    },
+    {
+      "id": "process-explorer",
+      "name": "Process Explorer",
+      "publisher": "Microsoft Sysinternals",
+      "category": "utilities",
+      "kind": "Task manager",
+      "description": "Advanced task manager that shows which program opened which files and DLLs, with VirusTotal checks for running processes.",
+      "strength": "Finds what is locking a file or slowing the PC, far beyond Task Manager.",
+      "installId": "Microsoft.Sysinternals.ProcessExplorer",
+      "website": "https://learn.microsoft.com/sysinternals/downloads/process-explorer",
+      "tags": [
+        "processes",
+        "task manager",
+        "sysinternals",
+        "diagnostics"
+      ],
+      "featured": false,
+      "mark": "P",
+      "popularity": 70,
+      "license": "free"
+    },
+    {
+      "id": "greenshot",
+      "name": "Greenshot",
+      "publisher": "Greenshot",
+      "category": "utilities",
+      "kind": "Screenshot tool",
+      "description": "Lightweight screenshot tool for capturing a region, window or full screen, then annotating, highlighting or obfuscating parts.",
+      "strength": "Fast capture-and-annotate workflow with almost no learning curve.",
+      "installId": "Greenshot.Greenshot",
+      "website": "https://getgreenshot.org/",
+      "tags": [
+        "screenshot",
+        "annotation",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "G",
+      "popularity": 62,
+      "license": "open-source"
+    },
+    {
+      "id": "flameshot",
+      "name": "Flameshot",
+      "publisher": "Flameshot",
+      "category": "utilities",
+      "kind": "Screenshot tool",
+      "description": "Open-source screenshot tool with in-place annotation: arrows, text, blur, numbering and quick upload.",
+      "strength": "Annotate directly on the capture before saving or copying.",
+      "installId": "Flameshot.Flameshot",
+      "website": "https://flameshot.org/",
+      "tags": [
+        "screenshot",
+        "annotation",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "F",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "autohotkey",
+      "name": "AutoHotkey",
+      "publisher": "AutoHotkey Foundation",
+      "category": "utilities",
+      "kind": "Automation & hotkeys",
+      "description": "Scripting language for custom keyboard shortcuts, text expansion, remapped keys and automated clicks.",
+      "strength": "Huge community of ready-made scripts for almost any repetitive task.",
+      "installId": "AutoHotkey.AutoHotkey",
+      "website": "https://www.autohotkey.com/",
+      "tags": [
+        "automation",
+        "hotkeys",
+        "scripting",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "A",
+      "notice": "Only run scripts you understand or trust; some games' anti-cheat flags AutoHotkey.",
+      "popularity": 75,
+      "license": "open-source"
+    },
+    {
+      "id": "open-shell",
+      "name": "Open-Shell",
+      "publisher": "Open-Shell",
+      "category": "utilities",
+      "kind": "Start menu replacement",
+      "description": "Brings back a classic Windows 7-style Start menu, with many skins and options.",
+      "strength": "The go-to classic Start menu for people who dislike the Windows 11 one.",
+      "installId": "Open-Shell.Open-Shell-Menu",
+      "website": "https://open-shell.github.io/Open-Shell-Menu/",
+      "tags": [
+        "start menu",
+        "classic",
+        "customization",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "O",
+      "popularity": 60,
+      "license": "open-source"
+    },
+    {
+      "id": "explorerpatcher",
+      "name": "ExplorerPatcher",
+      "publisher": "valinet",
+      "category": "utilities",
+      "kind": "Taskbar & Explorer tweaks",
+      "description": "Restores the Windows 10 taskbar, Start menu and Explorer behaviours on Windows 11, with many fine-grained options.",
+      "strength": "The most complete way to get the Windows 10 taskbar back on Windows 11.",
+      "installId": "valinet.ExplorerPatcher",
+      "website": "https://github.com/valinet/ExplorerPatcher",
+      "tags": [
+        "taskbar",
+        "start menu",
+        "explorer",
+        "customization"
+      ],
+      "featured": false,
+      "mark": "E",
+      "notice": "Patches Windows Explorer: big Windows updates can temporarily break it, and some antivirus tools flag it. Uninstall it from Installed apps if the taskbar misbehaves.",
+      "popularity": 55,
+      "license": "open-source"
+    },
+    {
+      "id": "windhawk",
+      "name": "Windhawk",
+      "publisher": "Ramen Software",
+      "category": "utilities",
+      "kind": "Windows customization",
+      "description": "Marketplace of small community mods that change how Windows and apps behave, such as taskbar, Start menu and Explorer tweaks.",
+      "strength": "Each mod is small, open-source and can be switched off instantly.",
+      "installId": "RamenSoftware.Windhawk",
+      "website": "https://windhawk.net/",
+      "tags": [
+        "customization",
+        "mods",
+        "taskbar",
+        "explorer"
+      ],
+      "featured": false,
+      "mark": "W",
+      "notice": "Mods inject code into Windows processes; install only mods you need and keep them updated.",
+      "popularity": 45,
+      "license": "open-source"
+    },
+    {
+      "id": "twinkle-tray",
+      "name": "Twinkle Tray",
+      "publisher": "Xander Frangos",
+      "category": "utilities",
+      "kind": "Monitor brightness",
+      "description": "Adds a brightness slider for every connected monitor to the system tray, using DDC/CI.",
+      "strength": "Adjusts external monitors without reaching for their buttons.",
+      "installId": "xanderfrangos.twinkletray",
+      "website": "https://twinkletray.com/",
+      "tags": [
+        "monitor",
+        "brightness",
+        "ddc/ci",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "T",
+      "popularity": 45,
+      "license": "open-source"
+    },
+    {
+      "id": "translucenttb",
+      "name": "TranslucentTB",
+      "publisher": "Charles Milette",
+      "category": "utilities",
+      "kind": "Taskbar styling",
+      "description": "Makes the Windows taskbar transparent or blurred, with different looks for desktop, maximised windows and Start.",
+      "strength": "Tiny, popular cosmetic tweak.",
+      "installId": "CharlesMilette.TranslucentTB",
+      "website": "https://github.com/TranslucentTB/TranslucentTB",
+      "tags": [
+        "taskbar",
+        "transparency",
+        "customization",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "T",
+      "popularity": 60,
+      "license": "open-source"
+    },
+    {
+      "id": "flux",
+      "name": "f.lux",
+      "publisher": "f.lux Software",
+      "category": "utilities",
+      "kind": "Screen colour temperature",
+      "description": "Warms your display's colour after sunset based on your location, with more control than Windows Night light.",
+      "strength": "Fine-grained schedules and colour levels.",
+      "installId": "flux.flux",
+      "website": "https://justgetflux.com/",
+      "tags": [
+        "night light",
+        "eye strain",
+        "display"
+      ],
+      "featured": false,
+      "mark": "FL",
+      "popularity": 60,
+      "license": "free"
+    },
+    {
+      "id": "lively-wallpaper",
+      "name": "Lively Wallpaper",
+      "publisher": "rocksdanister",
+      "category": "utilities",
+      "kind": "Animated wallpapers",
+      "description": "Open-source animated wallpapers: videos, web pages and interactive scenes, which pause during games and full-screen apps.",
+      "strength": "A free alternative to Wallpaper Engine.",
+      "installId": "rocksdanister.LivelyWallpaper",
+      "website": "https://www.rocksdanister.com/lively/",
+      "tags": [
+        "wallpaper",
+        "animated",
+        "customization",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "L",
+      "popularity": 55,
+      "license": "open-source"
+    },
+    {
+      "id": "hwmonitor",
+      "name": "HWMonitor",
+      "publisher": "CPUID",
+      "category": "utilities",
+      "kind": "Hardware sensors",
+      "description": "Shows temperatures, voltages, fan speeds and power draw for CPU, GPU, drives and motherboard.",
+      "strength": "Quick, readable sensor overview from the makers of CPU-Z.",
+      "installId": "CPUID.HWMonitor",
+      "website": "https://www.cpuid.com/softwares/hwmonitor.html",
+      "tags": [
+        "temperatures",
+        "sensors",
+        "hardware"
+      ],
+      "featured": false,
+      "mark": "H",
+      "popularity": 75,
+      "license": "free"
+    },
+    {
+      "id": "crystaldiskmark",
+      "name": "CrystalDiskMark",
+      "publisher": "Crystal Dew World",
+      "category": "utilities",
+      "kind": "Disk benchmark",
+      "description": "Measures the read and write speed of SSDs, hard drives and USB sticks.",
+      "strength": "The standard way to check whether a drive performs as advertised.",
+      "installId": "CrystalDewWorld.CrystalDiskMark",
+      "website": "https://crystalmark.info/en/software/crystaldiskmark/",
+      "tags": [
+        "ssd",
+        "benchmark",
+        "storage"
+      ],
+      "featured": false,
+      "mark": "C",
+      "popularity": 75,
+      "license": "open-source"
+    },
+    {
+      "id": "czkawka",
+      "name": "Czkawka",
+      "publisher": "Rafał Mikrut",
+      "category": "utilities",
+      "kind": "Duplicate finder",
+      "description": "Fast open-source finder for duplicate files, similar images and videos, empty folders and broken files.",
+      "strength": "Reclaims space from duplicate photos and downloads quickly.",
+      "installId": "qarmin.czkawka.gui",
+      "website": "https://github.com/qarmin/czkawka",
+      "tags": [
+        "duplicates",
+        "cleanup",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "C",
+      "notice": "Review results before deleting; similar-image matches are not always true duplicates.",
+      "popularity": 40,
+      "license": "open-source"
+    },
+    {
+      "id": "lockhunter",
+      "name": "LockHunter",
+      "publisher": "Crystal Rich",
+      "category": "utilities",
+      "kind": "File unlocker",
+      "description": "Shows which process is locking a file or folder and unlocks it, so it can be deleted, moved or renamed.",
+      "strength": "Fixes \"file is in use\" errors from the right-click menu.",
+      "installId": "CrystalRich.LockHunter",
+      "website": "https://lockhunter.com/",
+      "tags": [
+        "files",
+        "unlock",
+        "explorer"
+      ],
+      "featured": false,
+      "mark": "L",
+      "popularity": 40,
+      "license": "free"
+    },
+    {
+      "id": "process-lasso",
+      "name": "Process Lasso",
+      "publisher": "Bitsum",
+      "category": "utilities",
+      "kind": "Process priority manager",
+      "description": "Automatically adjusts process priorities and CPU affinity to keep Windows responsive under heavy load.",
+      "strength": "Prevents one runaway program from freezing the desktop.",
+      "installId": "BitSum.ProcessLasso",
+      "website": "https://bitsum.com/",
+      "tags": [
+        "performance",
+        "cpu",
+        "priority",
+        "responsiveness"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Free with a reminder screen; a Pro licence removes it.",
+      "popularity": 50,
+      "license": "freemium"
+    },
+    {
+      "id": "anydesk",
+      "name": "AnyDesk",
+      "publisher": "AnyDesk Software",
+      "category": "utilities",
+      "kind": "Remote desktop",
+      "description": "Remote-desktop app for helping someone, or reaching your own PC, over the internet.",
+      "strength": "Fast connection with minimal setup.",
+      "installId": "AnyDesk.AnyDesk",
+      "website": "https://anydesk.com/",
+      "tags": [
+        "remote desktop",
+        "support"
+      ],
+      "featured": false,
+      "mark": "A",
+      "notice": "Scammers often ask people to install AnyDesk. Never give your ID or accept a session from someone who contacted you unexpectedly. Free for personal use only.",
+      "popularity": 85,
+      "license": "freemium"
+    },
+    {
+      "id": "recuva",
+      "name": "Recuva",
+      "publisher": "Piriform",
+      "category": "utilities",
+      "kind": "File recovery",
+      "description": "Recovers deleted files from hard drives, memory cards and USB sticks, if they have not been overwritten yet.",
+      "strength": "Simple wizard for undeleting files.",
+      "installId": "Piriform.Recuva",
+      "website": "https://www.ccleaner.com/recuva",
+      "tags": [
+        "recovery",
+        "undelete",
+        "files"
+      ],
+      "featured": false,
+      "mark": "R",
+      "notice": "Install it on a different drive from the one you are recovering, to avoid overwriting lost files.",
+      "popularity": 70,
+      "license": "freemium"
+    },
+    {
+      "id": "megasync",
+      "name": "MEGA Desktop App",
+      "publisher": "MEGA Limited",
+      "category": "utilities",
+      "kind": "Cloud sync",
+      "description": "Syncs folders with MEGA's end-to-end encrypted cloud storage, with a generous free tier.",
+      "strength": "Encrypted sync and large free storage.",
+      "installId": "Mega.MEGASync",
+      "website": "https://mega.io/desktop",
+      "tags": [
+        "cloud",
+        "sync",
+        "backup",
+        "encryption"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Requires a MEGA account.",
+      "popularity": 60,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "naps2",
+      "name": "NAPS2",
+      "publisher": "Ben Olden-Cooligan",
+      "category": "utilities",
+      "kind": "Document scanner",
+      "description": "Scans documents from any scanner straight to PDF, with text recognition (OCR) and simple page editing.",
+      "strength": "Much simpler than most scanner makers' software.",
+      "installId": "Cyanfish.NAPS2",
+      "website": "https://www.naps2.com/",
+      "tags": [
+        "scanner",
+        "pdf",
+        "ocr",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "N",
+      "popularity": 40,
+      "license": "open-source"
+    },
+    {
+      "id": "malwarebytes",
+      "name": "Malwarebytes",
+      "publisher": "Malwarebytes",
+      "category": "privacy",
+      "kind": "Malware scanner",
+      "description": "Malware scanner that finds adware, unwanted programs and threats your main antivirus may miss.",
+      "strength": "A trusted second-opinion scan alongside Microsoft Defender.",
+      "installId": "Malwarebytes.Malwarebytes",
+      "website": "https://www.malwarebytes.com/",
+      "tags": [
+        "malware",
+        "antivirus",
+        "second opinion"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "The free version scans on demand; real-time protection needs a subscription (a trial starts automatically).",
+      "popularity": 85,
+      "license": "freemium"
+    },
+    {
+      "id": "simplewall",
+      "name": "simplewall",
+      "publisher": "Henry++",
+      "category": "privacy",
+      "kind": "Firewall",
+      "description": "Lightweight firewall that uses the Windows Filtering Platform to decide which apps may access the internet.",
+      "strength": "Fine-grained app blocking without a heavy security suite.",
+      "installId": "Henry++.simplewall",
+      "website": "https://github.com/henrypp/simplewall",
+      "tags": [
+        "firewall",
+        "network",
+        "privacy",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "In whitelist mode, new apps stay offline until you allow them.",
+      "popularity": 40,
+      "license": "open-source"
+    },
+    {
+      "id": "portmaster",
+      "name": "Portmaster",
+      "publisher": "Safing",
+      "category": "privacy",
+      "kind": "Privacy firewall",
+      "description": "Free application firewall that shows every connection, blocks trackers system-wide and can enforce secure DNS.",
+      "strength": "See exactly who each app talks to.",
+      "installId": "Safing.Portmaster",
+      "website": "https://safing.io/",
+      "tags": [
+        "firewall",
+        "tracker blocking",
+        "dns",
+        "privacy"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Installs a network driver; uninstall it from Installed apps if you have connection problems.",
+      "popularity": 42,
+      "license": "open-source"
+    },
+    {
+      "id": "protonpass",
+      "name": "Proton Pass",
+      "publisher": "Proton AG",
+      "category": "privacy",
+      "kind": "Password manager",
+      "description": "End-to-end encrypted password manager with passkeys, email aliases and a built-in authenticator.",
+      "strength": "Email aliases help keep your real address private.",
+      "installId": "Proton.ProtonPass",
+      "website": "https://proton.me/pass",
+      "tags": [
+        "passwords",
+        "passkeys",
+        "2fa",
+        "encryption"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Proton account; the free plan has some limits.",
+      "popularity": 45,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "protondrive",
+      "name": "Proton Drive",
+      "publisher": "Proton AG",
+      "category": "privacy",
+      "kind": "Encrypted cloud storage",
+      "description": "End-to-end encrypted cloud storage that syncs folders from your PC.",
+      "strength": "Privacy-focused alternative to OneDrive and Google Drive.",
+      "installId": "Proton.ProtonDrive",
+      "website": "https://proton.me/drive",
+      "tags": [
+        "cloud",
+        "sync",
+        "encryption"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Proton account.",
+      "popularity": 40,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "gpg4win",
+      "name": "Gpg4win",
+      "publisher": "g10 Code",
+      "category": "privacy",
+      "kind": "Encryption",
+      "description": "Windows tools for OpenPGP: encrypt and sign files and emails, and check signatures, with the Kleopatra manager.",
+      "strength": "The standard way to verify signed downloads and use PGP on Windows.",
+      "installId": "GnuPG.Gpg4win",
+      "website": "https://www.gpg4win.org/",
+      "tags": [
+        "encryption",
+        "pgp",
+        "signatures",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "G",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "privacy-sexy",
+      "name": "privacy.sexy",
+      "publisher": "undergroundwires",
+      "category": "privacy",
+      "kind": "Privacy script builder",
+      "description": "Open-source tool for building and running scripts that turn off Windows tracking and harden settings, with every change explained.",
+      "strength": "Transparent: you can read exactly what each script does before running it.",
+      "installId": "undergroundwires.privacy.sexy",
+      "website": "https://privacy.sexy/",
+      "tags": [
+        "privacy",
+        "telemetry",
+        "hardening",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Powerful: some options disable features you may need. Create a restore point first, and start with the Standard recommendation.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "ente-auth",
+      "name": "Ente Auth",
+      "publisher": "Ente",
+      "category": "privacy",
+      "kind": "Two-factor authenticator",
+      "description": "Open-source two-factor code app with end-to-end encrypted backup and sync across devices.",
+      "strength": "Your 2FA codes are not lost with your phone.",
+      "installId": "ente-io.auth-desktop",
+      "website": "https://ente.io/auth/",
+      "tags": [
+        "2fa",
+        "totp",
+        "encryption",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "E",
+      "popularity": 30,
+      "license": "open-source"
+    },
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "publisher": "Windscribe",
+      "category": "privacy",
+      "kind": "VPN service",
+      "description": "VPN with a monthly free data allowance, built-in ad and tracker blocking, and split tunnelling.",
+      "strength": "A generous free tier for occasional use.",
+      "installId": "Windscribe.Windscribe",
+      "website": "https://windscribe.com/",
+      "tags": [
+        "vpn",
+        "privacy"
+      ],
+      "featured": false,
+      "mark": "W",
+      "notice": "Compare logging policies and audits before relying on any VPN.",
+      "popularity": 55,
+      "license": "freemium"
+    },
+    {
+      "id": "sandboxie-plus",
+      "name": "Sandboxie-Plus",
+      "publisher": "David Xanatos",
+      "category": "privacy",
+      "kind": "Sandbox",
+      "description": "Runs programs in an isolated sandbox, so their changes to files and the registry can be thrown away afterwards.",
+      "strength": "Safely try unknown software or keep browsers contained.",
+      "installId": "Sandboxie.Plus",
+      "website": "https://sandboxie-plus.com/",
+      "tags": [
+        "sandbox",
+        "isolation",
+        "security",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "Installs a driver; some games and anti-cheat systems will not run sandboxed.",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "slack",
+      "name": "Slack",
+      "publisher": "Slack Technologies",
+      "category": "communication",
+      "kind": "Team chat",
+      "description": "Workplace messaging with channels, threads, huddles and thousands of integrations.",
+      "strength": "The standard chat app for many companies and communities.",
+      "installId": "SlackTechnologies.Slack",
+      "website": "https://slack.com/",
+      "tags": [
+        "chat",
+        "work",
+        "teams"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "Requires a workspace invitation or account.",
+      "popularity": 78,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "element",
+      "name": "Element",
+      "publisher": "Element",
+      "category": "communication",
+      "kind": "Secure messenger",
+      "description": "Messenger for the decentralised Matrix network, with end-to-end encrypted chats, rooms and calls.",
+      "strength": "Open, federated alternative to Discord and Slack.",
+      "installId": "Element.Element",
+      "website": "https://element.io/",
+      "tags": [
+        "matrix",
+        "encryption",
+        "chat",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "E",
+      "popularity": 40,
+      "license": "open-source",
+      "needsAccount": true
+    },
+    {
+      "id": "ferdium",
+      "name": "Ferdium",
+      "publisher": "Ferdium",
+      "category": "communication",
+      "kind": "All-in-one messenger",
+      "description": "Puts web messengers such as WhatsApp, Telegram, Slack and Gmail into one window with separate tabs.",
+      "strength": "Fewer apps open; each service stays logged in.",
+      "installId": "Ferdium.Ferdium",
+      "website": "https://ferdium.org/",
+      "tags": [
+        "chat",
+        "all-in-one",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "F",
+      "popularity": 30,
+      "license": "open-source"
+    },
+    {
+      "id": "mumble",
+      "name": "Mumble",
+      "publisher": "Mumble",
+      "category": "communication",
+      "kind": "Voice chat",
+      "description": "Open-source, low-latency voice chat with positional audio, popular for gaming groups and self-hosted servers.",
+      "strength": "Excellent voice quality and very low delay.",
+      "installId": "Mumble.Mumble.Client",
+      "website": "https://www.mumble.info/",
+      "tags": [
+        "voice",
+        "gaming",
+        "low latency",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "M",
+      "popularity": 38,
+      "license": "open-source"
+    },
+    {
+      "id": "teamspeak",
+      "name": "TeamSpeak 3",
+      "publisher": "TeamSpeak Systems",
+      "category": "communication",
+      "kind": "Voice chat",
+      "description": "Classic voice-chat client for TeamSpeak servers, used by many gaming clans and communities.",
+      "strength": "Still the standard voice app on many community servers.",
+      "installId": "TeamSpeakSystems.TeamSpeakClient",
+      "website": "https://www.teamspeak.com/",
+      "tags": [
+        "voice",
+        "gaming",
+        "servers"
+      ],
+      "featured": false,
+      "mark": "T",
+      "popularity": 50,
+      "license": "freemium"
+    },
+    {
+      "id": "mattermost",
+      "name": "Mattermost",
+      "publisher": "Mattermost",
+      "category": "communication",
+      "kind": "Team chat",
+      "description": "Desktop app for Mattermost, the open-source, self-hostable alternative to Slack.",
+      "strength": "Popular with technical teams that host their own chat.",
+      "installId": "Mattermost.MattermostDesktop",
+      "website": "https://mattermost.com/",
+      "tags": [
+        "chat",
+        "teams",
+        "self-hosted",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Requires a Mattermost server to connect to.",
+      "popularity": 35,
+      "license": "open-source",
+      "needsAccount": true
+    },
+    {
+      "id": "viber",
+      "name": "Viber",
+      "publisher": "Rakuten Viber",
+      "category": "communication",
+      "kind": "Messenger & calls",
+      "description": "Desktop companion to Viber on your phone, for chats and voice and video calls.",
+      "strength": "Popular in many countries for free calls.",
+      "installId": "Rakuten.Viber",
+      "website": "https://www.viber.com/",
+      "tags": [
+        "chat",
+        "calls",
+        "messaging"
+      ],
+      "featured": false,
+      "mark": "V",
+      "notice": "Requires Viber on a phone to activate.",
+      "popularity": 65,
+      "license": "free",
+      "needsAccount": true
+    },
+    {
+      "id": "protonmail",
+      "name": "Proton Mail",
+      "publisher": "Proton AG",
+      "category": "communication",
+      "kind": "Encrypted email",
+      "description": "Desktop app for Proton Mail's end-to-end encrypted email and calendar.",
+      "strength": "Encrypted email in its own window, with notifications.",
+      "installId": "Proton.ProtonMail",
+      "website": "https://proton.me/mail",
+      "tags": [
+        "email",
+        "encryption",
+        "privacy"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Proton account; the desktop app may need a paid plan.",
+      "popularity": 45,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "betterbird",
+      "name": "Betterbird",
+      "publisher": "Betterbird Project",
+      "category": "communication",
+      "kind": "Email client",
+      "description": "Fine-tuned fork of Thunderbird with extra features and fixes, such as multi-line message lists and better search.",
+      "strength": "Thunderbird with many long-requested improvements.",
+      "installId": "Betterbird.Betterbird",
+      "website": "https://www.betterbird.eu/",
+      "tags": [
+        "email",
+        "thunderbird",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "B",
+      "popularity": 25,
+      "license": "open-source"
+    },
+    {
+      "id": "emclient",
+      "name": "eM Client",
+      "publisher": "eM Client",
+      "category": "communication",
+      "kind": "Email client",
+      "description": "Polished email, calendar, tasks and contacts app that works with Gmail, Outlook.com, Exchange and IMAP.",
+      "strength": "A modern, all-in-one alternative to Outlook.",
+      "installId": "eMClient.eMClient",
+      "website": "https://www.emclient.com/",
+      "tags": [
+        "email",
+        "calendar",
+        "contacts"
+      ],
+      "featured": false,
+      "mark": "EC",
+      "notice": "The free licence covers personal use with up to two accounts.",
+      "popularity": 45,
+      "license": "freemium"
+    },
+    {
+      "id": "mailspring",
+      "name": "Mailspring",
+      "publisher": "Foundry 376",
+      "category": "communication",
+      "kind": "Email client",
+      "description": "Fast, good-looking email app with unified inbox, snoozing and templates.",
+      "strength": "Clean interface that handles several accounts well.",
+      "installId": "Foundry376.Mailspring",
+      "website": "https://getmailspring.com/",
+      "tags": [
+        "email",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Some features need a free Mailspring ID; Pro features are paid.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "mpvnet",
+      "name": "mpv.net",
+      "publisher": "stax76",
+      "category": "media",
+      "kind": "Media player",
+      "description": "Windows-friendly media player built on mpv, with a context menu, settings dialog and command palette.",
+      "strength": "mpv's quality and format support, without config files.",
+      "installId": "mpv.net",
+      "website": "https://github.com/mpvnet-player/mpv.net",
+      "tags": [
+        "video",
+        "player",
+        "mpv",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "MN",
+      "popularity": 30,
+      "license": "open-source"
+    },
+    {
+      "id": "xnviewmp",
+      "name": "XnView MP",
+      "publisher": "XnSoft",
+      "category": "media",
+      "kind": "Image viewer & organizer",
+      "description": "Image viewer, browser and batch converter that supports more than 500 formats.",
+      "strength": "Organise, tag and batch-convert large photo collections.",
+      "installId": "XnSoft.XnViewMP",
+      "website": "https://www.xnview.com/en/xnviewmp/",
+      "tags": [
+        "images",
+        "viewer",
+        "batch convert",
+        "photos"
+      ],
+      "featured": false,
+      "mark": "X",
+      "notice": "Free for private and educational use.",
+      "popularity": 50,
+      "license": "freemium"
+    },
+    {
+      "id": "imageglass",
+      "name": "ImageGlass",
+      "publisher": "Duong Dieu Phap",
+      "category": "media",
+      "kind": "Image viewer",
+      "description": "Lightweight, modern image viewer that opens almost any format quickly, including HEIC, WebP and RAW.",
+      "strength": "A fast, clean replacement for the Photos app.",
+      "installId": "DuongDieuPhap.ImageGlass",
+      "website": "https://imageglass.org/",
+      "tags": [
+        "images",
+        "viewer",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "I",
+      "popularity": 42,
+      "license": "open-source"
+    },
+    {
+      "id": "irfanview",
+      "name": "IrfanView",
+      "publisher": "Irfan Skiljan",
+      "category": "media",
+      "kind": "Image viewer",
+      "description": "Tiny, very fast image viewer with editing basics, batch renaming and conversion, and a large plugin collection.",
+      "strength": "Opens images instantly, even on old PCs.",
+      "installId": "IrfanSkiljan.IrfanView",
+      "website": "https://www.irfanview.com/",
+      "tags": [
+        "images",
+        "viewer",
+        "batch convert"
+      ],
+      "featured": false,
+      "mark": "I",
+      "notice": "Free for non-commercial use.",
+      "popularity": 72,
+      "license": "freemium"
+    },
+    {
+      "id": "shotcut",
+      "name": "Shotcut",
+      "publisher": "Meltytech",
+      "category": "creative",
+      "kind": "Video editor",
+      "description": "Free, open-source video editor with a timeline, filters, colour tools and wide format support.",
+      "strength": "Capable editing without watermarks or subscriptions.",
+      "installId": "Meltytech.Shotcut",
+      "website": "https://shotcut.org/",
+      "tags": [
+        "video",
+        "editing",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "publisher": "KDE",
+      "category": "creative",
+      "kind": "Video editor",
+      "description": "Open-source multi-track video editor with effects, transitions, proxy editing and subtitles.",
+      "strength": "The most full-featured free editor after DaVinci Resolve.",
+      "installId": "KDE.Kdenlive",
+      "website": "https://kdenlive.org/",
+      "tags": [
+        "video",
+        "editing",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "K",
+      "popularity": 52,
+      "license": "open-source"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "publisher": "Blackmagic Design",
+      "category": "creative",
+      "kind": "Video editor",
+      "description": "Professional editing, colour grading, visual effects and audio post-production, with a very capable free version.",
+      "strength": "Hollywood-grade colour tools for free.",
+      "manual": true,
+      "website": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "tags": [
+        "video",
+        "editing",
+        "color grading",
+        "professional"
+      ],
+      "featured": false,
+      "mark": "D",
+      "notice": "Manual download from Blackmagic Design (registration form). Needs a capable GPU.",
+      "popularity": 70,
+      "license": "freemium"
+    },
+    {
+      "id": "darktable",
+      "name": "darktable",
+      "publisher": "darktable",
+      "category": "creative",
+      "kind": "RAW photo editor",
+      "description": "Open-source photography workflow app for organising and developing RAW photos, similar to Lightroom.",
+      "strength": "Non-destructive RAW editing with professional tools.",
+      "installId": "darktable.darktable",
+      "website": "https://www.darktable.org/",
+      "tags": [
+        "photography",
+        "raw",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "D",
+      "popularity": 42,
+      "license": "open-source"
+    },
+    {
+      "id": "rawtherapee",
+      "name": "RawTherapee",
+      "publisher": "RawTherapee",
+      "category": "creative",
+      "kind": "RAW photo editor",
+      "description": "Open-source RAW photo processor known for its detailed demosaicing and noise-reduction controls.",
+      "strength": "Squeezes maximum detail out of RAW files.",
+      "installId": "RawTherapee.RawTherapee",
+      "website": "https://www.rawtherapee.com/",
+      "tags": [
+        "photography",
+        "raw",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "R",
+      "popularity": 33,
+      "license": "open-source"
+    },
+    {
+      "id": "freecad",
+      "name": "FreeCAD",
+      "publisher": "FreeCAD",
+      "category": "creative",
+      "kind": "3D CAD",
+      "description": "Open-source parametric 3D modeller for engineering, product design and 3D printing.",
+      "strength": "A free alternative to Fusion and SolidWorks.",
+      "installId": "FreeCAD.FreeCAD",
+      "website": "https://www.freecad.org/",
+      "tags": [
+        "cad",
+        "3d",
+        "engineering",
+        "3d printing",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "F",
+      "popularity": 45,
+      "license": "open-source"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "publisher": "Figma",
+      "category": "creative",
+      "kind": "UI & graphic design",
+      "description": "Collaborative interface and graphic design tool for mock-ups, prototypes and design systems.",
+      "strength": "The industry standard for UI design.",
+      "installId": "Figma.Figma",
+      "website": "https://www.figma.com/",
+      "tags": [
+        "design",
+        "ui",
+        "prototyping"
+      ],
+      "featured": false,
+      "mark": "F",
+      "notice": "Requires a Figma account; the free plan has limits.",
+      "popularity": 76,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "publisher": "Upscayl",
+      "category": "creative",
+      "kind": "AI image upscaler",
+      "description": "Open-source app that enlarges low-resolution images with AI models, entirely on your PC.",
+      "strength": "Free, offline AI upscaling.",
+      "installId": "Upscayl.Upscayl",
+      "website": "https://upscayl.org/",
+      "tags": [
+        "ai",
+        "upscale",
+        "images",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "U",
+      "notice": "Needs a Vulkan-capable graphics card.",
+      "popularity": 38,
+      "license": "open-source"
+    },
+    {
+      "id": "jetbrains-toolbox",
+      "name": "JetBrains Toolbox",
+      "publisher": "JetBrains",
+      "category": "development",
+      "kind": "IDE manager",
+      "description": "Installs and updates JetBrains IDEs such as IntelliJ IDEA, PyCharm, WebStorm and Rider from one place.",
+      "strength": "The easiest way to keep JetBrains IDEs updated.",
+      "installId": "JetBrains.Toolbox",
+      "website": "https://www.jetbrains.com/toolbox-app/",
+      "tags": [
+        "ide",
+        "intellij",
+        "pycharm",
+        "updates"
+      ],
+      "featured": false,
+      "mark": "J",
+      "notice": "Several IDEs are paid; community and free editions are available.",
+      "popularity": 62,
+      "license": "freemium"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "publisher": "Anysphere",
+      "category": "development",
+      "kind": "AI code editor",
+      "description": "Code editor based on VS Code with built-in AI chat, edits across files and agent features.",
+      "strength": "Familiar VS Code feel with deep AI integration.",
+      "installId": "Anysphere.Cursor",
+      "website": "https://cursor.com/",
+      "tags": [
+        "editor",
+        "ai",
+        "vs code"
+      ],
+      "featured": false,
+      "mark": "C",
+      "notice": "Requires an account; AI usage beyond the free allowance is paid. Code you share with the AI is sent to the cloud.",
+      "popularity": 68,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "vscodium",
+      "name": "VSCodium",
+      "publisher": "VSCodium",
+      "category": "development",
+      "kind": "Code editor",
+      "description": "Community build of Visual Studio Code's open-source code, without Microsoft's telemetry and branding.",
+      "strength": "VS Code without telemetry.",
+      "installId": "VSCodium.VSCodium",
+      "website": "https://vscodium.com/",
+      "tags": [
+        "editor",
+        "vs code",
+        "open source",
+        "privacy"
+      ],
+      "featured": false,
+      "mark": "V",
+      "notice": "Uses the Open VSX extension registry; a few Microsoft-only extensions are unavailable.",
+      "popularity": 45,
+      "license": "open-source"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "publisher": "Zed Industries",
+      "category": "development",
+      "kind": "Code editor",
+      "description": "High-performance code editor written in Rust, with real-time collaboration and AI features.",
+      "strength": "Very fast startup and typing, even in big projects.",
+      "installId": "ZedIndustries.Zed",
+      "website": "https://zed.dev/",
+      "tags": [
+        "editor",
+        "fast",
+        "collaboration",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "Z",
+      "popularity": 40,
+      "license": "open-source"
+    },
+    {
+      "id": "sublime-text",
+      "name": "Sublime Text",
+      "publisher": "Sublime HQ",
+      "category": "development",
+      "kind": "Text editor",
+      "description": "Fast, lightweight text and code editor with multiple cursors and a powerful command palette.",
+      "strength": "Opens huge files instantly.",
+      "installId": "SublimeHQ.SublimeText.4",
+      "website": "https://www.sublimetext.com/",
+      "tags": [
+        "editor",
+        "text",
+        "fast"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "Free to evaluate without a time limit; a licence is expected for continued use.",
+      "popularity": 60,
+      "license": "paid"
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "publisher": "Postman",
+      "category": "development",
+      "kind": "API client",
+      "description": "Tool for building, testing and documenting HTTP APIs, with collections and environments.",
+      "strength": "Industry-standard API testing.",
+      "installId": "Postman.Postman",
+      "website": "https://www.postman.com/",
+      "tags": [
+        "api",
+        "http",
+        "testing"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Most features require a Postman account.",
+      "popularity": 72,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "publisher": "Bruno",
+      "category": "development",
+      "kind": "API client",
+      "description": "Open-source, offline-first API client that stores collections as plain files in your project folder.",
+      "strength": "Works offline and with Git; no account needed.",
+      "installId": "Bruno.Bruno",
+      "website": "https://www.usebruno.com/",
+      "tags": [
+        "api",
+        "http",
+        "testing",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "B",
+      "popularity": 38,
+      "license": "open-source"
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "publisher": "DBeaver",
+      "category": "development",
+      "kind": "Database tool",
+      "description": "Universal database tool for MySQL, PostgreSQL, SQLite, SQL Server and many more.",
+      "strength": "One app for almost every database.",
+      "installId": "DBeaver.DBeaver.Community",
+      "website": "https://dbeaver.io/",
+      "tags": [
+        "database",
+        "sql",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "D",
+      "popularity": 58,
+      "license": "open-source"
+    },
+    {
+      "id": "heidisql",
+      "name": "HeidiSQL",
+      "publisher": "Ansgar Becker",
+      "category": "development",
+      "kind": "Database tool",
+      "description": "Lightweight client for MariaDB, MySQL, SQL Server, PostgreSQL and SQLite.",
+      "strength": "Fast and simple for everyday database work.",
+      "installId": "HeidiSQL.HeidiSQL",
+      "website": "https://www.heidisql.com/",
+      "tags": [
+        "database",
+        "mysql",
+        "mariadb",
+        "postgresql",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "H",
+      "popularity": 52,
+      "license": "open-source"
+    },
+    {
+      "id": "putty",
+      "name": "PuTTY",
+      "publisher": "Simon Tatham",
+      "category": "development",
+      "kind": "SSH client",
+      "description": "Classic SSH, Telnet and serial-port client, with tools for SSH keys.",
+      "strength": "Small and reliable; still the standard for serial consoles.",
+      "installId": "PuTTY.PuTTY",
+      "website": "https://www.chiark.greenend.org.uk/~sgtatham/putty/",
+      "tags": [
+        "ssh",
+        "terminal",
+        "serial",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "P",
+      "popularity": 74,
+      "license": "open-source"
+    },
+    {
+      "id": "neovim",
+      "name": "Neovim",
+      "publisher": "Neovim",
+      "category": "development",
+      "kind": "Text editor",
+      "description": "Modernised Vim with Lua configuration, built-in language server support and a rich plugin ecosystem.",
+      "strength": "Keyboard-driven editing that can be shaped into a full IDE.",
+      "installId": "Neovim.Neovim",
+      "website": "https://neovim.io/",
+      "tags": [
+        "editor",
+        "vim",
+        "terminal",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "N",
+      "popularity": 52,
+      "license": "open-source"
+    },
+    {
+      "id": "powershell7",
+      "name": "PowerShell 7",
+      "publisher": "Microsoft",
+      "category": "development",
+      "kind": "Shell",
+      "description": "The current cross-platform PowerShell, installed alongside the Windows PowerShell 5.1 built into Windows.",
+      "strength": "Faster, with many improvements over the built-in version.",
+      "installId": "Microsoft.PowerShell",
+      "website": "https://learn.microsoft.com/powershell/",
+      "tags": [
+        "shell",
+        "scripting",
+        "terminal",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "P",
+      "popularity": 60,
+      "license": "open-source"
+    },
+    {
+      "id": "wsl",
+      "name": "Windows Subsystem for Linux",
+      "publisher": "Microsoft",
+      "category": "development",
+      "kind": "Linux environment",
+      "description": "Runs real Linux distributions such as Ubuntu inside Windows, with access to your files and tools.",
+      "strength": "Linux tools without a virtual machine or dual boot.",
+      "installId": "Microsoft.WSL",
+      "website": "https://learn.microsoft.com/windows/wsl/",
+      "tags": [
+        "linux",
+        "ubuntu",
+        "development"
+      ],
+      "featured": false,
+      "mark": "W",
+      "notice": "Needs virtualisation enabled in the BIOS/UEFI. Install a distribution afterwards, e.g. wsl --install -d Ubuntu.",
+      "popularity": 75,
+      "license": "open-source"
+    },
+    {
+      "id": "rustup",
+      "name": "Rust (rustup)",
+      "publisher": "Rust Foundation",
+      "category": "development",
+      "kind": "Programming language",
+      "description": "Official installer and version manager for the Rust compiler and Cargo package manager.",
+      "strength": "Keeps Rust toolchains up to date.",
+      "installId": "Rustlang.Rustup",
+      "website": "https://www.rust-lang.org/",
+      "tags": [
+        "rust",
+        "compiler",
+        "programming"
+      ],
+      "featured": false,
+      "mark": "R",
+      "notice": "Rust needs the Visual Studio C++ Build Tools on Windows; rustup explains how to get them.",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "temurin-jdk",
+      "name": "Java JDK 21 (Temurin)",
+      "publisher": "Eclipse Adoptium",
+      "category": "development",
+      "kind": "Java development kit",
+      "description": "Free, open-source build of the Java 21 LTS development kit from Eclipse Adoptium.",
+      "strength": "A trusted OpenJDK build for Java development.",
+      "installId": "EclipseAdoptium.Temurin.21.JDK",
+      "website": "https://adoptium.net/",
+      "tags": [
+        "java",
+        "jdk",
+        "programming",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "J",
+      "popularity": 60,
+      "license": "open-source"
+    },
+    {
+      "id": "podman-desktop",
+      "name": "Podman Desktop",
+      "publisher": "Red Hat",
+      "category": "development",
+      "kind": "Containers",
+      "description": "Open-source app for running and managing containers and Kubernetes, compatible with Docker tools.",
+      "strength": "A free alternative to Docker Desktop for work use.",
+      "installId": "RedHat.Podman-Desktop",
+      "website": "https://podman-desktop.io/",
+      "tags": [
+        "containers",
+        "docker",
+        "kubernetes",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Uses WSL 2 or Hyper-V under the hood.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "publisher": "Ollama",
+      "category": "development",
+      "kind": "Local AI models",
+      "description": "Runs open AI language models such as Llama, Gemma and Mistral locally on your PC, with a simple app and API.",
+      "strength": "Private, offline AI: nothing leaves your PC.",
+      "installId": "Ollama.Ollama",
+      "website": "https://ollama.com/",
+      "tags": [
+        "ai",
+        "llm",
+        "local",
+        "offline"
+      ],
+      "featured": false,
+      "mark": "O",
+      "notice": "Models are multi-gigabyte downloads and need plenty of RAM or VRAM.",
+      "popularity": 65,
+      "license": "open-source"
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "publisher": "Element Labs",
+      "category": "development",
+      "kind": "Local AI models",
+      "description": "Desktop app for discovering, downloading and chatting with open AI models locally, with an OpenAI-compatible server.",
+      "strength": "The friendliest way to try local AI models.",
+      "installId": "ElementLabs.LMStudio",
+      "website": "https://lmstudio.ai/",
+      "tags": [
+        "ai",
+        "llm",
+        "local",
+        "offline"
+      ],
+      "featured": false,
+      "mark": "LS",
+      "notice": "Models are large downloads and need a capable PC.",
+      "popularity": 50,
+      "license": "free"
+    },
+    {
+      "id": "godot",
+      "name": "Godot Engine",
+      "publisher": "Godot Foundation",
+      "category": "development",
+      "kind": "Game engine",
+      "description": "Free, open-source 2D and 3D game engine with its own scripting language and C# support.",
+      "strength": "No royalties or licence fees, ever.",
+      "installId": "GodotEngine.GodotEngine",
+      "website": "https://godotengine.org/",
+      "tags": [
+        "game engine",
+        "2d",
+        "3d",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "G",
+      "popularity": 58,
+      "license": "open-source"
+    },
+    {
+      "id": "unity-hub",
+      "name": "Unity Hub",
+      "publisher": "Unity Technologies",
+      "category": "development",
+      "kind": "Game engine manager",
+      "description": "Installs and manages Unity editor versions and projects.",
+      "strength": "The starting point for Unity development.",
+      "installId": "Unity.UnityHub",
+      "website": "https://unity.com/download",
+      "tags": [
+        "game engine",
+        "unity",
+        "3d"
+      ],
+      "featured": false,
+      "mark": "U",
+      "notice": "Requires a Unity account; check Unity's licence terms for your use.",
+      "popularity": 66,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "plex-desktop",
+      "name": "Plex Desktop",
+      "publisher": "Plex",
+      "category": "streaming",
+      "kind": "Media player for Plex",
+      "description": "Desktop app for watching your Plex library, plus free movies, TV and live channels.",
+      "strength": "Plays everything on your Plex server from the desktop.",
+      "installId": "Plex.Plex",
+      "website": "https://www.plex.tv/",
+      "tags": [
+        "plex",
+        "streaming",
+        "media"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Plex account.",
+      "popularity": 65,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "plex-htpc",
+      "name": "Plex HTPC",
+      "publisher": "Plex",
+      "category": "streaming",
+      "kind": "Living-room media app",
+      "description": "Full-screen, remote-friendly Plex app designed for a PC connected to a TV.",
+      "strength": "Turns a TV-connected PC into a Plex box.",
+      "installId": "Plex.PlexHTPC",
+      "website": "https://www.plex.tv/",
+      "tags": [
+        "plex",
+        "htpc",
+        "tv",
+        "10-foot"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Plex account.",
+      "popularity": 40,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "streamlabs",
+      "name": "Streamlabs Desktop",
+      "publisher": "Streamlabs",
+      "category": "streaming",
+      "kind": "Live streaming studio",
+      "description": "Streaming app built on OBS with themes, alerts, chat and widgets for Twitch, YouTube and more.",
+      "strength": "Faster setup for new streamers than plain OBS.",
+      "installId": "Streamlabs.Streamlabs",
+      "website": "https://streamlabs.com/",
+      "tags": [
+        "streaming",
+        "twitch",
+        "youtube",
+        "obs"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "Some themes and features are part of a paid subscription.",
+      "popularity": 65,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "deezer",
+      "name": "Deezer",
+      "publisher": "Deezer",
+      "category": "music",
+      "kind": "Music streaming",
+      "description": "Music-streaming service with a large catalogue, Flow personal mixes and lyrics.",
+      "strength": "A strong alternative to Spotify.",
+      "installId": "Deezer.Deezer",
+      "website": "https://www.deezer.com/",
+      "tags": [
+        "music",
+        "streaming"
+      ],
+      "featured": false,
+      "mark": "D",
+      "notice": "Requires an account; the free tier has adverts and limits.",
+      "popularity": 55,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "plexamp",
+      "name": "Plexamp",
+      "publisher": "Plex",
+      "category": "music",
+      "kind": "Music player",
+      "description": "Beautiful music player for your Plex music library, with gapless playback and smart radio.",
+      "strength": "The best way to listen to music stored on a Plex server.",
+      "installId": "Plex.Plexamp",
+      "website": "https://www.plex.tv/plexamp/",
+      "tags": [
+        "music",
+        "plex",
+        "player"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Plex account; some features need Plex Pass.",
+      "popularity": 35,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "musescore",
+      "name": "MuseScore Studio",
+      "publisher": "MuseScore",
+      "category": "music",
+      "kind": "Music notation",
+      "description": "Free notation software for writing, playing back and printing sheet music, with realistic Muse Sounds playback.",
+      "strength": "Professional-looking scores for free.",
+      "installId": "Musescore.Musescore",
+      "website": "https://musescore.org/",
+      "tags": [
+        "notation",
+        "sheet music",
+        "composition",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "M",
+      "popularity": 60,
+      "license": "open-source"
+    },
+    {
+      "id": "lmms",
+      "name": "LMMS",
+      "publisher": "LMMS",
+      "category": "music",
+      "kind": "Music production",
+      "description": "Free, open-source music production app with a piano roll, beat editor, synthesisers and VST support.",
+      "strength": "A no-cost introduction to producing music.",
+      "installId": "LMMS.LMMS",
+      "website": "https://lmms.io/",
+      "tags": [
+        "daw",
+        "production",
+        "beats",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "L",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "reaper",
+      "name": "REAPER",
+      "publisher": "Cockos",
+      "category": "music",
+      "kind": "Digital audio workstation",
+      "description": "Fast, lightweight and highly customisable DAW for recording, editing and mixing audio.",
+      "strength": "Professional DAW at a very fair price.",
+      "installId": "Cockos.REAPER",
+      "website": "https://www.reaper.fm/",
+      "tags": [
+        "daw",
+        "recording",
+        "mixing"
+      ],
+      "featured": false,
+      "mark": "R",
+      "notice": "60-day full evaluation; after that a low-cost licence is expected.",
+      "popularity": 58,
+      "license": "paid"
+    },
+    {
+      "id": "eac",
+      "name": "Exact Audio Copy",
+      "publisher": "Andre Wiethoff",
+      "category": "music",
+      "kind": "CD ripper",
+      "description": "Accurate CD ripper that detects and corrects read errors and checks rips against AccurateRip.",
+      "strength": "The reference tool for bit-perfect CD backups.",
+      "installId": "AndreWiethoff.ExactAudioCopy",
+      "website": "https://www.exactaudiocopy.de/",
+      "tags": [
+        "cd",
+        "ripping",
+        "flac",
+        "lossless"
+      ],
+      "featured": false,
+      "mark": "E",
+      "popularity": 50,
+      "license": "free"
+    },
+    {
+      "id": "soundswitch",
+      "name": "SoundSwitch",
+      "publisher": "Antoine Aflalo",
+      "category": "music",
+      "kind": "Audio device switcher",
+      "description": "Switches between speakers, headphones and microphones with a hotkey.",
+      "strength": "One key to jump between headset and speakers.",
+      "installId": "AntoineAflalo.SoundSwitch",
+      "website": "https://soundswitch.aaflalo.me/",
+      "tags": [
+        "audio",
+        "headphones",
+        "speakers",
+        "hotkeys",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "voicemeeter",
+      "name": "Voicemeeter Banana",
+      "publisher": "VB-Audio",
+      "category": "music",
+      "kind": "Virtual audio mixer",
+      "description": "Virtual audio mixer that combines and routes microphones, apps and outputs, popular with streamers and podcasters.",
+      "strength": "Mix game, music and mic audio separately for streams.",
+      "installId": "VB-Audio.Voicemeeter.Banana",
+      "website": "https://vb-audio.com/Voicemeeter/banana.htm",
+      "tags": [
+        "audio",
+        "mixer",
+        "streaming",
+        "virtual cable"
+      ],
+      "featured": false,
+      "mark": "V",
+      "notice": "Donationware. Installs audio drivers and needs a restart; the routing takes some learning.",
+      "popularity": 60,
+      "license": "free"
+    },
+    {
+      "id": "itch",
+      "name": "itch",
+      "publisher": "itch.io",
+      "category": "gaming",
+      "kind": "Indie game launcher",
+      "description": "Desktop app for itch.io that installs, updates and launches indie games from your library.",
+      "strength": "Keeps indie game purchases organised and updated.",
+      "installId": "ItchIo.Itch",
+      "website": "https://itch.io/app",
+      "tags": [
+        "indie",
+        "games",
+        "launcher"
+      ],
+      "featured": false,
+      "mark": "I",
+      "popularity": 45,
+      "license": "free"
+    },
+    {
+      "id": "amazon-games",
+      "name": "Amazon Games",
+      "publisher": "Amazon",
+      "category": "gaming",
+      "kind": "Game launcher",
+      "description": "Launcher for games bought on Amazon and the free monthly games included with Prime.",
+      "strength": "Claim and play Prime Gaming titles.",
+      "installId": "Amazon.Games",
+      "website": "https://gaming.amazon.com/",
+      "tags": [
+        "launcher",
+        "prime gaming",
+        "free games"
+      ],
+      "featured": false,
+      "mark": "A",
+      "notice": "Requires an Amazon account.",
+      "popularity": 45,
+      "license": "free",
+      "needsAccount": true
+    },
+    {
+      "id": "geforce-now",
+      "name": "GeForce NOW",
+      "publisher": "NVIDIA",
+      "category": "gaming",
+      "kind": "Cloud gaming",
+      "description": "Streams games you own on Steam, Epic and other stores from NVIDIA's cloud, so they run even on weak PCs.",
+      "strength": "High-end performance without a high-end PC.",
+      "installId": "Nvidia.GeForceNow",
+      "website": "https://www.nvidia.com/geforce-now/",
+      "tags": [
+        "cloud gaming",
+        "streaming",
+        "nvidia"
+      ],
+      "featured": false,
+      "mark": "G",
+      "notice": "Requires an NVIDIA account; the free tier has session and queue limits. Not every game is supported.",
+      "popularity": 65,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "minecraft-launcher",
+      "name": "Minecraft Launcher",
+      "publisher": "Mojang Studios",
+      "category": "gaming",
+      "kind": "Game launcher",
+      "description": "Official launcher for Minecraft: Java & Bedrock Edition.",
+      "strength": "The official way to play and update Minecraft.",
+      "installId": "Mojang.MinecraftLauncher",
+      "website": "https://www.minecraft.net/",
+      "tags": [
+        "minecraft",
+        "launcher"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "The game must be purchased with a Microsoft account.",
+      "popularity": 85,
+      "license": "paid",
+      "needsAccount": true
+    },
+    {
+      "id": "parsec",
+      "name": "Parsec",
+      "publisher": "Parsec",
+      "category": "gaming",
+      "kind": "Remote play",
+      "description": "Low-latency remote desktop built for games: play local co-op games online with friends.",
+      "strength": "Couch co-op over the internet with very low delay.",
+      "installId": "Parsec.Parsec",
+      "website": "https://parsec.app/",
+      "tags": [
+        "remote play",
+        "streaming",
+        "co-op"
+      ],
+      "featured": false,
+      "mark": "P",
+      "notice": "Requires a Parsec account.",
+      "popularity": 55,
+      "license": "freemium",
+      "needsAccount": true
+    },
+    {
+      "id": "scummvm",
+      "name": "ScummVM",
+      "publisher": "ScummVM",
+      "category": "emulation",
+      "kind": "Adventure game engine",
+      "description": "Runs classic point-and-click adventure games, such as Monkey Island and Broken Sword, from their original data files.",
+      "strength": "Hundreds of classic adventures on modern Windows.",
+      "installId": "ScummVM.ScummVM",
+      "website": "https://www.scummvm.org/",
+      "tags": [
+        "adventure",
+        "retro",
+        "point and click",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "notice": "You need the original game files, or the freeware games offered on scummvm.org.",
+      "popularity": 50,
+      "license": "open-source"
+    },
+    {
+      "id": "dosbox-staging",
+      "name": "DOSBox Staging",
+      "publisher": "DOSBox Staging",
+      "category": "emulation",
+      "kind": "DOS emulator",
+      "description": "Modernised DOSBox for playing old DOS games, with better sound, shaders and sensible defaults.",
+      "strength": "The easiest way to get DOS classics running well.",
+      "installId": "DOSBoxStaging.DOSBoxStaging",
+      "website": "https://www.dosbox-staging.org/",
+      "tags": [
+        "dos",
+        "retro",
+        "pc games",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "D",
+      "popularity": 32,
+      "license": "open-source"
+    },
+    {
+      "id": "mgba",
+      "name": "mGBA",
+      "publisher": "Jeffrey Pfau",
+      "category": "emulation",
+      "kind": "Game Boy Advance emulator",
+      "description": "Fast, accurate emulator for Game Boy Advance, Game Boy and Game Boy Color.",
+      "strength": "The most accurate GBA emulator, and lightweight.",
+      "installId": "JeffreyPfau.mGBA",
+      "website": "https://mgba.io/",
+      "tags": [
+        "gba",
+        "game boy",
+        "nintendo",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Only use games you own.",
+      "popularity": 42,
+      "license": "open-source"
+    },
+    {
+      "id": "es-de",
+      "name": "ES-DE",
+      "publisher": "ES-DE",
+      "category": "emulation",
+      "kind": "Emulator front-end",
+      "description": "Controller-friendly front-end that brings all your emulators and game collections into one console-style menu.",
+      "strength": "Turns a PC into a living-room retro console.",
+      "installId": "ES-DE.EmulationStation-DE",
+      "website": "https://es-de.org/",
+      "tags": [
+        "frontend",
+        "retro",
+        "controller"
+      ],
+      "featured": false,
+      "mark": "ED",
+      "notice": "Front-end only: install the emulators you want separately.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "publisher": "Corporation for Digital Scholarship",
+      "category": "books",
+      "kind": "Reference manager",
+      "description": "Collects, organises and cites research sources, with a PDF reader, annotations and Word/LibreOffice plug-ins.",
+      "strength": "Essential for students and researchers.",
+      "installId": "DigitalScholar.Zotero",
+      "website": "https://www.zotero.org/",
+      "tags": [
+        "research",
+        "citations",
+        "pdf",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "Z",
+      "popularity": 58,
+      "license": "open-source"
+    },
+    {
+      "id": "sigil",
+      "name": "Sigil",
+      "publisher": "Sigil-Ebook",
+      "category": "books",
+      "kind": "EPUB editor",
+      "description": "Open-source editor for creating and fixing EPUB e-books, in code or WYSIWYG view.",
+      "strength": "The standard tool for making clean EPUB files.",
+      "installId": "Sigil-Ebook.Sigil",
+      "website": "https://sigil-ebook.com/",
+      "tags": [
+        "epub",
+        "ebook",
+        "editor",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "S",
+      "popularity": 30,
+      "license": "open-source"
+    },
+    {
+      "id": "okular",
+      "name": "Okular",
+      "publisher": "KDE",
+      "category": "books",
+      "kind": "Document viewer",
+      "description": "Universal document viewer for PDF, EPUB, comics and more, with strong annotation tools.",
+      "strength": "One viewer for almost every document format.",
+      "installId": "KDE.Okular",
+      "website": "https://okular.kde.org/",
+      "tags": [
+        "pdf",
+        "epub",
+        "viewer",
+        "annotations",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "O",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "nicotine-plus",
+      "name": "Nicotine+",
+      "publisher": "Nicotine+ Team",
+      "category": "p2p",
+      "kind": "Soulseek client",
+      "description": "Open-source client for the Soulseek network, used mainly to share and find rare music.",
+      "strength": "Great for hard-to-find recordings.",
+      "installId": "Nicotine+.Nicotine+",
+      "website": "https://nicotine-plus.org/",
+      "tags": [
+        "soulseek",
+        "music",
+        "p2p",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "N",
+      "notice": "Share only what you have the right to share.",
+      "popularity": 35,
+      "license": "open-source"
+    },
+    {
+      "id": "ddu",
+      "name": "Display Driver Uninstaller",
+      "publisher": "Wagnardsoft",
+      "category": "drivers",
+      "kind": "Graphics driver remover",
+      "description": "Completely removes NVIDIA, AMD and Intel graphics drivers and their leftovers, before a clean reinstall.",
+      "strength": "The standard fix for graphics driver problems.",
+      "installId": "Wagnardsoft.DisplayDriverUninstaller",
+      "website": "https://www.wagnardsoft.com/",
+      "tags": [
+        "gpu",
+        "drivers",
+        "nvidia",
+        "amd",
+        "intel"
+      ],
+      "featured": false,
+      "mark": "D",
+      "notice": "Expert tool. Create a restore point, disconnect from the internet and run it in Safe Mode, as its guide explains.",
+      "popularity": 60,
+      "license": "free"
+    },
+    {
+      "id": "nvcleanstall",
+      "name": "NVCleanstall",
+      "publisher": "TechPowerUp",
+      "category": "drivers",
+      "kind": "NVIDIA driver customizer",
+      "description": "Builds a custom NVIDIA driver install with only the parts you choose, skipping telemetry and extras.",
+      "strength": "Lighter NVIDIA drivers without unneeded components.",
+      "installId": "TechPowerUp.NVCleanstall",
+      "website": "https://www.techpowerup.com/nvcleanstall/",
+      "tags": [
+        "nvidia",
+        "drivers",
+        "telemetry"
+      ],
+      "featured": false,
+      "mark": "N",
+      "notice": "NVIDIA graphics cards only.",
+      "popularity": 35,
+      "license": "free"
+    },
+    {
+      "id": "klite-codecs",
+      "name": "K-Lite Codec Pack Standard",
+      "publisher": "Codec Guide",
+      "category": "drivers",
+      "kind": "Codec pack",
+      "description": "Bundle of audio and video codecs, plus MPC-HC, so most media formats play in Windows apps.",
+      "strength": "Fixes \"can't play this file\" across many apps at once.",
+      "installId": "CodecGuide.K-LiteCodecPack.Standard",
+      "website": "https://codecguide.com/",
+      "tags": [
+        "codecs",
+        "video",
+        "audio",
+        "mpc-hc"
+      ],
+      "featured": false,
+      "mark": "KL",
+      "notice": "Read each installer screen: it offers many options. Not needed if you only use VLC or mpv.",
+      "popularity": 62,
+      "license": "free"
+    },
+    {
+      "id": "temurin-jre",
+      "name": "Java Runtime 21 (Temurin)",
+      "publisher": "Eclipse Adoptium",
+      "category": "drivers",
+      "kind": "Java runtime",
+      "description": "Free Java 21 runtime for running Java programs, such as some tools, games and Minecraft mod installers.",
+      "strength": "A trusted, free Java without Oracle's licence restrictions.",
+      "installId": "EclipseAdoptium.Temurin.21.JRE",
+      "website": "https://adoptium.net/",
+      "tags": [
+        "java",
+        "runtime",
+        "open source"
+      ],
+      "featured": false,
+      "mark": "J",
+      "popularity": 55,
+      "license": "open-source"
+    },
+    {
+      "id": "webview2",
+      "name": "Microsoft Edge WebView2 Runtime",
+      "publisher": "Microsoft",
+      "category": "drivers",
+      "kind": "App runtime",
+      "description": "Runtime that many modern Windows apps need to show web content.",
+      "strength": "Fixes apps that fail to start because WebView2 is missing.",
+      "installId": "Microsoft.EdgeWebView2Runtime",
+      "website": "https://developer.microsoft.com/microsoft-edge/webview2/",
+      "tags": [
+        "runtime",
+        "webview2",
+        "edge"
+      ],
+      "featured": false,
+      "mark": "M",
+      "notice": "Already included in Windows 11; mainly useful on Windows 10.",
+      "popularity": 93,
+      "license": "free"
+    },
+    {
+      "id": "vcredist-2013",
+      "name": "Visual C++ 2013 Redistributable (x64)",
+      "publisher": "Microsoft",
+      "category": "drivers",
+      "kind": "App runtime",
+      "description": "Older Microsoft C++ runtime that some games and programs from around 2014 still need.",
+      "strength": "Fixes \"MSVCR120.dll is missing\" errors.",
+      "installId": "Microsoft.VCRedist.2013.x64",
+      "website": "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+      "tags": [
+        "runtime",
+        "visual c++",
+        "games"
+      ],
+      "featured": false,
+      "mark": "V",
+      "popularity": 80,
+      "license": "free"
     }
   ],
   "resources": [
@@ -13255,7 +16089,9 @@
       "mark": "u",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox"
+      "browsersLabel": "Firefox",
+      "popularity": 92,
+      "license": "open-source"
     },
     {
       "id": "ublock-origin-lite",
@@ -13280,7 +16116,9 @@
       ],
       "mark": "uBOL",
       "notice": "For Firefox, the full uBlock Origin remains the more capable default. Use Lite where the browser requires Manifest V3; verify the publisher is Raymond Hill (gorhill) in the official store.",
-      "chromeWebStoreId": "ddkjiahejlhfcafbddmgiahcphecmpfh"
+      "chromeWebStoreId": "ddkjiahejlhfcafbddmgiahcphecmpfh",
+      "popularity": 70,
+      "license": "open-source"
     },
     {
       "id": "adguard-extension",
@@ -13304,7 +16142,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "bgnkhhnnamicmpeenaelnjfhikgbkllg"
+      "chromeWebStoreId": "bgnkhhnnamicmpeenaelnjfhikgbkllg",
+      "popularity": 75,
+      "license": "free"
     },
     {
       "id": "sponsorblock",
@@ -13329,7 +16169,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "mnjggcdmjocbbbhaepdhchncahnbgone"
+      "chromeWebStoreId": "mnjggcdmjocbbbhaepdhchncahnbgone",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "dark-reader",
@@ -13354,7 +16196,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "eimadpbcbfnmbkopoojfekhnkhdbieeh"
+      "chromeWebStoreId": "eimadpbcbfnmbkopoojfekhnkhdbieeh",
+      "popularity": 75,
+      "license": "open-source"
     },
     {
       "id": "consent-o-matic",
@@ -13374,7 +16218,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome",
-      "chromeWebStoreId": "mdjildafknihdffpkfmmpnpoiajfjnjd"
+      "chromeWebStoreId": "mdjildafknihdffpkfmmpnpoiajfjnjd",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "enhancer-youtube",
@@ -13399,7 +16245,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "ponfpcnoihfmfllpaingbgckeeldkhle"
+      "chromeWebStoreId": "ponfpcnoihfmfllpaingbgckeeldkhle",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "bitwarden-extension",
@@ -13424,7 +16272,10 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "nngceckbapebfimnlniiiahkandclblb"
+      "chromeWebStoreId": "nngceckbapebfimnlniiiahkandclblb",
+      "popularity": 72,
+      "license": "open-source",
+      "needsAccount": true
     },
     {
       "id": "privacy-badger",
@@ -13448,7 +16299,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "pkehgijcmpdhfbdbbnkijodmdjhbjlgp"
+      "chromeWebStoreId": "pkehgijcmpdhfbdbbnkijodmdjhbjlgp",
+      "popularity": 58,
+      "license": "open-source"
     },
     {
       "id": "languagetool",
@@ -13473,7 +16326,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "oldceeleldhonbafppcapldpdifcinji"
+      "chromeWebStoreId": "oldceeleldhonbafppcapldpdifcinji",
+      "popularity": 68,
+      "license": "freemium"
     },
     {
       "id": "singlefile",
@@ -13498,7 +16353,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "mpiodijhokgodhhofbcjdecpffjipkle"
+      "chromeWebStoreId": "mpiodijhokgodhhofbcjdecpffjipkle",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "return-youtube-dislike",
@@ -13522,7 +16379,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "gebbhagfogifgggkldgodflihgfeippi"
+      "chromeWebStoreId": "gebbhagfogifgggkldgodflihgfeippi",
+      "popularity": 62,
+      "license": "open-source"
     },
     {
       "id": "video-speed-controller",
@@ -13546,7 +16405,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
-      "chromeWebStoreId": "nffaoalbilbmmfgbnbgppjihopabppdk"
+      "chromeWebStoreId": "nffaoalbilbmmfgbnbgppjihopabppdk",
+      "popularity": 55,
+      "license": "open-source"
     },
     {
       "id": "multi-account-containers",
@@ -13565,7 +16426,9 @@
       "mark": "M",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox"
+      "browsersLabel": "Firefox",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "zotero-connector",
@@ -13589,7 +16452,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
-      "chromeWebStoreId": "ekhagklcjbdpajgpjgmbionohlpdbjgc"
+      "chromeWebStoreId": "ekhagklcjbdpajgpjgmbionohlpdbjgc",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "keepassxc-browser",
@@ -13613,7 +16478,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
-      "chromeWebStoreId": "oboonakemofpalcgghocfoadofidjkkk"
+      "chromeWebStoreId": "oboonakemofpalcgghocfoadofidjkkk",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "raindrop",
@@ -13638,7 +16505,10 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "ldgfbffkinooeloadekpmfoklnobpien"
+      "chromeWebStoreId": "ldgfbffkinooeloadekpmfoklnobpien",
+      "popularity": 45,
+      "license": "freemium",
+      "needsAccount": true
     },
     {
       "id": "onetab",
@@ -13660,7 +16530,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge",
-      "chromeWebStoreId": "chphlpgkkbolifaimnlloiipkdnihall"
+      "chromeWebStoreId": "chphlpgkkbolifaimnlloiipkdnihall",
+      "popularity": 55,
+      "license": "free"
     },
     {
       "id": "tab-session-manager",
@@ -13681,7 +16553,9 @@
       "mark": "T",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "tampermonkey",
@@ -13706,7 +16580,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "dhdgffkkebhmkfjojejmpbldmpobfkfo"
+      "chromeWebStoreId": "dhdgffkkebhmkfjojejmpbldmpobfkfo",
+      "popularity": 75,
+      "license": "free"
     },
     {
       "id": "stylus",
@@ -13730,7 +16606,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
-      "chromeWebStoreId": "clngdbkpkpeebahjckkjfobafhncgmne"
+      "chromeWebStoreId": "clngdbkpkpeebahjckkjfobafhncgmne",
+      "popularity": 45,
+      "license": "open-source"
     },
     {
       "id": "tabliss",
@@ -13752,7 +16630,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge",
-      "chromeWebStoreId": "hipekcciheckooncpjeljhnekcoolahp"
+      "chromeWebStoreId": "hipekcciheckooncpjeljhnekcoolahp",
+      "popularity": 30,
+      "license": "open-source"
     },
     {
       "id": "leechblock-ng",
@@ -13774,7 +16654,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge",
-      "chromeWebStoreId": "blaaajhemilngeeffpbfkdjjoefldkok"
+      "chromeWebStoreId": "blaaajhemilngeeffpbfkdjjoefldkok",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "noscript",
@@ -13793,7 +16675,9 @@
       "mark": "N",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox"
+      "browsersLabel": "Firefox",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "clearurls",
@@ -13814,7 +16698,9 @@
       "mark": "C",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "popularity": 42,
+      "license": "open-source"
     },
     {
       "id": "cookie-autodelete",
@@ -13834,7 +16720,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome",
-      "chromeWebStoreId": "fhcgjolkccmbidfldomjliifgaodjagh"
+      "chromeWebStoreId": "fhcgjolkccmbidfldomjliifgaodjagh",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "tree-style-tab",
@@ -13853,7 +16741,9 @@
       "mark": "T",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox"
+      "browsersLabel": "Firefox",
+      "popularity": 35,
+      "license": "open-source"
     },
     {
       "id": "vimium",
@@ -13877,7 +16767,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Chrome, Edge, Brave, Vivaldi, Opera",
-      "chromeWebStoreId": "dbepggeogbaibhgnhhndojpepiihcmeb"
+      "chromeWebStoreId": "dbepggeogbaibhgnhhndojpepiihcmeb",
+      "popularity": 50,
+      "license": "open-source"
     },
     {
       "id": "auto-tab-discard",
@@ -13899,7 +16791,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge",
-      "chromeWebStoreId": "jhnleheckmknfcgijgkadoemagpecfol"
+      "chromeWebStoreId": "jhnleheckmknfcgijgkadoemagpecfol",
+      "popularity": 40,
+      "license": "open-source"
     },
     {
       "id": "read-aloud",
@@ -13921,7 +16815,9 @@
       "kind": "Browser extension",
       "category": "browser-extensions",
       "browsersLabel": "Firefox, Chrome, Edge",
-      "chromeWebStoreId": "hdhinadidafjejdhmfkjgnolgimiaplp"
+      "chromeWebStoreId": "hdhinadidafjejdhmfkjgnolgimiaplp",
+      "popularity": 45,
+      "license": "open-source"
     }
   ],
   "tweakPresets": {

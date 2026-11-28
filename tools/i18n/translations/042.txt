@@ -1,0 +1,4 @@
+3538¦Βρέθηκε μέσω της συντόμευσής του στο μενού Έναρξη. Δεν έχει καταχώριση απεγκατάστασης, οπότε μάλλον είναι φορητό αντίγραφο: διάγραψε τον φάκελό του για να το αφαιρέσεις.¦Se encontró por su acceso directo del menú Inicio. No tiene entrada de desinstalación, así que probablemente es una copia portable: borra su carpeta para quitarla.
+3539¦Φορητό · βρέθηκε στο μενού Έναρξη¦Portable · encontrado en el menú Inicio
+3540¦ΦΟΡΗΤΟ¦PORTABLE
+3541¦Μενού Έναρξη¦Menú Inicio

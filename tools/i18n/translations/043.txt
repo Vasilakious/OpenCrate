@@ -1,0 +1,464 @@
+3543¦Λεπτομέρειες για {1}¦Detalles de {1}
+3546¦Ψηφιακή υπογραφή κώδικα¦Firma de código
+3547¦Αυτή η έκδοση δεν έχει ψηφιακή υπογραφή, οπότε το Windows SmartScreen μπορεί να προειδοποιήσει την πρώτη φορά που θα κατεβεί το πρόγραμμα εγκατάστασης. Οι έλεγχοι αρχείων παραπάνω επιβεβαιώνουν ότι τίποτα δεν έχει αλλοιωθεί.¦Esta versión no tiene firma de código, así que Windows SmartScreen puede avisar la primera vez que se descarga el instalador. Las comprobaciones de archivos de arriba confirman que nada se ha alterado.
+3548¦Η υπογραφή του OpenCrate.exe είναι {0}. Το αρχείο μπορεί να έχει αλλοιωθεί — εγκατάστησε ξανά το OpenCrate από την επίσημη σελίδα εκδόσεων στο GitHub.¦La firma de OpenCrate.exe es {0}. Puede que el archivo se haya alterado: reinstala OpenCrate desde la página oficial de versiones en GitHub.
+3549¦Κατάσταση υπογραφής: {0}.¦Estado de la firma: {0}.
+3550¦Έλεγχος της υπογραφής του εκδότη…¦Comprobando la firma del editor…
+3551¦Η ενημέρωση είναι υπογεγραμμένη από {0}.¦Actualización firmada por {0}.
+3552¦Ούτε αυτό το αντίγραφο ούτε η ενημέρωση έχουν ψηφιακή υπογραφή· την προστατεύει ο έλεγχος αποτυπώματος SHA-256.¦Ni esta copia ni la actualización tienen firma de código; la protege la comprobación de huella SHA-256.
+3553¦Αυτό το αντίγραφο του OpenCrate είναι υπογεγραμμένο από {0}, αλλά η ενημέρωση που κατέβηκε δεν έχει έγκυρη υπογραφή ({1}). Διαγράφηκε και δεν εγκαταστάθηκε τίποτα.¦Esta copia de OpenCrate está firmada por {0}, pero la actualización descargada no tiene una firma válida ({1}). Se eliminó y no se instaló nada.
+3554¦Υπογεγραμμένο από {0}.¦Firmado por {0}.
+3555¦Πρόγραμμα περιήγησης¦Navegador web
+3556¦Πρόγραμμα περιήγησης βασισμένο στον Firefox, με κάθετες καρτέλες, διαιρεμένη προβολή και χώρους εργασίας, σε ήρεμο, λιτό περιβάλλον.¦Navegador basado en Firefox con pestañas verticales, vista dividida y espacios de trabajo, con una interfaz tranquila y minimalista.
+3557¦Προσεγμένη ροή εργασίας τύπου Arc πάνω στη μηχανή του Firefox, με πρόσθετα και συγχρονισμό Firefox.¦Un flujo de trabajo pulido al estilo Arc sobre el motor de Firefox, con complementos y sincronización de Firefox.
+3558¦βασισμένο στον firefox¦basado en firefox
+3559¦κάθετες καρτέλες¦pestañas verticales
+3560¦Πρόγραμμα περιήγησης για ιδιωτικότητα, φτιαγμένο με το Tor Project, που χρησιμοποιεί την προστασία του Tor Browser από το fingerprinting χωρίς το δίκτυο Tor.¦Navegador de privacidad creado con el Tor Project que usa las protecciones antihuella de Tor Browser sin la red Tor.
+3561¦Σε κάνει να μοιάζεις με κάθε άλλο χρήστη για τους trackers· λειτουργεί με οποιοδήποτε VPN ή χωρίς.¦Te hace parecer un usuario más ante los rastreadores; funciona con cualquier VPN o sin ella.
+3562¦Οι αυστηρές ρυθμίσεις ιδιωτικότητας μπορεί να χαλάσουν κάποιους ιστότοπους και συνδέσεις· αυτό είναι το τίμημα.¦Los ajustes de privacidad estrictos pueden romper algunos sitios e inicios de sesión; es el precio a pagar.
+3563¦κατά του fingerprinting¦antihuella
+3564¦Ανεξάρτητο πρόγραμμα περιήγησης βασισμένο στον Firefox, με ρυθμίσεις υπέρ της ιδιωτικότητας και χωρίς τηλεμετρία.¦Navegador independiente basado en Firefox con ajustes orientados a la privacidad y sin telemetría.
+3565¦Η γνώριμη εμπειρία του Firefox χωρίς την τηλεμετρία και το χορηγούμενο περιεχόμενο της Mozilla.¦La experiencia de Firefox de siempre sin la telemetría ni el contenido patrocinado de Mozilla.
+3566¦Δωρεάν σουίτα γραφείου για έγγραφα, υπολογιστικά φύλλα, παρουσιάσεις και φόρμες PDF, με καρτέλες και περιβάλλον σαν του Microsoft Office.¦Suite ofimática gratuita para documentos, hojas de cálculo, presentaciones y formularios PDF, con pestañas e interfaz parecida a Microsoft Office.
+3567¦Πολύ υψηλή συμβατότητα με αρχεία Word, Excel και PowerPoint.¦Compatibilidad muy alta con archivos de Word, Excel y PowerPoint.
+3568¦υπολογιστικά φύλλα¦hojas de cálculo
+3569¦παρουσιάσεις¦presentaciones
+3570¦Σύγχρονη παραλλαγή του 7-Zip που προσθέτει το μενού δεξιού κλικ των Windows 11, σκούρο θέμα και επιπλέον μορφές.¦Versión moderna de 7-Zip que añade el menú contextual de Windows 11, modo oscuro y formatos extra.
+3571¦Η μηχανή του 7-Zip με σωστή ενσωμάτωση στα Windows 11.¦El motor de 7-Zip con integración real en Windows 11.
+3573¦Σημειώσεις & χώρος εργασίας¦Notas y espacio de trabajo
+3574¦Χώρος εργασίας όλα-σε-ένα για σημειώσεις, έγγραφα, wiki, βάσεις δεδομένων και παρακολούθηση έργων.¦Espacio de trabajo todo en uno para notas, documentos, wikis, bases de datos y seguimiento de proyectos.
+3575¦Ευέλικτες σελίδες και βάσεις δεδομένων, από προσωπικό ημερολόγιο μέχρι wiki ομάδας.¦Páginas y bases de datos flexibles, desde una agenda personal hasta la wiki de un equipo.
+3576¦Χρειάζεται λογαριασμό Notion· οι σημειώσεις αποθηκεύονται στο cloud της Notion.¦Requiere una cuenta de Notion; las notas se guardan en la nube de Notion.
+3578¦Outliner ανοιχτού κώδικα με έμφαση στην ιδιωτικότητα, για συνδεδεμένες σημειώσεις και ημερολόγια, αποθηκευμένα ως απλά αρχεία Markdown στον υπολογιστή σου.¦Esquematizador de código abierto centrado en la privacidad, para notas enlazadas y diarios guardados como archivos Markdown en tu PC.
+3579¦Καθημερινά ημερολόγια και backlinks χωρίς δέσμευση: οι σημειώσεις σου μένουν τοπικά αρχεία.¦Diarios y enlaces inversos sin ataduras: tus notas siguen siendo archivos locales.
+3581¦βάση γνώσεων¦base de conocimiento
+3582¦Γραφικό περιβάλλον διαχείρισης πακέτων¦Interfaz para gestores de paquetes
+3583¦Γραφικό περιβάλλον για WinGet, Scoop, Chocolatey, pip και npm που εμφανίζει, εγκαθιστά και ενημερώνει πακέτα σε ένα σημείο.¦Interfaz gráfica para WinGet, Scoop, Chocolatey, pip y npm que muestra, instala y actualiza paquetes en un solo lugar.
+3584¦Χρήσιμο για προχωρημένους χρήστες που χρησιμοποιούν και Scoop, Chocolatey ή διαχειριστές πακέτων για προγραμματιστές.¦Útil para usuarios avanzados que también usan Scoop, Chocolatey o gestores de paquetes de desarrollo.
+3588¦ενημερώσεις¦actualizaciones
+3589¦Πρόγραμμα απεγκατάστασης που εκτελεί το πρόγραμμα απεγκατάστασης της εφαρμογής και μετά ψάχνει για αρχεία και καταχωρίσεις μητρώου που έμειναν.¦Desinstalador que ejecuta el desinstalador del propio programa y después busca archivos y entradas del registro sobrantes.
+3590¦Παλιό αγαπημένο για πλήρη αφαίρεση επίμονων προγραμμάτων.¦Un clásico para quitar a fondo programas rebeldes.
+3591¦Η δωρεάν έκδοση καλύπτει τις περισσότερες ανάγκες· το Revo Uninstaller Pro είναι ξεχωριστό, επί πληρωμή προϊόν.¦La edición gratuita cubre la mayoría de necesidades; Revo Uninstaller Pro es un producto de pago aparte.
+3592¦απεγκατάσταση¦desinstalar
+3593¦υπολείμματα¦restos
+3594¦Διαχείριση εκκίνησης¦Gestor de inicio
+3595¦Δείχνει ό,τι ξεκινά αυτόματα με τα Windows: προγράμματα, υπηρεσίες, προγράμματα οδήγησης, προγραμματισμένες εργασίες και πρόσθετα της Εξερεύνησης.¦Muestra todo lo que arranca automáticamente con Windows: programas, servicios, controladores, tareas programadas y complementos del Explorador.
+3596¦Η πιο πλήρης εικόνα του τι τρέχει στην εκκίνηση, από την ίδια τη Microsoft.¦La visión más completa de lo que se ejecuta al iniciar, de la propia Microsoft.
+3597¦Εργαλείο για ειδικούς: αν απενεργοποιήσεις λάθος καταχώριση μπορεί να χαλάσουν προγράμματα οδήγησης ή λειτουργίες των Windows. Καλύτερα ξετσέκαρε παρά να διαγράφεις.¦Herramienta para expertos: desactivar la entrada equivocada puede romper controladores o funciones de Windows. Mejor desmarcar que eliminar.
+3598¦εκκίνηση¦inicio
+3599¦υπηρεσίες¦servicios
+3601¦Διαχείριση εργασιών¦Administrador de tareas
+3602¦Προηγμένη διαχείριση εργασιών που δείχνει ποιο πρόγραμμα άνοιξε ποια αρχεία και DLL, με έλεγχο VirusTotal για τις διεργασίες που τρέχουν.¦Administrador de tareas avanzado que muestra qué programa abrió qué archivos y DLL, con comprobación en VirusTotal de los procesos en ejecución.
+3603¦Βρίσκει τι κλειδώνει ένα αρχείο ή τι επιβραδύνει τον υπολογιστή, πολύ πέρα από τη Διαχείριση εργασιών.¦Descubre qué bloquea un archivo o ralentiza el PC, mucho más allá del Administrador de tareas.
+3604¦διεργασίες¦procesos
+3605¦διαχείριση εργασιών¦administrador de tareas
+3606¦Εργαλείο στιγμιότυπων οθόνης¦Herramienta de capturas
+3607¦Ελαφρύ εργαλείο για στιγμιότυπα περιοχής, παραθύρου ή όλης της οθόνης, με σημειώσεις, επισήμανση ή θόλωμα σημείων.¦Herramienta ligera para capturar una zona, una ventana o toda la pantalla, y después anotar, resaltar o difuminar partes.
+3608¦Γρήγορη λήψη και σχολιασμός, σχεδόν χωρίς καμπύλη εκμάθησης.¦Capturar y anotar rápido, casi sin curva de aprendizaje.
+3609¦σχολιασμός¦anotación
+3610¦Εργαλείο στιγμιότυπων ανοιχτού κώδικα με σχολιασμό επί τόπου: βέλη, κείμενο, θόλωμα, αρίθμηση και γρήγορο ανέβασμα.¦Herramienta de capturas de código abierto con anotación al momento: flechas, texto, desenfoque, numeración y subida rápida.
+3611¦Σχολίασε κατευθείαν πάνω στο στιγμιότυπο πριν το αποθηκεύσεις ή το αντιγράψεις.¦Anota directamente sobre la captura antes de guardarla o copiarla.
+3612¦Αυτοματισμοί & συντομεύσεις¦Automatización y atajos
+3613¦Γλώσσα σεναρίων για δικές σου συντομεύσεις πληκτρολογίου, επέκταση κειμένου, αλλαγή πλήκτρων και αυτόματα κλικ.¦Lenguaje de scripts para atajos de teclado propios, expansión de texto, reasignación de teclas y clics automáticos.
+3614¦Τεράστια κοινότητα με έτοιμα σενάρια σχεδόν για κάθε επαναλαμβανόμενη δουλειά.¦Una comunidad enorme con scripts listos para casi cualquier tarea repetitiva.
+3615¦Τρέχε μόνο σενάρια που καταλαβαίνεις ή εμπιστεύεσαι· το anti-cheat κάποιων παιχνιδιών επισημαίνει το AutoHotkey.¦Ejecuta solo scripts que entiendas o en los que confíes; el antitrampas de algunos juegos detecta AutoHotkey.
+3616¦συντομεύσεις¦atajos
+3617¦σενάρια¦scripts
+3618¦Αντικατάσταση μενού Έναρξη¦Sustituto del menú Inicio
+3619¦Επαναφέρει ένα κλασικό μενού Έναρξη σαν των Windows 7, με πολλά θέματα και επιλογές.¦Recupera un menú Inicio clásico al estilo de Windows 7, con muchos temas y opciones.
+3620¦Η πρώτη επιλογή για κλασικό μενού Έναρξη για όσους δεν συμπαθούν αυτό των Windows 11.¦El menú Inicio clásico de referencia para quien no soporta el de Windows 11.
+3621¦κλασικό¦clásico
+3622¦Ρυθμίσεις γραμμής εργασιών & Εξερεύνησης¦Ajustes de barra de tareas y Explorador
+3623¦Επαναφέρει τη γραμμή εργασιών, το μενού Έναρξη και τη συμπεριφορά της Εξερεύνησης των Windows 10 στα Windows 11, με πολλές λεπτομερείς επιλογές.¦Recupera en Windows 11 la barra de tareas, el menú Inicio y el comportamiento del Explorador de Windows 10, con muchas opciones detalladas.
+3624¦Ο πιο πλήρης τρόπος να πάρεις πίσω τη γραμμή εργασιών των Windows 10 στα Windows 11.¦La forma más completa de recuperar la barra de tareas de Windows 10 en Windows 11.
+3625¦Τροποποιεί την Εξερεύνηση των Windows: μεγάλες ενημερώσεις μπορεί να το χαλάσουν προσωρινά και κάποια antivirus το επισημαίνουν. Απεγκατάστησέ το από τις Εγκατεστημένες εφαρμογές αν η γραμμή εργασιών δεν λειτουργεί σωστά.¦Modifica el Explorador de Windows: las actualizaciones grandes pueden romperlo temporalmente y algunos antivirus lo detectan. Desinstálalo desde Aplicaciones instaladas si la barra de tareas falla.
+3626¦γραμμή εργασιών¦barra de tareas
+3627¦Προσαρμογή των Windows¦Personalización de Windows
+3628¦Αγορά από μικρά mods της κοινότητας που αλλάζουν τη συμπεριφορά των Windows και των εφαρμογών, όπως ρυθμίσεις για γραμμή εργασιών, μενού Έναρξη και Εξερεύνηση.¦Tienda de pequeños mods de la comunidad que cambian el comportamiento de Windows y las aplicaciones, como ajustes de la barra de tareas, el menú Inicio y el Explorador.
+3629¦Κάθε mod είναι μικρό, ανοιχτού κώδικα και απενεργοποιείται αμέσως.¦Cada mod es pequeño, de código abierto y se desactiva al instante.
+3630¦Τα mods εισάγουν κώδικα σε διεργασίες των Windows· εγκατάστησε μόνο όσα χρειάζεσαι και κράτα τα ενημερωμένα.¦Los mods inyectan código en procesos de Windows; instala solo los que necesites y mantenlos actualizados.
+3632¦Φωτεινότητα οθόνης¦Brillo del monitor
+3633¦Προσθέτει στην περιοχή ειδοποιήσεων ένα ρυθμιστικό φωτεινότητας για κάθε συνδεδεμένη οθόνη, μέσω DDC/CI.¦Añade a la bandeja del sistema un control de brillo para cada monitor conectado, mediante DDC/CI.
+3634¦Ρυθμίζει τις εξωτερικές οθόνες χωρίς να ψάχνεις τα κουμπιά τους.¦Ajusta los monitores externos sin buscar sus botones.
+3635¦οθόνη¦monitor
+3636¦φωτεινότητα¦brillo
+3638¦Εμφάνιση γραμμής εργασιών¦Estilo de la barra de tareas
+3639¦Κάνει τη γραμμή εργασιών διάφανη ή θολή, με διαφορετική εμφάνιση για επιφάνεια εργασίας, μεγιστοποιημένα παράθυρα και Έναρξη.¦Hace la barra de tareas transparente o difuminada, con aspectos distintos para el escritorio, las ventanas maximizadas e Inicio.
+3640¦Μικρή, δημοφιλής αισθητική ρύθμιση.¦Un retoque estético pequeño y popular.
+3641¦διαφάνεια¦transparencia
+3642¦Θερμοκρασία χρώματος οθόνης¦Temperatura de color de la pantalla
+3643¦Κάνει πιο ζεστά τα χρώματα της οθόνης μετά τη δύση του ηλίου ανάλογα με την τοποθεσία σου, με περισσότερο έλεγχο από το Νυχτερινό φως των Windows.¦Calienta el color de la pantalla tras la puesta de sol según tu ubicación, con más control que la Luz nocturna de Windows.
+3644¦Λεπτομερή προγράμματα και επίπεδα χρώματος.¦Horarios y niveles de color detallados.
+3645¦νυχτερινό φως¦luz nocturna
+3646¦κούραση ματιών¦fatiga visual
+3647¦οθόνη¦pantalla
+3648¦Κινούμενες ταπετσαρίες¦Fondos animados
+3649¦Κινούμενες ταπετσαρίες ανοιχτού κώδικα: βίντεο, ιστοσελίδες και διαδραστικές σκηνές, που κάνουν παύση στα παιχνίδια και στις εφαρμογές πλήρους οθόνης.¦Fondos animados de código abierto: vídeos, páginas web y escenas interactivas que se pausan en juegos y aplicaciones a pantalla completa.
+3650¦Δωρεάν εναλλακτική στο Wallpaper Engine.¦Una alternativa gratuita a Wallpaper Engine.
+3651¦ταπετσαρία¦fondo de pantalla
+3652¦κινούμενο¦animado
+3653¦Αισθητήρες υλικού¦Sensores de hardware
+3654¦Δείχνει θερμοκρασίες, τάσεις, ταχύτητες ανεμιστήρων και κατανάλωση για CPU, GPU, δίσκους και μητρική.¦Muestra temperaturas, voltajes, velocidad de ventiladores y consumo de CPU, GPU, discos y placa base.
+3655¦Γρήγορη, ευανάγνωστη εικόνα των αισθητήρων από τους δημιουργούς του CPU-Z.¦Resumen de sensores rápido y legible de los creadores de CPU-Z.
+3656¦θερμοκρασίες¦temperaturas
+3657¦Δοκιμή ταχύτητας δίσκου¦Prueba de velocidad de disco
+3658¦Μετρά την ταχύτητα ανάγνωσης και εγγραφής σε SSD, σκληρούς δίσκους και στικάκια USB.¦Mide la velocidad de lectura y escritura de SSD, discos duros y memorias USB.
+3659¦Ο καθιερωμένος τρόπος να δεις αν ένας δίσκος αποδίδει όσο υπόσχεται.¦La forma habitual de comprobar si una unidad rinde lo que promete.
+3661¦Εύρεση διπλότυπων¦Buscador de duplicados
+3662¦Γρήγορη εύρεση ανοιχτού κώδικα για διπλά αρχεία, παρόμοιες εικόνες και βίντεο, άδειους φακέλους και χαλασμένα αρχεία.¦Buscador rápido de código abierto de archivos duplicados, imágenes y vídeos parecidos, carpetas vacías y archivos dañados.
+3663¦Ελευθερώνει γρήγορα χώρο από διπλές φωτογραφίες και λήψεις.¦Recupera espacio rápido de fotos y descargas duplicadas.
+3664¦Έλεγξε τα αποτελέσματα πριν διαγράψεις· οι παρόμοιες εικόνες δεν είναι πάντα πραγματικά διπλότυπα.¦Revisa los resultados antes de borrar; las imágenes parecidas no siempre son duplicados reales.
+3665¦διπλότυπα¦duplicados
+3666¦Ξεκλείδωμα αρχείων¦Desbloqueador de archivos
+3667¦Δείχνει ποια διεργασία κλειδώνει ένα αρχείο ή φάκελο και το ξεκλειδώνει, ώστε να διαγραφεί, να μετακινηθεί ή να μετονομαστεί.¦Muestra qué proceso bloquea un archivo o carpeta y lo desbloquea para poder borrarlo, moverlo o renombrarlo.
+3668¦Λύνει τα σφάλματα «το αρχείο χρησιμοποιείται» από το μενού δεξιού κλικ.¦Soluciona los errores de «el archivo está en uso» desde el menú contextual.
+3669¦ξεκλείδωμα¦desbloquear
+3670¦Διαχείριση προτεραιότητας διεργασιών¦Gestor de prioridad de procesos
+3671¦Ρυθμίζει αυτόματα την προτεραιότητα και τους πυρήνες των διεργασιών για να μένουν τα Windows γρήγορα υπό μεγάλο φόρτο.¦Ajusta automáticamente la prioridad y la afinidad de CPU de los procesos para que Windows siga ágil con mucha carga.
+3672¦Εμποδίζει ένα πρόγραμμα που ξέφυγε να παγώσει την επιφάνεια εργασίας.¦Evita que un programa descontrolado congele el escritorio.
+3673¦Δωρεάν με οθόνη υπενθύμισης· η άδεια Pro την αφαιρεί.¦Gratis con una pantalla de recordatorio; la licencia Pro la quita.
+3674¦προτεραιότητα¦prioridad
+3675¦απόκριση¦capacidad de respuesta
+3676¦Εφαρμογή απομακρυσμένης επιφάνειας εργασίας για να βοηθήσεις κάποιον ή να φτάσεις στον δικό σου υπολογιστή μέσω internet.¦Aplicación de escritorio remoto para ayudar a alguien o acceder a tu propio PC por internet.
+3677¦Γρήγορη σύνδεση με ελάχιστες ρυθμίσεις.¦Conexión rápida con muy poca configuración.
+3678¦Οι απατεώνες ζητούν συχνά να εγκαταστήσεις το AnyDesk. Μη δίνεις ποτέ τον κωδικό σου και μη δέχεσαι σύνδεση από κάποιον που σε προσέγγισε απρόσμενα. Δωρεάν μόνο για προσωπική χρήση.¦Los estafadores suelen pedir que instales AnyDesk. Nunca des tu ID ni aceptes una sesión de alguien que te contactó sin esperarlo. Gratis solo para uso personal.
+3679¦Ανάκτηση αρχείων¦Recuperación de archivos
+3680¦Ανακτά διαγραμμένα αρχεία από σκληρούς δίσκους, κάρτες μνήμης και στικάκια USB, αν δεν έχουν ήδη αντικατασταθεί.¦Recupera archivos borrados de discos duros, tarjetas de memoria y memorias USB, si todavía no se han sobrescrito.
+3681¦Απλός οδηγός για επαναφορά διαγραμμένων αρχείων.¦Asistente sencillo para recuperar archivos borrados.
+3682¦Εγκατάστησέ το σε άλλον δίσκο από αυτόν που ανακτάς, για να μην αντικατασταθούν τα χαμένα αρχεία.¦Instálalo en una unidad distinta de la que vas a recuperar, para no sobrescribir los archivos perdidos.
+3683¦ανάκτηση¦recuperación
+3684¦επαναφορά διαγραμμένων¦recuperar borrados
+3685¦Συγχρονισμός cloud¦Sincronización en la nube
+3686¦Συγχρονίζει φακέλους με τον κρυπτογραφημένο από άκρο σε άκρο χώρο cloud της MEGA, με γενναιόδωρο δωρεάν πακέτο.¦Sincroniza carpetas con el almacenamiento en la nube cifrado de extremo a extremo de MEGA, con un plan gratuito generoso.
+3687¦Κρυπτογραφημένος συγχρονισμός και μεγάλος δωρεάν χώρος.¦Sincronización cifrada y mucho espacio gratis.
+3688¦Χρειάζεται λογαριασμό MEGA.¦Requiere una cuenta de MEGA.
+3689¦Σάρωση εγγράφων¦Escáner de documentos
+3690¦Σαρώνει έγγραφα από οποιονδήποτε σαρωτή κατευθείαν σε PDF, με αναγνώριση κειμένου (OCR) και απλή επεξεργασία σελίδων.¦Escanea documentos desde cualquier escáner directamente a PDF, con reconocimiento de texto (OCR) y edición sencilla de páginas.
+3691¦Πολύ πιο απλό από το λογισμικό των περισσότερων κατασκευαστών σαρωτών.¦Mucho más sencillo que el software de la mayoría de fabricantes de escáneres.
+3692¦σαρωτής¦escáner
+3694¦Σαρωτής κακόβουλου λογισμικού¦Escáner de malware
+3695¦Σαρωτής που βρίσκει adware, ανεπιθύμητα προγράμματα και απειλές που μπορεί να ξεφύγουν από το κύριο antivirus σου.¦Escáner que encuentra adware, programas no deseados y amenazas que tu antivirus principal puede pasar por alto.
+3696¦Αξιόπιστος δεύτερος έλεγχος μαζί με το Microsoft Defender.¦Una segunda opinión fiable junto a Microsoft Defender.
+3697¦Η δωρεάν έκδοση σαρώνει όταν τη χρειάζεσαι· η προστασία σε πραγματικό χρόνο θέλει συνδρομή (ξεκινά αυτόματα δοκιμαστική περίοδος).¦La versión gratuita analiza cuando la usas; la protección en tiempo real requiere suscripción (se inicia una prueba automáticamente).
+3698¦δεύτερη γνώμη¦segunda opinión
+3699¦Τείχος προστασίας¦Cortafuegos
+3700¦Ελαφρύ τείχος προστασίας που χρησιμοποιεί το Windows Filtering Platform για να αποφασίζει ποιες εφαρμογές βγαίνουν στο internet.¦Cortafuegos ligero que usa la Windows Filtering Platform para decidir qué aplicaciones acceden a internet.
+3701¦Λεπτομερής αποκλεισμός εφαρμογών χωρίς βαριά σουίτα ασφαλείας.¦Bloqueo detallado de aplicaciones sin una suite de seguridad pesada.
+3702¦Σε λειτουργία λίστας επιτρεπόμενων, οι νέες εφαρμογές μένουν χωρίς internet μέχρι να τις επιτρέψεις.¦En modo lista blanca, las aplicaciones nuevas se quedan sin conexión hasta que las permitas.
+3703¦τείχος προστασίας¦cortafuegos
+3704¦Τείχος προστασίας ιδιωτικότητας¦Cortafuegos de privacidad
+3705¦Δωρεάν τείχος προστασίας εφαρμογών που δείχνει κάθε σύνδεση, μπλοκάρει trackers σε όλο το σύστημα και μπορεί να επιβάλει ασφαλές DNS.¦Cortafuegos de aplicaciones gratuito que muestra cada conexión, bloquea rastreadores en todo el sistema y puede imponer DNS seguro.
+3706¦Δες ακριβώς με ποιον μιλάει κάθε εφαρμογή.¦Mira exactamente con quién habla cada aplicación.
+3707¦Εγκαθιστά πρόγραμμα οδήγησης δικτύου· απεγκατάστησέ το από τις Εγκατεστημένες εφαρμογές αν έχεις προβλήματα σύνδεσης.¦Instala un controlador de red; desinstálalo desde Aplicaciones instaladas si tienes problemas de conexión.
+3708¦αποκλεισμός trackers¦bloqueo de rastreadores
+3710¦Διαχείριση κωδικών κρυπτογραφημένη από άκρο σε άκρο, με passkeys, ψευδώνυμα email και ενσωματωμένο authenticator.¦Gestor de contraseñas cifrado de extremo a extremo con llaves de acceso, alias de correo y autenticador integrado.
+3711¦Τα ψευδώνυμα email βοηθούν να μένει ιδιωτική η πραγματική σου διεύθυνση.¦Los alias de correo ayudan a mantener privada tu dirección real.
+3712¦Χρειάζεται λογαριασμό Proton· το δωρεάν πακέτο έχει κάποια όρια.¦Requiere una cuenta de Proton; el plan gratuito tiene algunos límites.
+3715¦Κρυπτογραφημένος χώρος cloud¦Almacenamiento cifrado en la nube
+3716¦Χώρος cloud κρυπτογραφημένος από άκρο σε άκρο που συγχρονίζει φακέλους από τον υπολογιστή σου.¦Almacenamiento en la nube cifrado de extremo a extremo que sincroniza carpetas de tu PC.
+3717¦Εναλλακτική στο OneDrive και στο Google Drive με έμφαση στην ιδιωτικότητα.¦Alternativa a OneDrive y Google Drive centrada en la privacidad.
+3718¦Χρειάζεται λογαριασμό Proton.¦Requiere una cuenta de Proton.
+3719¦Κρυπτογράφηση¦Cifrado
+3720¦Εργαλεία OpenPGP για Windows: κρυπτογράφηση και υπογραφή αρχείων και email, και έλεγχος υπογραφών, με τη διαχείριση Kleopatra.¦Herramientas OpenPGP para Windows: cifra y firma archivos y correos y comprueba firmas, con el gestor Kleopatra.
+3721¦Ο καθιερωμένος τρόπος να επαληθεύεις υπογεγραμμένες λήψεις και να χρησιμοποιείς PGP στα Windows.¦La forma habitual de verificar descargas firmadas y usar PGP en Windows.
+3723¦υπογραφές¦firmas
+3724¦Δημιουργία σεναρίων ιδιωτικότητας¦Generador de scripts de privacidad
+3725¦Εργαλείο ανοιχτού κώδικα για τη δημιουργία και εκτέλεση σεναρίων που κλείνουν την παρακολούθηση των Windows και θωρακίζουν τις ρυθμίσεις, με εξήγηση για κάθε αλλαγή.¦Herramienta de código abierto para crear y ejecutar scripts que desactivan el rastreo de Windows y refuerzan los ajustes, con cada cambio explicado.
+3726¦Διαφανές: μπορείς να διαβάσεις τι ακριβώς κάνει κάθε σενάριο πριν το εκτελέσεις.¦Transparente: puedes leer exactamente qué hace cada script antes de ejecutarlo.
+3727¦Ισχυρό: κάποιες επιλογές απενεργοποιούν λειτουργίες που ίσως χρειάζεσαι. Δημιούργησε πρώτα σημείο επαναφοράς και ξεκίνα από την επιλογή Standard.¦Potente: algunas opciones desactivan funciones que quizá necesites. Crea antes un punto de restauración y empieza por la recomendación Standard.
+3728¦θωράκιση¦refuerzo
+3729¦Εφαρμογή ελέγχου ταυτότητας δύο παραγόντων¦Autenticador en dos pasos
+3730¦Εφαρμογή ανοιχτού κώδικα για κωδικούς δύο παραγόντων, με κρυπτογραφημένο αντίγραφο ασφαλείας και συγχρονισμό μεταξύ συσκευών.¦Aplicación de códigos en dos pasos de código abierto, con copia de seguridad cifrada y sincronización entre dispositivos.
+3731¦Οι κωδικοί 2FA δεν χάνονται μαζί με το κινητό σου.¦Tus códigos 2FA no se pierden con el móvil.
+3733¦VPN με μηνιαίο δωρεάν όριο δεδομένων, ενσωματωμένο αποκλεισμό διαφημίσεων και trackers και split tunnelling.¦VPN con datos gratis cada mes, bloqueo integrado de anuncios y rastreadores, y túnel dividido.
+3734¦Γενναιόδωρο δωρεάν πακέτο για περιστασιακή χρήση.¦Un plan gratuito generoso para uso ocasional.
+3735¦Σύγκρινε πολιτικές καταγραφής και ελέγχους πριν βασιστείς σε οποιοδήποτε VPN.¦Compara las políticas de registros y las auditorías antes de confiar en cualquier VPN.
+3736¦Sandbox¦Entorno aislado
+3737¦Τρέχει προγράμματα σε απομονωμένο sandbox, ώστε οι αλλαγές τους σε αρχεία και μητρώο να πετιούνται μετά.¦Ejecuta programas en un entorno aislado, para poder descartar después sus cambios en archivos y registro.
+3738¦Δοκίμασε με ασφάλεια άγνωστο λογισμικό ή κράτα τα προγράμματα περιήγησης απομονωμένα.¦Prueba software desconocido con seguridad o mantén los navegadores aislados.
+3739¦Εγκαθιστά πρόγραμμα οδήγησης· κάποια παιχνίδια και συστήματα anti-cheat δεν τρέχουν μέσα σε sandbox.¦Instala un controlador; algunos juegos y sistemas antitrampas no funcionan aislados.
+3740¦sandbox¦entorno aislado
+3741¦απομόνωση¦aislamiento
+3742¦Συνομιλία ομάδας¦Chat de equipo
+3743¦Μηνύματα για τη δουλειά με κανάλια, νήματα, huddles και χιλιάδες ενσωματώσεις.¦Mensajería de trabajo con canales, hilos, huddles y miles de integraciones.
+3744¦Η καθιερωμένη εφαρμογή συνομιλίας για πολλές εταιρείες και κοινότητες.¦La aplicación de chat habitual en muchas empresas y comunidades.
+3745¦Χρειάζεται πρόσκληση σε χώρο εργασίας ή λογαριασμό.¦Requiere una invitación a un espacio de trabajo o una cuenta.
+3746¦ομάδες¦equipos
+3747¦Ασφαλής εφαρμογή μηνυμάτων¦Mensajería segura
+3748¦Εφαρμογή μηνυμάτων για το αποκεντρωμένο δίκτυο Matrix, με κρυπτογραφημένες συνομιλίες, δωμάτια και κλήσεις.¦Mensajería para la red descentralizada Matrix, con chats, salas y llamadas cifrados de extremo a extremo.
+3749¦Ανοιχτή, ομοσπονδιακή εναλλακτική στο Discord και στο Slack.¦Alternativa abierta y federada a Discord y Slack.
+3751¦Εφαρμογή μηνυμάτων όλα-σε-ένα¦Mensajería todo en uno
+3752¦Βάζει εφαρμογές μηνυμάτων όπως WhatsApp, Telegram, Slack και Gmail σε ένα παράθυρο με ξεχωριστές καρτέλες.¦Reúne mensajerías web como WhatsApp, Telegram, Slack y Gmail en una sola ventana con pestañas.
+3753¦Λιγότερες ανοιχτές εφαρμογές· κάθε υπηρεσία μένει συνδεδεμένη.¦Menos aplicaciones abiertas; cada servicio sigue con la sesión iniciada.
+3754¦όλα-σε-ένα¦todo en uno
+3755¦Φωνητική συνομιλία¦Chat de voz
+3756¦Φωνητική συνομιλία ανοιχτού κώδικα με πολύ μικρή καθυστέρηση και χωρικό ήχο, δημοφιλής σε ομάδες gaming και ιδιωτικούς διακομιστές.¦Chat de voz de código abierto y baja latencia con audio posicional, popular en grupos de juego y servidores propios.
+3757¦Εξαιρετική ποιότητα φωνής και ελάχιστη καθυστέρηση.¦Calidad de voz excelente y muy poco retraso.
+3758¦χαμηλή καθυστέρηση¦baja latencia
+3759¦Κλασικό πρόγραμμα φωνητικής συνομιλίας για διακομιστές TeamSpeak, που χρησιμοποιούν πολλά clans και κοινότητες gaming.¦Cliente clásico de chat de voz para servidores TeamSpeak, usado por muchos clanes y comunidades de juego.
+3760¦Ακόμα η καθιερωμένη εφαρμογή φωνής σε πολλούς διακομιστές κοινοτήτων.¦Sigue siendo la aplicación de voz habitual en muchos servidores de comunidades.
+3761¦διακομιστές¦servidores
+3762¦Εφαρμογή επιφάνειας εργασίας για το Mattermost, την εναλλακτική ανοιχτού κώδικα στο Slack που φιλοξενείς μόνος σου.¦Aplicación de escritorio para Mattermost, la alternativa a Slack de código abierto y autoalojable.
+3763¦Δημοφιλές σε τεχνικές ομάδες που φιλοξενούν τη δική τους συνομιλία.¦Popular en equipos técnicos que alojan su propio chat.
+3764¦Χρειάζεται διακομιστή Mattermost για σύνδεση.¦Requiere un servidor de Mattermost al que conectarse.
+3765¦Μηνύματα & κλήσεις¦Mensajería y llamadas
+3766¦Η έκδοση επιφάνειας εργασίας του Viber του κινητού σου, για συνομιλίες και κλήσεις φωνής και βίντεο.¦Complemento de escritorio de Viber en tu móvil, para chats y llamadas de voz y vídeo.
+3767¦Δημοφιλές σε πολλές χώρες για δωρεάν κλήσεις.¦Popular en muchos países para llamadas gratis.
+3768¦Χρειάζεται το Viber σε κινητό για ενεργοποίηση.¦Requiere Viber en un móvil para activarse.
+3769¦Κρυπτογραφημένο email¦Correo cifrado
+3770¦Εφαρμογή επιφάνειας εργασίας για το κρυπτογραφημένο από άκρο σε άκρο email και ημερολόγιο του Proton Mail.¦Aplicación de escritorio para el correo y el calendario cifrados de extremo a extremo de Proton Mail.
+3771¦Κρυπτογραφημένο email στο δικό του παράθυρο, με ειδοποιήσεις.¦Correo cifrado en su propia ventana, con notificaciones.
+3772¦Χρειάζεται λογαριασμό Proton· η εφαρμογή επιφάνειας εργασίας μπορεί να θέλει συνδρομή.¦Requiere una cuenta de Proton; la aplicación de escritorio puede necesitar un plan de pago.
+3773¦Πρόγραμμα email¦Cliente de correo
+3774¦Βελτιωμένη παραλλαγή του Thunderbird με επιπλέον λειτουργίες και διορθώσεις, όπως λίστες μηνυμάτων πολλών γραμμών και καλύτερη αναζήτηση.¦Versión pulida de Thunderbird con funciones y correcciones extra, como listas de mensajes en varias líneas y mejor búsqueda.
+3775¦Το Thunderbird με πολλές βελτιώσεις που ζητούνταν χρόνια.¦Thunderbird con muchas mejoras pedidas desde hace años.
+3777¦Προσεγμένη εφαρμογή για email, ημερολόγιο, εργασίες και επαφές που λειτουργεί με Gmail, Outlook.com, Exchange και IMAP.¦Aplicación pulida de correo, calendario, tareas y contactos que funciona con Gmail, Outlook.com, Exchange e IMAP.
+3778¦Σύγχρονη εναλλακτική όλα-σε-ένα στο Outlook.¦Una alternativa moderna todo en uno a Outlook.
+3779¦Η δωρεάν άδεια καλύπτει προσωπική χρήση με έως δύο λογαριασμούς.¦La licencia gratuita cubre uso personal con hasta dos cuentas.
+3780¦επαφές¦contactos
+3781¦Γρήγορη, όμορφη εφαρμογή email με ενιαία εισερχόμενα, αναβολή μηνυμάτων και πρότυπα.¦Aplicación de correo rápida y bonita con bandeja unificada, posponer mensajes y plantillas.
+3782¦Καθαρό περιβάλλον που χειρίζεται καλά πολλούς λογαριασμούς.¦Interfaz limpia que maneja bien varias cuentas.
+3783¦Κάποιες λειτουργίες θέλουν δωρεάν Mailspring ID· οι λειτουργίες Pro είναι επί πληρωμή.¦Algunas funciones requieren un Mailspring ID gratuito; las funciones Pro son de pago.
+3784¦Πρόγραμμα αναπαραγωγής φιλικό για Windows, βασισμένο στο mpv, με μενού δεξιού κλικ, παράθυρο ρυθμίσεων και παλέτα εντολών.¦Reproductor multimedia pensado para Windows y basado en mpv, con menú contextual, ventana de ajustes y paleta de comandos.
+3785¦Η ποιότητα και η υποστήριξη μορφών του mpv, χωρίς αρχεία ρυθμίσεων.¦La calidad y los formatos de mpv, sin archivos de configuración.
+3787¦Προβολή & οργάνωση εικόνων¦Visor y organizador de imágenes
+3788¦Πρόγραμμα προβολής, περιήγησης και μαζικής μετατροπής εικόνων με υποστήριξη για πάνω από 500 μορφές.¦Visor, explorador y conversor por lotes de imágenes compatible con más de 500 formatos.
+3789¦Οργάνωσε, βάλε ετικέτες και μετάτρεψε μαζικά μεγάλες συλλογές φωτογραφιών.¦Organiza, etiqueta y convierte por lotes grandes colecciones de fotos.
+3790¦Δωρεάν για ιδιωτική και εκπαιδευτική χρήση.¦Gratis para uso privado y educativo.
+3791¦εικόνες¦imágenes
+3792¦προβολή¦visor
+3793¦μαζική μετατροπή¦conversión por lotes
+3794¦φωτογραφίες¦fotos
+3795¦Προβολή εικόνων¦Visor de imágenes
+3796¦Ελαφρύ, σύγχρονο πρόγραμμα προβολής που ανοίγει γρήγορα σχεδόν κάθε μορφή, όπως HEIC, WebP και RAW.¦Visor de imágenes ligero y moderno que abre casi cualquier formato rápido, incluidos HEIC, WebP y RAW.
+3797¦Γρήγορη, καθαρή αντικατάσταση της εφαρμογής Φωτογραφίες.¦Un sustituto rápido y limpio de la aplicación Fotos.
+3798¦Μικροσκοπικό, πολύ γρήγορο πρόγραμμα προβολής με βασική επεξεργασία, μαζική μετονομασία και μετατροπή, και μεγάλη συλλογή πρόσθετων.¦Visor diminuto y muy rápido con edición básica, renombrado y conversión por lotes, y una gran colección de complementos.
+3799¦Ανοίγει τις εικόνες αμέσως, ακόμα και σε παλιούς υπολογιστές.¦Abre las imágenes al instante, incluso en PC antiguos.
+3800¦Δωρεάν για μη εμπορική χρήση.¦Gratis para uso no comercial.
+3801¦Επεξεργασία βίντεο¦Editor de vídeo
+3802¦Δωρεάν πρόγραμμα επεξεργασίας βίντεο ανοιχτού κώδικα με timeline, φίλτρα, εργαλεία χρώματος και υποστήριξη πολλών μορφών.¦Editor de vídeo gratuito y de código abierto con línea de tiempo, filtros, herramientas de color y muchos formatos.
+3803¦Ικανή επεξεργασία χωρίς υδατογραφήματα ή συνδρομές.¦Edición solvente sin marcas de agua ni suscripciones.
+3804¦επεξεργασία¦edición
+3805¦Πρόγραμμα επεξεργασίας βίντεο ανοιχτού κώδικα με πολλά κανάλια, εφέ, μεταβάσεις, proxy επεξεργασία και υπότιτλους.¦Editor de vídeo multipista de código abierto con efectos, transiciones, edición con proxies y subtítulos.
+3806¦Το πιο πλήρες δωρεάν πρόγραμμα επεξεργασίας μετά το DaVinci Resolve.¦El editor gratuito más completo después de DaVinci Resolve.
+3807¦Επαγγελματική επεξεργασία, διόρθωση χρώματος, οπτικά εφέ και επεξεργασία ήχου, με πολύ ικανή δωρεάν έκδοση.¦Edición, etalonaje, efectos visuales y posproducción de audio profesionales, con una versión gratuita muy capaz.
+3808¦Εργαλεία χρώματος επιπέδου Χόλιγουντ, δωρεάν.¦Herramientas de color de nivel Hollywood, gratis.
+3809¦Χειροκίνητη λήψη από την Blackmagic Design (με φόρμα εγγραφής). Θέλει ικανή κάρτα γραφικών.¦Descarga manual desde Blackmagic Design (con formulario de registro). Necesita una GPU capaz.
+3810¦διόρθωση χρώματος¦etalonaje
+3811¦επαγγελματικό¦profesional
+3812¦Επεξεργασία φωτογραφιών RAW¦Editor de fotos RAW
+3813¦Εφαρμογή ανοιχτού κώδικα για την οργάνωση και εμφάνιση φωτογραφιών RAW, παρόμοια με το Lightroom.¦Aplicación de código abierto para organizar y revelar fotos RAW, parecida a Lightroom.
+3814¦Μη καταστροφική επεξεργασία RAW με επαγγελματικά εργαλεία.¦Edición RAW no destructiva con herramientas profesionales.
+3815¦φωτογραφία¦fotografía
+3817¦Επεξεργαστής RAW ανοιχτού κώδικα, γνωστός για τον λεπτομερή έλεγχο demosaicing και μείωσης θορύβου.¦Revelador RAW de código abierto conocido por sus controles detallados de interpolación y reducción de ruido.
+3818¦Βγάζει τη μέγιστη λεπτομέρεια από τα αρχεία RAW.¦Saca el máximo detalle de los archivos RAW.
+3820¦Παραμετρικό 3D σχεδιαστικό ανοιχτού κώδικα για μηχανική, σχεδιασμό προϊόντων και 3D εκτύπωση.¦Modelador 3D paramétrico de código abierto para ingeniería, diseño de producto e impresión 3D.
+3821¦Δωρεάν εναλλακτική στο Fusion και στο SolidWorks.¦Una alternativa gratuita a Fusion y SolidWorks.
+3823¦μηχανική¦ingeniería
+3824¦3D εκτύπωση¦impresión 3d
+3825¦Σχεδιασμός UI & γραφιστική¦Diseño de interfaces y gráfico
+3826¦Συνεργατικό εργαλείο σχεδιασμού περιβάλλοντος και γραφικών για mock-ups, πρωτότυπα και συστήματα σχεδιασμού.¦Herramienta colaborativa de diseño de interfaces y gráfico para maquetas, prototipos y sistemas de diseño.
+3827¦Το βιομηχανικό πρότυπο για σχεδιασμό UI.¦El estándar del sector para diseñar interfaces.
+3828¦Χρειάζεται λογαριασμό Figma· το δωρεάν πακέτο έχει όρια.¦Requiere una cuenta de Figma; el plan gratuito tiene límites.
+3830¦πρωτότυπα¦prototipos
+3831¦Μεγέθυνση εικόνων με AI¦Ampliador de imágenes con IA
+3832¦Εφαρμογή ανοιχτού κώδικα που μεγεθύνει εικόνες χαμηλής ανάλυσης με μοντέλα AI, εξ ολοκλήρου στον υπολογιστή σου.¦Aplicación de código abierto que amplía imágenes de baja resolución con modelos de IA, todo en tu PC.
+3833¦Δωρεάν μεγέθυνση με AI, χωρίς internet.¦Ampliación con IA gratis y sin conexión.
+3834¦Χρειάζεται κάρτα γραφικών με υποστήριξη Vulkan.¦Necesita una tarjeta gráfica compatible con Vulkan.
+3836¦μεγέθυνση¦ampliar
+3837¦Διαχείριση IDE¦Gestor de IDE
+3838¦Εγκαθιστά και ενημερώνει IDE της JetBrains όπως IntelliJ IDEA, PyCharm, WebStorm και Rider από ένα σημείο.¦Instala y actualiza IDE de JetBrains como IntelliJ IDEA, PyCharm, WebStorm y Rider desde un solo lugar.
+3839¦Ο ευκολότερος τρόπος να μένουν ενημερωμένα τα IDE της JetBrains.¦La forma más fácil de mantener al día los IDE de JetBrains.
+3840¦Αρκετά IDE είναι επί πληρωμή· υπάρχουν εκδόσεις community και δωρεάν.¦Varios IDE son de pago; hay ediciones community y gratuitas.
+3844¦Πρόγραμμα επεξεργασίας κώδικα με AI¦Editor de código con IA
+3845¦Πρόγραμμα επεξεργασίας κώδικα βασισμένο στο VS Code με ενσωματωμένη συνομιλία AI, αλλαγές σε πολλά αρχεία και λειτουργίες agent.¦Editor de código basado en VS Code con chat de IA integrado, cambios en varios archivos y funciones de agente.
+3846¦Η γνώριμη αίσθηση του VS Code με βαθιά ενσωμάτωση AI.¦La sensación de VS Code de siempre con integración profunda de IA.
+3847¦Χρειάζεται λογαριασμό· η χρήση AI πέρα από το δωρεάν όριο πληρώνεται. Ο κώδικας που μοιράζεσαι με την AI στέλνεται στο cloud.¦Requiere una cuenta; el uso de IA más allá del cupo gratuito es de pago. El código que compartes con la IA se envía a la nube.
+3849¦Κοινοτική έκδοση του ανοιχτού κώδικα του Visual Studio Code, χωρίς την τηλεμετρία και τα σήματα της Microsoft.¦Compilación comunitaria del código abierto de Visual Studio Code, sin la telemetría ni la marca de Microsoft.
+3850¦Το VS Code χωρίς τηλεμετρία.¦VS Code sin telemetría.
+3851¦Χρησιμοποιεί το μητρώο επεκτάσεων Open VSX· λίγες επεκτάσεις μόνο της Microsoft δεν είναι διαθέσιμες.¦Usa el registro de extensiones Open VSX; algunas extensiones exclusivas de Microsoft no están disponibles.
+3852¦Πρόγραμμα επεξεργασίας κώδικα υψηλών επιδόσεων γραμμένο σε Rust, με συνεργασία σε πραγματικό χρόνο και λειτουργίες AI.¦Editor de código de alto rendimiento escrito en Rust, con colaboración en tiempo real y funciones de IA.
+3853¦Πολύ γρήγορη εκκίνηση και πληκτρολόγηση, ακόμα και σε μεγάλα έργα.¦Arranque y escritura muy rápidos, incluso en proyectos grandes.
+3854¦γρήγορο¦rápido
+3855¦συνεργασία¦colaboración
+3856¦Γρήγορο, ελαφρύ πρόγραμμα επεξεργασίας κειμένου και κώδικα με πολλαπλούς κέρσορες και ισχυρή παλέτα εντολών.¦Editor de texto y código rápido y ligero, con múltiples cursores y una potente paleta de comandos.
+3857¦Ανοίγει τεράστια αρχεία αμέσως.¦Abre archivos enormes al instante.
+3858¦Δωρεάν αξιολόγηση χωρίς χρονικό όριο· για συνεχή χρήση αναμένεται άδεια.¦Evaluación gratuita sin límite de tiempo; se espera una licencia para el uso continuado.
+3859¦Πρόγραμμα API¦Cliente de API
+3860¦Εργαλείο για δημιουργία, δοκιμή και τεκμηρίωση HTTP API, με συλλογές και περιβάλλοντα.¦Herramienta para crear, probar y documentar API HTTP, con colecciones y entornos.
+3861¦Δοκιμή API με το βιομηχανικό πρότυπο.¦Pruebas de API estándar del sector.
+3862¦Οι περισσότερες λειτουργίες χρειάζονται λογαριασμό Postman.¦La mayoría de funciones requieren una cuenta de Postman.
+3864¦Πρόγραμμα API ανοιχτού κώδικα, πρώτα εκτός σύνδεσης, που αποθηκεύει τις συλλογές ως απλά αρχεία στον φάκελο του έργου σου.¦Cliente de API de código abierto que funciona sin conexión y guarda las colecciones como archivos en la carpeta de tu proyecto.
+3865¦Λειτουργεί εκτός σύνδεσης και με Git· δεν χρειάζεται λογαριασμός.¦Funciona sin conexión y con Git; no necesita cuenta.
+3866¦Εργαλείο βάσεων δεδομένων¦Herramienta de bases de datos
+3867¦Καθολικό εργαλείο βάσεων δεδομένων για MySQL, PostgreSQL, SQLite, SQL Server και πολλές άλλες.¦Herramienta universal de bases de datos para MySQL, PostgreSQL, SQLite, SQL Server y muchas más.
+3868¦Μία εφαρμογή για σχεδόν κάθε βάση δεδομένων.¦Una aplicación para casi cualquier base de datos.
+3869¦βάση δεδομένων¦base de datos
+3871¦Ελαφρύ πρόγραμμα για MariaDB, MySQL, SQL Server, PostgreSQL και SQLite.¦Cliente ligero para MariaDB, MySQL, SQL Server, PostgreSQL y SQLite.
+3872¦Γρήγορο και απλό για την καθημερινή δουλειά με βάσεις δεδομένων.¦Rápido y sencillo para el trabajo diario con bases de datos.
+3876¦Πρόγραμμα SSH¦Cliente SSH
+3877¦Κλασικό πρόγραμμα για SSH, Telnet και σειριακή θύρα, με εργαλεία για κλειδιά SSH.¦Cliente clásico de SSH, Telnet y puerto serie, con herramientas para claves SSH.
+3878¦Μικρό και αξιόπιστο· ακόμα το πρότυπο για σειριακές κονσόλες.¦Pequeño y fiable; sigue siendo el estándar para consolas serie.
+3880¦σειριακή¦serie
+3881¦Εκσυγχρονισμένο Vim με ρυθμίσεις σε Lua, ενσωματωμένη υποστήριξη language server και πλούσιο οικοσύστημα πρόσθετων.¦Vim modernizado con configuración en Lua, soporte integrado de servidores de lenguaje y un rico ecosistema de complementos.
+3882¦Επεξεργασία με το πληκτρολόγιο που μπορεί να γίνει πλήρες IDE.¦Edición con el teclado que puede convertirse en un IDE completo.
+3884¦Γραμμή εντολών¦Shell
+3885¦Η τρέχουσα PowerShell για όλα τα λειτουργικά, εγκατεστημένη δίπλα στην Windows PowerShell 5.1 που έχουν τα Windows.¦La PowerShell multiplataforma actual, instalada junto a Windows PowerShell 5.1, que viene con Windows.
+3886¦Πιο γρήγορη, με πολλές βελτιώσεις σε σχέση με την ενσωματωμένη έκδοση.¦Más rápida, con muchas mejoras respecto a la versión integrada.
+3887¦Περιβάλλον Linux¦Entorno Linux
+3888¦Τρέχει πραγματικές διανομές Linux όπως το Ubuntu μέσα στα Windows, με πρόσβαση στα αρχεία και τα εργαλεία σου.¦Ejecuta distribuciones Linux reales como Ubuntu dentro de Windows, con acceso a tus archivos y herramientas.
+3889¦Εργαλεία Linux χωρίς εικονική μηχανή ή διπλή εκκίνηση.¦Herramientas de Linux sin máquina virtual ni arranque dual.
+3890¦Χρειάζεται ενεργοποιημένη εικονικοποίηση στο BIOS/UEFI. Μετά εγκατάστησε μια διανομή, π.χ. wsl --install -d Ubuntu.¦Necesita la virtualización activada en la BIOS/UEFI. Después instala una distribución, p. ej. wsl --install -d Ubuntu.
+3893¦Επίσημο πρόγραμμα εγκατάστασης και διαχείρισης εκδόσεων για τον μεταγλωττιστή Rust και το Cargo.¦Instalador y gestor de versiones oficial del compilador de Rust y del gestor de paquetes Cargo.
+3894¦Κρατά ενημερωμένα τα εργαλεία της Rust.¦Mantiene al día las herramientas de Rust.
+3895¦Η Rust χρειάζεται στα Windows τα Visual Studio C++ Build Tools· το rustup εξηγεί πώς να τα πάρεις.¦Rust necesita en Windows las Visual Studio C++ Build Tools; rustup explica cómo conseguirlas.
+3897¦μεταγλωττιστής¦compilador
+3898¦προγραμματισμός¦programación
+3899¦Πακέτο ανάπτυξης Java¦Kit de desarrollo de Java
+3900¦Δωρεάν έκδοση ανοιχτού κώδικα του πακέτου ανάπτυξης Java 21 LTS από το Eclipse Adoptium.¦Compilación gratuita y de código abierto del kit de desarrollo Java 21 LTS de Eclipse Adoptium.
+3901¦Αξιόπιστη έκδοση OpenJDK για ανάπτυξη σε Java.¦Una compilación de OpenJDK fiable para desarrollar en Java.
+3904¦Εφαρμογή ανοιχτού κώδικα για εκτέλεση και διαχείριση containers και Kubernetes, συμβατή με τα εργαλεία του Docker.¦Aplicación de código abierto para ejecutar y gestionar contenedores y Kubernetes, compatible con las herramientas de Docker.
+3905¦Δωρεάν εναλλακτική στο Docker Desktop για επαγγελματική χρήση.¦Una alternativa gratuita a Docker Desktop para uso profesional.
+3906¦Χρησιμοποιεί από κάτω WSL 2 ή Hyper-V.¦Usa WSL 2 o Hyper-V por debajo.
+3909¦Τοπικά μοντέλα AI¦Modelos de IA locales
+3910¦Τρέχει ανοιχτά γλωσσικά μοντέλα AI όπως Llama, Gemma και Mistral τοπικά στον υπολογιστή σου, με απλή εφαρμογή και API.¦Ejecuta modelos de lenguaje de IA abiertos como Llama, Gemma y Mistral en tu PC, con una aplicación sencilla y una API.
+3911¦Ιδιωτική AI εκτός σύνδεσης: τίποτα δεν φεύγει από τον υπολογιστή σου.¦IA privada y sin conexión: nada sale de tu PC.
+3912¦Τα μοντέλα είναι λήψεις πολλών gigabyte και χρειάζονται αρκετή RAM ή VRAM.¦Los modelos son descargas de varios gigabytes y necesitan bastante RAM o VRAM.
+3914¦τοπικό¦local
+3915¦Εφαρμογή για να βρίσκεις, να κατεβάζεις και να συνομιλείς τοπικά με ανοιχτά μοντέλα AI, με διακομιστή συμβατό με το OpenAI.¦Aplicación para descubrir, descargar y chatear con modelos de IA abiertos en local, con un servidor compatible con OpenAI.
+3916¦Ο πιο φιλικός τρόπος να δοκιμάσεις τοπικά μοντέλα AI.¦La forma más amigable de probar modelos de IA locales.
+3917¦Τα μοντέλα είναι μεγάλες λήψεις και χρειάζονται ικανό υπολογιστή.¦Los modelos son descargas grandes y necesitan un PC capaz.
+3918¦Μηχανή παιχνιδιών¦Motor de juegos
+3919¦Δωρεάν μηχανή παιχνιδιών 2D και 3D ανοιχτού κώδικα, με δική της γλώσσα σεναρίων και υποστήριξη C#.¦Motor de juegos 2D y 3D gratuito y de código abierto, con su propio lenguaje de scripts y soporte para C#.
+3920¦Ποτέ δικαιώματα ή χρεώσεις άδειας.¦Sin regalías ni cuotas de licencia, nunca.
+3921¦μηχανή παιχνιδιών¦motor de juegos
+3922¦Διαχείριση μηχανής παιχνιδιών¦Gestor de motor de juegos
+3923¦Εγκαθιστά και διαχειρίζεται εκδόσεις του Unity editor και έργα.¦Instala y gestiona versiones del editor de Unity y proyectos.
+3924¦Το σημείο εκκίνησης για ανάπτυξη με Unity.¦El punto de partida para desarrollar con Unity.
+3925¦Χρειάζεται λογαριασμό Unity· έλεγξε τους όρους άδειας της Unity για τη χρήση σου.¦Requiere una cuenta de Unity; revisa los términos de licencia de Unity para tu uso.
+3926¦Αναπαραγωγή για Plex¦Reproductor para Plex
+3927¦Εφαρμογή επιφάνειας εργασίας για τη βιβλιοθήκη Plex σου, μαζί με δωρεάν ταινίες, σειρές και ζωντανά κανάλια.¦Aplicación de escritorio para ver tu biblioteca de Plex, además de películas, series y canales en directo gratis.
+3928¦Παίζει ό,τι έχει ο διακομιστής Plex σου από την επιφάνεια εργασίας.¦Reproduce todo lo de tu servidor Plex desde el escritorio.
+3929¦Χρειάζεται λογαριασμό Plex.¦Requiere una cuenta de Plex.
+3931¦Εφαρμογή για το σαλόνι¦Aplicación para el salón
+3932¦Εφαρμογή Plex πλήρους οθόνης, φιλική στο τηλεχειριστήριο, για υπολογιστή συνδεδεμένο σε τηλεόραση.¦Aplicación de Plex a pantalla completa y fácil de usar con mando, pensada para un PC conectado a la tele.
+3933¦Κάνει έναν υπολογιστή στην τηλεόραση συσκευή Plex.¦Convierte un PC conectado a la tele en un reproductor Plex.
+3934¦τηλεόραση¦tele
+3935¦για τηλεόραση¦para la tele
+3936¦Στούντιο ζωντανής μετάδοσης¦Estudio de directos
+3937¦Εφαρμογή streaming βασισμένη στο OBS με θέματα, ειδοποιήσεις, συνομιλία και widgets για Twitch, YouTube και άλλα.¦Aplicación de streaming basada en OBS con temas, alertas, chat y widgets para Twitch, YouTube y más.
+3938¦Πιο γρήγορο στήσιμο για νέους streamers από το σκέτο OBS.¦Configuración más rápida que OBS a secas para quien empieza a emitir.
+3939¦Κάποια θέματα και λειτουργίες είναι μέρος συνδρομής.¦Algunos temas y funciones forman parte de una suscripción de pago.
+3942¦Υπηρεσία μουσικής με μεγάλο κατάλογο, προσωπικές μίξεις Flow και στίχους.¦Servicio de música en streaming con un gran catálogo, mezclas personales Flow y letras.
+3943¦Ισχυρή εναλλακτική στο Spotify.¦Una alternativa sólida a Spotify.
+3944¦Χρειάζεται λογαριασμό· το δωρεάν πακέτο έχει διαφημίσεις και όρια.¦Requiere una cuenta; el plan gratuito tiene anuncios y límites.
+3945¦Όμορφο πρόγραμμα μουσικής για τη μουσική βιβλιοθήκη του Plex, με αναπαραγωγή χωρίς κενά και έξυπνο ραδιόφωνο.¦Reproductor de música precioso para tu biblioteca musical de Plex, con reproducción sin pausas y radio inteligente.
+3946¦Ο καλύτερος τρόπος να ακούς μουσική από διακομιστή Plex.¦La mejor forma de escuchar la música guardada en un servidor Plex.
+3947¦Χρειάζεται λογαριασμό Plex· κάποιες λειτουργίες θέλουν Plex Pass.¦Requiere una cuenta de Plex; algunas funciones necesitan Plex Pass.
+3948¦Μουσική σημειογραφία¦Notación musical
+3949¦Δωρεάν πρόγραμμα σημειογραφίας για γραφή, αναπαραγωγή και εκτύπωση παρτιτούρας, με ρεαλιστικό ήχο Muse Sounds.¦Software de notación gratuito para escribir, reproducir e imprimir partituras, con reproducción realista Muse Sounds.
+3950¦Παρτιτούρες με επαγγελματική εμφάνιση, δωρεάν.¦Partituras de aspecto profesional, gratis.
+3951¦σημειογραφία¦notación
+3952¦παρτιτούρα¦partituras
+3953¦σύνθεση¦composición
+3954¦Παραγωγή μουσικής¦Producción musical
+3955¦Δωρεάν εφαρμογή παραγωγής μουσικής ανοιχτού κώδικα με piano roll, πρόγραμμα beats, synthesizers και υποστήριξη VST.¦Aplicación gratuita de producción musical de código abierto con piano roll, editor de ritmos, sintetizadores y soporte VST.
+3956¦Δωρεάν πρώτη γνωριμία με την παραγωγή μουσικής.¦Una introducción sin coste a la producción musical.
+3958¦παραγωγή¦producción
+3960¦Ψηφιακός σταθμός ήχου¦Estación de trabajo de audio digital
+3961¦Γρήγορο, ελαφρύ και πολύ παραμετροποιήσιμο DAW για ηχογράφηση, επεξεργασία και μίξη ήχου.¦DAW rápido, ligero y muy personalizable para grabar, editar y mezclar audio.
+3962¦Επαγγελματικό DAW σε πολύ δίκαιη τιμή.¦Un DAW profesional a un precio muy justo.
+3963¦Πλήρης αξιολόγηση 60 ημερών· μετά αναμένεται φθηνή άδεια.¦Evaluación completa de 60 días; después se espera una licencia económica.
+3964¦μίξη¦mezcla
+3965¦Αντιγραφή CD¦Extractor de CD
+3966¦Ακριβής αντιγραφή CD που εντοπίζει και διορθώνει σφάλματα ανάγνωσης και ελέγχει το αποτέλεσμα με το AccurateRip.¦Extractor de CD preciso que detecta y corrige errores de lectura y comprueba las copias con AccurateRip.
+3967¦Το εργαλείο αναφοράς για τέλεια αντίγραφα ασφαλείας CD.¦La herramienta de referencia para copias de CD perfectas al bit.
+3969¦αντιγραφή¦extracción
+3971¦χωρίς απώλειες¦sin pérdidas
+3972¦Εναλλαγή συσκευών ήχου¦Cambio de dispositivo de audio
+3973¦Αλλάζει ανάμεσα σε ηχεία, ακουστικά και μικρόφωνα με μια συντόμευση.¦Cambia entre altavoces, auriculares y micrófonos con un atajo.
+3974¦Ένα πλήκτρο για να περνάς από τα ακουστικά στα ηχεία.¦Una tecla para pasar de los auriculares a los altavoces.
+3975¦ακουστικά¦auriculares
+3976¦ηχεία¦altavoces
+3977¦Εικονικός μίκτης ήχου¦Mezclador de audio virtual
+3978¦Εικονικός μίκτης που συνδυάζει και δρομολογεί μικρόφωνα, εφαρμογές και εξόδους, δημοφιλής σε streamers και podcasters.¦Mezclador virtual que combina y enruta micrófonos, aplicaciones y salidas, popular entre streamers y podcasters.
+3979¦Μίξε χωριστά τον ήχο του παιχνιδιού, της μουσικής και του μικροφώνου για τα streams.¦Mezcla por separado el audio del juego, la música y el micro para los directos.
+3980¦Donationware. Εγκαθιστά προγράμματα οδήγησης ήχου και θέλει επανεκκίνηση· η δρομολόγηση θέλει λίγη εκμάθηση.¦Donationware. Instala controladores de audio y requiere reiniciar; el enrutado lleva algo de aprendizaje.
+3981¦μίκτης¦mezclador
+3982¦εικονικό καλώδιο¦cable virtual
+3983¦Πρόγραμμα εκκίνησης indie παιχνιδιών¦Lanzador de juegos indie
+3984¦Εφαρμογή για το itch.io που εγκαθιστά, ενημερώνει και ξεκινά indie παιχνίδια από τη βιβλιοθήκη σου.¦Aplicación de itch.io que instala, actualiza e inicia los juegos indie de tu biblioteca.
+3985¦Κρατά οργανωμένες και ενημερωμένες τις αγορές indie παιχνιδιών.¦Mantiene organizadas y al día tus compras de juegos indie.
+3987¦Πρόγραμμα εκκίνησης για παιχνίδια που αγόρασες στο Amazon και τα δωρεάν μηνιαία παιχνίδια του Prime.¦Lanzador para los juegos comprados en Amazon y los juegos gratis de cada mes incluidos en Prime.
+3988¦Διεκδίκησε και παίξε τίτλους του Prime Gaming.¦Consigue y juega a los títulos de Prime Gaming.
+3989¦Χρειάζεται λογαριασμό Amazon.¦Requiere una cuenta de Amazon.
+3991¦δωρεάν παιχνίδια¦juegos gratis
+3992¦Παιχνίδια από το cloud¦Juego en la nube
+3993¦Μεταδίδει παιχνίδια που έχεις στο Steam, στο Epic και σε άλλα καταστήματα από το cloud της NVIDIA, ώστε να τρέχουν και σε αδύναμους υπολογιστές.¦Transmite desde la nube de NVIDIA los juegos que tienes en Steam, Epic y otras tiendas, para que funcionen incluso en PC modestos.
+3994¦Επιδόσεις υψηλού επιπέδου χωρίς ακριβό υπολογιστή.¦Rendimiento de gama alta sin un PC de gama alta.
+3995¦Χρειάζεται λογαριασμό NVIDIA· το δωρεάν πακέτο έχει όρια διάρκειας και αναμονή. Δεν υποστηρίζεται κάθε παιχνίδι.¦Requiere una cuenta de NVIDIA; el plan gratuito tiene límites de sesión y colas. No todos los juegos son compatibles.
+3996¦παιχνίδια από το cloud¦juego en la nube
+3998¦Το επίσημο πρόγραμμα εκκίνησης για το Minecraft: Java & Bedrock Edition.¦Lanzador oficial de Minecraft: Java & Bedrock Edition.
+3999¦Ο επίσημος τρόπος να παίζεις και να ενημερώνεις το Minecraft.¦La forma oficial de jugar y actualizar Minecraft.
+4000¦Το παιχνίδι πρέπει να αγοραστεί με λογαριασμό Microsoft.¦El juego debe comprarse con una cuenta de Microsoft.
+4001¦Απομακρυσμένο παιχνίδι¦Juego remoto
+4002¦Απομακρυσμένη επιφάνεια εργασίας με ελάχιστη καθυστέρηση για παιχνίδια: παίξε τοπικά co-op παιχνίδια online με φίλους.¦Escritorio remoto de baja latencia pensado para juegos: juega en línea con amigos a juegos cooperativos locales.
+4003¦Co-op του καναπέ μέσω internet με ελάχιστη καθυστέρηση.¦Cooperativo de sofá por internet con muy poco retraso.
+4004¦Χρειάζεται λογαριασμό Parsec.¦Requiere una cuenta de Parsec.
+4005¦συνεργατικό¦cooperativo
+4006¦Μηχανή παιχνιδιών περιπέτειας¦Motor de aventuras gráficas
+4007¦Τρέχει κλασικά παιχνίδια περιπέτειας point-and-click, όπως Monkey Island και Broken Sword, από τα αρχικά τους αρχεία.¦Ejecuta aventuras gráficas clásicas como Monkey Island y Broken Sword a partir de sus archivos originales.
+4008¦Εκατοντάδες κλασικές περιπέτειες στα σύγχρονα Windows.¦Cientos de aventuras clásicas en el Windows de hoy.
+4009¦Χρειάζεσαι τα αρχικά αρχεία του παιχνιδιού ή τα δωρεάν παιχνίδια του scummvm.org.¦Necesitas los archivos originales del juego o los juegos gratuitos que ofrece scummvm.org.
+4010¦περιπέτεια¦aventura
+4012¦Εξομοιωτής DOS¦Emulador de DOS
+4013¦Εκσυγχρονισμένο DOSBox για παλιά παιχνίδια DOS, με καλύτερο ήχο, shaders και λογικές προεπιλογές.¦DOSBox modernizado para jugar a juegos antiguos de DOS, con mejor sonido, shaders y valores predeterminados sensatos.
+4014¦Ο ευκολότερος τρόπος να τρέξουν καλά τα κλασικά του DOS.¦La forma más fácil de que los clásicos de DOS funcionen bien.
+4016¦παιχνίδια pc¦juegos de pc
+4017¦Εξομοιωτής Game Boy Advance¦Emulador de Game Boy Advance
+4018¦Γρήγορος, ακριβής εξομοιωτής για Game Boy Advance, Game Boy και Game Boy Color.¦Emulador rápido y preciso de Game Boy Advance, Game Boy y Game Boy Color.
+4019¦Ο πιο ακριβής εξομοιωτής GBA, και ελαφρύς.¦El emulador de GBA más preciso, y ligero.
+4020¦Χρησιμοποίησε μόνο παιχνίδια που έχεις.¦Usa solo juegos que tengas.
+4023¦Γραφικό περιβάλλον εξομοιωτών¦Interfaz para emuladores
+4024¦Περιβάλλον φιλικό στο χειριστήριο που φέρνει όλους τους εξομοιωτές και τις συλλογές σου σε ένα μενού σαν κονσόλας.¦Interfaz pensada para mando que reúne todos tus emuladores y colecciones en un menú estilo consola.
+4025¦Κάνει έναν υπολογιστή ρετρό κονσόλα για το σαλόνι.¦Convierte un PC en una consola retro para el salón.
+4026¦Μόνο περιβάλλον: εγκατάστησε ξεχωριστά τους εξομοιωτές που θέλεις.¦Solo es la interfaz: instala aparte los emuladores que quieras.
+4027¦περιβάλλον¦interfaz
+4028¦Διαχείριση βιβλιογραφίας¦Gestor de referencias
+4029¦Συλλέγει, οργανώνει και παραθέτει ερευνητικές πηγές, με πρόγραμμα ανάγνωσης PDF, σημειώσεις και πρόσθετα για Word/LibreOffice.¦Recopila, organiza y cita fuentes de investigación, con lector de PDF, anotaciones y complementos para Word/LibreOffice.
+4030¦Απαραίτητο για φοιτητές και ερευνητές.¦Imprescindible para estudiantes e investigadores.
+4031¦Επεξεργασία EPUB¦Editor de EPUB
+4032¦Πρόγραμμα ανοιχτού κώδικα για δημιουργία και διόρθωση e-book EPUB, σε προβολή κώδικα ή WYSIWYG.¦Editor de código abierto para crear y arreglar libros electrónicos EPUB, en vista de código o WYSIWYG.
+4033¦Το καθιερωμένο εργαλείο για καθαρά αρχεία EPUB.¦La herramienta de referencia para crear EPUB limpios.
+4035¦Προβολή εγγράφων¦Visor de documentos
+4036¦Καθολική προβολή εγγράφων για PDF, EPUB, κόμικ και άλλα, με ισχυρά εργαλεία σχολιασμού.¦Visor universal de PDF, EPUB, cómics y más, con potentes herramientas de anotación.
+4037¦Μία προβολή για σχεδόν κάθε μορφή εγγράφου.¦Un visor para casi cualquier formato de documento.
+4038¦σχόλια¦anotaciones
+4039¦Πρόγραμμα Soulseek¦Cliente de Soulseek
+4040¦Πρόγραμμα ανοιχτού κώδικα για το δίκτυο Soulseek, που χρησιμοποιείται κυρίως για κοινή χρήση και εύρεση σπάνιας μουσικής.¦Cliente de código abierto para la red Soulseek, usada sobre todo para compartir y encontrar música difícil de conseguir.
+4041¦Ιδανικό για ηχογραφήσεις που δύσκολα βρίσκεις.¦Ideal para grabaciones difíciles de encontrar.
+4042¦Μοιράσου μόνο ό,τι έχεις δικαίωμα να μοιραστείς.¦Comparte solo lo que tengas derecho a compartir.
+4044¦Αφαίρεση προγραμμάτων οδήγησης γραφικών¦Eliminador de controladores gráficos
+4045¦Αφαιρεί εντελώς τα προγράμματα οδήγησης γραφικών NVIDIA, AMD και Intel και ό,τι έμεινε από αυτά, πριν από καθαρή επανεγκατάσταση.¦Elimina por completo los controladores gráficos de NVIDIA, AMD e Intel y sus restos, antes de una reinstalación limpia.
+4046¦Η καθιερωμένη λύση για προβλήματα με προγράμματα οδήγησης γραφικών.¦La solución habitual para problemas con controladores gráficos.
+4047¦Εργαλείο για ειδικούς. Δημιούργησε σημείο επαναφοράς, αποσυνδέσου από το internet και τρέξε το σε Ασφαλή λειτουργία, όπως εξηγεί ο οδηγός του.¦Herramienta para expertos. Crea un punto de restauración, desconéctate de internet y ejecútala en Modo seguro, como explica su guía.
+4050¦Προσαρμογή προγραμμάτων οδήγησης NVIDIA¦Personalizador de controladores NVIDIA
+4051¦Φτιάχνει προσαρμοσμένη εγκατάσταση προγράμματος οδήγησης NVIDIA μόνο με τα μέρη που διαλέγεις, χωρίς τηλεμετρία και επιπλέον.¦Crea una instalación personalizada del controlador de NVIDIA solo con las partes que elijas, sin telemetría ni extras.
+4052¦Ελαφρύτερα προγράμματα οδήγησης NVIDIA χωρίς περιττά κομμάτια.¦Controladores de NVIDIA más ligeros sin componentes innecesarios.
+4053¦Μόνο για κάρτες γραφικών NVIDIA.¦Solo para tarjetas gráficas NVIDIA.
+4054¦Πακέτο codecs¦Paquete de códecs
+4055¦Πακέτο codecs ήχου και βίντεο, μαζί με το MPC-HC, ώστε οι περισσότερες μορφές πολυμέσων να παίζουν στις εφαρμογές των Windows.¦Paquete de códecs de audio y vídeo, más MPC-HC, para que la mayoría de formatos se reproduzcan en las aplicaciones de Windows.
+4056¦Λύνει το «δεν μπορεί να αναπαραχθεί αυτό το αρχείο» σε πολλές εφαρμογές μαζί.¦Soluciona el «no se puede reproducir este archivo» en muchas aplicaciones a la vez.
+4057¦Διάβασε κάθε οθόνη του προγράμματος εγκατάστασης: προσφέρει πολλές επιλογές. Δεν χρειάζεται αν χρησιμοποιείς μόνο VLC ή mpv.¦Lee cada pantalla del instalador: ofrece muchas opciones. No hace falta si solo usas VLC o mpv.
+4058¦codecs¦códecs
+4060¦Περιβάλλον εκτέλεσης Java¦Entorno de ejecución de Java
+4061¦Δωρεάν περιβάλλον εκτέλεσης Java 21 για προγράμματα Java, όπως κάποια εργαλεία, παιχνίδια και προγράμματα εγκατάστασης mods για το Minecraft.¦Entorno de ejecución de Java 21 gratuito para programas Java, como algunas herramientas, juegos e instaladores de mods de Minecraft.
+4062¦Αξιόπιστη, δωρεάν Java χωρίς τους περιορισμούς άδειας της Oracle.¦Un Java fiable y gratuito sin las restricciones de licencia de Oracle.
+4063¦Περιβάλλον εκτέλεσης εφαρμογών¦Entorno de ejecución de aplicaciones
+4064¦Περιβάλλον εκτέλεσης που χρειάζονται πολλές σύγχρονες εφαρμογές των Windows για να δείχνουν περιεχόμενο ιστού.¦Entorno de ejecución que muchas aplicaciones modernas de Windows necesitan para mostrar contenido web.
+4065¦Διορθώνει εφαρμογές που δεν ξεκινούν επειδή λείπει το WebView2.¦Arregla aplicaciones que no arrancan porque falta WebView2.
+4066¦Περιλαμβάνεται ήδη στα Windows 11· χρήσιμο κυρίως στα Windows 10.¦Ya viene con Windows 11; útil sobre todo en Windows 10.
+4069¦Παλαιότερο περιβάλλον C++ της Microsoft που ακόμα χρειάζονται κάποια παιχνίδια και προγράμματα από το 2014 περίπου.¦Entorno de ejecución de C++ antiguo de Microsoft que todavía necesitan algunos juegos y programas de hacia 2014.
+4070¦Διορθώνει σφάλματα «λείπει το MSVCR120.dll».¦Soluciona los errores de «falta MSVCR120.dll».
+3417¦μενού έναρξη¦menú inicio
+4011¦περιπέτεια point-and-click¦aventura gráfica

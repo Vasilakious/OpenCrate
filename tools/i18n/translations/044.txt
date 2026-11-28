@@ -1,0 +1,32 @@
+4072¦Ταξινόμηση εφαρμογών κατά¦Ordenar aplicaciones por
+4073¦Αντιστροφή σειράς¦Invertir el orden
+4074¦Φίλτρα¦Filtros
+4075¦Ταξινόμηση¦Ordenar
+4076¦Πιο δημοφιλή¦Más populares
+4077¦Λήψεις Chocolatey¦Descargas de Chocolatey
+4078¦Όνομα¦Nombre
+4079¦Εκδότης¦Editor
+4080¦Κατηγορία¦Categoría
+4081¦Υψηλά → χαμηλά¦De mayor a menor
+4082¦Τιμή & άδεια¦Precio y licencia
+4083¦Δωρεάν¦Gratis
+4084¦Δωρεάν, με επί πληρωμή επιπλέον¦Gratis, con extras de pago
+4085¦Επί πληρωμή ή δοκιμαστικό¦De pago o de prueba
+4086¦Τρόπος εγκατάστασης¦Cómo se instala
+4087¦Εγκατάσταση με ένα κλικ¦Instalación con un clic
+4088¦Εμφάνιση¦Mostrar
+4089¦Χωρίς λογαριασμό¦Sin cuenta
+4090¦Απόκρυψη εφαρμογών που υπάρχουν ήδη σε αυτόν τον υπολογιστή¦Ocultar las aplicaciones que ya están en este PC
+4091¦Απόκρυψη εφαρμογών με σημείωση προσοχής¦Ocultar las aplicaciones con una nota de precaución
+4092¦Και οι κατηγορίες επάνω φιλτράρουν: διάλεξε μία ή περισσότερες, ή¦Las categorías de arriba también filtran: elige una o varias, o
+4093¦. Τα στοιχεία άδειας είναι ενδεικτικά· έλεγξε τους όρους κάθε εκδότη.¦. Los datos de licencia son orientativos; revisa las condiciones de cada editor.
+4094¦Επαναφορά φίλτρων¦Restablecer filtros
+4095¦Τέλος¦Listo
+4096¦Χαμηλά → υψηλά¦De menor a mayor
+4097¦Λήψεις Chocolatey (ενεργοποίησέ τες στις Ρυθμίσεις)¦Descargas de Chocolatey (actívalas en Ajustes)
+4098¦Κανένα εργαλείο δεν ταιριάζει με αυτά τα φίλτρα¦Ninguna herramienta coincide con estos filtros
+4099¦Απενεργοποίησε ένα φίλτρο, διάλεξε περισσότερες κατηγορίες ή καθάρισε την αναζήτηση.¦Desactiva un filtro, elige más categorías o borra la búsqueda.
+4100¦Άνοιγμα της σελίδας του {1}¦Abrir la página del proyecto {1}
+4101¦{0} εφαρμογές · {1} πρόσθετα προγράμματος περιήγησης · {2} μοναδικά ID · {3} μη έγκυρες κατηγορίες εφαρμογών · {4} μη έγκυρα URL εφαρμογών · {5} μη έγκυρα πρόσθετα · {6} χωρίς κατηγορία προγράμματος περιήγησης · {7} χαλασμένοι σύνδεσμοι συνοδευτικών · {8} άγνωστοι κάτοχοι προτάσεων · {9} μη έγκυροι πόροι · {10} χωρίς δημοτικότητα/άδεια.¦{0} aplicaciones · {1} complementos de navegador · {2} ID únicos · {3} categorías de aplicación no válidas · {4} URL de aplicación no válidas · {5} complementos no válidos · {6} sin categoría de navegador · {7} enlaces de complementos rotos · {8} propietarios de recomendaciones desconocidos · {9} recursos no válidos · {10} sin popularidad/licencia.
+4102¦· 1 φίλτρο ενεργό¦· 1 filtro activo
+4103¦· {0} φίλτρα ενεργά¦· {0} filtros activos

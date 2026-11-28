@@ -1,4 +1,4 @@
-# OpenCrate 1.5.8 — Quick Start
+# OpenCrate 1.5.9 — Quick Start
 
 Welcome to OpenCrate!
 
@@ -27,10 +27,10 @@ Choose one of the Windows x64 installers:
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.5.8, the expected filenames are:
+For version 1.5.9, the expected filenames are:
 
-- `OpenCrate-1.5.8-x64.exe`
-- `OpenCrate-1.5.8-x64.msi`
+- `OpenCrate-1.5.9-x64.exe`
+- `OpenCrate-1.5.9-x64.msi`
 
 ### Installation steps
 
@@ -78,6 +78,10 @@ OpenCrate does not distribute console BIOS, firmware, encryption keys or game fi
 ## 5. Installation plans
 
 When you select a supported application, it can be added to your installation plan.
+
+Click an app's icon in the installation list to open its card in focus view and look it over again, without removing it from the list.
+
+Next to the search box, **Sort** orders the catalogue: most popular, Chocolatey downloads, name, publisher or category. The arrow button reverses it. **Filters** narrow the list by price and licence, install method, account requirements and what is already installed; they work together with the categories.
 
 Use the plan to:
 
@@ -409,4 +413,4 @@ Do not post passwords, license keys, private files or personal information.
 
 ---
 
-**OpenCrate 1.5.8 — Discover, install and maintain your Windows software in one place.**
+**OpenCrate 1.5.9 — Discover, install and maintain your Windows software in one place.**

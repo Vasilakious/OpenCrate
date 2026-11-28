@@ -289,7 +289,8 @@ function loadStore() {
     store.historyGroups = Array.isArray(loaded.historyGroups)
       ? loaded.historyGroups
         .filter((group) => isPlainObject(group) && typeof group.id === 'string' && group.id)
-        .map((group) => ({ ...group, name: String(group.name || 'OpenCrate installs').slice(0, 80), items: Array.isArray(group.items) ? group.items.filter(isPlainObject) : [] }))
+        .map((group) => ({ ...group, name: String(group.name || 'OpenCrate installs').slice(0, 80), items: Array.isArray(group.items) ? group.items.filter(isPlainObject).slice(0, 500) : [] }))
+        .slice(0, 200)
       : [];
     store.debloatState = isPlainObject(loaded.debloatState) ? loaded.debloatState : {};
     store.versionHistory = isPlainObject(loaded.versionHistory) ? loaded.versionHistory : {};
@@ -640,7 +641,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.5.8 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.5.9 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -717,7 +718,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.8 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.9 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -863,6 +864,8 @@ function ensureWindows() {
   if (process.platform !== 'win32') throw new Error('This feature is currently available on Windows only.');
 }
 
+const HISTORY_GROUP_LIMIT = 200;
+const HISTORY_ITEMS_PER_GROUP = 500;
 function recordInstallation({ groupId, groupName, item, installPath, result, installedVersion = null, source = 'winget' }) {
   let group = store.historyGroups.find((entry) => entry.id === groupId);
   if (!group) {
@@ -890,6 +893,10 @@ function recordInstallation({ groupId, groupName, item, installPath, result, ins
     message: result.message ? String(result.message).slice(0, 2000) : null
   });
   group.updatedAt = new Date().toISOString();
+  // Keep the settings file (and the memory it takes) bounded on PCs that run OpenCrate for
+  // years, including background auto-updates: newest 200 groups, newest 500 items each.
+  if (group.items.length > HISTORY_ITEMS_PER_GROUP) group.items.length = HISTORY_ITEMS_PER_GROUP;
+  if (store.historyGroups.length > HISTORY_GROUP_LIMIT) store.historyGroups.length = HISTORY_GROUP_LIMIT;
   // The installer has already run at this point; a history write failure
   // (disk full, locked file) must not be reported as a failed installation.
   try { saveStore(); }
@@ -1143,6 +1150,53 @@ function parseWingetTable(output) {
 }
 
 function normalizeInstalledName(value) { return String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+// Looser key for matching a Windows program to a catalogue app: "WinDirStat 1.1.2", "WinRAR 7.23 (64-bit)"
+// and "Mozilla Firefox (x64 en-US)" become "windirstat", "winrar" and "firefox" (publisher prefix dropped).
+const MATCH_NOISE_WORDS = new Set(['x64', 'x86', 'amd64', 'arm64', 'win64', 'win32', 'bit', 'version', 'en', 'us', 'release']);
+function catalogMatchKey(name) {
+  const tokens = String(name || '').toLowerCase().replace(/\(.*?\)|\[.*?\]/g, ' ').replace(/\+\+/g, 'pp').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
+  return tokens.filter((t, i) => !MATCH_NOISE_WORDS.has(t) && !(i > 0 && /^v?\d+$/.test(t))).join(' ');
+}
+function catalogMatchKeys(name, publisher = '') {
+  const key = catalogMatchKey(name);
+  const keys = key ? [key] : [];
+  const pub = catalogMatchKey(publisher).split(' ')[0];
+  if (pub && pub.length >= 3 && key.startsWith(`${pub} `)) keys.push(key.slice(pub.length + 1));
+  return keys;
+}
+// Catalogue apps by match key; keys shared by two apps are ambiguous and never used.
+function buildCatalogNameIndex(apps) {
+  const index = new Map();
+  for (const app of apps || []) {
+    for (const key of new Set([catalogMatchKey(app.name), ...(Array.isArray(app.matchNames) ? app.matchNames.map(catalogMatchKey) : [])])) {
+      if (!key || key.length < 3) continue;
+      index.set(key, index.has(key) && index.get(key) !== app.id ? null : app.id);
+    }
+  }
+  return index;
+}
+function catalogIdForInstalled(item, index) {
+  for (const key of catalogMatchKeys(item.name, item.publisher)) { const id = index.get(key); if (id) return id; }
+  return null;
+}
+// Start-menu shortcuts point either at a file path, at a Known Folder GUID + relative path, or at a Store app.
+const KNOWN_FOLDER_GUIDS = {
+  '{6D809377-6AF0-444B-8957-A3773F02200E}': () => process.env.ProgramW6432 || process.env.ProgramFiles,
+  '{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}': () => process.env['ProgramFiles(x86)'],
+  '{905E63B6-C1BF-494E-B29C-65B732D3D21A}': () => process.env.ProgramFiles,
+  '{F1B32785-6FBA-4FCF-9D55-7B8E7F157091}': () => process.env.LOCALAPPDATA,
+  '{3EB685DB-65F9-4CF6-A03A-E3EF65729F3D}': () => process.env.APPDATA,
+  '{62AB5D82-FDC1-4DC3-A9DD-070D1D495D97}': () => process.env.ProgramData,
+  '{5CD7AEE2-2219-4A67-B85D-6C9CE15660CB}': () => process.env.LOCALAPPDATA && path.win32.join(process.env.LOCALAPPDATA, 'Programs')
+};
+function startAppTargetPath(appId) {
+  const value = String(appId || '');
+  if (/^[a-z]:\\/i.test(value)) return value;
+  const m = value.match(/^(\{[0-9A-F-]{36}\})\\(.+)$/i);
+  if (!m) return null;
+  const base = KNOWN_FOLDER_GUIDS[m[1].toUpperCase()]?.();
+  return base ? path.win32.join(base, m[2]) : null;
+}
 function splitWindowsArgumentString(value) {
   const result = [];
   let token = '';
@@ -1285,6 +1339,24 @@ function matchStartApp(entry, startApps, installLocation = '') {
     if (score > bestScore) { best = app; bestScore = score; }
   }
   return bestScore >= 50 ? best : null;
+}
+// Portable copies have no uninstall entry; a Start-menu shortcut whose program file exists still shows them.
+function startMenuOnlyEntries(found, index, exists = (p) => { try { return fs.existsSync(p); } catch { return false; } }, startApps = lastStartApps.items) {
+  const have = new Set(found.map((x) => x.catalogId).filter(Boolean));
+  const out = [];
+  for (const start of startApps || []) {
+    if (NOT_THE_APP.test(start.name)) continue;
+    const id = index.get(catalogMatchKey(start.name));
+    if (!id || have.has(id)) continue;
+    const target = startAppTargetPath(start.appId);
+    if (!target || !/\.exe$/i.test(target) || !exists(target)) continue;
+    const app = catalog.apps.find((a) => a.id === id);
+    if (!app) continue;
+    have.add(id);
+    const key = `L${lastLaunchTargets.size + 1}`; lastLaunchTargets.set(key, { appId: start.appId, name: start.name });
+    out.push({ name: start.name, version: 'Unknown', publisher: app.publisher || '', id: null, source: 'Start menu', startMenuOnly: true, installLocation: path.win32.dirname(target), catalogId: id, catalogName: app.name, launchKey: key, launchName: start.name });
+  }
+  return out;
 }
 function installedExtras(item, installLocation) {
   const out = {};
@@ -1520,8 +1592,12 @@ async function scanWinget(mode) {
   }
   for (const item of items) if (item.id) lastKnownPackageIds.add(item.id.toLowerCase());
   if (mode === 'installed') lastLaunchTargets.clear();
+  const catalogNameIndex = buildCatalogNameIndex(catalog.apps);
   const enriched = items.map((item) => {
-    const match = catalog.apps.find((appItem) => appItem.installId && item.id && appItem.installId.toLowerCase() === item.id.toLowerCase());
+    const byId = catalog.apps.find((appItem) => appItem.installId && item.id && appItem.installId.toLowerCase() === item.id.toLowerCase());
+    // Older or differently named copies (no WinGet ID, version in the name, publisher prefix) match by name key.
+    const byNameId = !byId && !item.catalogId ? catalogIdForInstalled(item, catalogNameIndex) : null;
+    const match = byId || (byNameId ? catalog.apps.find((a) => a.id === byNameId) : null);
     const recordedPath = item.id ? getRecordedInstallPath(item.id) : null;
     const pathCandidates = [item.installLocation, recordedPath].filter((value) => typeof value === 'string' && value.trim());
     const existingPath = pathCandidates.find((value) => { try { return fs.existsSync(value); } catch { return false; } }) || null;
@@ -1536,6 +1612,7 @@ async function scanWinget(mode) {
       ...(mode === 'installed' ? installedExtras(item, reportedPath) : {})
     };
   });
+  if (mode === 'installed') enriched.push(...startMenuOnlyEntries(enriched, catalogNameIndex));
   const message = mode === 'installed'
     ? `${enriched.length} installed application(s) found (WinGet matches and Windows uninstall registry).${compatibilityFallback ? ' Used a compatibility command because this WinGet version rejected one of the optional list switches.' : ''}${!result.ok ? ' WinGet could not provide the full package list; some registry-only entries may not have WinGet update or repair actions.' : ''}${registryMessage ? ` Registry fallback: ${registryMessage}` : ''}`
     : `${enriched.length} update(s) available according to WinGet.`;
@@ -1547,7 +1624,10 @@ function validGroupId(groupId) {
 }
 
 function powershellLiteral(value) {
-  return `'${String(value).replace(/'/g, "''")}'`;
+  // PowerShell also accepts the typographic quotes ‘ ’ ‚ ‛ as single quotes, so a program name
+  // such as "Bob’s Tool" could otherwise close the literal early. Each one is doubled, and
+  // NUL characters (which can truncate a command line) are dropped.
+  return `'${String(value).replace(/\u0000/g, '').replace(/['\u2018\u2019\u201A\u201B]/g, '$&$&')}'`;
 }
 
 function checkHttpsUrl(urlString, redirects = 0, method = 'HEAD') {
@@ -1607,7 +1687,7 @@ handleIpc('app:repair', async () => {
   checks.push(repairCheck('Integrity manifest format', manifestFormatOk, manifestFormatOk ? `SHA-256 manifest for OpenCrate ${manifest.version}.` : 'Manifest version, algorithm or file map is invalid. Extract a fresh release ZIP.'));
   const checkedFiles = { ...(manifest?.files || {}) };
   if (!app.isPackaged) Object.assign(checkedFiles, manifest?.sourceFiles || {});
-  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../build/installer.nsh', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE'];
+  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../build/installer.nsh', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE', '../scripts/ci-build.ps1', '../scripts/verify-signatures.ps1', '../scripts/build-signed.ps1', '../scripts/make-winget-manifest.js', '../docs/WINDOWS-TRUST.md', '../docs/RELEASE-NOTES-TEMPLATE.md'];
   const missingManifestEntries = expectedRuntimeFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(checkedFiles, relative));
   const missingSourceManifestEntries = !app.isPackaged ? expectedSourceFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(manifest?.sourceFiles || {}, relative)) : [];
   checks.push(repairCheck('Integrity coverage', missingManifestEntries.length === 0 && missingSourceManifestEntries.length === 0, [...missingManifestEntries, ...missingSourceManifestEntries].length ? `Files are not covered by the manifest: ${[...missingManifestEntries, ...missingSourceManifestEntries].join(', ')}.` : `${expectedRuntimeFiles.length} runtime files${app.isPackaged ? '' : ` and ${expectedSourceFiles.length} source support files`} are covered by SHA-256 checks.`));
@@ -1652,14 +1732,16 @@ handleIpc('app:repair', async () => {
     const missingTargets = Object.values(localCatalog.recommendations || {}).flat().filter((pick) => pick.type === 'app' && pick.target && !appIds.has(pick.target)).length;
     const unknownRecommendationOwners = Object.keys(localCatalog.recommendations || {}).filter((id) => !appIds.has(id)).length;
     const invalidResources = (localCatalog.resources || []).filter((item) => { try { return new URL(item.url).protocol !== 'https:'; } catch { return true; } }).length;
-    const catalogOk = uniqueOk && invalidCategories === 0 && invalidWebsites === 0 && invalidBrowserExtensions === 0 && missingBrowserCategory === 0 && missingTargets === 0 && unknownRecommendationOwners === 0 && invalidResources === 0;
-    checks.push(repairCheck('Catalog data', catalogOk, `${ids.length} apps · ${browserExtensions.length} browser plugins · ${allIds.size} unique IDs · ${invalidCategories} invalid app categories · ${invalidWebsites} invalid app URLs · ${invalidBrowserExtensions} invalid browser-plugin entries · ${missingBrowserCategory} missing browser category · ${missingTargets} broken companion targets · ${unknownRecommendationOwners} unknown recommendation owners · ${invalidResources} invalid resources.`));
+    const LICENSES = new Set(['open-source', 'free', 'freemium', 'paid']);
+    const invalidRanks = [...(localCatalog.apps || []), ...browserExtensions].filter((item) => !Number.isInteger(item.popularity) || item.popularity < 0 || item.popularity > 100 || !LICENSES.has(item.license)).length;
+    const catalogOk = invalidRanks === 0 && uniqueOk && invalidCategories === 0 && invalidWebsites === 0 && invalidBrowserExtensions === 0 && missingBrowserCategory === 0 && missingTargets === 0 && unknownRecommendationOwners === 0 && invalidResources === 0;
+    checks.push(repairCheck('Catalog data', catalogOk, `${ids.length} apps · ${browserExtensions.length} browser plugins · ${allIds.size} unique IDs · ${invalidCategories} invalid app categories · ${invalidWebsites} invalid app URLs · ${invalidBrowserExtensions} invalid browser-plugin entries · ${missingBrowserCategory} missing browser category · ${missingTargets} broken companion targets · ${unknownRecommendationOwners} unknown recommendation owners · ${invalidResources} invalid resources · ${invalidRanks} missing popularity/licence entries.`));
   } catch (error) { checks.push(repairCheck('Catalog data', false, error.message)); }
   try {
     const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
     const foundIds = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
     const duplicates = foundIds.filter((id, index) => foundIds.indexOf(id) !== index);
-    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'experience-select', 'download-counts-toggle', 'app-update-mode', 'app-update-install', 'experience-backdrop', 'leftovers-dialog', 'extension-dialog', 'focus-overlay', 'reinstall-dialog', 'fix-broken', 'broken-dialog', 'monkey-toggle', 'auto-clean-trigger', 'cleanup-due', 'close-action-select', 'auto-groups', 'auto-group-new', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs'];
+    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'experience-select', 'download-counts-toggle', 'app-update-mode', 'app-update-install', 'experience-backdrop', 'leftovers-dialog', 'extension-dialog', 'focus-overlay', 'reinstall-dialog', 'fix-broken', 'broken-dialog', 'monkey-toggle', 'auto-clean-trigger', 'cleanup-due', 'close-action-select', 'auto-groups', 'auto-group-new', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs', 'sort-select', 'sort-direction', 'filters-toggle', 'filters-pop', 'filters-reset'];
     const missing = required.filter((id) => !foundIds.includes(id));
     checks.push(repairCheck('Interface wiring', duplicates.length === 0 && missing.length === 0, `${duplicates.length} duplicate HTML ID(s) · ${missing.length} required control(s) missing${missing.length ? `: ${missing.join(', ')}` : ''}.`));
   } catch (error) { checks.push(repairCheck('Interface wiring', false, error.message)); }
@@ -1680,6 +1762,15 @@ handleIpc('app:repair', async () => {
   if (process.platform === 'win32') {
     const wingetResult = await runProcess('winget.exe', ['--version'], { timeout: 15000 });
     checks.push(repairCheck('Windows Package Manager', wingetResult.ok, wingetResult.ok ? `WinGet ${(wingetResult.output || '').trim().split(/\r?\n/)[0]} is available.` : 'WinGet is unavailable. Install or repair Microsoft App Installer from Microsoft Store.', 'warning'));
+    if (app.isPackaged) {
+      // Informational unless the signature is broken (which would mean the file was altered).
+      const sig = await readAuthenticode(process.execPath);
+      const who = signerCommonName(sig.subject);
+      if (sig.status === 'Valid') checks.push(repairCheck('Code signature', true, `OpenCrate.exe is signed by ${who}${sig.timestamped ? ' (timestamped)' : ''}.`));
+      else if (sig.status === 'NotSigned') checks.push(repairCheck('Code signature', true, 'This build is not code-signed, so Windows SmartScreen may warn when the installer is first downloaded. The file checks above still confirm nothing was altered.'));
+      else if (sig.status === 'HashMismatch' || sig.status === 'NotTrusted') checks.push(repairCheck('Code signature', false, `The signature of OpenCrate.exe is ${sig.status}. The file may have been altered — reinstall OpenCrate from the official GitHub releases page.`));
+      else checks.push(repairCheck('Code signature', true, `Signature status: ${sig.status}.`));
+    }
   } else checks.push(repairCheck('Windows support', false, `OpenCrate installation features require Windows; detected ${process.platform}.`, 'warning'));
   if (!app.isPackaged) {
     const root = projectRootForRepair();
@@ -3699,9 +3790,17 @@ handleIpc('app:update-download', async () => {
       const message = 'The downloaded installer did not match the fingerprint published on GitHub, so it was deleted and nothing was installed.';
       sendUpdateState({ phase: 'error', message }); return { ok: false, message };
     }
+    // Signed releases (1.5.9+): once this copy of OpenCrate is code-signed, an update must be signed
+    // by the same publisher. A copy that is not signed yet accepts signed and unsigned updates.
+    sendUpdateState({ phase: 'verifying', received, message: 'Checking the publisher signature…' });
+    const signatureCheck = await checkUpdateSignature(partPath);
+    if (!signatureCheck.ok) {
+      try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ }
+      sendUpdateState({ phase: 'error', message: signatureCheck.message }); return { ok: false, message: signatureCheck.message };
+    }
     for (const name of fs.readdirSync(dir)) if (name !== path.basename(partPath)) { try { fs.rmSync(path.join(dir, name), { force: true }); } catch { /* ignore */ } }
     fs.renameSync(partPath, finalPath);
-    store.pendingAppUpdate = { version: release.version, file: finalPath, sha256: digest, kind, verified: true, source: expected.source, downloadedAt: new Date().toISOString() };
+    store.pendingAppUpdate = { version: release.version, file: finalPath, sha256: digest, kind, verified: true, source: expected.source, signer: signatureCheck.update?.subject || null, downloadedAt: new Date().toISOString() };
     saveStore();
     sendUpdateState({ phase: 'ready', received, message: '' });
     return { ok: true, ready: true, version: release.version, verifiedBy: expected.source };
@@ -3716,6 +3815,43 @@ handleIpc('app:update-download', async () => {
 // program: no console), detached, as OpenCrate quits. The installer waits for OpenCrate to
 // close by itself in update mode, shows its progress, and reopens OpenCrate when it is done.
 const UPDATE_LOG_FILE = 'update-log.txt';
+// ---- Authenticode (code-signing) checks (1.5.9) ----
+const authenticodeCache = new Map();
+async function readAuthenticode(file) {
+  if (process.platform !== 'win32') return { status: 'Unsupported', subject: '', thumbprint: '' };
+  const key = `${file}|${(() => { try { return fs.statSync(file).mtimeMs; } catch { return 0; } })()}`;
+  if (authenticodeCache.has(key)) return authenticodeCache.get(key);
+  const script = `$ErrorActionPreference='Stop'
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+$s = Get-AuthenticodeSignature -LiteralPath ${powershellLiteral(file)}
+$c = $s.SignerCertificate
+$o = [pscustomobject]@{ status = [string]$s.Status; subject = $(if ($c) { [string]$c.Subject } else { '' }); thumbprint = $(if ($c) { [string]$c.Thumbprint } else { '' }); issuer = $(if ($c) { [string]$c.Issuer } else { '' }); timestamped = [bool]$s.TimeStamperCertificate }
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + (ConvertTo-Json -InputObject $o -Compress))`;
+  let out = { status: 'Unknown', subject: '', thumbprint: '' };
+  try {
+    const result = await runPowerShell(script, 60000, 64 * 1024);
+    const decoded = result.ok ? extractPowerShellJson(result) : null;
+    if (decoded?.ok && decoded.value) out = { status: String(decoded.value.status || 'Unknown'), subject: String(decoded.value.subject || ''), thumbprint: String(decoded.value.thumbprint || ''), issuer: String(decoded.value.issuer || ''), timestamped: Boolean(decoded.value.timestamped) };
+  } catch { /* keep Unknown */ }
+  // Unknown results (PowerShell busy, timed out) are not cached so a later check can succeed;
+  // the cache only ever holds a handful of files.
+  if (out.status !== 'Unknown') { if (authenticodeCache.size >= 16) authenticodeCache.delete(authenticodeCache.keys().next().value); authenticodeCache.set(key, out); }
+  return out;
+}
+function signerCommonName(subject) { const m = /(?:^|,\s*)CN=(?:"((?:[^"]|"")*)"|([^,]+))/.exec(String(subject || '')); return m ? (m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]).trim() : ''; }
+// Decides whether a downloaded update may be installed, based on how the running copy is signed.
+function evaluateUpdateSignature(current, update) {
+  const currentSigned = current?.status === 'Valid' && Boolean(signerCommonName(current.subject));
+  if (!currentSigned) return { ok: true, note: update?.status === 'Valid' ? `Update signed by ${signerCommonName(update.subject)}.` : 'This copy and the update are not code-signed; the SHA-256 fingerprint check protects it.' };
+  if (update?.status !== 'Valid') return { ok: false, message: `This copy of OpenCrate is signed by ${signerCommonName(current.subject)}, but the downloaded update is not validly signed (${update?.status || 'Unknown'}). It was deleted and nothing was installed.` };
+  if (signerCommonName(update.subject).toLowerCase() !== signerCommonName(current.subject).toLowerCase()) return { ok: false, message: `The downloaded update is signed by "${signerCommonName(update.subject)}", not by "${signerCommonName(current.subject)}" like this copy. It was deleted and nothing was installed.` };
+  return { ok: true, note: `Signed by ${signerCommonName(update.subject)}.` };
+}
+async function checkUpdateSignature(file) {
+  if (process.platform !== 'win32') return { ok: true, update: null };
+  const [current, update] = await Promise.all([readAuthenticode(process.execPath), readAuthenticode(file)]);
+  return { ...evaluateUpdateSignature(current, update), current, update };
+}
 let pendingInstallerLaunch = null;
 function sha256FileSync(file) {
   const hash = createHash('sha256'); const fd = fs.openSync(file, 'r'); const buffer = Buffer.alloc(1024 * 1024);
@@ -3723,7 +3859,13 @@ function sha256FileSync(file) {
   return hash.digest('hex');
 }
 function appendUpdateLog(line) {
-  try { fs.mkdirSync(updatesDirectory(), { recursive: true }); fs.appendFileSync(path.join(updatesDirectory(), UPDATE_LOG_FILE), `[${new Date().toISOString()}] ${line}\r\n`); } catch { /* logging is best effort */ }
+  try {
+    fs.mkdirSync(updatesDirectory(), { recursive: true });
+    const file = path.join(updatesDirectory(), UPDATE_LOG_FILE);
+    // Keep only the most recent part of the log once it passes 256 KB.
+    try { if (fs.statSync(file).size > 256 * 1024) fs.writeFileSync(file, fs.readFileSync(file, 'utf8').slice(-128 * 1024).replace(/^[^\n]*\n/, '')); } catch { /* no log yet */ }
+    fs.appendFileSync(file, `[${new Date().toISOString()}] ${line}\r\n`);
+  } catch { /* logging is best effort */ }
 }
 function installerCommand(pending, relaunch) {
   // NSIS (electron-builder): --updated = update the existing install in place (skips the setup

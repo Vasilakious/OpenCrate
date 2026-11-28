@@ -12,6 +12,16 @@ permissions:
 jobs:
   build-windows:
     runs-on: windows-latest
+    env:
+      AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+      AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+      AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+      AZURE_SIGNING_ENDPOINT: ${{ secrets.AZURE_SIGNING_ENDPOINT }}
+      AZURE_SIGNING_ACCOUNT: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
+      AZURE_SIGNING_PROFILE: ${{ secrets.AZURE_SIGNING_PROFILE }}
+      AZURE_SIGNING_PUBLISHER: ${{ secrets.AZURE_SIGNING_PUBLISHER }}
+      WIN_CSC_LINK: ${{ secrets.WIN_CSC_LINK }}
+      WIN_CSC_KEY_PASSWORD: ${{ secrets.WIN_CSC_KEY_PASSWORD }}
     steps:
       - name: Check out source
         uses: actions/checkout@v4
@@ -24,9 +34,17 @@ jobs:
       - name: Install Electron runtime
         run: npx install-electron --no
       - name: Build NSIS EXE installer
-        run: npm run dist:win:nsis
+        shell: pwsh
+        run: ./scripts/ci-build.ps1 -Target nsis
       - name: Build MSI installer
-        run: npm run dist:win:msi
+        shell: pwsh
+        run: ./scripts/ci-build.ps1 -Target msi
+      - name: Check code signatures
+        shell: pwsh
+        run: |
+          # When signing is configured, an unsigned or untimestamped binary stops the release.
+          $signing = [bool]($env:AZURE_SIGNING_ENDPOINT -or $env:WIN_CSC_LINK)
+          ./scripts/verify-signatures.ps1 -RequireSigned:$signing
       - name: Write SHA256SUMS.txt
         shell: pwsh
         run: |
@@ -37,12 +55,20 @@ jobs:
           $lines = foreach ($f in $files) { '{0}  {1}' -f (Get-FileHash -Algorithm SHA256 $f.FullName).Hash.ToLowerInvariant(), $f.Name }
           Set-Content -Path dist/SHA256SUMS.txt -Value $lines -Encoding ascii
           Get-Content dist/SHA256SUMS.txt
+      - name: Prepare release notes and WinGet manifests
+        shell: pwsh
+        run: |
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          (Get-Content docs/RELEASE-NOTES-TEMPLATE.md -Raw).Replace('<version>', $version) | Set-Content dist/release-notes.md -Encoding utf8
+          Add-Content dist/release-notes.md "`n``````text`n$((Get-Content dist/SHA256SUMS.txt) -join "`n")`n```````n"
+          node scripts/make-winget-manifest.js
       - name: Publish GitHub prerelease assets
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
           prerelease: ${{ contains(github.ref_name, '-') }}
           generate_release_notes: true
+          body_path: dist/release-notes.md
           files: |
             dist/OpenCrate-*.exe
             dist/OpenCrate-*.msi
@@ -57,3 +83,8 @@ jobs:
             dist/OpenCrate-*.exe
             dist/OpenCrate-*.msi
             dist/SHA256SUMS.txt
+      - name: Keep WinGet manifests
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenCrate-WinGet-Manifests
+          path: dist/winget

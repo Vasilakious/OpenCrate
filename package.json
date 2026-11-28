@@ -1,15 +1,17 @@
 {
   "name": "opencrate",
-  "version": "1.5.8",
+  "version": "1.5.9",
   "description": "A curated Windows software discovery, setup, health-check and maintenance manager.",
   "main": "src/main.js",
   "author": "Vasilakious",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "start": "electron .",
     "dist:win": "npm run dist:win:nsis && npm run dist:win:msi",
     "dist:win:nsis": "electron-builder --win nsis --x64 --publish never",
-    "dist:win:msi": "electron-builder --win msi --x64 --publish never"
+    "dist:win:msi": "electron-builder --win msi --x64 --publish never",
+    "dist:win:signed": "powershell -ExecutionPolicy Bypass -File scripts/build-signed.ps1",
+    "winget:manifest": "node scripts/make-winget-manifest.js"
   },
   "devDependencies": {
     "electron": "^45.0.0",
@@ -26,8 +28,20 @@
       "package.json"
     ],
     "artifactName": "OpenCrate-${version}-${arch}.${ext}",
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "onlyLoadAppFromAsar": true
+    },
     "win": {
-      "icon": "assets/opencrate.ico"
+      "icon": "assets/opencrate.ico",
+      "legalTrademarks": "OpenCrate",
+      "requestedExecutionLevel": "asInvoker",
+      "signExts": [
+        ".dll"
+      ]
     },
     "nsis": {
       "oneClick": false,
@@ -53,12 +67,15 @@
       "shortcutName": "OpenCrate",
       "warningsAsErrors": false,
       "artifactName": "OpenCrate-${version}-${arch}.${ext}"
-    }
+    },
+    "copyright": "Copyright © 2026 Vasilakious"
   },
   "allowScripts": {
     "electron-winstaller@5.4.0": true
   },
   "dependencies": {
     "openpgp": "6.3.3"
-  }
+  },
+  "copyright": "Copyright © 2026 Vasilakious",
+  "homepage": "https://github.com/Vasilakious/OpenCrate"
 }

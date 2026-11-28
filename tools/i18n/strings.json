@@ -1236,7 +1236,7 @@
  },
  {
   "id": 269,
-  "origin": "renderer.js",
+  "origin": "index.html",
   "text": "Publisher download"
  },
  {
@@ -3410,11 +3410,6 @@
   "text": "Catalog data"
  },
  {
-  "id": 730,
-  "origin": "main.js",
-  "text": "{0} apps · {1} browser plugins · {2} unique IDs · {3} invalid app categories · {4} invalid app URLs · {5} invalid browser-plugin entries · {6} missing browser category · {7} broken companion targets · {8} unknown recommendation owners · {9} invalid resources."
- },
- {
   "id": 731,
   "origin": "main.js",
   "text": "Interface wiring"
@@ -4186,7 +4181,7 @@
  },
  {
   "id": 885,
-  "origin": "catalog",
+  "origin": "index.html",
   "text": "All tools"
  },
  {
@@ -4266,7 +4261,7 @@
  },
  {
   "id": 901,
-  "origin": "catalog",
+  "origin": "index.html",
   "text": "Browser plugins"
  },
  {
@@ -6423,11 +6418,6 @@
   "id": 1332,
   "origin": "catalog",
   "text": "community"
- },
- {
-  "id": 1333,
-  "origin": "catalog",
-  "text": "Media server & client"
  },
  {
   "id": 1334,
@@ -10686,7 +10676,7 @@
  },
  {
   "id": 2185,
-  "origin": "catalog",
+  "origin": "index.html",
   "text": "Open source"
  },
  {
@@ -12333,11 +12323,6 @@
   "id": 2515,
   "origin": "renderer.js",
   "text": "This copy is not managed by WinGet, so Repair and Update are not available."
- },
- {
-  "id": 2516,
-  "origin": "renderer.js",
-  "text": "Open {0} project page"
  },
  {
   "id": 2517,
@@ -16670,11 +16655,6 @@
   "text": "Download only content you have the right to save; respect each site’s terms."
  },
  {
-  "id": 3438,
-  "origin": "index.html",
-  "text": "OpenCrate 1.5.8"
- },
- {
   "id": 3439,
   "origin": "index.html",
   "text": "Fix broken entries"
@@ -16903,16 +16883,6 @@
   "id": 3484,
   "origin": "renderer.js",
   "text": "Starts with Windows"
- },
- {
-  "id": 3485,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.8 (verified qBittorrent package download)"
- },
- {
-  "id": 3486,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.8 (qBittorrent signing-key verification)"
  },
  {
   "id": 3487,
@@ -17163,5 +17133,2835 @@
   "id": 3537,
   "origin": "main.js",
   "text": "{0} is treated as a broken entry again."
+ },
+ {
+  "id": 3538,
+  "origin": "renderer.js",
+  "text": "Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it."
+ },
+ {
+  "id": 3539,
+  "origin": "renderer.js",
+  "text": "Portable · found in Start menu"
+ },
+ {
+  "id": 3540,
+  "origin": "renderer.js",
+  "text": "PORTABLE"
+ },
+ {
+  "id": 3541,
+  "origin": "main.js",
+  "text": "Start menu"
+ },
+ {
+  "id": 3542,
+  "origin": "index.html",
+  "text": "OpenCrate 1.5.9"
+ },
+ {
+  "id": 3543,
+  "origin": "renderer.js",
+  "text": "Show details for {1}"
+ },
+ {
+  "id": 3544,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.9 (verified qBittorrent package download)"
+ },
+ {
+  "id": 3545,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.9 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 3546,
+  "origin": "main.js",
+  "text": "Code signature"
+ },
+ {
+  "id": 3547,
+  "origin": "main.js",
+  "text": "This build is not code-signed, so Windows SmartScreen may warn when the installer is first downloaded. The file checks above still confirm nothing was altered."
+ },
+ {
+  "id": 3548,
+  "origin": "main.js",
+  "text": "The signature of OpenCrate.exe is {0}. The file may have been altered — reinstall OpenCrate from the official GitHub releases page."
+ },
+ {
+  "id": 3549,
+  "origin": "main.js",
+  "text": "Signature status: {0}."
+ },
+ {
+  "id": 3550,
+  "origin": "main.js",
+  "text": "Checking the publisher signature…"
+ },
+ {
+  "id": 3551,
+  "origin": "main.js",
+  "text": "Update signed by {0}."
+ },
+ {
+  "id": 3552,
+  "origin": "main.js",
+  "text": "This copy and the update are not code-signed; the SHA-256 fingerprint check protects it."
+ },
+ {
+  "id": 3553,
+  "origin": "main.js",
+  "text": "This copy of OpenCrate is signed by {0}, but the downloaded update is not validly signed ({1}). It was deleted and nothing was installed."
+ },
+ {
+  "id": 3554,
+  "origin": "main.js",
+  "text": "Signed by {0}."
+ },
+ {
+  "id": 3555,
+  "origin": "catalog",
+  "text": "Web browser"
+ },
+ {
+  "id": 3556,
+  "origin": "catalog",
+  "text": "Firefox-based browser built around vertical tabs, split view and workspaces, with a calm, minimal interface."
+ },
+ {
+  "id": 3557,
+  "origin": "catalog",
+  "text": "A polished Arc-style workflow on Firefox's engine, with Firefox add-ons and sync."
+ },
+ {
+  "id": 3558,
+  "origin": "catalog",
+  "text": "firefox-based"
+ },
+ {
+  "id": 3559,
+  "origin": "catalog",
+  "text": "vertical tabs"
+ },
+ {
+  "id": 3560,
+  "origin": "catalog",
+  "text": "Privacy browser developed with the Tor Project that uses Tor Browser's anti-fingerprinting protections without the Tor network."
+ },
+ {
+  "id": 3561,
+  "origin": "catalog",
+  "text": "Makes you look like every other user to trackers; works with any VPN or none."
+ },
+ {
+  "id": 3562,
+  "origin": "catalog",
+  "text": "Strict privacy defaults can break some sites and logins; that is the trade-off."
+ },
+ {
+  "id": 3563,
+  "origin": "catalog",
+  "text": "anti-fingerprinting"
+ },
+ {
+  "id": 3564,
+  "origin": "catalog",
+  "text": "Independent Firefox-based browser with privacy-leaning defaults and no telemetry."
+ },
+ {
+  "id": 3565,
+  "origin": "catalog",
+  "text": "Familiar Firefox experience without Mozilla's telemetry and sponsored content."
+ },
+ {
+  "id": 3566,
+  "origin": "catalog",
+  "text": "Free office suite for documents, spreadsheets, presentations and PDF forms with a tabbed, Microsoft Office-like interface."
+ },
+ {
+  "id": 3567,
+  "origin": "catalog",
+  "text": "Very high compatibility with Word, Excel and PowerPoint files."
+ },
+ {
+  "id": 3568,
+  "origin": "catalog",
+  "text": "spreadsheets"
+ },
+ {
+  "id": 3569,
+  "origin": "catalog",
+  "text": "presentations"
+ },
+ {
+  "id": 3570,
+  "origin": "catalog",
+  "text": "Modern fork of 7-Zip that adds the Windows 11 right-click menu, dark mode and extra formats."
+ },
+ {
+  "id": 3571,
+  "origin": "catalog",
+  "text": "7-Zip's engine with proper Windows 11 integration."
+ },
+ {
+  "id": 3572,
+  "origin": "catalog",
+  "text": "7-zip"
+ },
+ {
+  "id": 3573,
+  "origin": "catalog",
+  "text": "Notes & workspace"
+ },
+ {
+  "id": 3574,
+  "origin": "catalog",
+  "text": "All-in-one workspace for notes, documents, wikis, databases and project tracking."
+ },
+ {
+  "id": 3575,
+  "origin": "catalog",
+  "text": "Flexible pages and databases that scale from a personal planner to a team wiki."
+ },
+ {
+  "id": 3576,
+  "origin": "catalog",
+  "text": "Requires a Notion account; notes are stored in Notion's cloud."
+ },
+ {
+  "id": 3577,
+  "origin": "catalog",
+  "text": "wiki"
+ },
+ {
+  "id": 3578,
+  "origin": "catalog",
+  "text": "Privacy-first, open-source outliner for linked notes and journals, stored as plain Markdown files on your PC."
+ },
+ {
+  "id": 3579,
+  "origin": "catalog",
+  "text": "Daily journals and backlinks without lock-in: your notes stay as local files."
+ },
+ {
+  "id": 3580,
+  "origin": "catalog",
+  "text": "outliner"
+ },
+ {
+  "id": 3581,
+  "origin": "catalog",
+  "text": "knowledge base"
+ },
+ {
+  "id": 3582,
+  "origin": "catalog",
+  "text": "Package manager front-end"
+ },
+ {
+  "id": 3583,
+  "origin": "catalog",
+  "text": "Graphical front-end for WinGet, Scoop, Chocolatey, pip and npm that lists, installs and updates packages in one place."
+ },
+ {
+  "id": 3584,
+  "origin": "catalog",
+  "text": "Handy for power users who also use Scoop, Chocolatey or developer package managers."
+ },
+ {
+  "id": 3585,
+  "origin": "catalog",
+  "text": "winget"
+ },
+ {
+  "id": 3586,
+  "origin": "catalog",
+  "text": "scoop"
+ },
+ {
+  "id": 3587,
+  "origin": "catalog",
+  "text": "chocolatey"
+ },
+ {
+  "id": 3588,
+  "origin": "catalog",
+  "text": "updates"
+ },
+ {
+  "id": 3589,
+  "origin": "catalog",
+  "text": "Uninstaller that runs a program's own uninstaller and then scans for leftover files and registry entries."
+ },
+ {
+  "id": 3590,
+  "origin": "catalog",
+  "text": "A long-standing favourite for thoroughly removing stubborn programs."
+ },
+ {
+  "id": 3591,
+  "origin": "catalog",
+  "text": "The free edition covers most needs; Revo Uninstaller Pro is a separate paid product."
+ },
+ {
+  "id": 3592,
+  "origin": "catalog",
+  "text": "uninstall"
+ },
+ {
+  "id": 3593,
+  "origin": "catalog",
+  "text": "leftovers"
+ },
+ {
+  "id": 3594,
+  "origin": "catalog",
+  "text": "Startup manager"
+ },
+ {
+  "id": 3595,
+  "origin": "catalog",
+  "text": "Shows everything that starts automatically with Windows: programs, services, drivers, scheduled tasks and Explorer add-ons."
+ },
+ {
+  "id": 3596,
+  "origin": "catalog",
+  "text": "The most complete view of what runs at startup, from Microsoft itself."
+ },
+ {
+  "id": 3597,
+  "origin": "catalog",
+  "text": "Expert tool: disabling the wrong entry can break drivers or Windows features. Untick rather than delete."
+ },
+ {
+  "id": 3598,
+  "origin": "catalog",
+  "text": "startup"
+ },
+ {
+  "id": 3599,
+  "origin": "catalog",
+  "text": "services"
+ },
+ {
+  "id": 3600,
+  "origin": "catalog",
+  "text": "sysinternals"
+ },
+ {
+  "id": 3601,
+  "origin": "catalog",
+  "text": "Task manager"
+ },
+ {
+  "id": 3602,
+  "origin": "catalog",
+  "text": "Advanced task manager that shows which program opened which files and DLLs, with VirusTotal checks for running processes."
+ },
+ {
+  "id": 3603,
+  "origin": "catalog",
+  "text": "Finds what is locking a file or slowing the PC, far beyond Task Manager."
+ },
+ {
+  "id": 3604,
+  "origin": "catalog",
+  "text": "processes"
+ },
+ {
+  "id": 3605,
+  "origin": "catalog",
+  "text": "task manager"
+ },
+ {
+  "id": 3606,
+  "origin": "catalog",
+  "text": "Screenshot tool"
+ },
+ {
+  "id": 3607,
+  "origin": "catalog",
+  "text": "Lightweight screenshot tool for capturing a region, window or full screen, then annotating, highlighting or obfuscating parts."
+ },
+ {
+  "id": 3608,
+  "origin": "catalog",
+  "text": "Fast capture-and-annotate workflow with almost no learning curve."
+ },
+ {
+  "id": 3609,
+  "origin": "catalog",
+  "text": "annotation"
+ },
+ {
+  "id": 3610,
+  "origin": "catalog",
+  "text": "Open-source screenshot tool with in-place annotation: arrows, text, blur, numbering and quick upload."
+ },
+ {
+  "id": 3611,
+  "origin": "catalog",
+  "text": "Annotate directly on the capture before saving or copying."
+ },
+ {
+  "id": 3612,
+  "origin": "catalog",
+  "text": "Automation & hotkeys"
+ },
+ {
+  "id": 3613,
+  "origin": "catalog",
+  "text": "Scripting language for custom keyboard shortcuts, text expansion, remapped keys and automated clicks."
+ },
+ {
+  "id": 3614,
+  "origin": "catalog",
+  "text": "Huge community of ready-made scripts for almost any repetitive task."
+ },
+ {
+  "id": 3615,
+  "origin": "catalog",
+  "text": "Only run scripts you understand or trust; some games' anti-cheat flags AutoHotkey."
+ },
+ {
+  "id": 3616,
+  "origin": "catalog",
+  "text": "hotkeys"
+ },
+ {
+  "id": 3617,
+  "origin": "catalog",
+  "text": "scripting"
+ },
+ {
+  "id": 3618,
+  "origin": "catalog",
+  "text": "Start menu replacement"
+ },
+ {
+  "id": 3619,
+  "origin": "catalog",
+  "text": "Brings back a classic Windows 7-style Start menu, with many skins and options."
+ },
+ {
+  "id": 3620,
+  "origin": "catalog",
+  "text": "The go-to classic Start menu for people who dislike the Windows 11 one."
+ },
+ {
+  "id": 3621,
+  "origin": "catalog",
+  "text": "classic"
+ },
+ {
+  "id": 3622,
+  "origin": "catalog",
+  "text": "Taskbar & Explorer tweaks"
+ },
+ {
+  "id": 3623,
+  "origin": "catalog",
+  "text": "Restores the Windows 10 taskbar, Start menu and Explorer behaviours on Windows 11, with many fine-grained options."
+ },
+ {
+  "id": 3624,
+  "origin": "catalog",
+  "text": "The most complete way to get the Windows 10 taskbar back on Windows 11."
+ },
+ {
+  "id": 3625,
+  "origin": "catalog",
+  "text": "Patches Windows Explorer: big Windows updates can temporarily break it, and some antivirus tools flag it. Uninstall it from Installed apps if the taskbar misbehaves."
+ },
+ {
+  "id": 3626,
+  "origin": "catalog",
+  "text": "taskbar"
+ },
+ {
+  "id": 3627,
+  "origin": "catalog",
+  "text": "Windows customization"
+ },
+ {
+  "id": 3628,
+  "origin": "catalog",
+  "text": "Marketplace of small community mods that change how Windows and apps behave, such as taskbar, Start menu and Explorer tweaks."
+ },
+ {
+  "id": 3629,
+  "origin": "catalog",
+  "text": "Each mod is small, open-source and can be switched off instantly."
+ },
+ {
+  "id": 3630,
+  "origin": "catalog",
+  "text": "Mods inject code into Windows processes; install only mods you need and keep them updated."
+ },
+ {
+  "id": 3631,
+  "origin": "catalog",
+  "text": "mods"
+ },
+ {
+  "id": 3632,
+  "origin": "catalog",
+  "text": "Monitor brightness"
+ },
+ {
+  "id": 3633,
+  "origin": "catalog",
+  "text": "Adds a brightness slider for every connected monitor to the system tray, using DDC/CI."
+ },
+ {
+  "id": 3634,
+  "origin": "catalog",
+  "text": "Adjusts external monitors without reaching for their buttons."
+ },
+ {
+  "id": 3635,
+  "origin": "catalog",
+  "text": "monitor"
+ },
+ {
+  "id": 3636,
+  "origin": "catalog",
+  "text": "brightness"
+ },
+ {
+  "id": 3637,
+  "origin": "catalog",
+  "text": "ddc/ci"
+ },
+ {
+  "id": 3638,
+  "origin": "catalog",
+  "text": "Taskbar styling"
+ },
+ {
+  "id": 3639,
+  "origin": "catalog",
+  "text": "Makes the Windows taskbar transparent or blurred, with different looks for desktop, maximised windows and Start."
+ },
+ {
+  "id": 3640,
+  "origin": "catalog",
+  "text": "Tiny, popular cosmetic tweak."
+ },
+ {
+  "id": 3641,
+  "origin": "catalog",
+  "text": "transparency"
+ },
+ {
+  "id": 3642,
+  "origin": "catalog",
+  "text": "Screen colour temperature"
+ },
+ {
+  "id": 3643,
+  "origin": "catalog",
+  "text": "Warms your display's colour after sunset based on your location, with more control than Windows Night light."
+ },
+ {
+  "id": 3644,
+  "origin": "catalog",
+  "text": "Fine-grained schedules and colour levels."
+ },
+ {
+  "id": 3645,
+  "origin": "catalog",
+  "text": "night light"
+ },
+ {
+  "id": 3646,
+  "origin": "catalog",
+  "text": "eye strain"
+ },
+ {
+  "id": 3647,
+  "origin": "catalog",
+  "text": "display"
+ },
+ {
+  "id": 3648,
+  "origin": "catalog",
+  "text": "Animated wallpapers"
+ },
+ {
+  "id": 3649,
+  "origin": "catalog",
+  "text": "Open-source animated wallpapers: videos, web pages and interactive scenes, which pause during games and full-screen apps."
+ },
+ {
+  "id": 3650,
+  "origin": "catalog",
+  "text": "A free alternative to Wallpaper Engine."
+ },
+ {
+  "id": 3651,
+  "origin": "catalog",
+  "text": "wallpaper"
+ },
+ {
+  "id": 3652,
+  "origin": "catalog",
+  "text": "animated"
+ },
+ {
+  "id": 3653,
+  "origin": "catalog",
+  "text": "Hardware sensors"
+ },
+ {
+  "id": 3654,
+  "origin": "catalog",
+  "text": "Shows temperatures, voltages, fan speeds and power draw for CPU, GPU, drives and motherboard."
+ },
+ {
+  "id": 3655,
+  "origin": "catalog",
+  "text": "Quick, readable sensor overview from the makers of CPU-Z."
+ },
+ {
+  "id": 3656,
+  "origin": "catalog",
+  "text": "temperatures"
+ },
+ {
+  "id": 3657,
+  "origin": "catalog",
+  "text": "Disk benchmark"
+ },
+ {
+  "id": 3658,
+  "origin": "catalog",
+  "text": "Measures the read and write speed of SSDs, hard drives and USB sticks."
+ },
+ {
+  "id": 3659,
+  "origin": "catalog",
+  "text": "The standard way to check whether a drive performs as advertised."
+ },
+ {
+  "id": 3660,
+  "origin": "catalog",
+  "text": "ssd"
+ },
+ {
+  "id": 3661,
+  "origin": "catalog",
+  "text": "Duplicate finder"
+ },
+ {
+  "id": 3662,
+  "origin": "catalog",
+  "text": "Fast open-source finder for duplicate files, similar images and videos, empty folders and broken files."
+ },
+ {
+  "id": 3663,
+  "origin": "catalog",
+  "text": "Reclaims space from duplicate photos and downloads quickly."
+ },
+ {
+  "id": 3664,
+  "origin": "catalog",
+  "text": "Review results before deleting; similar-image matches are not always true duplicates."
+ },
+ {
+  "id": 3665,
+  "origin": "catalog",
+  "text": "duplicates"
+ },
+ {
+  "id": 3666,
+  "origin": "catalog",
+  "text": "File unlocker"
+ },
+ {
+  "id": 3667,
+  "origin": "catalog",
+  "text": "Shows which process is locking a file or folder and unlocks it, so it can be deleted, moved or renamed."
+ },
+ {
+  "id": 3668,
+  "origin": "catalog",
+  "text": "Fixes \"file is in use\" errors from the right-click menu."
+ },
+ {
+  "id": 3669,
+  "origin": "catalog",
+  "text": "unlock"
+ },
+ {
+  "id": 3670,
+  "origin": "catalog",
+  "text": "Process priority manager"
+ },
+ {
+  "id": 3671,
+  "origin": "catalog",
+  "text": "Automatically adjusts process priorities and CPU affinity to keep Windows responsive under heavy load."
+ },
+ {
+  "id": 3672,
+  "origin": "catalog",
+  "text": "Prevents one runaway program from freezing the desktop."
+ },
+ {
+  "id": 3673,
+  "origin": "catalog",
+  "text": "Free with a reminder screen; a Pro licence removes it."
+ },
+ {
+  "id": 3674,
+  "origin": "catalog",
+  "text": "priority"
+ },
+ {
+  "id": 3675,
+  "origin": "catalog",
+  "text": "responsiveness"
+ },
+ {
+  "id": 3676,
+  "origin": "catalog",
+  "text": "Remote-desktop app for helping someone, or reaching your own PC, over the internet."
+ },
+ {
+  "id": 3677,
+  "origin": "catalog",
+  "text": "Fast connection with minimal setup."
+ },
+ {
+  "id": 3678,
+  "origin": "catalog",
+  "text": "Scammers often ask people to install AnyDesk. Never give your ID or accept a session from someone who contacted you unexpectedly. Free for personal use only."
+ },
+ {
+  "id": 3679,
+  "origin": "catalog",
+  "text": "File recovery"
+ },
+ {
+  "id": 3680,
+  "origin": "catalog",
+  "text": "Recovers deleted files from hard drives, memory cards and USB sticks, if they have not been overwritten yet."
+ },
+ {
+  "id": 3681,
+  "origin": "catalog",
+  "text": "Simple wizard for undeleting files."
+ },
+ {
+  "id": 3682,
+  "origin": "catalog",
+  "text": "Install it on a different drive from the one you are recovering, to avoid overwriting lost files."
+ },
+ {
+  "id": 3683,
+  "origin": "catalog",
+  "text": "recovery"
+ },
+ {
+  "id": 3684,
+  "origin": "catalog",
+  "text": "undelete"
+ },
+ {
+  "id": 3685,
+  "origin": "catalog",
+  "text": "Cloud sync"
+ },
+ {
+  "id": 3686,
+  "origin": "catalog",
+  "text": "Syncs folders with MEGA's end-to-end encrypted cloud storage, with a generous free tier."
+ },
+ {
+  "id": 3687,
+  "origin": "catalog",
+  "text": "Encrypted sync and large free storage."
+ },
+ {
+  "id": 3688,
+  "origin": "catalog",
+  "text": "Requires a MEGA account."
+ },
+ {
+  "id": 3689,
+  "origin": "catalog",
+  "text": "Document scanner"
+ },
+ {
+  "id": 3690,
+  "origin": "catalog",
+  "text": "Scans documents from any scanner straight to PDF, with text recognition (OCR) and simple page editing."
+ },
+ {
+  "id": 3691,
+  "origin": "catalog",
+  "text": "Much simpler than most scanner makers' software."
+ },
+ {
+  "id": 3692,
+  "origin": "catalog",
+  "text": "scanner"
+ },
+ {
+  "id": 3693,
+  "origin": "catalog",
+  "text": "ocr"
+ },
+ {
+  "id": 3694,
+  "origin": "catalog",
+  "text": "Malware scanner"
+ },
+ {
+  "id": 3695,
+  "origin": "catalog",
+  "text": "Malware scanner that finds adware, unwanted programs and threats your main antivirus may miss."
+ },
+ {
+  "id": 3696,
+  "origin": "catalog",
+  "text": "A trusted second-opinion scan alongside Microsoft Defender."
+ },
+ {
+  "id": 3697,
+  "origin": "catalog",
+  "text": "The free version scans on demand; real-time protection needs a subscription (a trial starts automatically)."
+ },
+ {
+  "id": 3698,
+  "origin": "catalog",
+  "text": "second opinion"
+ },
+ {
+  "id": 3699,
+  "origin": "catalog",
+  "text": "Firewall"
+ },
+ {
+  "id": 3700,
+  "origin": "catalog",
+  "text": "Lightweight firewall that uses the Windows Filtering Platform to decide which apps may access the internet."
+ },
+ {
+  "id": 3701,
+  "origin": "catalog",
+  "text": "Fine-grained app blocking without a heavy security suite."
+ },
+ {
+  "id": 3702,
+  "origin": "catalog",
+  "text": "In whitelist mode, new apps stay offline until you allow them."
+ },
+ {
+  "id": 3703,
+  "origin": "catalog",
+  "text": "firewall"
+ },
+ {
+  "id": 3704,
+  "origin": "catalog",
+  "text": "Privacy firewall"
+ },
+ {
+  "id": 3705,
+  "origin": "catalog",
+  "text": "Free application firewall that shows every connection, blocks trackers system-wide and can enforce secure DNS."
+ },
+ {
+  "id": 3706,
+  "origin": "catalog",
+  "text": "See exactly who each app talks to."
+ },
+ {
+  "id": 3707,
+  "origin": "catalog",
+  "text": "Installs a network driver; uninstall it from Installed apps if you have connection problems."
+ },
+ {
+  "id": 3708,
+  "origin": "catalog",
+  "text": "tracker blocking"
+ },
+ {
+  "id": 3709,
+  "origin": "catalog",
+  "text": "dns"
+ },
+ {
+  "id": 3710,
+  "origin": "catalog",
+  "text": "End-to-end encrypted password manager with passkeys, email aliases and a built-in authenticator."
+ },
+ {
+  "id": 3711,
+  "origin": "catalog",
+  "text": "Email aliases help keep your real address private."
+ },
+ {
+  "id": 3712,
+  "origin": "catalog",
+  "text": "Requires a Proton account; the free plan has some limits."
+ },
+ {
+  "id": 3713,
+  "origin": "catalog",
+  "text": "passkeys"
+ },
+ {
+  "id": 3714,
+  "origin": "catalog",
+  "text": "2fa"
+ },
+ {
+  "id": 3715,
+  "origin": "catalog",
+  "text": "Encrypted cloud storage"
+ },
+ {
+  "id": 3716,
+  "origin": "catalog",
+  "text": "End-to-end encrypted cloud storage that syncs folders from your PC."
+ },
+ {
+  "id": 3717,
+  "origin": "catalog",
+  "text": "Privacy-focused alternative to OneDrive and Google Drive."
+ },
+ {
+  "id": 3718,
+  "origin": "catalog",
+  "text": "Requires a Proton account."
+ },
+ {
+  "id": 3719,
+  "origin": "catalog",
+  "text": "Encryption"
+ },
+ {
+  "id": 3720,
+  "origin": "catalog",
+  "text": "Windows tools for OpenPGP: encrypt and sign files and emails, and check signatures, with the Kleopatra manager."
+ },
+ {
+  "id": 3721,
+  "origin": "catalog",
+  "text": "The standard way to verify signed downloads and use PGP on Windows."
+ },
+ {
+  "id": 3722,
+  "origin": "catalog",
+  "text": "pgp"
+ },
+ {
+  "id": 3723,
+  "origin": "catalog",
+  "text": "signatures"
+ },
+ {
+  "id": 3724,
+  "origin": "catalog",
+  "text": "Privacy script builder"
+ },
+ {
+  "id": 3725,
+  "origin": "catalog",
+  "text": "Open-source tool for building and running scripts that turn off Windows tracking and harden settings, with every change explained."
+ },
+ {
+  "id": 3726,
+  "origin": "catalog",
+  "text": "Transparent: you can read exactly what each script does before running it."
+ },
+ {
+  "id": 3727,
+  "origin": "catalog",
+  "text": "Powerful: some options disable features you may need. Create a restore point first, and start with the Standard recommendation."
+ },
+ {
+  "id": 3728,
+  "origin": "catalog",
+  "text": "hardening"
+ },
+ {
+  "id": 3729,
+  "origin": "catalog",
+  "text": "Two-factor authenticator"
+ },
+ {
+  "id": 3730,
+  "origin": "catalog",
+  "text": "Open-source two-factor code app with end-to-end encrypted backup and sync across devices."
+ },
+ {
+  "id": 3731,
+  "origin": "catalog",
+  "text": "Your 2FA codes are not lost with your phone."
+ },
+ {
+  "id": 3732,
+  "origin": "catalog",
+  "text": "totp"
+ },
+ {
+  "id": 3733,
+  "origin": "catalog",
+  "text": "VPN with a monthly free data allowance, built-in ad and tracker blocking, and split tunnelling."
+ },
+ {
+  "id": 3734,
+  "origin": "catalog",
+  "text": "A generous free tier for occasional use."
+ },
+ {
+  "id": 3735,
+  "origin": "catalog",
+  "text": "Compare logging policies and audits before relying on any VPN."
+ },
+ {
+  "id": 3736,
+  "origin": "catalog",
+  "text": "Sandbox"
+ },
+ {
+  "id": 3737,
+  "origin": "catalog",
+  "text": "Runs programs in an isolated sandbox, so their changes to files and the registry can be thrown away afterwards."
+ },
+ {
+  "id": 3738,
+  "origin": "catalog",
+  "text": "Safely try unknown software or keep browsers contained."
+ },
+ {
+  "id": 3739,
+  "origin": "catalog",
+  "text": "Installs a driver; some games and anti-cheat systems will not run sandboxed."
+ },
+ {
+  "id": 3740,
+  "origin": "catalog",
+  "text": "sandbox"
+ },
+ {
+  "id": 3741,
+  "origin": "catalog",
+  "text": "isolation"
+ },
+ {
+  "id": 3742,
+  "origin": "catalog",
+  "text": "Team chat"
+ },
+ {
+  "id": 3743,
+  "origin": "catalog",
+  "text": "Workplace messaging with channels, threads, huddles and thousands of integrations."
+ },
+ {
+  "id": 3744,
+  "origin": "catalog",
+  "text": "The standard chat app for many companies and communities."
+ },
+ {
+  "id": 3745,
+  "origin": "catalog",
+  "text": "Requires a workspace invitation or account."
+ },
+ {
+  "id": 3746,
+  "origin": "catalog",
+  "text": "teams"
+ },
+ {
+  "id": 3747,
+  "origin": "catalog",
+  "text": "Secure messenger"
+ },
+ {
+  "id": 3748,
+  "origin": "catalog",
+  "text": "Messenger for the decentralised Matrix network, with end-to-end encrypted chats, rooms and calls."
+ },
+ {
+  "id": 3749,
+  "origin": "catalog",
+  "text": "Open, federated alternative to Discord and Slack."
+ },
+ {
+  "id": 3750,
+  "origin": "catalog",
+  "text": "matrix"
+ },
+ {
+  "id": 3751,
+  "origin": "catalog",
+  "text": "All-in-one messenger"
+ },
+ {
+  "id": 3752,
+  "origin": "catalog",
+  "text": "Puts web messengers such as WhatsApp, Telegram, Slack and Gmail into one window with separate tabs."
+ },
+ {
+  "id": 3753,
+  "origin": "catalog",
+  "text": "Fewer apps open; each service stays logged in."
+ },
+ {
+  "id": 3754,
+  "origin": "catalog",
+  "text": "all-in-one"
+ },
+ {
+  "id": 3755,
+  "origin": "catalog",
+  "text": "Voice chat"
+ },
+ {
+  "id": 3756,
+  "origin": "catalog",
+  "text": "Open-source, low-latency voice chat with positional audio, popular for gaming groups and self-hosted servers."
+ },
+ {
+  "id": 3757,
+  "origin": "catalog",
+  "text": "Excellent voice quality and very low delay."
+ },
+ {
+  "id": 3758,
+  "origin": "catalog",
+  "text": "low latency"
+ },
+ {
+  "id": 3759,
+  "origin": "catalog",
+  "text": "Classic voice-chat client for TeamSpeak servers, used by many gaming clans and communities."
+ },
+ {
+  "id": 3760,
+  "origin": "catalog",
+  "text": "Still the standard voice app on many community servers."
+ },
+ {
+  "id": 3761,
+  "origin": "catalog",
+  "text": "servers"
+ },
+ {
+  "id": 3762,
+  "origin": "catalog",
+  "text": "Desktop app for Mattermost, the open-source, self-hostable alternative to Slack."
+ },
+ {
+  "id": 3763,
+  "origin": "catalog",
+  "text": "Popular with technical teams that host their own chat."
+ },
+ {
+  "id": 3764,
+  "origin": "catalog",
+  "text": "Requires a Mattermost server to connect to."
+ },
+ {
+  "id": 3765,
+  "origin": "catalog",
+  "text": "Messenger & calls"
+ },
+ {
+  "id": 3766,
+  "origin": "catalog",
+  "text": "Desktop companion to Viber on your phone, for chats and voice and video calls."
+ },
+ {
+  "id": 3767,
+  "origin": "catalog",
+  "text": "Popular in many countries for free calls."
+ },
+ {
+  "id": 3768,
+  "origin": "catalog",
+  "text": "Requires Viber on a phone to activate."
+ },
+ {
+  "id": 3769,
+  "origin": "catalog",
+  "text": "Encrypted email"
+ },
+ {
+  "id": 3770,
+  "origin": "catalog",
+  "text": "Desktop app for Proton Mail's end-to-end encrypted email and calendar."
+ },
+ {
+  "id": 3771,
+  "origin": "catalog",
+  "text": "Encrypted email in its own window, with notifications."
+ },
+ {
+  "id": 3772,
+  "origin": "catalog",
+  "text": "Requires a Proton account; the desktop app may need a paid plan."
+ },
+ {
+  "id": 3773,
+  "origin": "catalog",
+  "text": "Email client"
+ },
+ {
+  "id": 3774,
+  "origin": "catalog",
+  "text": "Fine-tuned fork of Thunderbird with extra features and fixes, such as multi-line message lists and better search."
+ },
+ {
+  "id": 3775,
+  "origin": "catalog",
+  "text": "Thunderbird with many long-requested improvements."
+ },
+ {
+  "id": 3776,
+  "origin": "catalog",
+  "text": "thunderbird"
+ },
+ {
+  "id": 3777,
+  "origin": "catalog",
+  "text": "Polished email, calendar, tasks and contacts app that works with Gmail, Outlook.com, Exchange and IMAP."
+ },
+ {
+  "id": 3778,
+  "origin": "catalog",
+  "text": "A modern, all-in-one alternative to Outlook."
+ },
+ {
+  "id": 3779,
+  "origin": "catalog",
+  "text": "The free licence covers personal use with up to two accounts."
+ },
+ {
+  "id": 3780,
+  "origin": "catalog",
+  "text": "contacts"
+ },
+ {
+  "id": 3781,
+  "origin": "catalog",
+  "text": "Fast, good-looking email app with unified inbox, snoozing and templates."
+ },
+ {
+  "id": 3782,
+  "origin": "catalog",
+  "text": "Clean interface that handles several accounts well."
+ },
+ {
+  "id": 3783,
+  "origin": "catalog",
+  "text": "Some features need a free Mailspring ID; Pro features are paid."
+ },
+ {
+  "id": 3784,
+  "origin": "catalog",
+  "text": "Windows-friendly media player built on mpv, with a context menu, settings dialog and command palette."
+ },
+ {
+  "id": 3785,
+  "origin": "catalog",
+  "text": "mpv's quality and format support, without config files."
+ },
+ {
+  "id": 3786,
+  "origin": "catalog",
+  "text": "mpv"
+ },
+ {
+  "id": 3787,
+  "origin": "catalog",
+  "text": "Image viewer & organizer"
+ },
+ {
+  "id": 3788,
+  "origin": "catalog",
+  "text": "Image viewer, browser and batch converter that supports more than 500 formats."
+ },
+ {
+  "id": 3789,
+  "origin": "catalog",
+  "text": "Organise, tag and batch-convert large photo collections."
+ },
+ {
+  "id": 3790,
+  "origin": "catalog",
+  "text": "Free for private and educational use."
+ },
+ {
+  "id": 3791,
+  "origin": "catalog",
+  "text": "images"
+ },
+ {
+  "id": 3792,
+  "origin": "catalog",
+  "text": "viewer"
+ },
+ {
+  "id": 3793,
+  "origin": "catalog",
+  "text": "batch convert"
+ },
+ {
+  "id": 3794,
+  "origin": "catalog",
+  "text": "photos"
+ },
+ {
+  "id": 3795,
+  "origin": "catalog",
+  "text": "Image viewer"
+ },
+ {
+  "id": 3796,
+  "origin": "catalog",
+  "text": "Lightweight, modern image viewer that opens almost any format quickly, including HEIC, WebP and RAW."
+ },
+ {
+  "id": 3797,
+  "origin": "catalog",
+  "text": "A fast, clean replacement for the Photos app."
+ },
+ {
+  "id": 3798,
+  "origin": "catalog",
+  "text": "Tiny, very fast image viewer with editing basics, batch renaming and conversion, and a large plugin collection."
+ },
+ {
+  "id": 3799,
+  "origin": "catalog",
+  "text": "Opens images instantly, even on old PCs."
+ },
+ {
+  "id": 3800,
+  "origin": "catalog",
+  "text": "Free for non-commercial use."
+ },
+ {
+  "id": 3801,
+  "origin": "catalog",
+  "text": "Video editor"
+ },
+ {
+  "id": 3802,
+  "origin": "catalog",
+  "text": "Free, open-source video editor with a timeline, filters, colour tools and wide format support."
+ },
+ {
+  "id": 3803,
+  "origin": "catalog",
+  "text": "Capable editing without watermarks or subscriptions."
+ },
+ {
+  "id": 3804,
+  "origin": "catalog",
+  "text": "editing"
+ },
+ {
+  "id": 3805,
+  "origin": "catalog",
+  "text": "Open-source multi-track video editor with effects, transitions, proxy editing and subtitles."
+ },
+ {
+  "id": 3806,
+  "origin": "catalog",
+  "text": "The most full-featured free editor after DaVinci Resolve."
+ },
+ {
+  "id": 3807,
+  "origin": "catalog",
+  "text": "Professional editing, colour grading, visual effects and audio post-production, with a very capable free version."
+ },
+ {
+  "id": 3808,
+  "origin": "catalog",
+  "text": "Hollywood-grade colour tools for free."
+ },
+ {
+  "id": 3809,
+  "origin": "catalog",
+  "text": "Manual download from Blackmagic Design (registration form). Needs a capable GPU."
+ },
+ {
+  "id": 3810,
+  "origin": "catalog",
+  "text": "color grading"
+ },
+ {
+  "id": 3811,
+  "origin": "catalog",
+  "text": "professional"
+ },
+ {
+  "id": 3812,
+  "origin": "catalog",
+  "text": "RAW photo editor"
+ },
+ {
+  "id": 3813,
+  "origin": "catalog",
+  "text": "Open-source photography workflow app for organising and developing RAW photos, similar to Lightroom."
+ },
+ {
+  "id": 3814,
+  "origin": "catalog",
+  "text": "Non-destructive RAW editing with professional tools."
+ },
+ {
+  "id": 3815,
+  "origin": "catalog",
+  "text": "photography"
+ },
+ {
+  "id": 3816,
+  "origin": "catalog",
+  "text": "raw"
+ },
+ {
+  "id": 3817,
+  "origin": "catalog",
+  "text": "Open-source RAW photo processor known for its detailed demosaicing and noise-reduction controls."
+ },
+ {
+  "id": 3818,
+  "origin": "catalog",
+  "text": "Squeezes maximum detail out of RAW files."
+ },
+ {
+  "id": 3819,
+  "origin": "catalog",
+  "text": "3D CAD"
+ },
+ {
+  "id": 3820,
+  "origin": "catalog",
+  "text": "Open-source parametric 3D modeller for engineering, product design and 3D printing."
+ },
+ {
+  "id": 3821,
+  "origin": "catalog",
+  "text": "A free alternative to Fusion and SolidWorks."
+ },
+ {
+  "id": 3822,
+  "origin": "catalog",
+  "text": "cad"
+ },
+ {
+  "id": 3823,
+  "origin": "catalog",
+  "text": "engineering"
+ },
+ {
+  "id": 3824,
+  "origin": "catalog",
+  "text": "3d printing"
+ },
+ {
+  "id": 3825,
+  "origin": "catalog",
+  "text": "UI & graphic design"
+ },
+ {
+  "id": 3826,
+  "origin": "catalog",
+  "text": "Collaborative interface and graphic design tool for mock-ups, prototypes and design systems."
+ },
+ {
+  "id": 3827,
+  "origin": "catalog",
+  "text": "The industry standard for UI design."
+ },
+ {
+  "id": 3828,
+  "origin": "catalog",
+  "text": "Requires a Figma account; the free plan has limits."
+ },
+ {
+  "id": 3829,
+  "origin": "catalog",
+  "text": "ui"
+ },
+ {
+  "id": 3830,
+  "origin": "catalog",
+  "text": "prototyping"
+ },
+ {
+  "id": 3831,
+  "origin": "catalog",
+  "text": "AI image upscaler"
+ },
+ {
+  "id": 3832,
+  "origin": "catalog",
+  "text": "Open-source app that enlarges low-resolution images with AI models, entirely on your PC."
+ },
+ {
+  "id": 3833,
+  "origin": "catalog",
+  "text": "Free, offline AI upscaling."
+ },
+ {
+  "id": 3834,
+  "origin": "catalog",
+  "text": "Needs a Vulkan-capable graphics card."
+ },
+ {
+  "id": 3835,
+  "origin": "catalog",
+  "text": "ai"
+ },
+ {
+  "id": 3836,
+  "origin": "catalog",
+  "text": "upscale"
+ },
+ {
+  "id": 3837,
+  "origin": "catalog",
+  "text": "IDE manager"
+ },
+ {
+  "id": 3838,
+  "origin": "catalog",
+  "text": "Installs and updates JetBrains IDEs such as IntelliJ IDEA, PyCharm, WebStorm and Rider from one place."
+ },
+ {
+  "id": 3839,
+  "origin": "catalog",
+  "text": "The easiest way to keep JetBrains IDEs updated."
+ },
+ {
+  "id": 3840,
+  "origin": "catalog",
+  "text": "Several IDEs are paid; community and free editions are available."
+ },
+ {
+  "id": 3841,
+  "origin": "catalog",
+  "text": "ide"
+ },
+ {
+  "id": 3842,
+  "origin": "catalog",
+  "text": "intellij"
+ },
+ {
+  "id": 3843,
+  "origin": "catalog",
+  "text": "pycharm"
+ },
+ {
+  "id": 3844,
+  "origin": "catalog",
+  "text": "AI code editor"
+ },
+ {
+  "id": 3845,
+  "origin": "catalog",
+  "text": "Code editor based on VS Code with built-in AI chat, edits across files and agent features."
+ },
+ {
+  "id": 3846,
+  "origin": "catalog",
+  "text": "Familiar VS Code feel with deep AI integration."
+ },
+ {
+  "id": 3847,
+  "origin": "catalog",
+  "text": "Requires an account; AI usage beyond the free allowance is paid. Code you share with the AI is sent to the cloud."
+ },
+ {
+  "id": 3848,
+  "origin": "catalog",
+  "text": "vs code"
+ },
+ {
+  "id": 3849,
+  "origin": "catalog",
+  "text": "Community build of Visual Studio Code's open-source code, without Microsoft's telemetry and branding."
+ },
+ {
+  "id": 3850,
+  "origin": "catalog",
+  "text": "VS Code without telemetry."
+ },
+ {
+  "id": 3851,
+  "origin": "catalog",
+  "text": "Uses the Open VSX extension registry; a few Microsoft-only extensions are unavailable."
+ },
+ {
+  "id": 3852,
+  "origin": "catalog",
+  "text": "High-performance code editor written in Rust, with real-time collaboration and AI features."
+ },
+ {
+  "id": 3853,
+  "origin": "catalog",
+  "text": "Very fast startup and typing, even in big projects."
+ },
+ {
+  "id": 3854,
+  "origin": "catalog",
+  "text": "fast"
+ },
+ {
+  "id": 3855,
+  "origin": "catalog",
+  "text": "collaboration"
+ },
+ {
+  "id": 3856,
+  "origin": "catalog",
+  "text": "Fast, lightweight text and code editor with multiple cursors and a powerful command palette."
+ },
+ {
+  "id": 3857,
+  "origin": "catalog",
+  "text": "Opens huge files instantly."
+ },
+ {
+  "id": 3858,
+  "origin": "catalog",
+  "text": "Free to evaluate without a time limit; a licence is expected for continued use."
+ },
+ {
+  "id": 3859,
+  "origin": "catalog",
+  "text": "API client"
+ },
+ {
+  "id": 3860,
+  "origin": "catalog",
+  "text": "Tool for building, testing and documenting HTTP APIs, with collections and environments."
+ },
+ {
+  "id": 3861,
+  "origin": "catalog",
+  "text": "Industry-standard API testing."
+ },
+ {
+  "id": 3862,
+  "origin": "catalog",
+  "text": "Most features require a Postman account."
+ },
+ {
+  "id": 3863,
+  "origin": "catalog",
+  "text": "api"
+ },
+ {
+  "id": 3864,
+  "origin": "catalog",
+  "text": "Open-source, offline-first API client that stores collections as plain files in your project folder."
+ },
+ {
+  "id": 3865,
+  "origin": "catalog",
+  "text": "Works offline and with Git; no account needed."
+ },
+ {
+  "id": 3866,
+  "origin": "catalog",
+  "text": "Database tool"
+ },
+ {
+  "id": 3867,
+  "origin": "catalog",
+  "text": "Universal database tool for MySQL, PostgreSQL, SQLite, SQL Server and many more."
+ },
+ {
+  "id": 3868,
+  "origin": "catalog",
+  "text": "One app for almost every database."
+ },
+ {
+  "id": 3869,
+  "origin": "catalog",
+  "text": "database"
+ },
+ {
+  "id": 3870,
+  "origin": "catalog",
+  "text": "sql"
+ },
+ {
+  "id": 3871,
+  "origin": "catalog",
+  "text": "Lightweight client for MariaDB, MySQL, SQL Server, PostgreSQL and SQLite."
+ },
+ {
+  "id": 3872,
+  "origin": "catalog",
+  "text": "Fast and simple for everyday database work."
+ },
+ {
+  "id": 3873,
+  "origin": "catalog",
+  "text": "mysql"
+ },
+ {
+  "id": 3874,
+  "origin": "catalog",
+  "text": "mariadb"
+ },
+ {
+  "id": 3875,
+  "origin": "catalog",
+  "text": "postgresql"
+ },
+ {
+  "id": 3876,
+  "origin": "catalog",
+  "text": "SSH client"
+ },
+ {
+  "id": 3877,
+  "origin": "catalog",
+  "text": "Classic SSH, Telnet and serial-port client, with tools for SSH keys."
+ },
+ {
+  "id": 3878,
+  "origin": "catalog",
+  "text": "Small and reliable; still the standard for serial consoles."
+ },
+ {
+  "id": 3879,
+  "origin": "catalog",
+  "text": "ssh"
+ },
+ {
+  "id": 3880,
+  "origin": "catalog",
+  "text": "serial"
+ },
+ {
+  "id": 3881,
+  "origin": "catalog",
+  "text": "Modernised Vim with Lua configuration, built-in language server support and a rich plugin ecosystem."
+ },
+ {
+  "id": 3882,
+  "origin": "catalog",
+  "text": "Keyboard-driven editing that can be shaped into a full IDE."
+ },
+ {
+  "id": 3883,
+  "origin": "catalog",
+  "text": "vim"
+ },
+ {
+  "id": 3884,
+  "origin": "catalog",
+  "text": "Shell"
+ },
+ {
+  "id": 3885,
+  "origin": "catalog",
+  "text": "The current cross-platform PowerShell, installed alongside the Windows PowerShell 5.1 built into Windows."
+ },
+ {
+  "id": 3886,
+  "origin": "catalog",
+  "text": "Faster, with many improvements over the built-in version."
+ },
+ {
+  "id": 3887,
+  "origin": "catalog",
+  "text": "Linux environment"
+ },
+ {
+  "id": 3888,
+  "origin": "catalog",
+  "text": "Runs real Linux distributions such as Ubuntu inside Windows, with access to your files and tools."
+ },
+ {
+  "id": 3889,
+  "origin": "catalog",
+  "text": "Linux tools without a virtual machine or dual boot."
+ },
+ {
+  "id": 3890,
+  "origin": "catalog",
+  "text": "Needs virtualisation enabled in the BIOS/UEFI. Install a distribution afterwards, e.g. wsl --install -d Ubuntu."
+ },
+ {
+  "id": 3891,
+  "origin": "catalog",
+  "text": "linux"
+ },
+ {
+  "id": 3892,
+  "origin": "catalog",
+  "text": "ubuntu"
+ },
+ {
+  "id": 3893,
+  "origin": "catalog",
+  "text": "Official installer and version manager for the Rust compiler and Cargo package manager."
+ },
+ {
+  "id": 3894,
+  "origin": "catalog",
+  "text": "Keeps Rust toolchains up to date."
+ },
+ {
+  "id": 3895,
+  "origin": "catalog",
+  "text": "Rust needs the Visual Studio C++ Build Tools on Windows; rustup explains how to get them."
+ },
+ {
+  "id": 3896,
+  "origin": "catalog",
+  "text": "rust"
+ },
+ {
+  "id": 3897,
+  "origin": "catalog",
+  "text": "compiler"
+ },
+ {
+  "id": 3898,
+  "origin": "catalog",
+  "text": "programming"
+ },
+ {
+  "id": 3899,
+  "origin": "catalog",
+  "text": "Java development kit"
+ },
+ {
+  "id": 3900,
+  "origin": "catalog",
+  "text": "Free, open-source build of the Java 21 LTS development kit from Eclipse Adoptium."
+ },
+ {
+  "id": 3901,
+  "origin": "catalog",
+  "text": "A trusted OpenJDK build for Java development."
+ },
+ {
+  "id": 3902,
+  "origin": "catalog",
+  "text": "java"
+ },
+ {
+  "id": 3903,
+  "origin": "catalog",
+  "text": "jdk"
+ },
+ {
+  "id": 3904,
+  "origin": "catalog",
+  "text": "Open-source app for running and managing containers and Kubernetes, compatible with Docker tools."
+ },
+ {
+  "id": 3905,
+  "origin": "catalog",
+  "text": "A free alternative to Docker Desktop for work use."
+ },
+ {
+  "id": 3906,
+  "origin": "catalog",
+  "text": "Uses WSL 2 or Hyper-V under the hood."
+ },
+ {
+  "id": 3907,
+  "origin": "catalog",
+  "text": "docker"
+ },
+ {
+  "id": 3908,
+  "origin": "catalog",
+  "text": "kubernetes"
+ },
+ {
+  "id": 3909,
+  "origin": "catalog",
+  "text": "Local AI models"
+ },
+ {
+  "id": 3910,
+  "origin": "catalog",
+  "text": "Runs open AI language models such as Llama, Gemma and Mistral locally on your PC, with a simple app and API."
+ },
+ {
+  "id": 3911,
+  "origin": "catalog",
+  "text": "Private, offline AI: nothing leaves your PC."
+ },
+ {
+  "id": 3912,
+  "origin": "catalog",
+  "text": "Models are multi-gigabyte downloads and need plenty of RAM or VRAM."
+ },
+ {
+  "id": 3913,
+  "origin": "catalog",
+  "text": "llm"
+ },
+ {
+  "id": 3914,
+  "origin": "catalog",
+  "text": "local"
+ },
+ {
+  "id": 3915,
+  "origin": "catalog",
+  "text": "Desktop app for discovering, downloading and chatting with open AI models locally, with an OpenAI-compatible server."
+ },
+ {
+  "id": 3916,
+  "origin": "catalog",
+  "text": "The friendliest way to try local AI models."
+ },
+ {
+  "id": 3917,
+  "origin": "catalog",
+  "text": "Models are large downloads and need a capable PC."
+ },
+ {
+  "id": 3918,
+  "origin": "catalog",
+  "text": "Game engine"
+ },
+ {
+  "id": 3919,
+  "origin": "catalog",
+  "text": "Free, open-source 2D and 3D game engine with its own scripting language and C# support."
+ },
+ {
+  "id": 3920,
+  "origin": "catalog",
+  "text": "No royalties or licence fees, ever."
+ },
+ {
+  "id": 3921,
+  "origin": "catalog",
+  "text": "game engine"
+ },
+ {
+  "id": 3922,
+  "origin": "catalog",
+  "text": "Game engine manager"
+ },
+ {
+  "id": 3923,
+  "origin": "catalog",
+  "text": "Installs and manages Unity editor versions and projects."
+ },
+ {
+  "id": 3924,
+  "origin": "catalog",
+  "text": "The starting point for Unity development."
+ },
+ {
+  "id": 3925,
+  "origin": "catalog",
+  "text": "Requires a Unity account; check Unity's licence terms for your use."
+ },
+ {
+  "id": 3926,
+  "origin": "catalog",
+  "text": "Media player for Plex"
+ },
+ {
+  "id": 3927,
+  "origin": "catalog",
+  "text": "Desktop app for watching your Plex library, plus free movies, TV and live channels."
+ },
+ {
+  "id": 3928,
+  "origin": "catalog",
+  "text": "Plays everything on your Plex server from the desktop."
+ },
+ {
+  "id": 3929,
+  "origin": "catalog",
+  "text": "Requires a Plex account."
+ },
+ {
+  "id": 3930,
+  "origin": "catalog",
+  "text": "plex"
+ },
+ {
+  "id": 3931,
+  "origin": "catalog",
+  "text": "Living-room media app"
+ },
+ {
+  "id": 3932,
+  "origin": "catalog",
+  "text": "Full-screen, remote-friendly Plex app designed for a PC connected to a TV."
+ },
+ {
+  "id": 3933,
+  "origin": "catalog",
+  "text": "Turns a TV-connected PC into a Plex box."
+ },
+ {
+  "id": 3934,
+  "origin": "catalog",
+  "text": "tv"
+ },
+ {
+  "id": 3935,
+  "origin": "catalog",
+  "text": "10-foot"
+ },
+ {
+  "id": 3936,
+  "origin": "catalog",
+  "text": "Live streaming studio"
+ },
+ {
+  "id": 3937,
+  "origin": "catalog",
+  "text": "Streaming app built on OBS with themes, alerts, chat and widgets for Twitch, YouTube and more."
+ },
+ {
+  "id": 3938,
+  "origin": "catalog",
+  "text": "Faster setup for new streamers than plain OBS."
+ },
+ {
+  "id": 3939,
+  "origin": "catalog",
+  "text": "Some themes and features are part of a paid subscription."
+ },
+ {
+  "id": 3940,
+  "origin": "catalog",
+  "text": "twitch"
+ },
+ {
+  "id": 3941,
+  "origin": "catalog",
+  "text": "obs"
+ },
+ {
+  "id": 3942,
+  "origin": "catalog",
+  "text": "Music-streaming service with a large catalogue, Flow personal mixes and lyrics."
+ },
+ {
+  "id": 3943,
+  "origin": "catalog",
+  "text": "A strong alternative to Spotify."
+ },
+ {
+  "id": 3944,
+  "origin": "catalog",
+  "text": "Requires an account; the free tier has adverts and limits."
+ },
+ {
+  "id": 3945,
+  "origin": "catalog",
+  "text": "Beautiful music player for your Plex music library, with gapless playback and smart radio."
+ },
+ {
+  "id": 3946,
+  "origin": "catalog",
+  "text": "The best way to listen to music stored on a Plex server."
+ },
+ {
+  "id": 3947,
+  "origin": "catalog",
+  "text": "Requires a Plex account; some features need Plex Pass."
+ },
+ {
+  "id": 3948,
+  "origin": "catalog",
+  "text": "Music notation"
+ },
+ {
+  "id": 3949,
+  "origin": "catalog",
+  "text": "Free notation software for writing, playing back and printing sheet music, with realistic Muse Sounds playback."
+ },
+ {
+  "id": 3950,
+  "origin": "catalog",
+  "text": "Professional-looking scores for free."
+ },
+ {
+  "id": 3951,
+  "origin": "catalog",
+  "text": "notation"
+ },
+ {
+  "id": 3952,
+  "origin": "catalog",
+  "text": "sheet music"
+ },
+ {
+  "id": 3953,
+  "origin": "catalog",
+  "text": "composition"
+ },
+ {
+  "id": 3954,
+  "origin": "catalog",
+  "text": "Music production"
+ },
+ {
+  "id": 3955,
+  "origin": "catalog",
+  "text": "Free, open-source music production app with a piano roll, beat editor, synthesisers and VST support."
+ },
+ {
+  "id": 3956,
+  "origin": "catalog",
+  "text": "A no-cost introduction to producing music."
+ },
+ {
+  "id": 3957,
+  "origin": "catalog",
+  "text": "daw"
+ },
+ {
+  "id": 3958,
+  "origin": "catalog",
+  "text": "production"
+ },
+ {
+  "id": 3959,
+  "origin": "catalog",
+  "text": "beats"
+ },
+ {
+  "id": 3960,
+  "origin": "catalog",
+  "text": "Digital audio workstation"
+ },
+ {
+  "id": 3961,
+  "origin": "catalog",
+  "text": "Fast, lightweight and highly customisable DAW for recording, editing and mixing audio."
+ },
+ {
+  "id": 3962,
+  "origin": "catalog",
+  "text": "Professional DAW at a very fair price."
+ },
+ {
+  "id": 3963,
+  "origin": "catalog",
+  "text": "60-day full evaluation; after that a low-cost licence is expected."
+ },
+ {
+  "id": 3964,
+  "origin": "catalog",
+  "text": "mixing"
+ },
+ {
+  "id": 3965,
+  "origin": "catalog",
+  "text": "CD ripper"
+ },
+ {
+  "id": 3966,
+  "origin": "catalog",
+  "text": "Accurate CD ripper that detects and corrects read errors and checks rips against AccurateRip."
+ },
+ {
+  "id": 3967,
+  "origin": "catalog",
+  "text": "The reference tool for bit-perfect CD backups."
+ },
+ {
+  "id": 3968,
+  "origin": "catalog",
+  "text": "cd"
+ },
+ {
+  "id": 3969,
+  "origin": "catalog",
+  "text": "ripping"
+ },
+ {
+  "id": 3970,
+  "origin": "catalog",
+  "text": "flac"
+ },
+ {
+  "id": 3971,
+  "origin": "catalog",
+  "text": "lossless"
+ },
+ {
+  "id": 3972,
+  "origin": "catalog",
+  "text": "Audio device switcher"
+ },
+ {
+  "id": 3973,
+  "origin": "catalog",
+  "text": "Switches between speakers, headphones and microphones with a hotkey."
+ },
+ {
+  "id": 3974,
+  "origin": "catalog",
+  "text": "One key to jump between headset and speakers."
+ },
+ {
+  "id": 3975,
+  "origin": "catalog",
+  "text": "headphones"
+ },
+ {
+  "id": 3976,
+  "origin": "catalog",
+  "text": "speakers"
+ },
+ {
+  "id": 3977,
+  "origin": "catalog",
+  "text": "Virtual audio mixer"
+ },
+ {
+  "id": 3978,
+  "origin": "catalog",
+  "text": "Virtual audio mixer that combines and routes microphones, apps and outputs, popular with streamers and podcasters."
+ },
+ {
+  "id": 3979,
+  "origin": "catalog",
+  "text": "Mix game, music and mic audio separately for streams."
+ },
+ {
+  "id": 3980,
+  "origin": "catalog",
+  "text": "Donationware. Installs audio drivers and needs a restart; the routing takes some learning."
+ },
+ {
+  "id": 3981,
+  "origin": "catalog",
+  "text": "mixer"
+ },
+ {
+  "id": 3982,
+  "origin": "catalog",
+  "text": "virtual cable"
+ },
+ {
+  "id": 3983,
+  "origin": "catalog",
+  "text": "Indie game launcher"
+ },
+ {
+  "id": 3984,
+  "origin": "catalog",
+  "text": "Desktop app for itch.io that installs, updates and launches indie games from your library."
+ },
+ {
+  "id": 3985,
+  "origin": "catalog",
+  "text": "Keeps indie game purchases organised and updated."
+ },
+ {
+  "id": 3986,
+  "origin": "catalog",
+  "text": "indie"
+ },
+ {
+  "id": 3987,
+  "origin": "catalog",
+  "text": "Launcher for games bought on Amazon and the free monthly games included with Prime."
+ },
+ {
+  "id": 3988,
+  "origin": "catalog",
+  "text": "Claim and play Prime Gaming titles."
+ },
+ {
+  "id": 3989,
+  "origin": "catalog",
+  "text": "Requires an Amazon account."
+ },
+ {
+  "id": 3990,
+  "origin": "catalog",
+  "text": "prime gaming"
+ },
+ {
+  "id": 3991,
+  "origin": "catalog",
+  "text": "free games"
+ },
+ {
+  "id": 3992,
+  "origin": "catalog",
+  "text": "Cloud gaming"
+ },
+ {
+  "id": 3993,
+  "origin": "catalog",
+  "text": "Streams games you own on Steam, Epic and other stores from NVIDIA's cloud, so they run even on weak PCs."
+ },
+ {
+  "id": 3994,
+  "origin": "catalog",
+  "text": "High-end performance without a high-end PC."
+ },
+ {
+  "id": 3995,
+  "origin": "catalog",
+  "text": "Requires an NVIDIA account; the free tier has session and queue limits. Not every game is supported."
+ },
+ {
+  "id": 3996,
+  "origin": "catalog",
+  "text": "cloud gaming"
+ },
+ {
+  "id": 3997,
+  "origin": "catalog",
+  "text": "nvidia"
+ },
+ {
+  "id": 3998,
+  "origin": "catalog",
+  "text": "Official launcher for Minecraft: Java & Bedrock Edition."
+ },
+ {
+  "id": 3999,
+  "origin": "catalog",
+  "text": "The official way to play and update Minecraft."
+ },
+ {
+  "id": 4000,
+  "origin": "catalog",
+  "text": "The game must be purchased with a Microsoft account."
+ },
+ {
+  "id": 4001,
+  "origin": "catalog",
+  "text": "Remote play"
+ },
+ {
+  "id": 4002,
+  "origin": "catalog",
+  "text": "Low-latency remote desktop built for games: play local co-op games online with friends."
+ },
+ {
+  "id": 4003,
+  "origin": "catalog",
+  "text": "Couch co-op over the internet with very low delay."
+ },
+ {
+  "id": 4004,
+  "origin": "catalog",
+  "text": "Requires a Parsec account."
+ },
+ {
+  "id": 4005,
+  "origin": "catalog",
+  "text": "co-op"
+ },
+ {
+  "id": 4006,
+  "origin": "catalog",
+  "text": "Adventure game engine"
+ },
+ {
+  "id": 4007,
+  "origin": "catalog",
+  "text": "Runs classic point-and-click adventure games, such as Monkey Island and Broken Sword, from their original data files."
+ },
+ {
+  "id": 4008,
+  "origin": "catalog",
+  "text": "Hundreds of classic adventures on modern Windows."
+ },
+ {
+  "id": 4009,
+  "origin": "catalog",
+  "text": "You need the original game files, or the freeware games offered on scummvm.org."
+ },
+ {
+  "id": 4010,
+  "origin": "catalog",
+  "text": "adventure"
+ },
+ {
+  "id": 4011,
+  "origin": "catalog",
+  "text": "point and click"
+ },
+ {
+  "id": 4012,
+  "origin": "catalog",
+  "text": "DOS emulator"
+ },
+ {
+  "id": 4013,
+  "origin": "catalog",
+  "text": "Modernised DOSBox for playing old DOS games, with better sound, shaders and sensible defaults."
+ },
+ {
+  "id": 4014,
+  "origin": "catalog",
+  "text": "The easiest way to get DOS classics running well."
+ },
+ {
+  "id": 4015,
+  "origin": "catalog",
+  "text": "dos"
+ },
+ {
+  "id": 4016,
+  "origin": "catalog",
+  "text": "pc games"
+ },
+ {
+  "id": 4017,
+  "origin": "catalog",
+  "text": "Game Boy Advance emulator"
+ },
+ {
+  "id": 4018,
+  "origin": "catalog",
+  "text": "Fast, accurate emulator for Game Boy Advance, Game Boy and Game Boy Color."
+ },
+ {
+  "id": 4019,
+  "origin": "catalog",
+  "text": "The most accurate GBA emulator, and lightweight."
+ },
+ {
+  "id": 4020,
+  "origin": "catalog",
+  "text": "Only use games you own."
+ },
+ {
+  "id": 4021,
+  "origin": "catalog",
+  "text": "gba"
+ },
+ {
+  "id": 4022,
+  "origin": "catalog",
+  "text": "game boy"
+ },
+ {
+  "id": 4023,
+  "origin": "catalog",
+  "text": "Emulator front-end"
+ },
+ {
+  "id": 4024,
+  "origin": "catalog",
+  "text": "Controller-friendly front-end that brings all your emulators and game collections into one console-style menu."
+ },
+ {
+  "id": 4025,
+  "origin": "catalog",
+  "text": "Turns a PC into a living-room retro console."
+ },
+ {
+  "id": 4026,
+  "origin": "catalog",
+  "text": "Front-end only: install the emulators you want separately."
+ },
+ {
+  "id": 4027,
+  "origin": "catalog",
+  "text": "frontend"
+ },
+ {
+  "id": 4028,
+  "origin": "catalog",
+  "text": "Reference manager"
+ },
+ {
+  "id": 4029,
+  "origin": "catalog",
+  "text": "Collects, organises and cites research sources, with a PDF reader, annotations and Word/LibreOffice plug-ins."
+ },
+ {
+  "id": 4030,
+  "origin": "catalog",
+  "text": "Essential for students and researchers."
+ },
+ {
+  "id": 4031,
+  "origin": "catalog",
+  "text": "EPUB editor"
+ },
+ {
+  "id": 4032,
+  "origin": "catalog",
+  "text": "Open-source editor for creating and fixing EPUB e-books, in code or WYSIWYG view."
+ },
+ {
+  "id": 4033,
+  "origin": "catalog",
+  "text": "The standard tool for making clean EPUB files."
+ },
+ {
+  "id": 4034,
+  "origin": "catalog",
+  "text": "epub"
+ },
+ {
+  "id": 4035,
+  "origin": "catalog",
+  "text": "Document viewer"
+ },
+ {
+  "id": 4036,
+  "origin": "catalog",
+  "text": "Universal document viewer for PDF, EPUB, comics and more, with strong annotation tools."
+ },
+ {
+  "id": 4037,
+  "origin": "catalog",
+  "text": "One viewer for almost every document format."
+ },
+ {
+  "id": 4038,
+  "origin": "catalog",
+  "text": "annotations"
+ },
+ {
+  "id": 4039,
+  "origin": "catalog",
+  "text": "Soulseek client"
+ },
+ {
+  "id": 4040,
+  "origin": "catalog",
+  "text": "Open-source client for the Soulseek network, used mainly to share and find rare music."
+ },
+ {
+  "id": 4041,
+  "origin": "catalog",
+  "text": "Great for hard-to-find recordings."
+ },
+ {
+  "id": 4042,
+  "origin": "catalog",
+  "text": "Share only what you have the right to share."
+ },
+ {
+  "id": 4043,
+  "origin": "catalog",
+  "text": "soulseek"
+ },
+ {
+  "id": 4044,
+  "origin": "catalog",
+  "text": "Graphics driver remover"
+ },
+ {
+  "id": 4045,
+  "origin": "catalog",
+  "text": "Completely removes NVIDIA, AMD and Intel graphics drivers and their leftovers, before a clean reinstall."
+ },
+ {
+  "id": 4046,
+  "origin": "catalog",
+  "text": "The standard fix for graphics driver problems."
+ },
+ {
+  "id": 4047,
+  "origin": "catalog",
+  "text": "Expert tool. Create a restore point, disconnect from the internet and run it in Safe Mode, as its guide explains."
+ },
+ {
+  "id": 4048,
+  "origin": "catalog",
+  "text": "amd"
+ },
+ {
+  "id": 4049,
+  "origin": "catalog",
+  "text": "intel"
+ },
+ {
+  "id": 4050,
+  "origin": "catalog",
+  "text": "NVIDIA driver customizer"
+ },
+ {
+  "id": 4051,
+  "origin": "catalog",
+  "text": "Builds a custom NVIDIA driver install with only the parts you choose, skipping telemetry and extras."
+ },
+ {
+  "id": 4052,
+  "origin": "catalog",
+  "text": "Lighter NVIDIA drivers without unneeded components."
+ },
+ {
+  "id": 4053,
+  "origin": "catalog",
+  "text": "NVIDIA graphics cards only."
+ },
+ {
+  "id": 4054,
+  "origin": "catalog",
+  "text": "Codec pack"
+ },
+ {
+  "id": 4055,
+  "origin": "catalog",
+  "text": "Bundle of audio and video codecs, plus MPC-HC, so most media formats play in Windows apps."
+ },
+ {
+  "id": 4056,
+  "origin": "catalog",
+  "text": "Fixes \"can't play this file\" across many apps at once."
+ },
+ {
+  "id": 4057,
+  "origin": "catalog",
+  "text": "Read each installer screen: it offers many options. Not needed if you only use VLC or mpv."
+ },
+ {
+  "id": 4058,
+  "origin": "catalog",
+  "text": "codecs"
+ },
+ {
+  "id": 4059,
+  "origin": "catalog",
+  "text": "mpc-hc"
+ },
+ {
+  "id": 4060,
+  "origin": "catalog",
+  "text": "Java runtime"
+ },
+ {
+  "id": 4061,
+  "origin": "catalog",
+  "text": "Free Java 21 runtime for running Java programs, such as some tools, games and Minecraft mod installers."
+ },
+ {
+  "id": 4062,
+  "origin": "catalog",
+  "text": "A trusted, free Java without Oracle's licence restrictions."
+ },
+ {
+  "id": 4063,
+  "origin": "catalog",
+  "text": "App runtime"
+ },
+ {
+  "id": 4064,
+  "origin": "catalog",
+  "text": "Runtime that many modern Windows apps need to show web content."
+ },
+ {
+  "id": 4065,
+  "origin": "catalog",
+  "text": "Fixes apps that fail to start because WebView2 is missing."
+ },
+ {
+  "id": 4066,
+  "origin": "catalog",
+  "text": "Already included in Windows 11; mainly useful on Windows 10."
+ },
+ {
+  "id": 4067,
+  "origin": "catalog",
+  "text": "webview2"
+ },
+ {
+  "id": 4068,
+  "origin": "catalog",
+  "text": "edge"
+ },
+ {
+  "id": 4069,
+  "origin": "catalog",
+  "text": "Older Microsoft C++ runtime that some games and programs from around 2014 still need."
+ },
+ {
+  "id": 4070,
+  "origin": "catalog",
+  "text": "Fixes \"MSVCR120.dll is missing\" errors."
+ },
+ {
+  "id": 4071,
+  "origin": "catalog",
+  "text": "visual c++"
+ },
+ {
+  "id": 4072,
+  "origin": "index.html",
+  "text": "Sort apps by"
+ },
+ {
+  "id": 4073,
+  "origin": "index.html",
+  "text": "Reverse the order"
+ },
+ {
+  "id": 4074,
+  "origin": "index.html",
+  "text": "Filters"
+ },
+ {
+  "id": 4075,
+  "origin": "index.html",
+  "text": "Sort"
+ },
+ {
+  "id": 4076,
+  "origin": "index.html",
+  "text": "Most popular"
+ },
+ {
+  "id": 4077,
+  "origin": "index.html",
+  "text": "Chocolatey downloads"
+ },
+ {
+  "id": 4078,
+  "origin": "index.html",
+  "text": "Name"
+ },
+ {
+  "id": 4079,
+  "origin": "index.html",
+  "text": "Publisher"
+ },
+ {
+  "id": 4080,
+  "origin": "index.html",
+  "text": "Category"
+ },
+ {
+  "id": 4081,
+  "origin": "index.html",
+  "text": "High → low"
+ },
+ {
+  "id": 4082,
+  "origin": "index.html",
+  "text": "Price & licence"
+ },
+ {
+  "id": 4083,
+  "origin": "index.html",
+  "text": "Free"
+ },
+ {
+  "id": 4084,
+  "origin": "index.html",
+  "text": "Free, with paid extras"
+ },
+ {
+  "id": 4085,
+  "origin": "index.html",
+  "text": "Paid or trial"
+ },
+ {
+  "id": 4086,
+  "origin": "index.html",
+  "text": "How it installs"
+ },
+ {
+  "id": 4087,
+  "origin": "index.html",
+  "text": "One-click install"
+ },
+ {
+  "id": 4088,
+  "origin": "index.html",
+  "text": "Show"
+ },
+ {
+  "id": 4089,
+  "origin": "index.html",
+  "text": "No account needed"
+ },
+ {
+  "id": 4090,
+  "origin": "index.html",
+  "text": "Hide apps already on this PC"
+ },
+ {
+  "id": 4091,
+  "origin": "index.html",
+  "text": "Hide apps with a caution note"
+ },
+ {
+  "id": 4092,
+  "origin": "index.html",
+  "text": "Categories above filter too: pick one or several, or"
+ },
+ {
+  "id": 4093,
+  "origin": "index.html",
+  "text": ". Licence details are a guide; check each publisher's terms."
+ },
+ {
+  "id": 4094,
+  "origin": "index.html",
+  "text": "Reset filters"
+ },
+ {
+  "id": 4095,
+  "origin": "index.html",
+  "text": "Done"
+ },
+ {
+  "id": 4096,
+  "origin": "renderer.js",
+  "text": "Low → high"
+ },
+ {
+  "id": 4097,
+  "origin": "renderer.js",
+  "text": "Chocolatey downloads (turn on in Settings)"
+ },
+ {
+  "id": 4098,
+  "origin": "renderer.js",
+  "text": "No tools match these filters"
+ },
+ {
+  "id": 4099,
+  "origin": "renderer.js",
+  "text": "Turn off a filter, pick more categories, or clear the search."
+ },
+ {
+  "id": 4100,
+  "origin": "renderer.js",
+  "text": "Open {1} project page"
+ },
+ {
+  "id": 4101,
+  "origin": "main.js",
+  "text": "{0} apps · {1} browser plugins · {2} unique IDs · {3} invalid app categories · {4} invalid app URLs · {5} invalid browser-plugin entries · {6} missing browser category · {7} broken companion targets · {8} unknown recommendation owners · {9} invalid resources · {10} missing popularity/licence entries."
+ },
+ {
+  "id": 4102,
+  "origin": "renderer.js",
+  "text": "· 1 filter on"
+ },
+ {
+  "id": 4103,
+  "origin": "renderer.js",
+  "text": "· {0} filters on"
  }
 ]

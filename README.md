@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.8/OpenCrate-1.5.8-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.8/OpenCrate-1.5.8-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
   </p>
@@ -32,7 +32,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.5.8-16a34a" alt="Version 1.5.8">
+    <img src="https://img.shields.io/badge/version-1.5.9-16a34a" alt="Version 1.5.9">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
@@ -62,6 +62,8 @@ Explore a curated catalogue of Windows applications organized into categories.
 
 - Search applications by name, publisher and tags.
 - Filter by multiple categories.
+- Sort by popularity, Chocolatey downloads, name, publisher or category, in either direction.
+- Filter by price and licence (open source, free, freemium, paid), install method, account requirement and what is already installed.
 - Build an installation plan containing the applications you choose.
 - Install multiple supported applications in a managed queue.
 - Use quick profiles and companion picks to discover useful combinations.
@@ -176,13 +178,13 @@ The published installer includes the OpenCrate runtime. You do not need Node.js 
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.5.8 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.8/OpenCrate-1.5.8-x64.exe)
+[Download OpenCrate 1.5.9 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.exe)
 
 The EXE installer provides a one-click installation for the current Windows user and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.5.8 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.8/OpenCrate-1.5.8-x64.msi)
+[Download OpenCrate 1.5.9 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It also installs for the current Windows user.
 
@@ -194,19 +196,35 @@ Use the MSI package when you prefer the Windows Installer format. It also instal
 4. Launch OpenCrate from the Start Menu or desktop.
 5. Follow the welcome guide or explore the application.
 
-**Windows security notice:** The current release is not signed with a code-signing certificate. Windows may display an unknown-publisher or SmartScreen warning. Always obtain OpenCrate from this official repository and review the download before running it.
+### Why Windows may warn about OpenCrate
+
+When you open the installer, Windows may show a blue **"Windows protected your PC"** screen. **This doesn't mean a virus was found.** It's Microsoft Defender SmartScreen saying it hasn't seen enough people run this exact file yet. Every new release starts with no history, so it can show up for a while after each update until enough people have used that version.
+
+To continue:
+
+1. Click **More info**.
+2. Check that the app is **OpenCrate** (`OpenCrate-<version>-x64.exe`).
+3. Click **Run anyway**.
+
+To check that your download is the official file:
+
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.5.9-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
+- **Only download from this repository's Releases page.** Copies on other websites are not official.
+
+**Smart App Control (Windows 11):** if Smart App Control is turned **on**, Windows blocks apps that aren't code-signed and offers no "Run anyway" button. Until OpenCrate releases are signed, install it with WinGet instead (see below), which avoids this.
+
+**Install without the warning:** once OpenCrate is listed in WinGet, run `winget install Vasilakious.OpenCrate` in Terminal. Apps installed through WinGet aren't marked as "downloaded from the internet", so SmartScreen doesn't prompt.
+
+**Already installed?** OpenCrate's built-in updater checks each new version against its published SHA-256 fingerprint before installing it, and doesn't trigger this warning. Once releases are code-signed, it will also refuse any update that isn't signed by the same publisher.
 
 ---
 
 ## Updating OpenCrate
 
-OpenCrate includes a release checker.
+OpenCrate updates itself. In **Settings → Updates** you can choose to install updates automatically, be asked first, or only check when you click **Check for updates**.
 
-When a newer stable or beta release is available, the application can direct you to the corresponding GitHub release page.
-
-You can then review the release notes and download the installer.
-
-**OpenCrate updates currently require manual installation.** The application does not silently download and replace itself.
+Each update is downloaded from this repository's GitHub releases and checked against its published SHA-256 fingerprint before it runs. OpenCrate then closes, shows the installer's progress, and reopens.
 
 [Visit the latest GitHub release](https://github.com/Vasilakious/OpenCrate/releases/latest)
 
@@ -252,6 +270,8 @@ Generate both Windows installer formats:
 ```bash
 npm run dist:win
 ```
+
+To build **code-signed** installers with a certificate in your Windows certificate store (for example a cloud signing certificate), set `OPENCRATE_CERT_SHA1` to its thumbprint and run `npm run dist:win:signed`. Release builds on GitHub Actions are signed automatically when signing secrets are configured. See [docs/WINDOWS-TRUST.md](docs/WINDOWS-TRUST.md).
 
 The generated installers are placed in the `dist` directory.
 

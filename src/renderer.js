@@ -306,7 +306,111 @@ function getFilteredApps() {
     if (window.OpenCrateI18n && window.OpenCrateI18n.language !== 'en') text += ` ${[item.kind, item.description, item.strength || '', ...(item.tags || [])].map((part) => window.OpenCrateI18n.translate(part)).join(' ')}`;
     text = text.toLowerCase();
     return !q || text.includes(q);
+  }).filter(passesListFilters).sort(listComparator());
+}
+// ---- Sorting and filters (1.5.9) ----
+// popularity: OpenCrate's own estimate (0–100) of how widely each app is used worldwide, researched
+// per app, so well-known apps without Chocolatey stats (Chrome, Steam…) still rank correctly.
+const SORT_KEYS = ['popular', 'downloads', 'name', 'publisher', 'category'];
+const TEXT_SORTS = new Set(['name', 'publisher', 'category']);
+const FILTER_GROUPS = ['license', 'install', 'flag'];
+function defaultSortDir(key) { return TEXT_SORTS.has(key) ? 'asc' : 'desc'; }
+function loadListPrefs() {
+  let saved = null;
+  try { saved = JSON.parse(window.localStorage.getItem('opencrate.listPrefs') || 'null'); } catch { saved = null; }
+  const key = SORT_KEYS.includes(saved?.sort) ? saved.sort : 'popular';
+  state.sort = { key, dir: saved?.dir === 'asc' || saved?.dir === 'desc' ? saved.dir : defaultSortDir(key) };
+  state.filters = Object.fromEntries(FILTER_GROUPS.map((g) => [g, new Set(Array.isArray(saved?.filters?.[g]) ? saved.filters[g].filter((v) => typeof v === 'string').slice(0, 8) : [])]));
+}
+function saveListPrefs() {
+  try { window.localStorage.setItem('opencrate.listPrefs', JSON.stringify({ sort: state.sort.key, dir: state.sort.dir, filters: Object.fromEntries(FILTER_GROUPS.map((g) => [g, [...state.filters[g]]])) })); } catch { /* storage unavailable: keep the choice for this session */ }
+}
+function activeFilterCount() { return FILTER_GROUPS.reduce((n, g) => n + (state.filters?.[g]?.size || 0), 0); }
+function installMethod(item) { return item.isBrowserExtension ? 'browser' : (item.installId ? 'auto' : 'manual'); }
+function passesListFilters(item) {
+  const f = state.filters; if (!f) return true;
+  if (f.license.size && !f.license.has(item.license || 'free')) return false;
+  if (f.install.size && !f.install.has(installMethod(item))) return false;
+  if (f.flag.has('no-account') && item.needsAccount) return false;
+  if (f.flag.has('not-installed') && !item.isBrowserExtension && installedEntryFor(item.id)) return false;
+  if (f.flag.has('no-notice') && item.notice) return false;
+  return true;
+}
+function chocolateyCount(item) { const n = Number(state.downloadCounts?.[item.id]?.count); return Number.isFinite(n) && n > 0 ? n : null; }
+function listComparator() {
+  const { key, dir } = state.sort || { key: 'popular', dir: 'desc' };
+  const sign = dir === 'asc' ? 1 : -1;
+  const collator = new Intl.Collator(state.settings?.appearance?.language || 'en', { sensitivity: 'base', numeric: true });
+  const categoryOrder = new Map((state.catalog?.categories || []).map((c, i) => [c.id, i]));
+  const categoryLabel = (item) => { const c = (state.catalog?.categories || []).find((x) => x.id === item.category); const label = c?.label || item.category || ''; return window.OpenCrateI18n?.translate ? window.OpenCrateI18n.translate(label) : label; };
+  const pop = (item) => Number(item.popularity) || 0;
+  const tie = (a, b) => (pop(b) - pop(a)) || ((chocolateyCount(b) || 0) - (chocolateyCount(a) || 0)) || collator.compare(a.name, b.name);
+  return (a, b) => {
+    let r = 0;
+    if (key === 'popular') r = sign * (pop(a) - pop(b));
+    else if (key === 'downloads') {
+      const ca = chocolateyCount(a); const cb = chocolateyCount(b);
+      if (ca === null || cb === null) { if (ca !== cb) return ca === null ? 1 : -1; } // no Chocolatey package: always last
+      else r = sign * (ca - cb);
+    } else if (key === 'name') r = sign * collator.compare(a.name, b.name);
+    else if (key === 'publisher') r = sign * collator.compare(a.publisher || '', b.publisher || '');
+    else if (key === 'category') r = sign * (collator.compare(categoryLabel(a), categoryLabel(b)) || ((categoryOrder.get(a.category) ?? 99) - (categoryOrder.get(b.category) ?? 99)));
+    return r || tie(a, b);
+  };
+}
+function sortDirectionLabel() {
+  const { key, dir } = state.sort;
+  if (TEXT_SORTS.has(key)) return dir === 'asc' ? 'A → Z' : 'Z → A';
+  return dir === 'desc' ? 'High → low' : 'Low → high';
+}
+function downloadsSortAvailable() { return state.settings?.showDownloadCounts !== false; }
+function renderListControls() {
+  if (!state.sort) loadListPrefs();
+  if (state.sort.key === 'downloads' && !downloadsSortAvailable()) state.sort = { key: 'popular', dir: 'desc' };
+  const select = $('#sort-select'); if (!select) return;
+  select.value = state.sort.key;
+  const dl = select.querySelector('option[value="downloads"]');
+  if (dl) { dl.disabled = !downloadsSortAvailable(); dl.textContent = downloadsSortAvailable() ? 'Chocolatey downloads' : 'Chocolatey downloads (turn on in Settings)'; }
+  $('#sort-direction-label').textContent = sortDirectionLabel();
+  $('#sort-direction').dataset.dir = state.sort.dir;
+  const n = activeFilterCount(); const badge = $('#filters-count');
+  badge.textContent = String(n); badge.classList.toggle('hidden', !n);
+  $('#filters-toggle').classList.toggle('has-filters', n > 0);
+  $$('#filters-pop input[data-filter]').forEach((box) => { box.checked = Boolean(state.filters[box.dataset.filter]?.has(box.value)); });
+  // In the Installed view these controls do not apply (it has its own list).
+  $('#sort-controls').closest('.explore-search-row')?.classList.toggle('list-controls-off', state.category === 'installed');
+}
+function setFiltersOpen(open) {
+  const pop = $('#filters-pop');
+  pop.classList.toggle('hidden', !open);
+  if (open) {
+    // Open towards whichever side has room (the button can wrap to the start of the row).
+    pop.classList.remove('align-left');
+    if (pop.getBoundingClientRect().left < 8) pop.classList.add('align-left');
+  }
+  $('#filters-toggle').setAttribute('aria-expanded', String(open));
+}
+function resetListFilters() { for (const g of FILTER_GROUPS) state.filters[g].clear(); saveListPrefs(); renderListControls(); renderApps(); }
+function wireListControls() {
+  loadListPrefs();
+  $('#sort-select').addEventListener('change', (e) => {
+    const key = SORT_KEYS.includes(e.target.value) ? e.target.value : 'popular';
+    state.sort = { key, dir: defaultSortDir(key) }; saveListPrefs(); renderListControls(); renderApps();
+    if (key === 'downloads' && !Object.keys(state.downloadCounts || {}).length) loadDownloadCounts().catch(() => {});
   });
+  $('#sort-direction').addEventListener('click', () => { state.sort.dir = state.sort.dir === 'asc' ? 'desc' : 'asc'; saveListPrefs(); renderListControls(); renderApps(); });
+  $('#filters-toggle').addEventListener('click', (e) => { e.stopPropagation(); setFiltersOpen($('#filters-pop').classList.contains('hidden')); });
+  $('#filters-pop').addEventListener('click', (e) => e.stopPropagation());
+  $('#filters-pop').addEventListener('change', (e) => {
+    const box = e.target.closest('input[data-filter]'); if (!box || !state.filters[box.dataset.filter]) return;
+    if (box.checked) state.filters[box.dataset.filter].add(box.value); else state.filters[box.dataset.filter].delete(box.value);
+    saveListPrefs(); renderListControls(); renderApps();
+  });
+  $('#filters-reset').addEventListener('click', resetListFilters);
+  $('#filters-done').addEventListener('click', () => setFiltersOpen(false));
+  document.addEventListener('click', (e) => { if (!e.target.closest('.filters-wrap')) setFiltersOpen(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#filters-pop').classList.contains('hidden')) { setFiltersOpen(false); $('#filters-toggle').focus(); } });
+  renderListControls();
 }
 function browserStoreId(appId) {
   return ({ firefox: 'firefox', chrome: 'chrome', brave: 'brave', vivaldi: 'vivaldi', opera: 'opera', 'microsoft-edge': 'edge' })[appId] || null;
@@ -378,6 +482,8 @@ function renderInstalledCardFoot(item, entry) {
   let actions;
   if (id && !entry.broken) {
     actions = `${runAction(entry)}${update ? iconAction('update', `Update to ${update.available || 'the latest version'}`, 'data-card-action="update"', 'has-update') : iconAction('update', 'Up to date', 'data-card-action="update" disabled')}${iconAction('repair', 'Repair', 'data-card-action="repair"')}${iconAction('remove', 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
+  } else if (entry.startMenuOnly) {
+    actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
     actions = `<span class="card-hint" title="This copy is not managed by WinGet, so Repair and Update are not available.">Not managed by WinGet</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
   } else {
@@ -391,6 +497,7 @@ function renderApps() {
   syncInstalledPanels();
   $('#tool-count').textContent = state.catalog.apps.length + (state.catalog.browserExtensions || []).length;
   updateScanIndicators();
+  renderListControls();
   if (installedView) { renderInstalled(); return; }
   $('#apps-empty-title').textContent = 'No tools found';
   $('#apps-empty-text').textContent = 'Try another search term or category.';
@@ -398,8 +505,11 @@ function renderApps() {
   const picked = activeCatalogCategories();
   const labelFor = (id) => state.catalog.categories.find((c) => c.id === id)?.label || id;
   const categoryLabel = picked.length > 1 ? `${picked.length} categories` : labelFor(picked[0] || state.category);
+  const filterCount = activeFilterCount();
   $('#results-summary').textContent = state.category === 'all' ? `${apps.length} tools · all categories`
     : (picked.length === 1 && picked[0] === 'browser-extensions') ? `${apps.length} browser plugins · ${categoryLabel}` : `${apps.length} tools · ${categoryLabel}`;
+  if (filterCount) { const note = document.createElement('span'); note.className = 'results-filter-note'; note.textContent = filterCount === 1 ? '· 1 filter on' : `· ${filterCount} filters on`; $('#results-summary').append(' ', note); }
+  if (filterCount && !apps.length) { $('#apps-empty-title').textContent = 'No tools match these filters'; $('#apps-empty-text').textContent = 'Turn off a filter, pick more categories, or clear the search.'; }
   $('#apps-empty').classList.toggle('hidden', apps.length !== 0);
   $('#apps-grid').innerHTML = apps.map((item) => renderAppCard(item)).join('');
   wireAppIcons($('#apps-grid'));
@@ -409,7 +519,7 @@ function renderAppCard(item, focus = false) {
     const tags = (item.tags || []).slice(0, 3).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('');
     if (item.isBrowserExtension) {
       const browsers = (item.browsers || []).map((browser) => browser.toUpperCase()).join(' · ');
-      return `<article class="app-card browser-plugin-card" tabindex="0" data-card-kind="browser-plugin" aria-label="Open ${escapeHtml(item.name)} project page"><div class="card-head">${appIconMarkup(item)}<span class="app-kind">BROWSER PLUGIN</span><button class="more-button" data-open-extension="${escapeHtml(item.id)}" title="Official project page">↗</button></div><h3>${escapeHtml(item.name)}</h3><div class="publisher">BY ${escapeHtml((item.publisher || '').toUpperCase())}</div><p class="app-description">${escapeHtml(item.description)}</p><div class="tag-row">${tags}</div><div class="card-spacer"></div><div class="browser-support"><span>SUPPORTED BROWSERS</span><small>${escapeHtml(browsers)}</small></div><div class="card-foot">${item.chromeWebStoreId ? `<span class="source-label"><i></i>${(state.extensionAdds?.[item.id] || []).length ? 'QUEUED IN YOUR BROWSER' : 'OFFICIAL STORE'}</span><button class="button button-quiet ext-add-button" data-add-extension="${escapeHtml(item.id)}">${(state.extensionAdds?.[item.id] || []).length ? 'Queued ✓' : 'Add to browser…'}</button>` : `<span class="source-label"><i></i>REVIEW & INSTALL YOURSELF</span><span class="plan-state">Opens project page ↗</span>`}</div></article>`;
+      return `<article class="app-card browser-plugin-card" tabindex="0" data-card-kind="browser-plugin" data-plugin-id="${escapeHtml(item.id)}" aria-label="Open ${escapeHtml(item.name)} project page"><div class="card-head">${appIconMarkup(item)}<span class="app-kind">BROWSER PLUGIN</span><button class="more-button" data-open-extension="${escapeHtml(item.id)}" title="Official project page">↗</button></div><h3>${escapeHtml(item.name)}</h3><div class="publisher">BY ${escapeHtml((item.publisher || '').toUpperCase())}</div><p class="app-description">${escapeHtml(item.description)}</p><div class="tag-row">${tags}</div><div class="card-spacer"></div><div class="browser-support"><span>SUPPORTED BROWSERS</span><small>${escapeHtml(browsers)}</small></div><div class="card-foot">${item.chromeWebStoreId ? `<span class="source-label"><i></i>${(state.extensionAdds?.[item.id] || []).length ? 'QUEUED IN YOUR BROWSER' : 'OFFICIAL STORE'}</span><button class="button button-quiet ext-add-button" data-add-extension="${escapeHtml(item.id)}">${(state.extensionAdds?.[item.id] || []).length ? 'Queued ✓' : 'Add to browser…'}</button>` : `<span class="source-label"><i></i>REVIEW & INSTALL YOURSELF</span><span class="plan-state">Opens project page ↗</span>`}</div></article>`;
     }
     const installed = installedEntryFor(item.id);
     const added = !installed && state.plan.includes(item.id);
@@ -490,7 +600,7 @@ function renderPlan() {
   $('#plan-intro').textContent = items.length ? 'Review your picks, group them and choose where they should go.' : 'Build a setup that fits the way you use your PC.';
   $('#install-selected').disabled = !items.length || state.installing;
   $('#install-selected').textContent = state.installing ? 'Installation in progress…' : 'Choose install options →';
-  $('#plan-items').innerHTML = items.length ? items.map((item) => `<div class="plan-item">${appIconMarkup(item, true)}<div class="plan-item-copy"><strong>${escapeHtml(item.name)}</strong><small>${item.installId && !item.manual ? 'Ready for WinGet' : 'Publisher download'}</small></div><button class="plan-open" data-plan-open="${escapeHtml(item.id)}" aria-label="Open publisher page">↗</button><button class="remove-plan" data-remove="${escapeHtml(item.id)}" aria-label="Remove">×</button></div>`).join('') : `<div class="plan-empty"><div>＋</div><strong>Your list is empty</strong><p>Add tools from the catalog to create a setup plan.</p></div>`;
+  $('#plan-items').innerHTML = items.length ? items.map((item) => `<div class="plan-item"><button type="button" class="plan-focus" data-plan-focus="${escapeHtml(item.id)}" title="Show details" aria-label="Show details for ${escapeHtml(item.name)}">${appIconMarkup(item, true)}</button><div class="plan-item-copy"><strong>${escapeHtml(item.name)}</strong><small>${item.installId && !item.manual ? 'Ready for WinGet' : 'Publisher download'}</small></div><button class="plan-open" data-plan-open="${escapeHtml(item.id)}" aria-label="Open publisher page">↗</button><button class="remove-plan" data-remove="${escapeHtml(item.id)}" aria-label="Remove">×</button></div>`).join('') : `<div class="plan-empty"><div>＋</div><strong>Your list is empty</strong><p>Add tools from the catalog to create a setup plan.</p></div>`;
   wireAppIcons($('#plan-items'));
   updatePlanScrollHints();
 }
@@ -914,7 +1024,7 @@ async function saveCompletionAlert(key, checkbox) {
   } finally { checkbox.disabled = false; }
 }
 
-function openInstallDrawer(title, options = {}) { state.consoleUnit = options.unit || 'apps processed'; $('#drawer-kicker').textContent = options.kicker || 'INSTALLATION OUTPUT'; applyConsoleMode(); $('#drawer-title').textContent = title; $('#drawer-status').textContent = options.status || 'Preparing Windows Package Manager…'; setOutput(''); $('#install-drawer').classList.add('drawer-visible'); $('#cancel-operation').classList.remove('hidden'); $('#cancel-operation').disabled = false; $('#cancel-operation').textContent = 'Cancel'; $('#pause-operation').classList.remove('hidden'); $('#pause-operation').disabled = true; $('#pause-operation').textContent = 'Pause'; updateQueueProgress(0, 0); $('#pause-operation').classList.toggle('hidden', options.pausable === false); window.requestAnimationFrame(keepConsoleOnScreen); }
+function openInstallDrawer(title, options = {}) { if (state.focus) closeFocus(); state.consoleUnit = options.unit || 'apps processed'; $('#drawer-kicker').textContent = options.kicker || 'INSTALLATION OUTPUT'; applyConsoleMode(); $('#drawer-title').textContent = title; $('#drawer-status').textContent = options.status || 'Preparing Windows Package Manager…'; setOutput(''); $('#install-drawer').classList.add('drawer-visible'); $('#cancel-operation').classList.remove('hidden'); $('#cancel-operation').disabled = false; $('#cancel-operation').textContent = 'Cancel'; $('#pause-operation').classList.remove('hidden'); $('#pause-operation').disabled = true; $('#pause-operation').textContent = 'Pause'; updateQueueProgress(0, 0); $('#pause-operation').classList.toggle('hidden', options.pausable === false); window.requestAnimationFrame(keepConsoleOnScreen); }
 
 // Activity console: full output, minimized, or a compact progress bar when the
 // console is turned off in Settings. It can be dragged anywhere by its title bar.
@@ -1064,6 +1174,8 @@ function renderInventoryCard(entry) {
   let actions;
   if (id && !entry.broken) {
     actions = `${runAction(entry)}${update ? iconAction('update', `Update to ${update.available || 'the latest version'}`, `data-update-package="${escapeHtml(id)}"`, 'has-update') : iconAction('update', 'Up to date', `data-update-package="${escapeHtml(id)}" disabled`)}${iconAction('repair', 'Repair', `data-repair-package="${escapeHtml(id)}"`)}${iconAction('remove', 'Remove', `data-uninstall-package="${escapeHtml(id)}"`, 'mini-action-danger')}`;
+  } else if (entry.startMenuOnly) {
+    actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
     actions = `<span class="card-hint">Not managed by WinGet</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', `data-uninstall-registry="${escapeHtml(entry.registryPath)}"`, 'mini-action-danger')}`;
   } else {
@@ -1071,7 +1183,7 @@ function renderInventoryCard(entry) {
   }
   const mark = escapeHtml(String(entry.name || '?').trim().charAt(0).toUpperCase() || '?');
   const notices = `${brokenNotice(entry)}${entry.installationPathMissing && !entry.broken ? '<div class="card-notice">Recorded install folder missing · try Repair</div>' : ''}${entry.usesQuietUninstaller ? '<div class="card-notice">Quiet uninstaller: the app may be removed without its usual wizard.</div>' : ''}`;
-  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}"><div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM')}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : 'Listed in Windows installed programs.'}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
+  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}"><div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : entry.startMenuOnly ? 'PORTABLE' : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM')}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : 'Listed in Windows installed programs.'}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
 }
 function renderInstalled() {
   updateBrokenButton();
@@ -3136,6 +3248,7 @@ function attachEvents() {
     const b = e.target.closest('[data-category]'); if (!b) return;
     toggleCategory(b.dataset.category);
   });
+  wireListControls();
   let searchRenderTimer = 0;
   $('#search-input').addEventListener('input', (e) => { state.search = e.target.value; window.clearTimeout(searchRenderTimer); searchRenderTimer = window.setTimeout(renderApps, 120); });
   $('#resource-search').addEventListener('input', (e) => { state.resourceSearch = e.target.value; renderResources(); });
@@ -3183,7 +3296,7 @@ function attachEvents() {
     if (clickIsControl(e.target) || hasSelectedText()) return;
     e.preventDefault(); e.target.click();
   });
-  $('#plan-items').addEventListener('click', (e) => { const r = e.target.closest('[data-remove]'); const o = e.target.closest('[data-plan-open]'); if (r) removeFromPlan(r.dataset.remove); if (o) openCatalogSite(o.dataset.planOpen); });
+  $('#plan-items').addEventListener('click', (e) => { const f = e.target.closest('[data-plan-focus]'); if (f) { if (state.focus?.kind === 'app' && state.focus.id === f.dataset.planFocus) return; toggleFocus('app', f.dataset.planFocus); return; } const r = e.target.closest('[data-remove]'); const o = e.target.closest('[data-plan-open]'); if (r) removeFromPlan(r.dataset.remove); if (o) openCatalogSite(o.dataset.planOpen); });
   $('#profile-list').addEventListener('click', (e) => { const b = e.target.closest('[data-profile]'); if (!b) return; const p = state.catalog.profiles.find((x) => x.id === b.dataset.profile); if (!p) return; showModal({ title: `Add ${p.name}?`, body: `${p.description} This adds ${p.apps.length} suggested apps; remove any you don't need before installation.`, confirmText: 'Add profile', icon: '✳' }, () => applyProfile(p.id)); });
   $('#resource-grid').addEventListener('click', (e) => {
     const b = e.target.closest('[data-resource-open]');
@@ -3420,7 +3533,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   window.addEventListener('scroll', () => { if (state.welcomeGuideActive) placeWelcomeTour(); }, true);
   $('#plan-close').addEventListener('click', () => setPlanClosed(true));
   $('#plan-reopen').addEventListener('click', () => setPlanClosed(false));
-  $('#clear-search').addEventListener('click', () => { state.search = ''; $('#search-input').value = ''; if (state.category === 'installed') renderApps(); else selectCategory('all'); });
+  $('#clear-search').addEventListener('click', () => { state.search = ''; $('#search-input').value = ''; if (state.category !== 'installed' && activeFilterCount()) { for (const g of FILTER_GROUPS) state.filters[g].clear(); saveListPrefs(); } if (state.category === 'installed') renderApps(); else selectCategory('all'); });
   $('#modal-backdrop').addEventListener('click', (e) => { if (e.target.id === 'modal-backdrop') { if (state.modalCancelHandler) state.modalCancelHandler(); else $('#modal-backdrop').classList.add('hidden'); } });
   $('#install-config-backdrop').addEventListener('click', (e) => { if (e.target.id === 'install-config-backdrop') $('#install-config-backdrop').classList.add('hidden'); });
   $$('[data-open-guide]').forEach((b) => b.addEventListener('click', () => { if (setView('guides')) showGuide(b.dataset.openGuide); }));
