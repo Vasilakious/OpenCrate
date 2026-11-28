@@ -9,7 +9,7 @@
   </p>
 
   <p>
-    Discover useful software, manage installations, review updates,
+    Discover useful software, manage installations, keep apps up to date,
     maintain Windows and customize your PC — all in one desktop app.
   </p>
 
@@ -29,13 +29,16 @@
     <a href="CHANGELOG.md">Changelog</a>
     ·
     <a href="QUICKSTART.md">Quick start guide</a>
+    ·
+    <a href="https://discord.gg/N3aQmxWYVr">Discord</a>
   </p>
 
   <p>
     <img src="https://img.shields.io/badge/version-1.5.9-16a34a" alt="Version 1.5.9">
-    <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows">
+    <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows 10 / 11">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
-    <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
+    <img src="https://img.shields.io/badge/catalogue-314_apps_%2B_30_plugins-7c3aed" alt="314 apps and 30 browser plugins">
+    <img src="https://img.shields.io/badge/license-Proprietary_Freeware-lightgrey" alt="Proprietary freeware license">
   </p>
 
 </div>
@@ -46,82 +49,95 @@
 
 OpenCrate is a Windows software discovery, setup, health-check and maintenance manager.
 
-Instead of searching across multiple websites and manually keeping track of every application you need, OpenCrate brings a curated software catalogue and practical Windows management tools together in one desktop interface.
+You don't need to search across many websites or keep track of every app yourself. OpenCrate puts a hand-picked software catalogue and practical Windows maintenance tools together in one desktop app.
 
-Browse software, build installation plans, manage installed applications, review available updates and access useful Windows maintenance tools.
+Browse software and build installation plans. Manage and update installed apps, and clean up what uninstallers leave behind. Tune Windows with tweaks that explain their risks.
 
-OpenCrate is designed to make setting up and maintaining a Windows PC more organized and straightforward.
+OpenCrate is free, needs no account, and is designed to make setting up and maintaining a Windows PC more organized and straightforward.
+
+### What's new in 1.5.9
+
+- **Sorting and filters** for the catalogue: most popular (researched for every app), Chocolatey downloads, name, publisher or category. Filter by licence, install method, account requirement and what's already installed.
+- **113 new apps**: 314 apps and 30 browser plugins across 17 categories.
+- **Safer downloads and updates**: code-signing support, signature checks for OpenCrate's own updates, a hardened app package, and a clear explanation of the Windows SmartScreen warning.
+- **Focus view from the installation plan**: click an app's icon to look over its card again.
+- **Safety and stability checks**: memory and security stress tests, plus a fix for a PowerShell quoting weakness.
+
+See the [changelog](CHANGELOG.md) for the full list.
 
 ## Features
 
 ### 1. Software discovery and installation
 
-Explore a curated catalogue of Windows applications organized into categories.
+Explore a hand-picked catalogue of **314 Windows applications and 30 browser plugins** in 17 categories, from essentials and browsers to development, gaming, emulation, VR, privacy and drivers.
 
 <img width="3392" height="1411" alt="image" src="https://github.com/user-attachments/assets/d5c49b07-6d49-4f0e-aca2-734a326c8648" />
 
 - Search applications by name, publisher and tags.
-- Filter by multiple categories.
-- Sort by popularity, Chocolatey downloads, name, publisher or category, in either direction.
-- Filter by price and licence (open source, free, freemium, paid), install method, account requirement and what is already installed.
-- Build an installation plan containing the applications you choose.
-- Install multiple supported applications in a managed queue.
+- Filter by one or several categories at once.
+- Sort by **popularity** (OpenCrate's own researched ranking), **Chocolatey downloads**, **name**, **publisher** or **category**, in either direction.
+- Filter by price and licence (open source, free, freemium, paid), install method, account requirement and what's already installed.
+- Open any app in **focus view** for full details: install source, website, download count, notes and companion picks.
+- Build an installation plan with the apps you choose, and choose an install folder for each group.
+- Install multiple supported applications in a managed queue, with a live activity console.
 - Use quick profiles and companion picks to discover useful combinations.
-- Review installation progress and results.
+- Add supported browser plugins straight to Chrome, Brave, Vivaldi or Edge.
 
-Supported package installations use Windows Package Manager (WinGet). Some entries, such as browser extensions and applications without a supported package installation, open their official publisher or store pages instead.
+Supported packages install through Windows Package Manager (WinGet). Some entries open the official publisher or store page instead, such as apps without a verified WinGet package.
 
 <img width="2430" height="1404" alt="image" src="https://github.com/user-attachments/assets/19e24509-b69d-4d97-b317-5683688e0c8d" />
 
 ### 2. Installed application management
 
-OpenCrate can scan your system and help manage detected applications.
+OpenCrate scans your PC and helps you manage what it finds, including portable apps found through their Start-menu shortcut.
 
 <img width="3369" height="1264" alt="image" src="https://github.com/user-attachments/assets/0953f8b2-4f07-4b10-8d59-c384b495d108" />
 
-- View applications detected on your PC.
-- Review available application updates before installing them.
-- Choose which applications to update.
-- Repair or uninstall supported applications.
+- See the applications installed on your PC, and **Run**, **Repair**, **Update** or **Remove** them.
+- Review available updates and choose which ones to install.
+- Create **auto-update groups** that keep chosen apps up to date on a schedule, even while OpenCrate runs in the background.
+- After an uninstall, find **leftover files and registry entries** and choose what to remove.
+- Find **broken entries**: apps that Windows lists but that are no longer really installed. Fix or hide them.
+- See **what puts an app back** when it keeps reappearing after removal.
 - Review installation history.
-- Organize companion picks and revisit useful applications.
 
-Updates are reviewed before execution. OpenCrate does not silently update every application without your selection.
+Updates are reviewed before they run. OpenCrate never silently updates apps you haven't chosen.
 
 <img width="3357" height="1046" alt="image" src="https://github.com/user-attachments/assets/b56cdc77-0b26-4ba1-8c3d-34d831de5fbc" />
 
 ### 3. Windows Tune-up
 
-Access practical Windows maintenance and customization features.
+Practical Windows maintenance and customization tools.
 
 **Clean up & free space**
 
 <img width="3369" height="1053" alt="image" src="https://github.com/user-attachments/assets/01685461-319c-4721-b7b3-8d4e13c399a3" />
 
-- Scan supported temporary-file locations.
-- Review the amount of reclaimable space.
-- Select which locations to clean.
-- Skip files that are in use and avoid following symbolic links and junctions.
+- Scan supported temporary-file locations and see how much space you can reclaim.
+- Choose which locations to clean.
+- Set up **automatic cleanup**: OpenCrate either asks first or cleans silently on a schedule.
+- Files in use are skipped, and symbolic links and junctions are never followed.
 
 **Customize Windows**
 
 <img width="3367" height="866" alt="image" src="https://github.com/user-attachments/assets/cd8092da-8100-4e0a-a13b-7e45cd0030f1" />
 
-- Manage supported Windows preferences.
+- Manage supported Windows preferences live.
 - Configure display, taskbar, input and system options.
-- Choose DNS providers.
-- Review optional Windows settings and applications.
+- Choose DNS providers and power plans.
+- Review optional Windows settings and applications, in *Essential* and *Advanced* groups.
 
 **Windows tweaks**
 
 <img width="3369" height="1264" alt="image" src="https://github.com/user-attachments/assets/22dfd545-17ab-4601-acc5-a26dd3f43da0" />
 
 - Apply selected system-level tweaks.
-- Review administrator, risk and restart requirements.
-- Save previous settings for supported reversible changes.
-- Use Undo where available.
+- Check each tweak's risk level and whether it needs an administrator or a restart.
+- Previous settings are saved for supported reversible changes, so you can use **Undo**.
 
-Some operations require administrator approval. Certain application removals are not automatically reversible. Always review descriptions and warnings before applying changes.
+Some operations need administrator approval, and some app removals can't be undone automatically. Always read the descriptions and warnings before applying changes. Turn on **🐵 Monkey mode** in Settings for plain-language explanations of every tweak and cleanup location.
+
+OpenCrate never disables Windows Update, Microsoft Defender or the Windows firewall.
 
 ### 4. Drivers, components and useful tools
 
@@ -129,14 +145,15 @@ Some operations require administrator approval. Certain application removals are
 
 Discover utilities for:
 
-- Graphics drivers and hardware components.
+- Graphics drivers, runtimes and hardware components.
 - System maintenance and diagnostics.
 - Privacy and security.
 - File management and productivity.
-- Emulators, Android and VR.
-- Browser extensions and other useful tools.
+- Development, creative work, music and media.
+- Gaming, modding, emulators, Android and VR.
+- Browser plugins and other useful tools.
 
-OpenCrate provides a catalogue and installation guidance. Third-party applications remain subject to their respective publishers' terms and licenses.
+OpenCrate provides a catalogue and installation guidance. Third-party applications remain subject to their publishers' terms and licenses.
 
 ### 5. Guides and Free & Open Library
 
@@ -157,14 +174,21 @@ Examples include:
 
 Choose how OpenCrate looks and behaves.
 
+- **Simple or Advanced mode**: Simple shows just the essentials, and Advanced shows every detail and tool.
 - Four layouts: Dock (default), Classic, Rail and Gallery.
 - Dark, Light and Midnight/OLED themes.
-- Adjustable interface scale.
-- Small, Default and Large text sizes.
-- Compact, Comfortable and Spacious navigation.
+- Adjustable interface scale, text size and navigation density.
 - English, Greek and Spanish interface translations.
 - Rebindable keyboard shortcuts.
-- Configurable task-completion notifications.
+- Task-completion notifications and sounds, and optional pop-up messages.
+- **Keep running in the background** when you close the window, so auto-updates and cleanup continue.
+
+### 7. Safety and health
+
+- **Repair & health check** verifies OpenCrate's own files, dependencies and code signature, and repairs what it can.
+- OpenCrate's built-in updater checks every update against its published SHA-256 fingerprint before it installs it.
+- Only OpenCrate's own window can trigger actions. Commands are built with strict quoting, and outside data such as program names is only ever shown as text.
+- No account is needed. OpenCrate goes online only for the work you ask it to do: WinGet packages, the downloads you choose, release checks on GitHub, and Chocolatey download counts, which you can turn off.
 
 ---
 
@@ -174,33 +198,33 @@ Choose how OpenCrate looks and behaves.
 
 - Windows 10 or Windows 11.
 - 64-bit (x64) processor.
-- WinGet / Microsoft App Installer for supported application installation and update features.
+- WinGet / Microsoft App Installer for installing and updating supported apps.
 
-The published installer includes the OpenCrate runtime. You do not need Node.js or npm to install or run the application.
+The installer includes everything OpenCrate needs to run. You don't need Node.js or npm.
 
 ### Option 1 — Windows EXE (recommended)
 
 [Download OpenCrate 1.5.9 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.exe)
 
-The EXE installer provides a one-click installation for the current Windows user and creates Start Menu and desktop shortcuts.
+The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
 [Download OpenCrate 1.5.9 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.msi)
 
-Use the MSI package when you prefer the Windows Installer format. It also installs for the current Windows user.
+Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
 
 ### Installation steps
 
 1. Download your preferred installer.
-2. Open the downloaded file.
+2. Open the downloaded file. If Windows shows a blue warning, see [below](#why-windows-may-warn-about-opencrate).
 3. Follow the installer.
 4. Launch OpenCrate from the Start Menu or desktop.
-5. Follow the welcome guide or explore the application.
+5. Choose **Simple** or **Advanced** mode, then follow the welcome guide or start exploring.
 
 ### Why Windows may warn about OpenCrate
 
-When you open the installer, Windows may show a blue **"Windows protected your PC"** screen. **This doesn't mean a virus was found.** It's Microsoft Defender SmartScreen saying it hasn't seen enough people run this exact file yet. Every new release starts with no history, so it can show up for a while after each update until enough people have used that version.
+When you open the installer, Windows may show a blue **"Windows protected your PC"** screen. **This doesn't mean a virus was found.** It's Microsoft Defender SmartScreen saying it hasn't seen enough people run this exact file yet. Every new release starts with no history, so the warning can appear for a while after each update, until enough people have used that version.
 
 To continue:
 
@@ -224,9 +248,13 @@ To check that your download is the official file:
 
 ## Updating OpenCrate
 
-OpenCrate updates itself. In **Settings → Updates** you can choose to install updates automatically, be asked first, or only check when you click **Check for updates**.
+OpenCrate updates itself. In **Settings → Updates & automation**, choose one of these:
 
-Each update is downloaded from this repository's GitHub releases and checked against its published SHA-256 fingerprint before it runs. OpenCrate then closes, shows the installer's progress, and reopens.
+- **Download and install automatically.**
+- **Notify me, then install with one click.**
+- **Only when I check.**
+
+Each update is downloaded from this repository's GitHub releases and checked against its published SHA-256 fingerprint before it runs. An update window shows the download, verification and installation steps. OpenCrate then reopens on its own, keeping your settings.
 
 [Visit the latest GitHub release](https://github.com/Vasilakious/OpenCrate/releases/latest)
 
@@ -273,9 +301,9 @@ Generate both Windows installer formats:
 npm run dist:win
 ```
 
-To build **code-signed** installers with a certificate in your Windows certificate store (for example a cloud signing certificate), set `OPENCRATE_CERT_SHA1` to its thumbprint and run `npm run dist:win:signed`. Release builds on GitHub Actions are signed automatically when signing secrets are configured. See [docs/WINDOWS-TRUST.md](docs/WINDOWS-TRUST.md).
+To build **code-signed** installers with a certificate in your Windows certificate store (for example a cloud signing certificate), set `OPENCRATE_CERT_SHA1` to its thumbprint and run `npm run dist:win:signed`. Release builds on GitHub Actions are signed automatically once signing secrets are configured. See [docs/WINDOWS-TRUST.md](docs/WINDOWS-TRUST.md).
 
-The generated installers are placed in the `dist` directory.
+The generated installers are placed in the `dist` directory. Each release also publishes `SHA256SUMS.txt` and WinGet manifests (`npm run winget:manifest`).
 
 The project uses electron-builder to package the application.
 
@@ -288,21 +316,24 @@ The project uses electron-builder to package the application.
 | [Quick start](QUICKSTART.md) | Installation and usage guidance |
 | [Changelog](CHANGELOG.md) | Version history and improvements |
 | [Catalogue sources](CATALOG-SOURCES.md) | Software catalogue references |
+| [Windows trust & code signing](docs/WINDOWS-TRUST.md) | SmartScreen, signing and WinGet publishing |
 | [Release guide](RELEASE-GUIDE.md) | Windows release and publishing process |
 | [Windows reliability tests](WINDOWS-RELIABILITY-TESTS.md) | Reliability testing notes |
+| [Package download reliability](PACKAGE-DOWNLOAD-RELIABILITY.md) | How package downloads are made reliable |
 | [License](LICENSE) | OpenCrate Proprietary Freeware License |
 
 ## Contributing and feedback
 
 Found an issue, have an idea or want to suggest an improvement?
 
-[Open an issue on GitHub](https://github.com/Vasilakious/OpenCrate/issues)
+- [Open an issue on GitHub](https://github.com/Vasilakious/OpenCrate/issues)
+- [Join the OpenCrate Discord](https://discord.gg/N3aQmxWYVr)
 
 Contributions, suggestions and constructive feedback are welcome.
 
 ## License
 
-OpenCrate is released under the OpenCrate Proprietary Freeware License.
+OpenCrate is free to download and use under the OpenCrate Proprietary Freeware License. It is not open source.
 
 See [LICENSE](LICENSE) for details.
 
