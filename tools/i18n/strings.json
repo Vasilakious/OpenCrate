@@ -1120,13 +1120,8 @@
   "text": "Windows Settings"
  },
  {
-  "id": 240,
-  "origin": "renderer.js",
-  "text": "INSTALLED{0}"
- },
- {
   "id": 243,
-  "origin": "renderer.js",
+  "origin": "index.html",
   "text": "BROWSER PLUGIN"
  },
  {
@@ -1720,11 +1715,6 @@
   "text": "Quiet uninstaller: the app may be removed without its usual wizard."
  },
  {
-  "id": 365,
-  "origin": "renderer.js",
-  "text": "INSTALLED{6}"
- },
- {
   "id": 366,
   "origin": "renderer.js",
   "text": "WINDOWS PROGRAM"
@@ -1928,11 +1918,6 @@
   "id": 406,
   "origin": "renderer.js",
   "text": "Only a quiet uninstaller is registered, so the publisher may remove the app without showing its normal wizard."
- },
- {
-  "id": 407,
-  "origin": "renderer.js",
-  "text": "OpenCrate will launch the registered uninstaller for {0}. Review any publisher dialog before confirming removal. Application data, settings or shared components may remain.{1}"
  },
  {
   "id": 408,
@@ -2265,24 +2250,9 @@
   "text": "App removal · reinstall separately"
  },
  {
-  "id": 480,
-  "origin": "renderer.js",
-  "text": "Previously applied"
- },
- {
   "id": 481,
   "origin": "renderer.js",
   "text": "Manual change in Windows Settings"
- },
- {
-  "id": 482,
-  "origin": "renderer.js",
-  "text": "Undo this change"
- },
- {
-  "id": 483,
-  "origin": "renderer.js",
-  "text": "Restore saved values"
  },
  {
   "id": 484,
@@ -12355,11 +12325,6 @@
   "text": "Update to {0}"
  },
  {
-  "id": 2513,
-  "origin": "renderer.js",
-  "text": "No update available"
- },
- {
   "id": 2514,
   "origin": "renderer.js",
   "text": "Restore recorded version {1}"
@@ -12795,16 +12760,6 @@
   "text": "Choose how the whole workspace is arranged. Everything works the same in every layout; only the arrangement changes."
  },
  {
-  "id": 2612,
-  "origin": "index.html",
-  "text": "Classic (default)"
- },
- {
-  "id": 2614,
-  "origin": "index.html",
-  "text": "Dock"
- },
- {
   "id": 2616,
   "origin": "index.html",
   "text": "Rail"
@@ -12958,11 +12913,6 @@
   "id": 2653,
   "origin": "index.html",
   "text": "Clean up temporary files automatically"
- },
- {
-  "id": 2654,
-  "origin": "index.html",
-  "text": "On a schedule, OpenCrate quietly clears the safe locations that do not need administrator approval — your %TEMP% folder and the thumbnail cache — when you open the app and the interval has passed. It never clears the registry or admin-level locations automatically; run those yourself from Windows tune-up. Default: off."
  },
  {
   "id": 2655,
@@ -14471,7 +14421,7 @@
  },
  {
   "id": 2968,
-  "origin": "renderer.js",
+  "origin": "index.html",
   "text": "Undo"
  },
  {
@@ -15250,16 +15200,6 @@
   "text": "These change deeper Windows behaviour, remove built-in apps or need administrator rights. Some cannot be undone with one click. Only apply what you understand, and create a restore point first."
  },
  {
-  "id": 3137,
-  "origin": "renderer.js",
-  "text": "{0} hidden in Simple mode"
- },
- {
-  "id": 3138,
-  "origin": "renderer.js",
-  "text": "Show {0} advanced tweaks anyway"
- },
- {
   "id": 3139,
   "origin": "renderer.js",
   "text": "Hide advanced tweaks"
@@ -15530,11 +15470,6 @@
   "text": "Delete “{0}”?"
  },
  {
-  "id": 3195,
-  "origin": "index.html",
-  "text": "OpenCrate 1.5.7"
- },
- {
   "id": 3196,
   "origin": "index.html",
   "text": "OPENCRATE UPDATE"
@@ -15630,16 +15565,6 @@
   "text": "OpenCrate {0} was not installed. Open Settings → OpenCrate updates to see why and try again."
  },
  {
-  "id": 3215,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.7 (verified qBittorrent package download)"
- },
- {
-  "id": 3216,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.7 (qBittorrent signing-key verification)"
- },
- {
   "id": 3217,
   "origin": "main.js",
   "text": "The downloaded installer is not in OpenCrate’s update folder."
@@ -15678,5 +15603,1565 @@
   "id": 3224,
   "origin": "renderer.js",
   "text": "Closing OpenCrate and opening the installer. Click Install, then Finish with “Run OpenCrate” ticked to reopen it."
+ },
+ {
+  "id": 3225,
+  "origin": "index.html",
+  "text": "Automatic cleanup"
+ },
+ {
+  "id": 3226,
+  "origin": "index.html",
+  "text": "When a cleanup is due"
+ },
+ {
+  "id": 3227,
+  "origin": "index.html",
+  "text": "Automatic cleanup: off"
+ },
+ {
+  "id": 3228,
+  "origin": "index.html",
+  "text": "Clears %TEMP% and the thumbnail cache on a schedule — never admin-level locations."
+ },
+ {
+  "id": 3229,
+  "origin": "index.html",
+  "text": "When it’s due"
+ },
+ {
+  "id": 3230,
+  "origin": "index.html",
+  "text": "Ask me first — remind me and open OpenCrate"
+ },
+ {
+  "id": 3231,
+  "origin": "index.html",
+  "text": "Clean without asking"
+ },
+ {
+  "id": 3232,
+  "origin": "index.html",
+  "text": "Leftovers from removed apps…"
+ },
+ {
+  "id": 3233,
+  "origin": "index.html",
+  "text": "🐵 Monkey mode"
+ },
+ {
+  "id": 3234,
+  "origin": "index.html",
+  "text": "Explains anything even slightly complicated as if you were five — tweaks, cleanup locations, Windows switches and the trickier settings. It can only be turned on here. Default: off."
+ },
+ {
+  "id": 3235,
+  "origin": "index.html",
+  "text": "Dock (default)"
+ },
+ {
+  "id": 3236,
+  "origin": "index.html",
+  "text": "Classic"
+ },
+ {
+  "id": 3237,
+  "origin": "index.html",
+  "text": "On a schedule, OpenCrate quietly clears the safe locations that do not need administrator approval — your %TEMP% folder and the thumbnail cache — when you open the app and the interval has passed. It never clears the registry or admin-level locations automatically; run those yourself from Windows tune-up."
+ },
+ {
+  "id": 3238,
+  "origin": "index.html",
+  "text": "Ask me first"
+ },
+ {
+  "id": 3239,
+  "origin": "index.html",
+  "text": "(default) opens OpenCrate with a reminder so you decide;"
+ },
+ {
+  "id": 3240,
+  "origin": "index.html",
+  "text": "does it silently. Default: off."
+ },
+ {
+  "id": 3241,
+  "origin": "index.html",
+  "text": "Time for a quick cleanup"
+ },
+ {
+  "id": 3242,
+  "origin": "index.html",
+  "text": "Your scheduled cleanup is due. OpenCrate can clear your temporary files and the thumbnail cache."
+ },
+ {
+  "id": 3243,
+  "origin": "index.html",
+  "text": "Skip this time"
+ },
+ {
+  "id": 3244,
+  "origin": "index.html",
+  "text": "Remind me tomorrow"
+ },
+ {
+  "id": 3245,
+  "origin": "index.html",
+  "text": "Clean now"
+ },
+ {
+  "id": 3246,
+  "origin": "index.html",
+  "text": "Add to your browser"
+ },
+ {
+  "id": 3247,
+  "origin": "index.html",
+  "text": "OpenCrate tells the browser where to find the plugin in its official store. Next time the browser starts, it asks you whether to turn the plugin on, so nothing is enabled behind your back."
+ },
+ {
+  "id": 3248,
+  "origin": "index.html",
+  "text": "Add to browser"
+ },
+ {
+  "id": 3249,
+  "origin": "index.html",
+  "text": "CLEAN UP"
+ },
+ {
+  "id": 3250,
+  "origin": "index.html",
+  "text": "Leftovers"
+ },
+ {
+  "id": 3251,
+  "origin": "index.html",
+  "text": "Folders are moved to the Recycle Bin. Registry keys are saved to a .reg backup first, so they can be restored by double-clicking it."
+ },
+ {
+  "id": 3252,
+  "origin": "index.html",
+  "text": "Open backups folder"
+ },
+ {
+  "id": 3253,
+  "origin": "index.html",
+  "text": "Remove selected"
+ },
+ {
+  "id": 3254,
+  "origin": "renderer.js",
+  "text": "QUEUED IN YOUR BROWSER"
+ },
+ {
+  "id": 3255,
+  "origin": "renderer.js",
+  "text": "OFFICIAL STORE"
+ },
+ {
+  "id": 3256,
+  "origin": "renderer.js",
+  "text": "Add to browser…"
+ },
+ {
+  "id": 3257,
+  "origin": "renderer.js",
+  "text": "More details"
+ },
+ {
+  "id": 3258,
+  "origin": "renderer.js",
+  "text": "Rescan installed apps and updates"
+ },
+ {
+  "id": 3259,
+  "origin": "renderer.js",
+  "text": "WinGet is needed to scan installed apps."
+ },
+ {
+  "id": 3260,
+  "origin": "renderer.js",
+  "text": "Rescanning installed apps and updates…"
+ },
+ {
+  "id": 3261,
+  "origin": "renderer.js",
+  "text": "Applied"
+ },
+ {
+  "id": 3262,
+  "origin": "renderer.js",
+  "text": "Restore"
+ },
+ {
+  "id": 3263,
+  "origin": "renderer.js",
+  "text": "They change deeper Windows behaviour and are meant for experienced users."
+ },
+ {
+  "id": 3264,
+  "origin": "renderer.js",
+  "text": "Show advanced tweaks"
+ },
+ {
+  "id": 3265,
+  "origin": "renderer.js",
+  "text": "{0} advanced tweaks are hidden in Simple mode"
+ },
+ {
+  "id": 3266,
+  "origin": "renderer.js",
+  "text": "Manual download from the publisher"
+ },
+ {
+  "id": 3267,
+  "origin": "renderer.js",
+  "text": "Website"
+ },
+ {
+  "id": 3268,
+  "origin": "renderer.js",
+  "text": "Downloads"
+ },
+ {
+  "id": 3269,
+  "origin": "renderer.js",
+  "text": "{0} (Chocolatey package “{1}”)"
+ },
+ {
+  "id": 3270,
+  "origin": "renderer.js",
+  "text": "Windows sometimes shows little adverts for apps. This asks it to stop."
+ },
+ {
+  "id": 3271,
+  "origin": "renderer.js",
+  "text": "Windows looks at how you use your PC to pick tips and ads for you. This tells it not to."
+ },
+ {
+  "id": 3272,
+  "origin": "renderer.js",
+  "text": "Your PC has a secret name tag that helps apps show you ads. This hides the name tag."
+ },
+ {
+  "id": 3273,
+  "origin": "renderer.js",
+  "text": "Windows keeps a hidden camera recording your games in case you want a clip. This switches the camera off so games run a bit smoother."
+ },
+ {
+  "id": 3274,
+  "origin": "renderer.js",
+  "text": "Hides the little news-and-weather button on your taskbar."
+ },
+ {
+  "id": 3275,
+  "origin": "renderer.js",
+  "text": "Stops the search box from showing fun pictures and suggestions of the day."
+ },
+ {
+  "id": 3276,
+  "origin": "renderer.js",
+  "text": "Removes the News app for you. You can get it back from the Microsoft Store."
+ },
+ {
+  "id": 3277,
+  "origin": "renderer.js",
+  "text": "Removes the Weather app for you. You can get it back from the Microsoft Store."
+ },
+ {
+  "id": 3278,
+  "origin": "renderer.js",
+  "text": "Removes the Get Help app. You can still find help on Microsoft’s website."
+ },
+ {
+  "id": 3279,
+  "origin": "renderer.js",
+  "text": "Removes the Tips app that shows you how to use Windows."
+ },
+ {
+  "id": 3280,
+  "origin": "renderer.js",
+  "text": "Removes the card games app. You can reinstall it any time."
+ },
+ {
+  "id": 3281,
+  "origin": "renderer.js",
+  "text": "Removes the Clipchamp video editor. You can reinstall it from the Store."
+ },
+ {
+  "id": 3282,
+  "origin": "renderer.js",
+  "text": "Removes the app for sending feedback to Microsoft."
+ },
+ {
+  "id": 3283,
+  "origin": "renderer.js",
+  "text": "Shows the end of file names, like .jpg or .exe, so you can tell what a file really is. It helps you spot sneaky files."
+ },
+ {
+  "id": 3284,
+  "origin": "renderer.js",
+  "text": "Makes windows solid instead of see-through. It looks plainer but can be a tiny bit faster."
+ },
+ {
+  "id": 3285,
+  "origin": "renderer.js",
+  "text": "Stops the lock screen from showing suggestion boxes on top of its pictures."
+ },
+ {
+  "id": 3286,
+  "origin": "renderer.js",
+  "text": "Stops the Settings app from showing suggestions."
+ },
+ {
+  "id": 3287,
+  "origin": "renderer.js",
+  "text": "Stops the “welcome!” screens that show up after Windows updates."
+ },
+ {
+  "id": 3288,
+  "origin": "renderer.js",
+  "text": "Stops Windows from suggesting apps made by other companies."
+ },
+ {
+  "id": 3289,
+  "origin": "renderer.js",
+  "text": "Stops File Explorer from showing your old searches in a pop-up."
+ },
+ {
+  "id": 3290,
+  "origin": "renderer.js",
+  "text": "Stops File Explorer from showing the files and folders you opened lately."
+ },
+ {
+  "id": 3291,
+  "origin": "renderer.js",
+  "text": "Stops File Explorer from showing adverts for cloud storage."
+ },
+ {
+  "id": 3292,
+  "origin": "renderer.js",
+  "text": "Hides the button that shows all your open windows. You can still press Windows + Tab."
+ },
+ {
+  "id": 3293,
+  "origin": "renderer.js",
+  "text": "Hides the old chat button on the taskbar."
+ },
+ {
+  "id": 3294,
+  "origin": "renderer.js",
+  "text": "Removes the app that connects your phone to your PC."
+ },
+ {
+  "id": 3295,
+  "origin": "renderer.js",
+  "text": "Removes the Maps app."
+ },
+ {
+  "id": 3296,
+  "origin": "renderer.js",
+  "text": "Removes the Microsoft 365 app that collects Office shortcuts. Office itself stays."
+ },
+ {
+  "id": 3297,
+  "origin": "renderer.js",
+  "text": "Removes the app for VR headsets. Only useful if you have a Windows Mixed Reality headset."
+ },
+ {
+  "id": 3298,
+  "origin": "renderer.js",
+  "text": "Removes the Copilot AI helper app."
+ },
+ {
+  "id": 3299,
+  "origin": "renderer.js",
+  "text": "Removes the new Outlook email app for you."
+ },
+ {
+  "id": 3300,
+  "origin": "renderer.js",
+  "text": "Removes the app that shows 3D models."
+ },
+ {
+  "id": 3301,
+  "origin": "renderer.js",
+  "text": "Takes a “save game” of Windows settings first. If something goes wrong later, you can load it to go back."
+ },
+ {
+  "id": 3302,
+  "origin": "renderer.js",
+  "text": "Throws away old copies of Windows update pieces that are no longer needed, to free space. You can’t undo it, but it is safe."
+ },
+ {
+  "id": 3303,
+  "origin": "renderer.js",
+  "text": "Stops Windows from keeping a diary of what you open and do."
+ },
+ {
+  "id": 3304,
+  "origin": "renderer.js",
+  "text": "Stops Windows from installing suggested apps and games by itself."
+ },
+ {
+  "id": 3305,
+  "origin": "renderer.js",
+  "text": "Windows sends Microsoft notes about how it is working. This makes those notes as small as possible."
+ },
+ {
+  "id": 3306,
+  "origin": "renderer.js",
+  "text": "Stops apps and Windows from knowing where you are."
+ },
+ {
+  "id": 3307,
+  "origin": "renderer.js",
+  "text": "Stops your PC from sharing Windows updates with other computers on the internet."
+ },
+ {
+  "id": 3308,
+  "origin": "renderer.js",
+  "text": "Stops Windows from downloading extra apps when you plug in things like printers."
+ },
+ {
+  "id": 3309,
+  "origin": "renderer.js",
+  "text": "Some computers carry a hidden program that installs itself into Windows. This stops it. Only for people who know they want this."
+ },
+ {
+  "id": 3310,
+  "origin": "renderer.js",
+  "text": "Adds an “End task” button when you right-click a stuck app on the taskbar, so you can close it fast."
+ },
+ {
+  "id": 3311,
+  "origin": "renderer.js",
+  "text": "Turns off deep sleep and frees the big file it uses. Your PC can still sleep normally."
+ },
+ {
+  "id": 3312,
+  "origin": "renderer.js",
+  "text": "Stops Store apps from running when you are not using them."
+ },
+ {
+  "id": 3313,
+  "origin": "renderer.js",
+  "text": "Stops Windows from deleting old files on its own to save space."
+ },
+ {
+  "id": 3314,
+  "origin": "renderer.js",
+  "text": "Gives back the space Windows keeps aside for updates. Updates might need more room later."
+ },
+ {
+  "id": 3315,
+  "origin": "renderer.js",
+  "text": "Turns off fancy animations and shadows so slower PCs feel faster."
+ },
+ {
+  "id": 3316,
+  "origin": "renderer.js",
+  "text": "Only for PCs that also run Linux. It stops the clock jumping when you switch systems."
+ },
+ {
+  "id": 3317,
+  "origin": "renderer.js",
+  "text": "Brings back the full right-click menu from Windows 10, without “Show more options”."
+ },
+ {
+  "id": 3318,
+  "origin": "renderer.js",
+  "text": "Hides the Home and Gallery pages in File Explorer."
+ },
+ {
+  "id": 3319,
+  "origin": "renderer.js",
+  "text": "Hides the notification and calendar panel by the clock."
+ },
+ {
+  "id": 3320,
+  "origin": "renderer.js",
+  "text": "Turns off an old internet tunnel that some games and apps used. Most people never need it."
+ },
+ {
+  "id": 3321,
+  "origin": "renderer.js",
+  "text": "Tells your PC to use the older, more common internet address type first. It can fix some slow connections."
+ },
+ {
+  "id": 3322,
+  "origin": "renderer.js",
+  "text": "Turns off the newer internet address type. Only do this if something is broken because of it."
+ },
+ {
+  "id": 3323,
+  "origin": "renderer.js",
+  "text": "Turns off extra features and adverts inside the Edge browser."
+ },
+ {
+  "id": 3324,
+  "origin": "renderer.js",
+  "text": "Turns off extras inside Brave, like its crypto wallet and rewards."
+ },
+ {
+  "id": 3325,
+  "origin": "renderer.js",
+  "text": "Turns off Copilot and Recall, Windows’ AI helpers that can take snapshots of your screen."
+ },
+ {
+  "id": 3326,
+  "origin": "renderer.js",
+  "text": "Scraps that apps leave behind while they work. Throwing them away is like emptying your desk drawer."
+ },
+ {
+  "id": 3327,
+  "origin": "renderer.js",
+  "text": "The same kind of scraps, but from Windows itself."
+ },
+ {
+  "id": 3328,
+  "origin": "renderer.js",
+  "text": "Notes Windows keeps to open apps faster. If you delete them, Windows writes new ones."
+ },
+ {
+  "id": 3329,
+  "origin": "renderer.js",
+  "text": "Empties the Recycle Bin for good. Things in it can’t come back after this."
+ },
+ {
+  "id": 3330,
+  "origin": "renderer.js",
+  "text": "Little preview pictures of your files. Windows simply makes new ones."
+ },
+ {
+  "id": 3331,
+  "origin": "renderer.js",
+  "text": "Old Windows update boxes that were already unpacked. Safe to throw away."
+ },
+ {
+  "id": 3332,
+  "origin": "renderer.js",
+  "text": "Copies of updates kept to share with other PCs. Safe to throw away."
+ },
+ {
+  "id": 3333,
+  "origin": "renderer.js",
+  "text": "When Windows crashes, it shows more details on the blue screen so you can find out why."
+ },
+ {
+  "id": 3334,
+  "origin": "renderer.js",
+  "text": "Makes Windows dark instead of white. Easier on your eyes at night."
+ },
+ {
+  "id": 3335,
+  "origin": "renderer.js",
+  "text": "Lets files have very long addresses. Some developer tools need this."
+ },
+ {
+  "id": 3336,
+  "origin": "renderer.js",
+  "text": "Shows the end of file names, like .jpg or .exe."
+ },
+ {
+  "id": 3337,
+  "origin": "renderer.js",
+  "text": "Shows files that Windows normally keeps hidden."
+ },
+ {
+  "id": 3338,
+  "origin": "renderer.js",
+  "text": "Lets Windows focus on your game while you play."
+ },
+ {
+  "id": 3339,
+  "origin": "renderer.js",
+  "text": "Skips the picture screen before you sign in."
+ },
+ {
+  "id": 3340,
+  "origin": "renderer.js",
+  "text": "Makes the sign-in background blurry or clear."
+ },
+ {
+  "id": 3341,
+  "origin": "renderer.js",
+  "text": "Shows what Windows is busy with while it starts up and shuts down."
+ },
+ {
+  "id": 3342,
+  "origin": "renderer.js",
+  "text": "Chooses whether Mail and Calendar open the new Outlook app."
+ },
+ {
+  "id": 3343,
+  "origin": "renderer.js",
+  "text": "When on, moving the mouse faster makes the pointer travel extra far. Many gamers turn it off."
+ },
+ {
+  "id": 3344,
+  "origin": "renderer.js",
+  "text": "Turns on the number keys automatically when your PC starts."
+ },
+ {
+  "id": 3345,
+  "origin": "renderer.js",
+  "text": "Lets your laptop stay online while it sleeps."
+ },
+ {
+  "id": 3346,
+  "origin": "renderer.js",
+  "text": "Uses the old, deeper kind of sleep. Only change this if sleep isn’t working well."
+ },
+ {
+  "id": 3347,
+  "origin": "renderer.js",
+  "text": "Keeps scroll bars visible all the time instead of hiding them."
+ },
+ {
+  "id": 3348,
+  "origin": "renderer.js",
+  "text": "Shows or hides the start page of the Settings app."
+ },
+ {
+  "id": 3349,
+  "origin": "renderer.js",
+  "text": "When on, searching in Start also searches the internet with Bing."
+ },
+ {
+  "id": 3350,
+  "origin": "renderer.js",
+  "text": "Shows or hides suggested files and apps in the Start menu."
+ },
+ {
+  "id": 3351,
+  "origin": "renderer.js",
+  "text": "Pressing Shift five times turns on Sticky Keys. This switch controls that shortcut."
+ },
+ {
+  "id": 3352,
+  "origin": "renderer.js",
+  "text": "Shows how much battery is left as a number."
+ },
+ {
+  "id": 3353,
+  "origin": "renderer.js",
+  "text": "Puts the taskbar icons in the middle, or on the left like older Windows."
+ },
+ {
+  "id": 3354,
+  "origin": "renderer.js",
+  "text": "Shows or hides the search icon on the taskbar."
+ },
+ {
+  "id": 3355,
+  "origin": "renderer.js",
+  "text": "Shows or hides the button that shows all your open windows."
+ },
+ {
+  "id": 3356,
+  "origin": "renderer.js",
+  "text": "Lets you drag windows to the screen edges so they fill half of it."
+ },
+ {
+  "id": 3357,
+  "origin": "renderer.js",
+  "text": "Simple shows only the main things. Advanced shows every button, like a cockpit."
+ },
+ {
+  "id": 3358,
+  "origin": "renderer.js",
+  "text": "Shows roughly how popular each app is, by counting downloads on one website."
+ },
+ {
+  "id": 3359,
+  "origin": "renderer.js",
+  "text": "Little messages that pop up in the corner to tell you something happened."
+ },
+ {
+  "id": 3360,
+  "origin": "renderer.js",
+  "text": "What happens when you click the X: close OpenCrate for real, or let it keep a little eye open in the corner of the taskbar."
+ },
+ {
+  "id": 3361,
+  "origin": "renderer.js",
+  "text": "OpenCrate can tidy up scrap files for you every week or month."
+ },
+ {
+  "id": 3362,
+  "origin": "renderer.js",
+  "text": "How OpenCrate gets its own new versions: by itself, after asking you, or only when you check."
+ },
+ {
+  "id": 3363,
+  "origin": "renderer.js",
+  "text": "Beta versions are early versions. They are newer but may have small bugs."
+ },
+ {
+  "id": 3364,
+  "origin": "renderer.js",
+  "text": "Some app updates may need your PC to restart. This says “that’s okay” once, so OpenCrate doesn’t ask every time."
+ },
+ {
+  "id": 3365,
+  "origin": "renderer.js",
+  "text": "When your PC starts, OpenCrate starts too and checks whether your apps have updates."
+ },
+ {
+  "id": 3366,
+  "origin": "renderer.js",
+  "text": "Shows the behind-the-scenes text of what OpenCrate is doing. Useful for curious people."
+ },
+ {
+  "id": 3367,
+  "origin": "renderer.js",
+  "text": "Add {0} to your browser"
+ },
+ {
+  "id": 3368,
+  "origin": "renderer.js",
+  "text": "Chrome"
+ },
+ {
+  "id": 3369,
+  "origin": "renderer.js",
+  "text": "Brave"
+ },
+ {
+  "id": 3370,
+  "origin": "renderer.js",
+  "text": "Vivaldi"
+ },
+ {
+  "id": 3371,
+  "origin": "renderer.js",
+  "text": "Chrome · Brave"
+ },
+ {
+  "id": 3372,
+  "origin": "renderer.js",
+  "text": "Microsoft Edge"
+ },
+ {
+  "id": 3373,
+  "origin": "renderer.js",
+  "text": "Queued ✓ — restart the browser and accept its prompt"
+ },
+ {
+  "id": 3374,
+  "origin": "renderer.js",
+  "text": "Installed"
+ },
+ {
+  "id": 3375,
+  "origin": "renderer.js",
+  "text": "Not offered for this browser"
+ },
+ {
+  "id": 3376,
+  "origin": "renderer.js",
+  "text": "Not found on this PC"
+ },
+ {
+  "id": 3377,
+  "origin": "renderer.js",
+  "text": "Firefox"
+ },
+ {
+  "id": 3378,
+  "origin": "renderer.js",
+  "text": "Firefox only installs add-ons from its own page — opens the project page ↗"
+ },
+ {
+  "id": 3379,
+  "origin": "renderer.js",
+  "text": "Choose at least one browser."
+ },
+ {
+  "id": 3380,
+  "origin": "renderer.js",
+  "text": "Look for leftovers of {0}?"
+ },
+ {
+  "id": 3381,
+  "origin": "renderer.js",
+  "text": "Uninstallers often leave settings folders and registry keys behind. OpenCrate can look for them in AppData, ProgramData, Program Files and the registry. You choose what to remove; folders go to the Recycle Bin and registry keys are backed up first."
+ },
+ {
+  "id": 3382,
+  "origin": "renderer.js",
+  "text": "Look for leftovers"
+ },
+ {
+  "id": 3383,
+  "origin": "renderer.js",
+  "text": "Leftovers from removed apps"
+ },
+ {
+  "id": 3384,
+  "origin": "renderer.js",
+  "text": "Choose an app you removed with OpenCrate to look for what it left behind."
+ },
+ {
+  "id": 3385,
+  "origin": "renderer.js",
+  "text": "Apps you uninstall with OpenCrate appear here, so you can look for what they left behind."
+ },
+ {
+  "id": 3386,
+  "origin": "renderer.js",
+  "text": "Leftovers of {0}"
+ },
+ {
+  "id": 3387,
+  "origin": "renderer.js",
+  "text": "Looking in AppData, ProgramData, Program Files and the registry…"
+ },
+ {
+  "id": 3388,
+  "origin": "renderer.js",
+  "text": "The scan could not run."
+ },
+ {
+  "id": 3389,
+  "origin": "renderer.js",
+  "text": "{0} item(s) found that match {1}. Review them, untick anything you want to keep, then remove."
+ },
+ {
+  "id": 3390,
+  "origin": "renderer.js",
+  "text": "Nothing was left behind by {0}. 🎉"
+ },
+ {
+  "id": 3391,
+  "origin": "renderer.js",
+  "text": "Remove selected ({0})"
+ },
+ {
+  "id": 3392,
+  "origin": "renderer.js",
+  "text": "Removing… Windows will ask once for administrator approval for the machine-wide items."
+ },
+ {
+  "id": 3393,
+  "origin": "renderer.js",
+  "text": "Removing…"
+ },
+ {
+  "id": 3394,
+  "origin": "renderer.js",
+  "text": "{0} could not be removed: {1}."
+ },
+ {
+  "id": 3395,
+  "origin": "renderer.js",
+  "text": "in use or protected"
+ },
+ {
+  "id": 3396,
+  "origin": "renderer.js",
+  "text": "Automatic cleanup: {0} · {1}"
+ },
+ {
+  "id": 3397,
+  "origin": "renderer.js",
+  "text": "ask first"
+ },
+ {
+  "id": 3398,
+  "origin": "renderer.js",
+  "text": "OpenCrate will ask before each scheduled cleanup."
+ },
+ {
+  "id": 3399,
+  "origin": "renderer.js",
+  "text": "Scheduled cleanups will run without asking."
+ },
+ {
+  "id": 3400,
+  "origin": "renderer.js",
+  "text": "Measuring…"
+ },
+ {
+  "id": 3401,
+  "origin": "renderer.js",
+  "text": "About {0} can be freed."
+ },
+ {
+  "id": 3402,
+  "origin": "renderer.js",
+  "text": "There is little to clean right now."
+ },
+ {
+  "id": 3403,
+  "origin": "renderer.js",
+  "text": "OpenCrate will remind you tomorrow."
+ },
+ {
+  "id": 3404,
+  "origin": "renderer.js",
+  "text": "Skipped — the next cleanup is on the usual schedule."
+ },
+ {
+  "id": 3405,
+  "origin": "renderer.js",
+  "text": "🐵 Monkey mode on — tricky things are now explained simply."
+ },
+ {
+  "id": 3406,
+  "origin": "renderer.js",
+  "text": "Monkey mode off."
+ },
+ {
+  "id": 3407,
+  "origin": "renderer.js",
+  "text": "input, button, a"
+ },
+ {
+  "id": 3408,
+  "origin": "main.js",
+  "text": "common files"
+ },
+ {
+  "id": 3409,
+  "origin": "main.js",
+  "text": "microsoft shared"
+ },
+ {
+  "id": 3410,
+  "origin": "main.js",
+  "text": "windows defender"
+ },
+ {
+  "id": 3411,
+  "origin": "main.js",
+  "text": "windows nt"
+ },
+ {
+  "id": 3412,
+  "origin": "main.js",
+  "text": "internet explorer"
+ },
+ {
+  "id": 3413,
+  "origin": "main.js",
+  "text": "application data"
+ },
+ {
+  "id": 3414,
+  "origin": "main.js",
+  "text": "nvidia corporation"
+ },
+ {
+  "id": 3415,
+  "origin": "main.js",
+  "text": "program files"
+ },
+ {
+  "id": 3416,
+  "origin": "main.js",
+  "text": "package cache"
+ },
+ {
+  "id": 3417,
+  "origin": "main.js",
+  "text": "start menu"
+ },
+ {
+  "id": 3418,
+  "origin": "main.js",
+  "text": "OpenCrate cannot look for leftovers of this app safely — its name is too short or too generic."
+ },
+ {
+  "id": 3419,
+  "origin": "main.js",
+  "text": "The leftover scan could not run."
+ },
+ {
+  "id": 3420,
+  "origin": "main.js",
+  "text": "{0} still appears to be installed, so OpenCrate will not look for leftovers. Uninstall it first."
+ },
+ {
+  "id": 3421,
+  "origin": "main.js",
+  "text": "Scan again before removing leftovers."
+ },
+ {
+  "id": 3422,
+  "origin": "main.js",
+  "text": "Nothing was selected."
+ },
+ {
+  "id": 3423,
+  "origin": "main.js",
+  "text": "Administrator approval was declined."
+ },
+ {
+  "id": 3424,
+  "origin": "main.js",
+  "text": "Could not remove."
+ },
+ {
+  "id": 3425,
+  "origin": "main.js",
+  "text": "Removed {0} leftover item(s)."
+ },
+ {
+  "id": 3426,
+  "origin": "main.js",
+  "text": "No leftovers could be removed."
+ },
+ {
+  "id": 3427,
+  "origin": "main.js",
+  "text": "Chrome, Brave and other Chromium browsers"
+ },
+ {
+  "id": 3428,
+  "origin": "main.js",
+  "text": "This plugin can only be opened in its store."
+ },
+ {
+  "id": 3429,
+  "origin": "main.js",
+  "text": "Could not write the registry key."
+ },
+ {
+  "id": 3430,
+  "origin": "main.js",
+  "text": "{0} is queued. Restart the browser and confirm the “New extension added” prompt to turn it on."
+ },
+ {
+  "id": 3431,
+  "origin": "main.js",
+  "text": "The browser could not be prepared."
+ },
+ {
+  "id": 3432,
+  "origin": "main.js",
+  "text": "Unknown plugin."
+ },
+ {
+  "id": 3433,
+  "origin": "main.js",
+  "text": "{0} will no longer be offered to the browser. If it is already enabled, remove it from the browser's extensions page."
+ },
+ {
+  "id": 3434,
+  "origin": "catalog",
+  "text": "Command-line video downloader"
+ },
+ {
+  "id": 3435,
+  "origin": "catalog",
+  "text": "Command-line tool that downloads video and audio from YouTube and thousands of other sites, with format selection, subtitles and playlist support."
+ },
+ {
+  "id": 3436,
+  "origin": "catalog",
+  "text": "The actively maintained successor to youtube-dl; pair it with FFmpeg to merge the best video and audio streams. Not a graphical app."
+ },
+ {
+  "id": 3437,
+  "origin": "catalog",
+  "text": "Download only content you have the right to save; respect each site’s terms."
+ },
+ {
+  "id": 3438,
+  "origin": "index.html",
+  "text": "OpenCrate 1.5.8"
+ },
+ {
+  "id": 3439,
+  "origin": "index.html",
+  "text": "Fix broken entries"
+ },
+ {
+  "id": 3440,
+  "origin": "index.html",
+  "text": "KEEPS COMING BACK"
+ },
+ {
+  "id": 3441,
+  "origin": "index.html",
+  "text": "What puts it back?"
+ },
+ {
+  "id": 3442,
+  "origin": "index.html",
+  "text": "OpenCrate only looks — it does not change services or tasks. You can review them in the Windows tools below."
+ },
+ {
+  "id": 3443,
+  "origin": "index.html",
+  "text": "Services"
+ },
+ {
+  "id": 3444,
+  "origin": "index.html",
+  "text": "Task Scheduler"
+ },
+ {
+  "id": 3445,
+  "origin": "index.html",
+  "text": "Startup apps"
+ },
+ {
+  "id": 3446,
+  "origin": "renderer.js",
+  "text": "Run"
+ },
+ {
+  "id": 3447,
+  "origin": "renderer.js",
+  "text": "the app"
+ },
+ {
+  "id": 3448,
+  "origin": "renderer.js",
+  "text": "Broken entry · its uninstaller is gone. Remove clears it."
+ },
+ {
+  "id": 3449,
+  "origin": "renderer.js",
+  "text": "Came back after you removed it."
+ },
+ {
+  "id": 3450,
+  "origin": "renderer.js",
+  "text": "Remove broken entry"
+ },
+ {
+  "id": 3451,
+  "origin": "renderer.js",
+  "text": "INSTALLED{1}"
+ },
+ {
+  "id": 3452,
+  "origin": "renderer.js",
+  "text": "INSTALLED{7}"
+ },
+ {
+  "id": 3453,
+  "origin": "renderer.js",
+  "text": "BROKEN ENTRY"
+ },
+ {
+  "id": 3454,
+  "origin": "renderer.js",
+  "text": "UNINSTALL OUTPUT"
+ },
+ {
+  "id": 3455,
+  "origin": "renderer.js",
+  "text": "Starting the uninstaller…"
+ },
+ {
+  "id": 3456,
+  "origin": "renderer.js",
+  "text": "{0} is protected by its publisher"
+ },
+ {
+  "id": 3457,
+  "origin": "renderer.js",
+  "text": "{0} is still listed"
+ },
+ {
+  "id": 3458,
+  "origin": "renderer.js",
+  "text": "{0}\n\nIf you cancelled the uninstaller on purpose, choose Keep.\n\nOtherwise OpenCrate can remove the leftover entry from the installed-apps list (and, for Windows Installer programs, Windows Installer's record of it). Every key is saved to a .reg backup first. Afterwards you can look for leftover files."
+ },
+ {
+  "id": 3459,
+  "origin": "renderer.js",
+  "text": "The uninstaller did not remove it."
+ },
+ {
+  "id": 3460,
+  "origin": "renderer.js",
+  "text": "Remove the entry"
+ },
+ {
+  "id": 3461,
+  "origin": "renderer.js",
+  "text": "Keep"
+ },
+ {
+  "id": 3462,
+  "origin": "renderer.js",
+  "text": "Remove broken entry: {0}?"
+ },
+ {
+  "id": 3463,
+  "origin": "renderer.js",
+  "text": "Remove {0} broken entries?"
+ },
+ {
+  "id": 3464,
+  "origin": "renderer.js",
+  "text": "{0}OpenCrate will remove {1} from the installed-apps list, plus any matching Windows Installer record. Every registry key is saved to a .reg backup first. Program files are not touched — you can look for leftover files afterwards.{2}"
+ },
+ {
+  "id": 3465,
+  "origin": "renderer.js",
+  "text": "Its uninstaller is gone."
+ },
+ {
+  "id": 3466,
+  "origin": "renderer.js",
+  "text": "{0}{1}\n\nThese programs are listed by Windows, but their uninstallers are gone, so Windows cannot remove them."
+ },
+ {
+  "id": 3467,
+  "origin": "renderer.js",
+  "text": "the entry"
+ },
+ {
+  "id": 3468,
+  "origin": "renderer.js",
+  "text": "these entries"
+ },
+ {
+  "id": 3469,
+  "origin": "renderer.js",
+  "text": "Windows will ask once for administrator approval."
+ },
+ {
+  "id": 3470,
+  "origin": "renderer.js",
+  "text": "Remove entry"
+ },
+ {
+  "id": 3471,
+  "origin": "renderer.js",
+  "text": "Remove {0} entries"
+ },
+ {
+  "id": 3472,
+  "origin": "renderer.js",
+  "text": "Fix broken entries ({0})"
+ },
+ {
+  "id": 3473,
+  "origin": "renderer.js",
+  "text": "Starting…"
+ },
+ {
+  "id": 3474,
+  "origin": "renderer.js",
+  "text": "Could not start the app."
+ },
+ {
+  "id": 3475,
+  "origin": "renderer.js",
+  "text": "What puts {0} back?"
+ },
+ {
+  "id": 3476,
+  "origin": "renderer.js",
+  "text": "Looking at services, scheduled tasks and start-up entries that mention this app or its publisher…"
+ },
+ {
+  "id": 3477,
+  "origin": "renderer.js",
+  "text": "The check could not run."
+ },
+ {
+  "id": 3478,
+  "origin": "renderer.js",
+  "text": "{0} item(s) mention this app or its publisher. One of these usually reinstalls or re-registers it after a restart. Check them before disabling anything — turning off a service another program needs can break that program.{1}"
+ },
+ {
+  "id": 3479,
+  "origin": "renderer.js",
+  "text": "For Autodesk, Genuine Service and the licensing service come back as long as any Autodesk product is installed; remove those products first (Autodesk recommends their Uninstall Tool), then remove Genuine Service."
+ },
+ {
+  "id": 3480,
+  "origin": "renderer.js",
+  "text": "Nothing on this PC mentions this app or its publisher. If it comes back, another program from a different publisher may bundle it.{0}"
+ },
+ {
+  "id": 3481,
+  "origin": "renderer.js",
+  "text": "For Autodesk, Genuine Service comes back as long as any Autodesk product is installed."
+ },
+ {
+  "id": 3482,
+  "origin": "renderer.js",
+  "text": "Service"
+ },
+ {
+  "id": 3483,
+  "origin": "renderer.js",
+  "text": "Scheduled task"
+ },
+ {
+  "id": 3484,
+  "origin": "renderer.js",
+  "text": "Starts with Windows"
+ },
+ {
+  "id": 3485,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.8 (verified qBittorrent package download)"
+ },
+ {
+  "id": 3486,
+  "origin": "main.js",
+  "text": "OpenCrate/1.5.8 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 3487,
+  "origin": "main.js",
+  "text": "Windows Installer has no record of this program any more, so its uninstaller cannot run. Only the list entry is left."
+ },
+ {
+  "id": 3488,
+  "origin": "main.js",
+  "text": "No uninstaller is registered for this entry."
+ },
+ {
+  "id": 3489,
+  "origin": "main.js",
+  "text": "Both its program folder and its uninstaller are gone — the app was deleted, but Windows still lists it."
+ },
+ {
+  "id": 3490,
+  "origin": "main.js",
+  "text": "Its uninstaller file is missing, so Windows cannot remove it."
+ },
+ {
+  "id": 3491,
+  "origin": "main.js",
+  "text": "Genuine Autodesk Service"
+ },
+ {
+  "id": 3492,
+  "origin": "main.js",
+  "text": "Autodesk reinstalls Genuine Service while any other Autodesk product is installed, and its uninstaller refuses to run while two licensing files exist. OpenCrate moves those two files to the Recycle Bin first."
+ },
+ {
+  "id": 3493,
+  "origin": "main.js",
+  "text": "This entry is broken."
+ },
+ {
+  "id": 3494,
+  "origin": "main.js",
+  "text": "{0} is no longer listed by Windows."
+ },
+ {
+  "id": 3495,
+  "origin": "main.js",
+  "text": "{0} is kept — and put back — by Autodesk while other Autodesk software is installed: {1}{2}. Remove those first, then remove {3}."
+ },
+ {
+  "id": 3496,
+  "origin": "main.js",
+  "text": "{0}\nMoving to the Recycle Bin: {1}"
+ },
+ {
+  "id": 3497,
+  "origin": "main.js",
+  "text": "Administrator approval was declined, so the files that block this uninstaller were left in place."
+ },
+ {
+  "id": 3498,
+  "origin": "main.js",
+  "text": "Could not move the files that block this uninstaller: {0}"
+ },
+ {
+  "id": 3499,
+  "origin": "main.js",
+  "text": "unknown error"
+ },
+ {
+  "id": 3500,
+  "origin": "main.js",
+  "text": "Starting Windows Installer: msiexec /x {0}"
+ },
+ {
+  "id": 3501,
+  "origin": "main.js",
+  "text": "Starting the publisher's uninstaller: {0}"
+ },
+ {
+  "id": 3502,
+  "origin": "main.js",
+  "text": "Windows Installer says {0} is not installed (error 1605), but it is still listed. The entry is a leftover."
+ },
+ {
+  "id": 3503,
+  "origin": "main.js",
+  "text": "The uninstaller finished, but {0} is still listed by Windows."
+ },
+ {
+  "id": 3504,
+  "origin": "main.js",
+  "text": "Scan installed apps again first."
+ },
+ {
+  "id": 3505,
+  "origin": "main.js",
+  "text": "{0} still has a working uninstaller. Use Remove so it can clean up properly."
+ },
+ {
+  "id": 3506,
+  "origin": "main.js",
+  "text": "Nothing to remove."
+ },
+ {
+  "id": 3507,
+  "origin": "main.js",
+  "text": "Could not remove the entry."
+ },
+ {
+  "id": 3509,
+  "origin": "main.js",
+  "text": "No entries could be removed."
+ },
+ {
+  "id": 3510,
+  "origin": "main.js",
+  "text": "Could not check services and scheduled tasks."
+ },
+ {
+  "id": 3511,
+  "origin": "main.js",
+  "text": "OpenCrate could not find how to start this app. Scan installed apps again."
+ },
+ {
+  "id": 3512,
+  "origin": "main.js",
+  "text": "Could not start {0}: {1}"
+ },
+ {
+  "id": 3513,
+  "origin": "main.js",
+  "text": "Unknown tool."
+ },
+ {
+  "id": 3514,
+  "origin": "renderer.js",
+  "text": "OpenCrate will launch the registered uninstaller for {0}. It may open behind OpenCrate — follow it to finish. If the app is still listed afterwards, OpenCrate offers to clear the leftover entry.{1}"
+ },
+ {
+  "id": 3515,
+  "origin": "main.js",
+  "text": "The uninstaller may open behind OpenCrate. Follow it to finish."
+ },
+ {
+  "id": 3516,
+  "origin": "main.js",
+  "text": "Removed 1 broken entry from the installed list. A .reg backup was saved first."
+ },
+ {
+  "id": 3517,
+  "origin": "main.js",
+  "text": "Removed {0} broken entries from the installed list. A .reg backup was saved first."
+ },
+ {
+  "id": 3518,
+  "origin": "index.html",
+  "text": "Details"
+ },
+ {
+  "id": 3519,
+  "origin": "index.html",
+  "text": "Close (Esc)"
+ },
+ {
+  "id": 3520,
+  "origin": "renderer.js",
+  "text": "Queue {1} in your browser"
+ },
+ {
+  "id": 3521,
+  "origin": "index.html",
+  "text": "INSTALLED APPS"
+ },
+ {
+  "id": 3522,
+  "origin": "index.html",
+  "text": "Select none"
+ },
+ {
+  "id": 3523,
+  "origin": "index.html",
+  "text": "Marked as not broken"
+ },
+ {
+  "id": 3524,
+  "origin": "index.html",
+  "text": "OpenCrate leaves these alone. Use Undo if one was marked by mistake."
+ },
+ {
+  "id": 3525,
+  "origin": "index.html",
+  "text": "Only the list entries are removed (plus Windows Installer’s record for MSI programs), after a .reg backup. Program files are not touched."
+ },
+ {
+  "id": 3526,
+  "origin": "renderer.js",
+  "text": "Not broken?"
+ },
+ {
+  "id": 3527,
+  "origin": "renderer.js",
+  "text": "Marked as not broken."
+ },
+ {
+  "id": 3528,
+  "origin": "renderer.js",
+  "text": "{0} program(s) are listed by Windows, but their uninstallers are gone. Untick anything you want to keep, or mark it as not broken if OpenCrate got it wrong."
+ },
+ {
+  "id": 3529,
+  "origin": "renderer.js",
+  "text": "No broken entries right now."
+ },
+ {
+  "id": 3530,
+  "origin": "renderer.js",
+  "text": "OpenCrate got this one wrong — keep it and stop flagging it"
+ },
+ {
+  "id": 3531,
+  "origin": "renderer.js",
+  "text": "Not broken"
+ },
+ {
+  "id": 3532,
+  "origin": "renderer.js",
+  "text": "Nothing to fix."
+ },
+ {
+  "id": 3533,
+  "origin": "renderer.js",
+  "text": "Marked as not broken ({0})"
+ },
+ {
+  "id": 3534,
+  "origin": "renderer.js",
+  "text": "Could not update this entry."
+ },
+ {
+  "id": 3535,
+  "origin": "renderer.js",
+  "text": "input, button"
+ },
+ {
+  "id": 3536,
+  "origin": "main.js",
+  "text": "{0} is marked as not broken. You can undo this any time."
+ },
+ {
+  "id": 3537,
+  "origin": "main.js",
+  "text": "{0} is treated as a broken entry again."
  }
 ]

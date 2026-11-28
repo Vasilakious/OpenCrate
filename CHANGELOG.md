@@ -1,3 +1,35 @@
+## 1.5.8 — Broken app entries, leftover cleanup, compact tune-up, browser plugins, Monkey mode
+
+- **Apps that are listed but not really installed.** Windows lists programs from their uninstall entries, so deleted apps and half-finished uninstalls leave entries that "could not find the uninstaller".
+  - The installed scan now checks every entry: is the uninstaller file still there, does Windows Installer still know the MSI product, is its cached `.msi` in `C:\Windows\Installer` still present? Broken ones are marked **Broken entry**.
+  - **Remove** on a broken entry clears it — the uninstall key and, for MSI programs, Windows Installer's product, feature, upgrade-code and per-user records (what Microsoft's Program Install and Uninstall troubleshooter cleans). Every key is exported to a `.reg` backup first; program files are not touched. Then OpenCrate offers its leftover scan.
+  - **Fix broken entries (N)** opens a list where you choose which ones to clear (one administrator prompt for all of them).
+  - If OpenCrate flags something that is not really broken, **Not broken** (in that list, or *Not broken?* on the card) stops flagging it. These are kept under *Marked as not broken*, where **Undo** puts any of them back.
+  - If an uninstaller finishes but the app is still listed (or Windows Installer answers error 1605), OpenCrate offers to clear the leftover entry, with *Keep* for when you cancelled on purpose. It only allows this for broken entries or after the real uninstaller has been tried.
+- **Fixed: "Remove" seemed to do nothing for apps not managed by WinGet.** The publisher's uninstaller was started hidden, so its wizard — or Windows Installer's prompts — never appeared and OpenCrate waited forever. Uninstallers now start visibly, and the console no longer says "Preparing Windows Package Manager…" for them.
+- **Apps that come back.** Cards of apps that reappear after you removed them say so, and **What puts it back?** lists services, scheduled tasks and start-up entries that mention the app or its publisher (read-only), with shortcuts to Services, Task Scheduler and Startup apps.
+- **Autodesk Genuine Service.** Its uninstaller refuses to run while two licensing files exist, and Autodesk reinstalls it while any other Autodesk product is installed. OpenCrate now lists those products if there are any; otherwise it moves the two files to the Recycle Bin and runs the uninstaller.
+- **Icon buttons and Run.** Installed-app cards use a wrench (Repair), trash can (Remove) and arrow (Update, highlighted when an update is available). Windows Settings stays a text button. A new **▶ Run** button starts the app, matched through its Start-menu entry (desktop and Store apps).
+- **Compact Windows tune-up.** Optional settings & apps now uses two boxes, *Essential* and *Advanced*, with one slim row per tweak instead of a large card each. Only the low/medium/high risk badge remains, smaller.
+  - In Simple mode, while Advanced is hidden, the essential tweaks fill the whole width. *Show advanced tweaks* puts Advanced in the right half; *Hide* puts it away again.
+  - Clean up & free space and Settings use the same single-box style. Spacing is tighter across all layouts.
+  - Each row has an 👁 button that opens it in focus view for more detail.
+- **Focus view (👁).** The eye — now a clearer outlined button that turns green on hover — on app cards, tweaks and cleanup items now pops that item out into its own centred window over a blurred background, with full descriptions, details and companion picks. Everything in it works as on the card; close with ×, Esc or a click outside. The other cards no longer stretch when one is opened.
+- **Browser plugins are easier to find.** The *Browser plugins* category now also shows in Simple mode, and the companion picks of Chrome, Brave, Vivaldi and Edge have an *Add to browser* button next to each supported plugin.
+- **App card details (👁).** Every app card has a *More details* eye that opens it in focus view: install source, website, full download count, tags, notes and — even in Simple mode — the companion picks for that app.
+- **Leftovers from removed apps.** After an uninstall, OpenCrate offers to look for what was left behind in AppData, ProgramData, Program Files, Program Files (x86) and the registry (per-user, machine-wide and 32-bit views), including orphaned uninstall entries.
+  - It refuses to scan apps that still appear to be installed, skips folders another installed program uses, and never matches generic names such as *Microsoft* or *Common Files*.
+  - Nothing is removed until you tick it. Your own data is pre-ticked; machine-wide items need one administrator approval.
+  - Folders go to the Recycle Bin; registry keys are exported to a `.reg` backup first (*Open backups folder*).
+  - The last 25 uninstalls are listed under Clean up → *Leftovers from removed apps…*.
+- **Automatic cleanup: ask first or clean silently.** New setting (also in a small pop-up next to the cleanup scan). *Ask me first* (default) opens OpenCrate with a reminder showing how much can be freed, with *Clean now*, *Remind me tomorrow* and *Skip this time*. *Clean without asking* keeps the old silent behaviour. While OpenCrate is running in the background, the schedule is checked every hour.
+- **Add browser plugins to your browser.** 24 plugins now have *Add to browser…*. OpenCrate writes the browser's own per-user "external extension" entry pointing to the plugin's official Chrome Web Store listing, for Chrome/Brave/Chromium and Edge. The browser asks you to enable it on its next start, so nothing is switched on silently; *Undo* removes the entry. Firefox has no such mechanism, so it still opens the project page. Store IDs were checked against the store.
+- **🐵 Monkey mode.** A Settings-only switch that explains tweaks, cleanup locations, Windows switches and the trickier settings as if you were five.
+- **Dock is the default layout** for new installs. Classic is still available in Settings → Appearance; existing users keep their saved layout.
+- **Ctrl + R** rescans installed apps (and updates, if already checked). Rebindable like the other shortcuts.
+- **yt-dlp** added to the catalogue (P2P & downloads), with a note to pair it with FFmpeg.
+- **Update window icon.** The OpenCrate crate now tumbles inside a still box while updating, instead of the whole box spinning. With reduced motion it gently bobs instead.
+
 ## 1.5.7 — Built-in updates fixed, update progress window
 
 - **Built-in updates now install properly.** The 1.5.5/1.5.6 updater handed the downloaded installer to a hidden PowerShell started with an encoded command. Antivirus tools commonly block that pattern, so OpenCrate closed and nothing was installed. It also ran the installer silently, without update mode.

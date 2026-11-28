@@ -1,0 +1,3 @@
+3518¦Λεπτομέρειες¦Detalles
+3519¦Κλείσιμο (Esc)¦Cerrar (Esc)
+3520¦Βάλε το {1} σε αναμονή στον browser σου¦Poner {1} en cola en tu navegador

@@ -1,0 +1,16 @@
+3521¦ΕΓΚΑΤΕΣΤΗΜΕΝΕΣ ΕΦΑΡΜΟΓΕΣ¦APLICACIONES INSTALADAS
+3522¦Καμία επιλογή¦No seleccionar ninguno
+3523¦Σημειωμένα ως μη χαλασμένα¦Marcadas como no rotas
+3524¦Το OpenCrate αφήνει αυτά ήσυχα. Πάτησε Αναίρεση αν κάποιο σημειώθηκε κατά λάθος.¦OpenCrate no las toca. Usa Deshacer si alguna se marcó por error.
+3525¦Αφαιρούνται μόνο οι καταχωρίσεις της λίστας (και η εγγραφή του Windows Installer για προγράμματα MSI), αφού γίνει αντίγραφο .reg. Τα αρχεία των προγραμμάτων δεν αγγίζονται.¦Solo se quitan las entradas de la lista (y el registro de Windows Installer en programas MSI), tras hacer una copia .reg. Los archivos de los programas no se tocan.
+3526¦Δεν είναι χαλασμένο;¦¿No está rota?
+3527¦Σημειώθηκε ως μη χαλασμένο.¦Marcada como no rota.
+3528¦{0} προγράμματα εμφανίζονται στα Windows, αλλά τα προγράμματα απεγκατάστασής τους λείπουν. Ξετσέκαρε ό,τι θέλεις να κρατήσεις ή σημείωσέ το ως μη χαλασμένο αν το OpenCrate έκανε λάθος.¦Windows muestra {0} programas cuyos desinstaladores faltan. Desmarca lo que quieras conservar, o márcalo como no roto si OpenCrate se equivocó.
+3529¦Δεν υπάρχουν χαλασμένες καταχωρίσεις αυτή τη στιγμή.¦Ahora mismo no hay entradas rotas.
+3530¦Το OpenCrate έκανε λάθος σε αυτό — κράτησέ το και σταμάτα να το επισημαίνεις¦OpenCrate se equivocó con esta: consérvala y deja de marcarla
+3531¦Δεν είναι χαλασμένο¦No está rota
+3532¦Δεν υπάρχει τίποτα για διόρθωση.¦No hay nada que reparar.
+3533¦Σημειωμένα ως μη χαλασμένα ({0})¦Marcadas como no rotas ({0})
+3534¦Δεν ήταν δυνατή η ενημέρωση αυτής της καταχώρισης.¦No se pudo actualizar esta entrada.
+3536¦Το {0} σημειώθηκε ως μη χαλασμένο. Μπορείς να το αναιρέσεις όποτε θέλεις.¦{0} se marcó como no rota. Puedes deshacerlo cuando quieras.
+3537¦Το {0} θεωρείται ξανά χαλασμένη καταχώριση.¦{0} vuelve a tratarse como entrada rota.

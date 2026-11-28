@@ -11,7 +11,7 @@ const { clipboard } = require('electron');
 const openpgp = require('openpgp');
 const catalog = require('./catalog.json');
 
-const SHORTCUT_ACTIONS = ['search', 'explore', 'tuneup', 'library', 'guides', 'settings', 'plan', 'install'];
+const SHORTCUT_ACTIONS = ['search', 'rescan', 'explore', 'tuneup', 'library', 'guides', 'settings', 'plan', 'install'];
 const SHORTCUT_PATTERN = /^(?:(?:Ctrl\+)?(?:Alt\+)?(?:Shift\+)?(?:[A-Z0-9]|F(?:[1-9]|1[0-2])|Comma|Period|Slash|Enter|Space)|)$/;
 // Bundled inside src/ so it is present in the packaged app (electron-builder only packages src/** —
 // the old ../assets path did not exist in installed builds, so the window had no icon of its own).
@@ -213,10 +213,15 @@ function defaultStore() {
       experienceLevel: null,
       // Show Chocolatey community download counts on app cards.
       showDownloadCounts: true,
+      // Monkey mode: explain complicated things like you're five (Settings only).
+      monkeyMode: false,
       // OpenCrate self-updates: 'auto' (download + install), 'notify' (ask), 'off' (only when I check).
       appUpdates: 'notify',
       // What the window's X does: 'quit' (default) or 'tray' (keep running in the hidden-icons area).
       closeAction: 'quit',
+      // When automatic cleanup is due: 'ask' (remind me and open OpenCrate) or 'auto' (clean silently).
+      autoCleanupConfirm: 'ask',
+      autoCleanupSnoozeUntil: null,
       startHiddenInTray: true,
       trayHintShown: false,
       includeBetaUpdates: false,
@@ -226,7 +231,7 @@ function defaultStore() {
       // Periodic cleanup of safe temp/cache locations: 'off' | 'weekly' | 'monthly'.
       autoCleanup: 'off',
       lastAutoCleanupAt: null,
-      appearance: { theme: 'dark', uiScale: 110, textSize: 'normal', density: 'comfortable', language: 'en', layout: 'classic' },
+      appearance: { theme: 'dark', uiScale: 110, textSize: 'normal', density: 'comfortable', language: 'en', layout: 'dock' },
     },
     historyGroups: [],
     debloatState: {},
@@ -263,11 +268,17 @@ function loadStore() {
       store.preferences.experienceLevel = store.preferences.welcomeGuideCompleted ? 'advanced' : null;
     }
     store.preferences.showDownloadCounts = store.preferences.showDownloadCounts !== false;
+    store.preferences.monkeyMode = store.preferences.monkeyMode === true;
     if (!['auto', 'notify', 'off'].includes(store.preferences.appUpdates)) store.preferences.appUpdates = 'notify';
     store.preferences.includeBetaUpdates = store.preferences.includeBetaUpdates === true;
     if (!isPlainObject(store.pendingAppUpdate)) store.pendingAppUpdate = null;
     if (!isPlainObject(store.lastUpdateIssue)) store.lastUpdateIssue = null;
+    store.recentUninstalls = (Array.isArray(loaded.recentUninstalls) ? loaded.recentUninstalls : []).filter((x) => isPlainObject(x) && typeof x.packageId === 'string').slice(0, 25);
+    store.brokenIgnored = (Array.isArray(loaded.brokenIgnored) ? loaded.brokenIgnored : []).filter((x) => isPlainObject(x) && typeof x.path === 'string' && x.path.length < 400).map((x) => ({ path: x.path, name: String(x.name || '').slice(0, 160), at: String(x.at || '') })).slice(0, 300);
+    store.forceRemoved = (Array.isArray(loaded.forceRemoved) ? loaded.forceRemoved : []).filter((x) => isPlainObject(x) && typeof x.name === 'string').map((x) => ({ key: String(x.key || '').slice(0, 200), name: x.name.slice(0, 160), publisher: String(x.publisher || '').slice(0, 120), at: String(x.at || '') })).slice(0, 100);
+    store.browserExtensionAdds = isPlainObject(loaded.browserExtensionAdds) ? Object.fromEntries(Object.entries(loaded.browserExtensionAdds).map(([k, v]) => [k, [...new Set((Array.isArray(v) ? v : []).filter((t) => t === 'chrome' || t === 'edge'))]]).filter(([, v]) => v.length)) : {};
     if (!['quit', 'tray'].includes(store.preferences.closeAction)) store.preferences.closeAction = 'quit';
+    if (!['ask', 'auto'].includes(store.preferences.autoCleanupConfirm)) store.preferences.autoCleanupConfirm = 'ask';
     store.preferences.startHiddenInTray = store.preferences.startHiddenInTray !== false;
     store.autoUpdateGroups = Array.isArray(loaded.autoUpdateGroups) ? loaded.autoUpdateGroups.map(sanitizeAutoUpdateGroup).filter(Boolean).slice(0, 30) : [];
     if (!isPlainObject(store.downloadStats)) store.downloadStats = { fetchedAt: null, counts: {} };
@@ -414,7 +425,7 @@ function handleIpc(channel, handler) {
 }
 
 function runProcess(command, args, options = {}) {
-  const { timeout = 5 * 60 * 1000, downloadIdleTimeout = 0, channel = null, payload = {}, operationId = null, maxOutput = 30000 } = options;
+  const { timeout = 5 * 60 * 1000, downloadIdleTimeout = 0, channel = null, payload = {}, operationId = null, maxOutput = 30000, visible = false } = options;
   return new Promise((resolve) => {
     let output = '';
     let stdoutOutput = '';
@@ -453,7 +464,9 @@ function runProcess(command, args, options = {}) {
     }
 
     try {
-      child = spawn(command, args, { windowsHide: true, shell: false });
+      // Publisher uninstallers are GUI programs: starting them hidden made their wizard (or Windows
+      // Installer's prompts) invisible, so the uninstall seemed to hang forever.
+      child = spawn(command, args, { windowsHide: !visible, shell: false });
       if (operationId) activeProcesses.set(operationId, child);
     } catch (error) {
       finish({ ok: false, code: null, message: error.message });
@@ -627,7 +640,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.5.7 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.5.8 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -704,7 +717,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.7 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.8 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -1186,11 +1199,210 @@ function resolveRegistryUninstaller(entry) {
   };
 }
 
+// ---- Broken "installed" entries (1.5.8) ----
+// Windows lists programs from their uninstall registry keys, not from what is on disk. When an app
+// is deleted by hand, or its uninstaller fails half-way, the key stays and Settings shows an app
+// that cannot be removed ("could not find the uninstaller"). For Windows Installer (MSI) programs the
+// list entry can also outlive the Windows Installer record or its cached .msi in C:\Windows\Installer.
+const WINDOWS_UNINSTALL_KEY = /^(HKEY_LOCAL_MACHINE|HKEY_CURRENT_USER)\\SOFTWARE\\(?:WOW6432Node\\)?Microsoft\\Windows\\CurrentVersion\\Uninstall\\[^\\\r\n"]{1,200}$/i;
+let lastStartApps = { ok: false, items: [] };
+const lastLaunchTargets = new Map();
+const uninstallAttempts = new Set();
+function msiPackedGuid(guid) {
+  const h = String(guid || '').replace(/[{}-]/g, '');
+  if (!/^[0-9a-f]{32}$/i.test(h)) return null;
+  const rev = (x) => x.split('').reverse().join('');
+  let out = rev(h.slice(0, 8)) + rev(h.slice(8, 12)) + rev(h.slice(12, 16));
+  for (let i = 16; i < 32; i += 2) out += h[i + 1] + h[i];
+  return out.toUpperCase();
+}
+function nativeRegistryPath(psPath) {
+  const native = String(psPath || '').replace(/^.*?::/, '').replace(/^HKLM\\/i, 'HKEY_LOCAL_MACHINE\\').replace(/^HKCU\\/i, 'HKEY_CURRENT_USER\\');
+  return WINDOWS_UNINSTALL_KEY.test(native) ? native : null;
+}
+function registryEntryProductCode(entry) {
+  const key = String(entry.registryKey || '');
+  if (!/^\{[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}\}$/i.test(key)) return null;
+  const msiLike = Number(entry.windowsInstaller) === 1 || /msiexec/i.test(`${entry.uninstallString || ''} ${entry.quietUninstallString || ''}`) || entry.msiRegistered !== null && entry.msiRegistered !== undefined;
+  return msiLike ? key.toUpperCase() : null;
+}
+// Decides whether an uninstall entry is a leftover that its own uninstaller can no longer remove.
+function assessRegistryEntryHealth(entry, exists = (p) => { try { return fs.existsSync(p); } catch { return true; } }) {
+  if (Number(entry.noRemove) === 1) return { broken: false };
+  const expand = (v) => String(v || '').replace(/%([^%]+)%/g, (m, k) => process.env[k] || m).trim();
+  const command = expand(entry.uninstallString || entry.quietUninstallString);
+  const installLocation = expand(entry.installLocation).replace(/^"|"$/g, '');
+  const installMissing = Boolean(installLocation && path.win32.isAbsolute(installLocation) && !/^[a-z]:\\?$/i.test(installLocation) && !exists(installLocation));
+  const productCode = registryEntryProductCode(entry);
+  if (productCode && (Number(entry.windowsInstaller) === 1 || /msiexec/i.test(command))) {
+    if (entry.msiRegistered === false) return { broken: true, brokenReason: 'Windows Installer has no record of this program any more, so its uninstaller cannot run. Only the list entry is left.', installMissing };
+    if (entry.msiLocalPackage && !exists(expand(entry.msiLocalPackage))) return { broken: true, brokenReason: 'The copy of its installer that Windows keeps for uninstalling (in C:\\Windows\\Installer) is missing, so its uninstaller cannot run.', installMissing };
+    return { broken: false, installMissing };
+  }
+  if (!command) return { broken: true, brokenReason: 'No uninstaller is registered for this entry.', installMissing };
+  const m = command.match(/^\s*"([^"]+)"/) || command.match(/^\s*(.+?\.exe)(?=\s|$)/i);
+  const exe = m ? m[1].trim() : '';
+  if (exe && path.win32.isAbsolute(exe) && !exists(exe)) return { broken: true, brokenReason: installMissing ? 'Both its program folder and its uninstaller are gone — the app was deleted, but Windows still lists it.' : 'Its uninstaller file is missing, so Windows cannot remove it.', installMissing };
+  return { broken: false, installMissing };
+}
+
+// Start-menu apps (desktop shortcuts and Store apps) give a reliable way to launch an installed app.
+async function scanStartApps() {
+  if (process.platform !== 'win32') return { ok: false, items: [] };
+  const script = `$ErrorActionPreference='Stop'
+[Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
+$list = @(Get-StartApps | ForEach-Object { [pscustomobject]@{ name = [string]$_.Name; appId = [string]$_.AppID } })
+$json = if ($list.Count) { ConvertTo-Json -InputObject $list -Compress } else { '[]' }
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)`;
+  try {
+    const result = await runPowerShell(script, 60000, 2 * 1024 * 1024);
+    if (!result.ok) return { ok: false, items: [] };
+    const decoded = extractPowerShellJson(result);
+    if (!decoded.ok) return { ok: false, items: [] };
+    const values = Array.isArray(decoded.value) ? decoded.value : (decoded.value ? [decoded.value] : []);
+    return { ok: true, items: values.filter((x) => x && x.name && x.appId && /^[^"\r\n\0]{1,400}$/.test(String(x.appId))).map((x) => ({ name: String(x.name), appId: String(x.appId) })) };
+  } catch { return { ok: false, items: [] }; }
+}
+const NOT_THE_APP = /\b(uninstall|uninstaller|readme|read me|help|manual|documentation|website|web site|release notes|license|changelog|support|repair|updater|update)\b/i;
+function launchMatchName(value) {
+  return normalizeInstalledName(String(value || '').replace(/\(.*?\)/g, ' ').replace(/\b(x64|x86|64-bit|32-bit|arm64|en-us)\b/gi, ' ').replace(/\bv?\d+(\.\d+)+\b/g, ' '));
+}
+function matchStartApp(entry, startApps, installLocation = '') {
+  const want = launchMatchName(entry?.name);
+  if (!want || want.length < 2 || !Array.isArray(startApps)) return null;
+  const root = String(installLocation || '').toLowerCase().replace(/[\\/]+$/, '');
+  let best = null; let bestScore = 0;
+  for (const app of startApps) {
+    if (NOT_THE_APP.test(app.name)) continue;
+    const have = launchMatchName(app.name);
+    if (!have) continue;
+    let score = 0;
+    if (have === want) score = 100;
+    else if (have.length >= 4 && (` ${want} `).includes(` ${have} `)) score = 70 - Math.min(20, want.length - have.length);
+    else if (want.length >= 4 && (` ${have} `).includes(` ${want} `)) score = 60 - Math.min(20, have.length - want.length);
+    const appIdPath = app.appId.toLowerCase();
+    if (root && root.length > 3 && appIdPath.startsWith(`${root}\\`)) score = Math.max(score, 55) + 25;
+    if (score > bestScore) { best = app; bestScore = score; }
+  }
+  return bestScore >= 50 ? best : null;
+}
+function installedExtras(item, installLocation) {
+  const out = {};
+  const start = matchStartApp(item, lastStartApps.items, installLocation || item.installLocation);
+  if (start) { const key = `L${lastLaunchTargets.size + 1}`; lastLaunchTargets.set(key, { appId: start.appId, name: start.name }); out.launchKey = key; out.launchName = start.name; }
+  const removed = (store.forceRemoved || []).find((x) => (item.registryKey && x.key && x.key.toLowerCase() === String(item.registryKey).toLowerCase()) || (x.name && normalizeInstalledName(x.name) === normalizeInstalledName(item.name)));
+  if (removed) { out.reappeared = true; out.removedAt = removed.at; }
+  return out;
+}
+
+// Known uninstall blockers. Autodesk Genuine Service's uninstaller refuses to run while two licensing
+// files exist; Autodesk's own tools then reinstall it as long as any other Autodesk product is present.
+const UNINSTALL_QUIRKS = [{
+  id: 'autodesk-genuine-service',
+  match: (entry) => /^autodesk genuine service\b/i.test(String(entry.name || '').trim()),
+  blockers: (env = process.env) => [path.win32.join(env.ProgramData || 'C:\\ProgramData', 'Autodesk', 'Adlm', 'ProductInformation.pit'), env.LOCALAPPDATA ? path.win32.join(env.LOCALAPPDATA, 'Autodesk', 'Genuine Autodesk Service', 'id.dat') : null].filter(Boolean),
+  others: (entries) => entries.filter((e) => /autodesk/i.test(`${e.publisher} ${e.name}`) && !/genuine (autodesk )?service|licensing|autodesk access|single sign|odis|identity manager|desktop app|material library|featured apps|save to web|desktop connector|app manager/i.test(e.name)),
+  note: 'Autodesk reinstalls Genuine Service while any other Autodesk product is installed, and its uninstaller refuses to run while two licensing files exist. OpenCrate moves those two files to the Recycle Bin first.'
+}];
+function uninstallQuirkFor(entry) { return UNINSTALL_QUIRKS.find((q) => q.match(entry)) || null; }
+
+function buildForceRemoveScript(items, backupFile, resultFile) {
+  return `$ErrorActionPreference = 'Stop'
+$items = ConvertFrom-Json -InputObject ${powershellLiteral(JSON.stringify(items))}
+$backup = ${powershellLiteral(backupFile)}
+$resultFile = ${resultFile ? powershellLiteral(resultFile) : '$null'}
+function Save-Key([string]$native) {
+  $tmp = [IO.Path]::GetTempFileName()
+  & reg.exe export $native $tmp /y | Out-Null
+  if ($LASTEXITCODE -ne 0) { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue; throw ('Could not back up ' + $native + ', so nothing was removed.') }
+  $text = [IO.File]::ReadAllText($tmp)
+  if (-not (Test-Path -LiteralPath $backup)) { [IO.File]::WriteAllText($backup, $text, [Text.Encoding]::Unicode) } else { [IO.File]::AppendAllText($backup, ([Environment]::NewLine + ($text -replace '^Windows Registry Editor Version 5\\.00\\s*', '')), [Text.Encoding]::Unicode) }
+  Remove-Item -LiteralPath $tmp -Force
+}
+function Remove-KeyWithBackup([string]$native) {
+  if (-not (Test-Path -LiteralPath ('Registry::' + $native))) { return }
+  Save-Key $native
+  Remove-Item -LiteralPath ('Registry::' + $native) -Recurse -Force
+}
+$out = New-Object System.Collections.Generic.List[object]
+foreach ($it in $items) {
+  try {
+    Remove-KeyWithBackup ([string]$it.key)
+    if ($it.packed) {
+      $pk = [string]$it.packed
+      # Windows Installer's own record of the product, as the Microsoft Program Install and Uninstall troubleshooter cleans it.
+      foreach ($k in @('HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\Installer\\Products\\' + $pk, 'HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\Installer\\Features\\' + $pk, 'HKEY_CURRENT_USER\\Software\\Microsoft\\Installer\\Products\\' + $pk, 'HKEY_CURRENT_USER\\Software\\Microsoft\\Installer\\Features\\' + $pk)) { if ($it.machine -or $k -like 'HKEY_CURRENT_USER*') { Remove-KeyWithBackup $k } }
+      if ($it.machine) {
+        foreach ($sid in @(Get-ChildItem -LiteralPath 'Registry::HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Installer\\UserData' -ErrorAction SilentlyContinue)) { Remove-KeyWithBackup ($sid.Name + '\\Products\\' + $pk) }
+        foreach ($uc in @(Get-ChildItem -LiteralPath 'Registry::HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\Installer\\UpgradeCodes' -ErrorAction SilentlyContinue)) {
+          if ($null -ne $uc.GetValue($pk, $null)) { Save-Key $uc.Name; Remove-ItemProperty -LiteralPath ('Registry::' + $uc.Name) -Name $pk -Force; if ((Get-Item -LiteralPath ('Registry::' + $uc.Name)).ValueCount -eq 0) { Remove-Item -LiteralPath ('Registry::' + $uc.Name) -Force } }
+        }
+      }
+    }
+    $still = Test-Path -LiteralPath ('Registry::' + [string]$it.key)
+    $out.Add([pscustomobject]@{ id = $it.id; ok = (-not $still); message = $(if ($still) { 'The entry is still there.' } else { '' }) })
+  } catch { $out.Add([pscustomobject]@{ id = $it.id; ok = $false; message = $_.Exception.Message }) }
+}
+$json = ConvertTo-Json -InputObject @($out.ToArray()) -Depth 3 -Compress
+if ($resultFile) { [IO.File]::WriteAllText($resultFile, $json, [Text.Encoding]::UTF8) }
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)
+`;
+}
+function buildRecycleFilesScript(files, resultFile) {
+  return `$ErrorActionPreference = 'Stop'
+$files = ConvertFrom-Json -InputObject ${powershellLiteral(JSON.stringify(files))}
+$resultFile = ${resultFile ? powershellLiteral(resultFile) : '$null'}
+Add-Type -AssemblyName Microsoft.VisualBasic
+$out = New-Object System.Collections.Generic.List[object]
+foreach ($f in @($files)) {
+  try { if (Test-Path -LiteralPath $f -PathType Leaf) { [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile([string]$f, [Microsoft.VisualBasic.FileIO.UIOption]::OnlyErrorDialogs, [Microsoft.VisualBasic.FileIO.RecycleOption]::SendToRecycleBin) }; $out.Add([pscustomobject]@{ path = $f; ok = $true }) }
+  catch { $out.Add([pscustomobject]@{ path = $f; ok = $false; message = $_.Exception.Message }) }
+}
+$json = ConvertTo-Json -InputObject @($out.ToArray()) -Depth 3 -Compress
+if ($resultFile) { [IO.File]::WriteAllText($resultFile, $json, [Text.Encoding]::UTF8) }
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)
+`;
+}
+// Read-only: services, scheduled tasks and start-up entries that mention the app or its publisher,
+// i.e. the usual suspects when a removed program comes back after a restart.
+function buildReinstallerScanScript(tokens) {
+  return `$ErrorActionPreference = 'SilentlyContinue'
+$tokens = @(ConvertFrom-Json -InputObject ${powershellLiteral(JSON.stringify(tokens))})
+function Hit([string]$text) { foreach ($t in $tokens) { if ($text -and $text.IndexOf([string]$t, [StringComparison]::OrdinalIgnoreCase) -ge 0) { return $true } }; return $false }
+$out = New-Object System.Collections.Generic.List[object]
+foreach ($s in @(Get-CimInstance Win32_Service)) { if ((Hit $s.DisplayName) -or (Hit $s.PathName)) { $out.Add([pscustomobject]@{ kind = 'service'; name = [string]$s.DisplayName; detail = [string]$s.PathName; state = ([string]$s.State + ' · ' + [string]$s.StartMode) }) } }
+foreach ($t in @(Get-ScheduledTask)) { $exec = (@($t.Actions | ForEach-Object { [string]$_.Execute + ' ' + [string]$_.Arguments }) -join ' ; '); if ((Hit $t.TaskName) -or (Hit $t.TaskPath) -or (Hit $exec)) { $out.Add([pscustomobject]@{ kind = 'task'; name = ([string]$t.TaskPath + [string]$t.TaskName); detail = $exec; state = [string]$t.State }) } }
+foreach ($k in @('HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run','HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Run','HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run')) { $p = Get-ItemProperty -Path $k; if ($p) { foreach ($v in $p.PSObject.Properties) { if ($v.Name -notlike 'PS*' -and ((Hit $v.Name) -or (Hit ([string]$v.Value)))) { $out.Add([pscustomobject]@{ kind = 'startup'; name = [string]$v.Name; detail = [string]$v.Value; state = $k }) } } } }
+$json = ConvertTo-Json -InputObject @($out.ToArray() | Select-Object -First 40) -Depth 3 -Compress
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)
+`;
+}
+function reinstallerTokens(entry) {
+  const tokens = new Set();
+  for (const n of leftoverNameVariants({ name: entry.name, packageId: entry.id || '' })) if (n.length >= 5) tokens.add(n);
+  const publisher = String(entry.publisher || '').replace(/,?\s*\b(inc|incorporated|corp|corporation|llc|ltd|limited|gmbh|co|s\.?a\.?|b\.?v\.?)\.?$/i, '').trim();
+  if (publisher.length >= 4 && !/^microsoft\b/i.test(publisher)) tokens.add(publisher.split(/\s+/)[0]);
+  const loc = String(entry.installLocation || '').replace(/[\\/]+$/, '');
+  if (loc && path.win32.isAbsolute(loc) && loc.split('\\').length > 2) tokens.add(loc);
+  return [...tokens].filter((t) => !LEFTOVER_PROTECTED_NAMES.has(t.toLowerCase())).slice(0, 8);
+}
+
 async function scanRegistryInstalledApps(operationId = null) {
   const script = `$ErrorActionPreference='Stop'
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 $paths=@('HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKCU:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*')
-$apps=@(foreach($p in $paths){ Get-ItemProperty -Path $p -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -and $_.SystemComponent -ne 1 -and $_.ParentKeyName -eq $null } | ForEach-Object { [pscustomobject]@{ name=[string]$_.DisplayName; version=[string]$_.DisplayVersion; publisher=[string]$_.Publisher; key=[string]$_.PSChildName; registryPath=[string]$_.PSPath; installLocation=[string]$_.InstallLocation; uninstallString=[string]$_.UninstallString; quietUninstallString=[string]$_.QuietUninstallString; windowsInstaller=[int]$_.WindowsInstaller; noRemove=[int]$_.NoRemove } } })
+function Get-PackedGuid([string]$g) { $h = $g.Trim('{}').Replace('-', ''); if ($h.Length -ne 32) { return $null }; $r = ''; foreach ($seg in @(@(0,8),@(8,4),@(12,4))) { $c = $h.Substring($seg[0], $seg[1]).ToCharArray(); [array]::Reverse($c); $r += -join $c }; for ($i = 16; $i -lt 32; $i += 2) { $r += $h[$i + 1]; $r += $h[$i] }; return $r }
+$apps=@(foreach($p in $paths){ Get-ItemProperty -Path $p -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -and $_.SystemComponent -ne 1 -and $_.ParentKeyName -eq $null } | ForEach-Object {
+  $msiRegistered = $null; $msiLocalPackage = ''
+  if ([string]$_.PSChildName -match '^\\{[0-9A-Fa-f-]{36}\\}$') {
+    $pk = Get-PackedGuid ([string]$_.PSChildName)
+    if ($pk) {
+      $msiRegistered = (Test-Path ('HKLM:\\SOFTWARE\\Classes\\Installer\\Products\\' + $pk)) -or (Test-Path ('HKCU:\\Software\\Microsoft\\Installer\\Products\\' + $pk))
+      $ip = Get-ItemProperty -Path ('HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Installer\\UserData\\*\\Products\\' + $pk + '\\InstallProperties') -ErrorAction SilentlyContinue | Select-Object -First 1
+      if ($ip) { $msiLocalPackage = [string]$ip.LocalPackage }
+    }
+  }
+  [pscustomobject]@{ name=[string]$_.DisplayName; version=[string]$_.DisplayVersion; publisher=[string]$_.Publisher; key=[string]$_.PSChildName; registryPath=[string]$_.PSPath; installLocation=[string]$_.InstallLocation; uninstallString=[string]$_.UninstallString; quietUninstallString=[string]$_.QuietUninstallString; windowsInstaller=[int]$_.WindowsInstaller; noRemove=[int]$_.NoRemove; displayIcon=[string]$_.DisplayIcon; msiRegistered=$msiRegistered; msiLocalPackage=$msiLocalPackage } } })
 $sortedApps = @($apps | Sort-Object name,key -Unique)
 if ($sortedApps.Count -eq 0) { $json = '[]' } else { $json = ConvertTo-Json -InputObject $sortedApps -Depth 4 -Compress }
 [Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)`;
@@ -1215,7 +1427,10 @@ if ($sortedApps.Count -eq 0) { $json = '[]' } else { $json = ConvertTo-Json -Inp
       uninstallString: String(x.uninstallString || ''),
       quietUninstallString: String(x.quietUninstallString || ''),
       windowsInstaller: Number(x.windowsInstaller || 0),
-      noRemove: Number(x.noRemove || 0)
+      noRemove: Number(x.noRemove || 0),
+      displayIcon: String(x.displayIcon || ''),
+      msiRegistered: typeof x.msiRegistered === 'boolean' ? x.msiRegistered : null,
+      msiLocalPackage: String(x.msiLocalPackage || '')
     }))
   };
 }
@@ -1254,13 +1469,17 @@ async function scanWinget(mode) {
     const updateResult = await runProcess('winget.exe', ['list', '--upgrade-available', '--accept-source-agreements', '--disable-interactivity'], { timeout: 120000, maxOutput: 2 * 1024 * 1024 });
     if (updateResult.ok) updateItems = parseWingetTable(updateResult.output);
     lastKnownRegistryEntries.clear();
-    const registry = await scanRegistryInstalledApps();
+    const [registry, startApps] = await Promise.all([scanRegistryInstalledApps(), scanStartApps()]);
+    lastStartApps = startApps;
     if (registry.ok) {
       registry.items = registry.items.map((entry) => {
         const uninstaller = resolveRegistryUninstaller(entry);
-        const fullEntry = { ...entry, ...uninstaller };
-        if (entry.registryPath && uninstaller.canUninstall) lastKnownRegistryEntries.set(entry.registryPath, fullEntry);
-        return { name: entry.name, version: entry.version, publisher: entry.publisher, registryKey: entry.registryKey, registryPath: entry.registryPath, installLocation: entry.installLocation || '', canUninstall: Boolean(uninstaller.canUninstall), usesQuietUninstaller: Boolean(uninstaller.usesQuietUninstaller) };
+        let health = assessRegistryEntryHealth(entry);
+        // Entries the user marked as "not broken" (false positives) are left alone until they undo that.
+        if (health.broken && isBrokenIgnored(entry.registryPath)) health = { ...health, broken: false, brokenIgnored: true };
+        const fullEntry = { ...entry, ...uninstaller, ...health };
+        if (entry.registryPath) lastKnownRegistryEntries.set(entry.registryPath, fullEntry);
+        return { name: entry.name, version: entry.version, publisher: entry.publisher, registryKey: entry.registryKey, registryPath: entry.registryPath, installLocation: entry.installLocation || '', displayIcon: entry.displayIcon || '', canUninstall: Boolean(uninstaller.canUninstall) && !health.broken, usesQuietUninstaller: Boolean(uninstaller.usesQuietUninstaller), broken: health.broken, brokenIgnored: Boolean(health.brokenIgnored), brokenReason: health.brokenReason || '' };
       });
       const known = new Map();
       for (const item of [...items, ...updateItems]) {
@@ -1300,6 +1519,7 @@ async function scanWinget(mode) {
     }
   }
   for (const item of items) if (item.id) lastKnownPackageIds.add(item.id.toLowerCase());
+  if (mode === 'installed') lastLaunchTargets.clear();
   const enriched = items.map((item) => {
     const match = catalog.apps.find((appItem) => appItem.installId && item.id && appItem.installId.toLowerCase() === item.id.toLowerCase());
     const recordedPath = item.id ? getRecordedInstallPath(item.id) : null;
@@ -1312,7 +1532,8 @@ async function scanWinget(mode) {
       installationPathMissing: Boolean(pathCandidates.length && !existingPath),
       catalogId: item.catalogId || match?.id || null,
       catalogName: item.catalogName || match?.name || null,
-      rollbackVersion: item.rollbackVersion || (item.id ? getRollbackVersion(item.id) : null)
+      rollbackVersion: item.rollbackVersion || (item.id ? getRollbackVersion(item.id) : null),
+      ...(mode === 'installed' ? installedExtras(item, reportedPath) : {})
     };
   });
   const message = mode === 'installed'
@@ -1438,7 +1659,7 @@ handleIpc('app:repair', async () => {
     const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
     const foundIds = [...html.matchAll(/\bid=["']([^"']+)["']/g)].map((match) => match[1]);
     const duplicates = foundIds.filter((id, index) => foundIds.indexOf(id) !== index);
-    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'experience-select', 'download-counts-toggle', 'app-update-mode', 'app-update-install', 'experience-backdrop', 'close-action-select', 'auto-groups', 'auto-group-new', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs'];
+    const required = ['repair-opencrate', 'repair-dependencies', 'uninstall-opencrate', 'uninstall-backdrop', 'uninstall-keep-settings', 'uninstall-remove-program', 'uninstall-confirm', 'uninstall-close', 'uninstall-cancel', 'community-discord', 'community-open-invite', 'community-copy-invite', 'app-update-check', 'save-appearance', 'discard-appearance', 'settings-unsaved-backdrop', 'settings-save-leave', 'settings-leave-discard', 'settings-stay', 'watch-welcome-guide', 'welcome-tour-backdrop', 'welcome-tour-spotlight', 'welcome-tour-dialog', 'welcome-tour-count', 'welcome-tour-progress-fill', 'welcome-tour-icon', 'welcome-tour-kicker', 'welcome-tour-title', 'welcome-tour-body', 'welcome-tour-next', 'welcome-tour-back', 'welcome-tour-skip', 'welcome-tour-close', 'move-local-data', 'local-data-path', 'local-data-status', 'path-mode-grouped', 'grouped-assignments', 'grouped-unassigned-summary', 'install-folder-groups', 'add-install-folder', 'installed-toolbar', 'installed-history', 'scan-banner', 'installed-subtabs', 'installed-updates', 'updates-list', 'update-selected', 'installed-companions', 'modal-choice-row', 'modal-choice-select', 'console-enabled-toggle', 'sidebar-categories', 'profiles-toggle', 'plan-basket-toggle', 'notify-complete-toggle', 'chime-complete-toggle', 'drawer-minimize', 'drawer-drag-handle', 'drawer-kicker', 'cleanup-panel', 'cleanup-list', 'cleanup-scan', 'cleanup-run', 'prefs-panel', 'prefs-grid', 'dns-select', 'mpo-select', 'power-plan-add', 'toasts-toggle', 'shortcut-list', 'shortcuts-reset', 'about-guide', 'experience-select', 'download-counts-toggle', 'app-update-mode', 'app-update-install', 'experience-backdrop', 'leftovers-dialog', 'extension-dialog', 'focus-overlay', 'reinstall-dialog', 'fix-broken', 'broken-dialog', 'monkey-toggle', 'auto-clean-trigger', 'cleanup-due', 'close-action-select', 'auto-groups', 'auto-group-new', 'repair-toggle', 'repair-panel', 'plan-clear-all', 'tuneup-tabs', 'tuneup-panel-cleanup', 'tuneup-panel-tweaks', 'tuneup-panel-prefs'];
     const missing = required.filter((id) => !foundIds.includes(id));
     checks.push(repairCheck('Interface wiring', duplicates.length === 0 && missing.length === 0, `${duplicates.length} duplicate HTML ID(s) · ${missing.length} required control(s) missing${missing.length ? `: ${missing.join(', ')}` : ''}.`));
   } catch (error) { checks.push(repairCheck('Interface wiring', false, error.message)); }
@@ -2421,6 +2642,7 @@ handleIpc('installed:uninstall-registry', async (_event, payload = {}) => {
   ensureWindows();
   const registryPath = typeof payload.registryPath === 'string' ? payload.registryPath : '';
   const cachedEntry = lastKnownRegistryEntries.get(registryPath);
+  if (cachedEntry?.broken) return { ok: false, broken: true, message: cachedEntry.brokenReason || 'This entry is broken.' };
   if (!cachedEntry || !cachedEntry.canUninstall) return { ok: false, message: 'A safe registered uninstaller was not found. Use Windows Settings to remove this application.' };
   const operationId = typeof payload.operationId === 'string' ? payload.operationId : null;
   if (operationId && cancelledOperations.has(operationId)) return { ok: false, cancelled: true, message: 'Uninstall cancelled.' };
@@ -2428,23 +2650,166 @@ handleIpc('installed:uninstall-registry', async (_event, payload = {}) => {
   if (operationId && cancelledOperations.has(operationId)) return { ok: false, cancelled: true, message: 'Uninstall cancelled while re-checking the registered uninstaller.' };
   if (!freshRegistry.ok) return { ok: false, message: 'Could not re-verify the registered uninstaller. Use Windows Settings instead.' };
   const freshEntry = freshRegistry.items.find((candidate) => candidate.registryPath === registryPath);
-  const freshUninstaller = freshEntry ? resolveRegistryUninstaller(freshEntry) : null;
-  const entry = freshEntry && freshUninstaller?.canUninstall ? { ...freshEntry, ...freshUninstaller } : null;
+  if (!freshEntry) return { ok: true, alreadyGone: true, message: `${cachedEntry.name} is no longer listed by Windows.`, appName: cachedEntry.name };
+  const freshUninstaller = resolveRegistryUninstaller(freshEntry);
+  const freshHealth = assessRegistryEntryHealth(freshEntry);
+  if (freshHealth.broken) { lastKnownRegistryEntries.set(registryPath, { ...freshEntry, ...freshUninstaller, ...freshHealth }); return { ok: false, broken: true, message: freshHealth.brokenReason }; }
+  const entry = freshUninstaller?.canUninstall ? { ...freshEntry, ...freshUninstaller } : null;
   if (!entry?.canUninstall) return { ok: false, message: 'The registered uninstaller changed or is no longer safe to launch. Use Windows Settings instead.' };
   lastKnownRegistryEntries.set(registryPath, entry);
+  uninstallAttempts.add(registryPath);
+  const log = (text) => notifyRenderer('package-action:log', { packageId: entry.name, action: 'uninstall', stream: 'system', text: `${text}\n` });
+  // Known blockers (for example Autodesk Genuine Service).
+  const quirk = uninstallQuirkFor(entry);
+  if (quirk) {
+    const others = quirk.others([...lastKnownRegistryEntries.values()].filter((e) => e.registryPath !== registryPath));
+    if (others.length) return { ok: false, quirkBlocked: true, appName: entry.name, message: `${entry.name} is kept — and put back — by Autodesk while other Autodesk software is installed: ${others.slice(0, 4).map((e) => e.name).join(', ')}${others.length > 4 ? '…' : ''}. Remove those first, then remove ${entry.name}.` };
+    const files = quirk.blockers().filter((f) => { try { return fs.existsSync(f); } catch { return false; } });
+    if (files.length) {
+      log(`${quirk.note}\nMoving to the Recycle Bin: ${files.join(', ')}`);
+      const moved = await runOpenCrateScript((resultFile) => buildRecycleFilesScript(files, resultFile), true, 120000);
+      if (!moved.ok) return { ok: false, appName: entry.name, message: moved.declined ? 'Administrator approval was declined, so the files that block this uninstaller were left in place.' : `Could not move the files that block this uninstaller: ${moved.message || 'unknown error'}` };
+    }
+  }
   if (operationId && cancelledOperations.has(operationId)) return { ok: false, cancelled: true, message: 'Uninstall cancelled.' };
+  log(entry.uninstallKind === 'msi' ? `Starting Windows Installer: msiexec /x ${entry.productCode}` : `Starting the publisher's uninstaller: ${entry.uninstallExecutable}`);
+  log('The uninstaller may open behind OpenCrate. Follow it to finish.');
+  // Shown, not hidden: the uninstaller's own window and Windows Installer prompts must be visible.
   const result = entry.uninstallKind === 'msi'
-    ? await runProcess('msiexec.exe', ['/x', entry.productCode, '/norestart'], { timeout: 45 * 60 * 1000, channel: 'package-action:log', payload: { packageId: entry.name, action: 'uninstall' }, operationId })
-    : await runProcess(entry.uninstallExecutable, entry.uninstallArgs || [], { timeout: 45 * 60 * 1000, channel: 'package-action:log', payload: { packageId: entry.name, action: 'uninstall' }, operationId });
+    ? await runProcess('msiexec.exe', ['/x', entry.productCode, '/norestart'], { timeout: 45 * 60 * 1000, channel: 'package-action:log', payload: { packageId: entry.name, action: 'uninstall' }, operationId, visible: true })
+    : await runProcess(entry.uninstallExecutable, entry.uninstallArgs || [], { timeout: 45 * 60 * 1000, channel: 'package-action:log', payload: { packageId: entry.name, action: 'uninstall' }, operationId, visible: true });
   const rebootCode = [3010, 1641].includes(result.code);
-  const success = result.ok || rebootCode;
-  return { ...result, ok: success, restartRequired: rebootCode, message: success ? `${entry.name} uninstaller finished.${rebootCode ? ' Windows may need a restart to complete removal.' : ''}` : `${entry.name}: ${result.message || 'The registered uninstaller did not complete.'}`, appName: entry.name };
+  const unknownProduct = entry.uninstallKind === 'msi' && result.code === 1605;
+  // Several uninstallers start a second copy of themselves and exit at once; give them a moment.
+  let stillListed = false;
+  if (!result.cancelled) {
+    for (let i = 0; i < 4; i += 1) {
+      const after = await scanRegistryInstalledApps(null);
+      stillListed = Boolean(after.ok && after.items.some((x) => x.registryPath === registryPath));
+      if (!stillListed || i === 3) break;
+      await new Promise((r) => setTimeout(r, 4000));
+    }
+  }
+  const success = (result.ok || rebootCode) && !stillListed;
+  let message;
+  if (unknownProduct) message = `Windows Installer says ${entry.name} is not installed (error 1605), but it is still listed. The entry is a leftover.`;
+  else if (success) message = `${entry.name} uninstaller finished.${rebootCode ? ' Windows may need a restart to complete removal.' : ''}`;
+  else if ((result.ok || rebootCode) && stillListed) message = `The uninstaller finished, but ${entry.name} is still listed by Windows.`;
+  else message = `${entry.name}: ${result.message || 'The registered uninstaller did not complete.'}`;
+  if (success) {
+    uninstallAttempts.delete(registryPath);
+    store.forceRemoved = [{ key: entry.registryKey, name: entry.name, publisher: entry.publisher || '', at: new Date().toISOString() }, ...(store.forceRemoved || []).filter((x) => x.key !== entry.registryKey)].slice(0, 100);
+    saveStore();
+  }
+  return { ...result, ok: success, restartRequired: rebootCode, stillListed: stillListed && !result.cancelled, broken: unknownProduct, message, appName: entry.name, publisher: entry.publisher, installLocation: entry.installLocation, registryKey: entry.registryKey };
+});
+
+// Removes broken "installed" entries: the Windows uninstall key and, for MSI programs, Windows
+// Installer's own record. Each key is exported to a .reg backup first. Only for entries that are
+// broken, or whose uninstaller was already tried in this session and left the entry behind.
+handleIpc('installed:force-remove', async (_event, payload = {}) => {
+  ensureWindows();
+  const input = isPlainObject(payload) ? payload : {};
+  const wanted = [...new Set((Array.isArray(input.registryPaths) ? input.registryPaths : []).filter((x) => typeof x === 'string'))].slice(0, 60);
+  const items = []; const refused = [];
+  for (const registryPath of wanted) {
+    const entry = lastKnownRegistryEntries.get(registryPath);
+    const key = entry ? nativeRegistryPath(entry.registryPath) : null;
+    if (!entry || !key) { refused.push({ registryPath, ok: false, message: 'Scan installed apps again first.' }); continue; }
+    if (!entry.broken && !uninstallAttempts.has(registryPath)) { refused.push({ registryPath, ok: false, message: `${entry.name} still has a working uninstaller. Use Remove so it can clean up properly.` }); continue; }
+    const productCode = registryEntryProductCode(entry);
+    const machine = /^HKEY_LOCAL_MACHINE\\/i.test(key);
+    items.push({ id: `fr${items.length}`, registryPath, entry, script: { id: `fr${items.length}`, key, packed: productCode ? msiPackedGuid(productCode) : null, machine } });
+  }
+  if (!items.length) return { ok: false, results: refused, message: refused[0]?.message || 'Nothing to remove.' };
+  const dir = path.join(app.getPath('userData'), 'leftover-backups'); fs.mkdirSync(dir, { recursive: true });
+  const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+  const label = items.length === 1 ? String(items[0].entry.name).replace(/[^A-Za-z0-9._-]+/g, '-').slice(0, 40) : `${items.length}-entries`;
+  const results = [...refused];
+  for (const elevated of [false, true]) {
+    const group = items.filter((x) => x.script.machine === elevated);
+    if (!group.length) continue;
+    const backupFile = path.join(dir, `entry-${label}-${stamp}-${elevated ? 'machine' : 'user'}.reg`);
+    const run = await runOpenCrateScript((resultFile) => buildForceRemoveScript(group.map((x) => x.script), backupFile, resultFile), elevated, 180000);
+    for (const x of group) {
+      const r = run.ok ? run.value.find((v) => v && v.id === x.id) : null;
+      results.push({ registryPath: x.registryPath, name: x.entry.name, ok: Boolean(r?.ok), message: r ? String(r.message || '').slice(0, 300) : (run.declined ? 'Administrator approval was declined.' : (run.message || 'Could not remove the entry.')) });
+    }
+  }
+  const removed = results.filter((r) => r.ok);
+  if (removed.length) {
+    const now = new Date().toISOString();
+    for (const r of removed) {
+      const entry = items.find((x) => x.registryPath === r.registryPath).entry;
+      lastKnownRegistryEntries.delete(r.registryPath); uninstallAttempts.delete(r.registryPath);
+      store.forceRemoved = [{ key: entry.registryKey, name: entry.name, publisher: entry.publisher || '', at: now }, ...(store.forceRemoved || []).filter((x) => x.key !== entry.registryKey)].slice(0, 100);
+      store.recentUninstalls = [{ packageId: entry.name.slice(0, 160), name: entry.name.slice(0, 120), publisher: String(entry.publisher || '').slice(0, 120), catalogId: null, installLocation: entry.installLocation ? String(entry.installLocation).slice(0, 260) : null, at: now }, ...(store.recentUninstalls || []).filter((x) => x.name !== entry.name)].slice(0, 25);
+    }
+    saveStore();
+  }
+  return { ok: removed.length > 0, removed: removed.length, failed: results.length - removed.length, results, backupsFolder: dir, message: removed.length ? (removed.length === 1 ? 'Removed 1 broken entry from the installed list. A .reg backup was saved first.' : `Removed ${removed.length} broken entries from the installed list. A .reg backup was saved first.`) : (results[0]?.message || 'No entries could be removed.') };
+});
+
+function isBrokenIgnored(registryPath) {
+  const key = String(registryPath || '').toLowerCase();
+  return Boolean(key) && (store.brokenIgnored || []).some((x) => x.path.toLowerCase() === key);
+}
+// Marks (or un-marks) a broken entry as a false positive. Remembered across scans and restarts.
+handleIpc('installed:set-broken-ignored', (_event, payload = {}) => {
+  const registryPath = typeof payload?.registryPath === 'string' ? payload.registryPath : '';
+  const entry = lastKnownRegistryEntries.get(registryPath);
+  if (!entry) return { ok: false, message: 'Scan installed apps again first.' };
+  const ignored = payload.ignored === true;
+  store.brokenIgnored = (store.brokenIgnored || []).filter((x) => x.path.toLowerCase() !== registryPath.toLowerCase());
+  if (ignored) store.brokenIgnored.unshift({ path: registryPath, name: String(entry.name || '').slice(0, 160), at: new Date().toISOString() });
+  store.brokenIgnored = store.brokenIgnored.slice(0, 300);
+  saveStore();
+  const wasBroken = Boolean(entry.broken || entry.brokenIgnored);
+  const updated = { ...entry, broken: wasBroken && !ignored, brokenIgnored: wasBroken && ignored };
+  lastKnownRegistryEntries.set(registryPath, updated);
+  return { ok: true, registryPath, broken: updated.broken, brokenIgnored: updated.brokenIgnored, message: ignored ? `${entry.name} is marked as not broken. You can undo this any time.` : `${entry.name} is treated as a broken entry again.` };
+});
+
+handleIpc('installed:find-reinstallers', async (_event, payload = {}) => {
+  ensureWindows();
+  const input = isPlainObject(payload) ? payload : {};
+  const known = typeof input.registryPath === 'string' ? lastKnownRegistryEntries.get(input.registryPath) : null;
+  const entry = known || { name: String(input.name || '').slice(0, 120), publisher: String(input.publisher || '').slice(0, 120), installLocation: typeof input.installLocation === 'string' ? input.installLocation.slice(0, 260) : '' };
+  const tokens = reinstallerTokens(entry);
+  if (!tokens.length) return { ok: true, items: [], tokens };
+  const run = await runOpenCrateScript(() => buildReinstallerScanScript(tokens), false, 120000);
+  if (!run.ok) return { ok: false, items: [], message: run.message || 'Could not check services and scheduled tasks.' };
+  const items = run.value.filter((x) => x && x.name).map((x) => ({ kind: ['service', 'task', 'startup'].includes(x.kind) ? x.kind : 'other', name: String(x.name).slice(0, 200), detail: String(x.detail || '').slice(0, 300), state: String(x.state || '').slice(0, 120) }));
+  return { ok: true, items, tokens };
+});
+
+handleIpc('installed:launch', async (_event, payload = {}) => {
+  ensureWindows();
+  const key = typeof payload?.launchKey === 'string' ? payload.launchKey : '';
+  const target = lastLaunchTargets.get(key);
+  if (!target) return { ok: false, message: 'OpenCrate could not find how to start this app. Scan installed apps again.' };
+  try {
+    const child = spawn('explorer.exe', [`shell:AppsFolder\\${target.appId}`], { detached: true, stdio: 'ignore', windowsHide: false, shell: false });
+    child.on('error', () => {});
+    child.unref();
+    return { ok: true, message: `Starting ${target.name}…` };
+  } catch (error) { return { ok: false, message: `Could not start ${target.name}: ${error.message}` }; }
+});
+
+handleIpc('system:open-tool', async (_event, tool) => {
+  ensureWindows();
+  const tools = { services: ['mmc.exe', ['services.msc']], tasks: ['mmc.exe', ['taskschd.msc']] };
+  if (tool === 'startup') { await shell.openExternal('ms-settings:startupapps'); return { ok: true }; }
+  const t = tools[tool]; if (!t) return { ok: false, message: 'Unknown tool.' };
+  const child = spawn(t[0], t[1], { detached: true, stdio: 'ignore', windowsHide: false, shell: false }); child.on('error', () => {}); child.unref();
+  return { ok: true };
 });
 
 handleIpc('package:action', async (_event, payload = {}) => {
   payload = { ...(isPlainObject(payload) ? payload : {}), operationId: normalizeOperationId(payload?.operationId) };
   const action = ['repair', 'update', 'uninstall'].includes(payload.action) ? payload.action : null;
   if (!action) return { ok: false, message: 'Unsupported package action.' };
+  if (action === 'uninstall' && typeof payload.registryPath === 'string' && lastKnownRegistryEntries.has(payload.registryPath)) uninstallAttempts.add(payload.registryPath);
   const result = await runWingetPackageAction(action, payload.packageId, {
     catalogId: payload.catalogId || null,
     source: payload.source || null,
@@ -2454,6 +2819,12 @@ handleIpc('package:action', async (_event, payload = {}) => {
     allVersions: payload.allVersions === true
   }, payload.operationId || null);
   if (action === 'uninstall' && result.ok) {
+    // Remembered so leftovers can be looked for later from Windows tune-up → Clean up.
+    try {
+      const entry = { packageId: String(payload.packageId).slice(0, 160), name: String(payload.displayName || payload.packageId).slice(0, 120), publisher: String(payload.publisher || '').slice(0, 120), catalogId: typeof payload.catalogId === 'string' ? payload.catalogId.slice(0, 80) : null, installLocation: typeof payload.installLocation === 'string' ? payload.installLocation.slice(0, 260) : null, at: new Date().toISOString() };
+      store.recentUninstalls = [entry, ...(store.recentUninstalls || []).filter((x) => x.packageId.toLowerCase() !== entry.packageId.toLowerCase())].slice(0, 25);
+      saveStore();
+    } catch { /* optional */ }
     const remaining = await getWingetPackageVersions(payload.packageId, payload.operationId || null);
     const remainingVersions = remaining.ok ? remaining.versions : null;
     const now = new Date().toISOString();
@@ -2631,6 +3002,252 @@ handleIpc('settings:set-shortcuts', (_event, payload = {}) => {
   saveStore();
   return { ok: true, shortcuts: clean };
 });
+// ---- Leftovers after uninstalling an app (1.5.8) ----
+// WinGet runs the publisher's uninstaller, which often leaves settings folders and registry keys.
+// The scan is read-only and only looks for EXACT names derived from the app (its name, package ID
+// and publisher\app) in AppData, ProgramData, Program Files and the Software registry keys —
+// never broad wildcards. Removal only accepts items from OpenCrate's own last scan: folders go to
+// the Recycle Bin and registry keys are exported to a .reg backup before they are deleted.
+const LEFTOVER_PROTECTED_NAMES = new Set(['windows', 'microsoft', 'common files', 'windowsapps', 'microsoft shared', 'packages', 'temp', 'tmp', 'programs', 'system32', 'syswow64', 'users', 'public', 'default', 'microsoft.net', 'windows defender', 'windows nt', 'windowspowershell', 'internet explorer', 'application data', 'opencrate', 'classes', 'policies', 'wow6432node', 'clients', 'registeredapplications', 'intel', 'nvidia', 'nvidia corporation', 'amd', 'realtek', 'dell', 'hp', 'lenovo', 'app', 'apps', 'data', 'cache', 'config', 'settings', 'update', 'updater', 'installer', 'setup', 'tools', 'common', 'shared', 'local', 'roaming', 'locallow', 'appdata', 'programdata', 'program files', 'package cache', 'crashdumps', 'd3dscache', 'fonts', 'start menu']);
+let lastLeftoverScan = null;
+function leftoverNameVariants(info) {
+  const out = new Set();
+  const add = (value) => {
+    const v = String(value || '').replace(/[\\/:*?"<>|]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (v.length < 3 || v.length > 80 || LEFTOVER_PROTECTED_NAMES.has(v.toLowerCase())) return;
+    out.add(v);
+  };
+  const name = String(info.name || '').replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s+v?\d+(\.\d+)+.*$/i, '').trim();
+  add(name); add(name.replace(/\s+/g, ''));
+  const idParts = String(info.packageId || '').split('.').filter(Boolean);
+  if (idParts.length >= 2) { add(idParts.slice(1).join('.')); add(idParts[idParts.length - 1]); }
+  if (info.catalogId && !/^[a-z0-9]{1,3}$/.test(info.catalogId)) add(info.catalogId);
+  return [...out].slice(0, 8);
+}
+function leftoverPublisherVariants(info) {
+  const out = new Set();
+  const add = (value) => { const v = String(value || '').replace(/[\\/:*?"<>|]/g, ' ').replace(/\s+/g, ' ').trim(); if (v.length >= 2 && v.length <= 80) out.add(v); };
+  add(info.publisher); add(String(info.publisher || '').replace(/,?\s+(inc|llc|ltd|gmbh|corp|corporation|co)\.?$/i, ''));
+  const first = String(info.packageId || '').split('.')[0]; if (first && first.length >= 2) add(first);
+  // Publishers are only ever used as the parent folder (publisher\\app), never removed themselves.
+  return [...out].slice(0, 4);
+}
+function buildLeftoverScanScript(config) {
+  return `$ErrorActionPreference = 'SilentlyContinue'
+$cfg = ConvertFrom-Json -InputObject ${powershellLiteral(JSON.stringify(config))}
+$items = New-Object System.Collections.Generic.List[object]
+$seen = @{}
+$stillInstalled = $false
+$roots = @(
+  @{ path = [Environment]::GetFolderPath('ApplicationData'); admin = $false; label = 'AppData (Roaming)' },
+  @{ path = [Environment]::GetFolderPath('LocalApplicationData'); admin = $false; label = 'AppData (Local)' },
+  @{ path = (Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) 'Programs'); admin = $false; label = 'Local Programs' },
+  @{ path = (Join-Path ([Environment]::GetFolderPath('LocalApplicationData')) '..\\LocalLow'); admin = $false; label = 'AppData (LocalLow)' },
+  @{ path = [Environment]::GetFolderPath('CommonApplicationData'); admin = $true; label = 'ProgramData' },
+  @{ path = $env:ProgramFiles; admin = $true; label = 'Program Files' },
+  @{ path = \${env:ProgramFiles(x86)}; admin = $true; label = 'Program Files (x86)' }
+)
+# Folders another installed program still uses are never offered.
+$inUse = New-Object System.Collections.Generic.List[string]
+foreach ($u in @('HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKLM:\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*')) {
+  foreach ($e in @(Get-ItemProperty -Path $u)) { if ($e.InstallLocation -and $e.DisplayName -and ($cfg.names -notcontains [string]$e.DisplayName)) { $inUse.Add(([string]$e.InstallLocation).TrimEnd('\\')) } }
+}
+function UsedByOther([string]$p) { foreach ($l in $inUse) { if ($l -and ($l.StartsWith($p, [StringComparison]::OrdinalIgnoreCase) -or $p.StartsWith($l + '\\', [StringComparison]::OrdinalIgnoreCase) -or $p -ieq $l)) { return $true } }; return $false }
+function AddFolder([string]$full, [bool]$admin, [string]$where) {
+  if (-not $full -or $seen.ContainsKey($full.ToLowerInvariant())) { return }
+  if (-not (Test-Path -LiteralPath $full -PathType Container)) { return }
+  $full = (Resolve-Path -LiteralPath $full).ProviderPath
+  if (UsedByOther $full) { return }
+  $seen[$full.ToLowerInvariant()] = $true
+  $bytes = 0; $files = 0
+  foreach ($f in @(Get-ChildItem -LiteralPath $full -Recurse -Force -File -ErrorAction SilentlyContinue | Select-Object -First 200000)) { $bytes += $f.Length; $files++ }
+  $items.Add([pscustomobject]@{ kind = 'folder'; path = $full; where = $where; admin = $admin; bytes = $bytes; files = $files })
+}
+foreach ($r in $roots) {
+  if (-not $r.path) { continue }
+  foreach ($n in $cfg.names) {
+    AddFolder (Join-Path $r.path $n) $r.admin $r.label
+    foreach ($pub in $cfg.publishers) { AddFolder (Join-Path (Join-Path $r.path $pub) $n) $r.admin $r.label }
+  }
+}
+if ($cfg.installLocation) { AddFolder ([string]$cfg.installLocation) ([string]$cfg.installLocation -notlike ([Environment]::GetFolderPath('UserProfile') + '*')) 'Install folder' }
+function AddKey([string]$key, [bool]$admin, [string]$where) {
+  if ($seen.ContainsKey($key.ToLowerInvariant())) { return }
+  if (-not (Test-Path -LiteralPath ('Registry::' + $key))) { return }
+  $seen[$key.ToLowerInvariant()] = $true
+  $count = @(Get-ChildItem -LiteralPath ('Registry::' + $key) -Recurse -ErrorAction SilentlyContinue).Count
+  $items.Add([pscustomobject]@{ kind = 'registry'; path = $key; where = $where; admin = $admin; bytes = 0; files = $count })
+}
+$hives = @(@{ k = 'HKEY_CURRENT_USER\\Software'; a = $false; w = 'Registry (your user)' }, @{ k = 'HKEY_LOCAL_MACHINE\\SOFTWARE'; a = $true; w = 'Registry (this PC)' }, @{ k = 'HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node'; a = $true; w = 'Registry (this PC, 32-bit)' })
+foreach ($h in $hives) {
+  foreach ($n in $cfg.names) {
+    AddKey ($h.k + '\\' + $n) $h.a $h.w
+    foreach ($pub in $cfg.publishers) { AddKey ($h.k + '\\' + $pub + '\\' + $n) $h.a $h.w }
+  }
+}
+# Uninstall entries left behind for this app (their program is gone).
+foreach ($u in @(@{ k = 'HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall'; a = $false }, @{ k = 'HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall'; a = $true }, @{ k = 'HKEY_LOCAL_MACHINE\\SOFTWARE\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall'; a = $true })) {
+  foreach ($sub in @(Get-ChildItem -LiteralPath ('Registry::' + $u.k))) {
+    $p = Get-ItemProperty -LiteralPath $sub.PSPath
+    if (-not $p.DisplayName) { continue }
+    $match = $false; foreach ($n in $cfg.names) { if ([string]$p.DisplayName -ieq $n -or ([string]$p.DisplayName).StartsWith($n + ' ', [StringComparison]::OrdinalIgnoreCase)) { $match = $true } }
+    if (-not $match) { continue }
+    $exe = ([string]$p.UninstallString) -replace '^"([^"]+)".*$', '$1' -replace '^(\\S+\\.exe).*$', '$1'
+    $gone = (-not $p.InstallLocation -or -not (Test-Path -LiteralPath ([string]$p.InstallLocation))) -and (-not $exe -or -not (Test-Path -LiteralPath $exe))
+    if ($gone) { AddKey ($u.k + '\\' + $sub.PSChildName) $u.a 'Uninstall entry (program is gone)' } else { $stillInstalled = $true }
+  }
+}
+$json = ConvertTo-Json -InputObject ([pscustomobject]@{ installed = $stillInstalled; items = @($items.ToArray()) }) -Depth 5 -Compress
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)
+`;
+}
+function buildLeftoverRemoveScript(items, backupFile, resultFile) {
+  return `$ErrorActionPreference = 'Stop'
+$items = ConvertFrom-Json -InputObject ${powershellLiteral(JSON.stringify(items))}
+$backup = ${powershellLiteral(backupFile)}
+$resultFile = ${resultFile ? powershellLiteral(resultFile) : '$null'}
+Add-Type -AssemblyName Microsoft.VisualBasic
+$out = New-Object System.Collections.Generic.List[object]
+foreach ($it in $items) {
+  try {
+    if ($it.kind -eq 'registry') {
+      $tmp = [IO.Path]::GetTempFileName()
+      & reg.exe export ([string]$it.path) $tmp /y | Out-Null
+      if ($LASTEXITCODE -ne 0) { throw 'The registry key could not be backed up, so it was left in place.' }
+      $text = [IO.File]::ReadAllText($tmp)
+      if (-not (Test-Path -LiteralPath $backup)) { [IO.File]::WriteAllText($backup, $text, [Text.Encoding]::Unicode) } else { [IO.File]::AppendAllText($backup, ([Environment]::NewLine + ($text -replace '^Windows Registry Editor Version 5\\.00\\s*', '')), [Text.Encoding]::Unicode) }
+      Remove-Item -LiteralPath $tmp -Force
+      Remove-Item -LiteralPath ('Registry::' + [string]$it.path) -Recurse -Force
+    } else {
+      [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory([string]$it.path, [Microsoft.VisualBasic.FileIO.UIOption]::OnlyErrorDialogs, [Microsoft.VisualBasic.FileIO.RecycleOption]::SendToRecycleBin)
+    }
+    $out.Add([pscustomobject]@{ id = $it.id; ok = $true })
+  } catch { $out.Add([pscustomobject]@{ id = $it.id; ok = $false; message = $_.Exception.Message }) }
+}
+$json = ConvertTo-Json -InputObject @($out.ToArray()) -Depth 3 -Compress
+if ($resultFile) { [IO.File]::WriteAllText($resultFile, $json, [Text.Encoding]::UTF8) }
+[Console]::Out.WriteLine('OPENCRATE_JSON:' + $json)
+`;
+}
+handleIpc('leftovers:scan', async (_event, payload = {}) => {
+  ensureWindows();
+  const input = isPlainObject(payload) ? payload : {};
+  const info = { name: String(input.name || '').slice(0, 120), publisher: String(input.publisher || '').slice(0, 120), packageId: typeof input.packageId === 'string' && /^[A-Za-z0-9][A-Za-z0-9._+\-]{0,159}$/.test(input.packageId) ? input.packageId : '', catalogId: typeof input.catalogId === 'string' ? input.catalogId.slice(0, 80) : '' };
+  const names = leftoverNameVariants(info);
+  if (!names.length) return { ok: false, message: 'OpenCrate cannot look for leftovers of this app safely — its name is too short or too generic.' };
+  const installLocation = typeof input.installLocation === 'string' && path.win32.isAbsolute(input.installLocation) && input.installLocation.length < 260 && !/^[a-z]:\\?$/i.test(input.installLocation.trim()) ? input.installLocation : '';
+  const run = await runOpenCrateScript(() => buildLeftoverScanScript({ names, publishers: leftoverPublisherVariants(info), installLocation }), false, 180000);
+  if (!run.ok) return { ok: false, message: run.message || 'The leftover scan could not run.' };
+  const report = run.value[0] || {};
+  if (report.installed) { lastLeftoverScan = null; return { ok: false, stillInstalled: true, message: `${info.name || 'This app'} still appears to be installed, so OpenCrate will not look for leftovers. Uninstall it first.` }; }
+  const found = Array.isArray(report.items) ? report.items : (report.items ? [report.items] : []);
+  const items = found.filter((x) => x && typeof x.path === 'string' && ['folder', 'registry'].includes(x.kind))
+    .filter((x) => { const leaf = x.path.split('\\').pop().toLowerCase(); return !LEFTOVER_PROTECTED_NAMES.has(leaf); })
+    .map((x, i) => ({ id: `lo${i}`, kind: x.kind, path: x.path, where: String(x.where || ''), admin: Boolean(x.admin), bytes: Number(x.bytes) || 0, files: Number(x.files) || 0 }));
+  lastLeftoverScan = { token: createHash('sha256').update(`${Date.now()}${Math.random()}`).digest('hex').slice(0, 24), app: info.name || info.packageId, items };
+  return { ok: true, token: lastLeftoverScan.token, app: lastLeftoverScan.app, items, names };
+});
+handleIpc('leftovers:remove', async (_event, payload = {}) => {
+  ensureWindows();
+  const input = isPlainObject(payload) ? payload : {};
+  if (!lastLeftoverScan || input.token !== lastLeftoverScan.token) return { ok: false, message: 'Scan again before removing leftovers.' };
+  const wanted = new Set(Array.isArray(input.ids) ? input.ids.map(String) : []);
+  const chosen = lastLeftoverScan.items.filter((x) => wanted.has(x.id));
+  if (!chosen.length) return { ok: false, message: 'Nothing was selected.' };
+  const dir = path.join(app.getPath('userData'), 'leftover-backups'); fs.mkdirSync(dir, { recursive: true });
+  const safeApp = String(lastLeftoverScan.app || 'app').replace(/[^A-Za-z0-9._-]+/g, '-').slice(0, 40) || 'app';
+  const backupFile = path.join(dir, `${safeApp}-${new Date().toISOString().replace(/[:.]/g, '-')}.reg`);
+  const results = [];
+  for (const elevated of [false, true]) {
+    const group = chosen.filter((x) => x.admin === elevated);
+    if (!group.length) continue;
+    const run = await runOpenCrateScript((resultFile) => buildLeftoverRemoveScript(group, backupFile.replace(/\.reg$/, elevated ? '-machine.reg' : '-user.reg'), resultFile), elevated, 300000);
+    if (!run.ok) { for (const x of group) results.push({ id: x.id, ok: false, message: run.declined ? 'Administrator approval was declined.' : (run.message || 'Could not remove.') }); continue; }
+    for (const r of run.value) if (r && r.id) results.push({ id: String(r.id), ok: Boolean(r.ok), message: r.message ? String(r.message).slice(0, 300) : '' });
+  }
+  const removed = results.filter((r) => r.ok).length;
+  lastLeftoverScan.items = lastLeftoverScan.items.filter((x) => !results.some((r) => r.ok && r.id === x.id));
+  const backups = fs.readdirSync(dir).filter((f) => f.startsWith(path.basename(backupFile, '.reg'))).map((f) => path.join(dir, f));
+  return { ok: removed > 0, removed, failed: results.length - removed, results, backups, message: removed ? `Removed ${removed} leftover item(s).` : 'No leftovers could be removed.' };
+});
+handleIpc('leftovers:recent', () => ({ ok: true, items: Array.isArray(store.recentUninstalls) ? store.recentUninstalls : [] }));
+// ---- Browser plugins: add to Chromium browsers (1.5.8) ----
+// Chromium reads per-user "external extension" keys at start-up and then asks the user
+// whether to enable the extension, so nothing is switched on silently. Chrome and Brave
+// (and most other Chromium browsers) share Google's key; Edge has its own.
+const CHROME_WEB_STORE_UPDATE_URL = 'https://clients2.google.com/service/update2/crx';
+const BROWSER_EXTENSION_TARGETS = {
+  chrome: { label: 'Chrome, Brave and other Chromium browsers', key: 'HKCU\\Software\\Google\\Chrome\\Extensions' },
+  edge: { label: 'Microsoft Edge', key: 'HKCU\\Software\\Microsoft\\Edge\\Extensions' }
+};
+function detectChromiumBrowsers(env = process.env) {
+  const pf = env.ProgramFiles || 'C:\\Program Files'; const pf86 = env['ProgramFiles(x86)'] || 'C:\\Program Files (x86)'; const local = env.LOCALAPPDATA || '';
+  const any = (...parts) => parts.some((p) => { try { return Boolean(p) && fs.existsSync(p); } catch { return false; } });
+  const found = {
+    chrome: any(path.join(pf, 'Google', 'Chrome', 'Application', 'chrome.exe'), path.join(pf86, 'Google', 'Chrome', 'Application', 'chrome.exe'), local && path.join(local, 'Google', 'Chrome', 'Application', 'chrome.exe')),
+    brave: any(path.join(pf, 'BraveSoftware', 'Brave-Browser', 'Application', 'brave.exe'), path.join(pf86, 'BraveSoftware', 'Brave-Browser', 'Application', 'brave.exe'), local && path.join(local, 'BraveSoftware', 'Brave-Browser', 'Application', 'brave.exe')),
+    vivaldi: any(local && path.join(local, 'Vivaldi', 'Application', 'vivaldi.exe'), path.join(pf, 'Vivaldi', 'Application', 'vivaldi.exe')),
+    edge: any(path.join(pf86, 'Microsoft', 'Edge', 'Application', 'msedge.exe'), path.join(pf, 'Microsoft', 'Edge', 'Application', 'msedge.exe'))
+  };
+  return { ...found, targets: { chrome: found.chrome || found.brave || found.vivaldi, edge: found.edge } };
+}
+function browserExtensionEntry(id) {
+  const item = (catalog.browserExtensions || []).find((x) => x.id === id);
+  if (!item || !/^[a-p]{32}$/.test(String(item.chromeWebStoreId || ''))) return null;
+  return item;
+}
+function sanitizeBrowserTargets(targets) {
+  return [...new Set((Array.isArray(targets) ? targets : []).map(String))].filter((t) => Object.hasOwn(BROWSER_EXTENSION_TARGETS, t));
+}
+handleIpc('extensions:browsers', () => {
+  if (process.platform !== 'win32') return { ok: true, supported: false, browsers: {}, added: store.browserExtensionAdds || {} };
+  return { ok: true, supported: true, browsers: detectChromiumBrowsers(), added: store.browserExtensionAdds || {} };
+});
+handleIpc('extensions:add-to-browser', async (_event, payload = {}) => {
+  ensureWindows();
+  const item = browserExtensionEntry(String(payload?.id || ''));
+  if (!item) return { ok: false, message: 'This plugin can only be opened in its store.' };
+  const targets = sanitizeBrowserTargets(payload?.targets);
+  if (!targets.length) return { ok: false, message: 'Choose at least one browser.' };
+  const results = [];
+  for (const target of targets) {
+    const key = `${BROWSER_EXTENSION_TARGETS[target].key}\\${item.chromeWebStoreId}`;
+    const r = await runProcess('reg.exe', ['add', key, '/v', 'update_url', '/t', 'REG_SZ', '/d', CHROME_WEB_STORE_UPDATE_URL, '/f'], { timeout: 20000 });
+    results.push({ target, ok: r.ok, message: r.ok ? '' : (r.message || r.output || 'Could not write the registry key.').slice(0, 300) });
+  }
+  const done = results.filter((r) => r.ok).map((r) => r.target);
+  if (done.length) {
+    store.browserExtensionAdds = store.browserExtensionAdds || {};
+    store.browserExtensionAdds[item.id] = [...new Set([...(store.browserExtensionAdds[item.id] || []), ...done])];
+    saveStore();
+  }
+  return { ok: done.length > 0, results, added: store.browserExtensionAdds?.[item.id] || [], message: done.length ? `${item.name} is queued. Restart the browser and confirm the “New extension added” prompt to turn it on.` : 'The browser could not be prepared.' };
+});
+handleIpc('extensions:remove-from-browser', async (_event, payload = {}) => {
+  ensureWindows();
+  const item = browserExtensionEntry(String(payload?.id || ''));
+  if (!item) return { ok: false, message: 'Unknown plugin.' };
+  const targets = sanitizeBrowserTargets(payload?.targets?.length ? payload.targets : store.browserExtensionAdds?.[item.id]);
+  const results = [];
+  for (const target of targets) {
+    const key = `${BROWSER_EXTENSION_TARGETS[target].key}\\${item.chromeWebStoreId}`;
+    const r = await runProcess('reg.exe', ['delete', key, '/f'], { timeout: 20000 });
+    // A missing key already means "not queued".
+    results.push({ target, ok: r.ok || /unable to find|not find/i.test(r.output || r.message || '') });
+  }
+  const left = (store.browserExtensionAdds?.[item.id] || []).filter((t) => !results.some((r) => r.ok && r.target === t));
+  store.browserExtensionAdds = store.browserExtensionAdds || {};
+  if (left.length) store.browserExtensionAdds[item.id] = left; else delete store.browserExtensionAdds[item.id];
+  saveStore();
+  return { ok: results.every((r) => r.ok), results, added: left, message: `${item.name} will no longer be offered to the browser. If it is already enabled, remove it from the browser's extensions page.` };
+});
+
+handleIpc('leftovers:open-backups', async () => {
+  const dir = path.join(app.getPath('userData'), 'leftover-backups'); fs.mkdirSync(dir, { recursive: true });
+  const error = await shell.openPath(dir);
+  return { ok: !error, message: error || '' };
+});
+
 // ---- Background mode: tray icon and close-button behaviour (1.5.6) ----
 let tray = null;
 let appIsQuitting = false;
@@ -2794,8 +3411,9 @@ handleIpc('settings:set-display', (_event, payload = {}) => {
   const options = isPlainObject(payload) ? payload : {};
   if (['basic', 'advanced'].includes(options.experienceLevel)) store.preferences.experienceLevel = options.experienceLevel;
   if (typeof options.showDownloadCounts === 'boolean') store.preferences.showDownloadCounts = options.showDownloadCounts;
+  if (typeof options.monkeyMode === 'boolean') store.preferences.monkeyMode = options.monkeyMode;
   saveStore();
-  return { ok: true, experienceLevel: store.preferences.experienceLevel, showDownloadCounts: store.preferences.showDownloadCounts };
+  return { ok: true, experienceLevel: store.preferences.experienceLevel, showDownloadCounts: store.preferences.showDownloadCounts, monkeyMode: store.preferences.monkeyMode === true };
 });
 
 // ---- Download counts (1.5.5) ----
@@ -2868,13 +3486,22 @@ handleIpc('stats:downloads', async (_event, payload = {}) => {
 });
 
 handleIpc('settings:set-auto-cleanup', (_event, payload = {}) => {
-  const value = ['off', 'weekly', 'monthly'].includes(payload.value) ? payload.value : 'off';
-  store.preferences.autoCleanup = value;
+  const options = isPlainObject(payload) ? payload : {};
+  if (options.value !== undefined) store.preferences.autoCleanup = ['off', 'weekly', 'monthly'].includes(options.value) ? options.value : 'off';
+  if (['ask', 'auto'].includes(options.confirm)) store.preferences.autoCleanupConfirm = options.confirm;
   saveStore();
-  return { ok: true, autoCleanup: value };
+  return { ok: true, autoCleanup: store.preferences.autoCleanup, autoCleanupConfirm: store.preferences.autoCleanupConfirm };
 });
 // Records when an automatic cleanup last ran (called by the renderer after a scheduled sweep).
-handleIpc('cleanup:mark-auto-run', () => {
+handleIpc('cleanup:mark-auto-run', (_event, _payload = {}) => {
+  autoCleanupReminderShown = false;
+  if (isPlainObject(_payload) && _payload.snooze) {
+    // "Remind me tomorrow": keep the schedule, ask again in a day.
+    store.preferences.autoCleanupSnoozeUntil = new Date(Date.now() + 24 * 60 * 60 * 1000).toISOString();
+    saveStore();
+    return { ok: true, snoozed: true };
+  }
+  store.preferences.autoCleanupSnoozeUntil = null;
   store.preferences.lastAutoCleanupAt = new Date().toISOString();
   saveStore();
   return { ok: true, lastAutoCleanupAt: store.preferences.lastAutoCleanupAt };
@@ -2916,7 +3543,7 @@ handleIpc('settings:save', (_event, payload = {}) => {
     textSize: textSizes.has(appearance.textSize) ? appearance.textSize : 'normal',
     density: densities.has(appearance.density) ? appearance.density : 'comfortable',
     language: languages.has(appearance.language) ? appearance.language : 'en',
-    layout: ['classic', 'dock', 'rail', 'gallery'].includes(appearance.layout) ? appearance.layout : 'classic'
+    layout: ['classic', 'dock', 'rail', 'gallery'].includes(appearance.layout) ? appearance.layout : 'dock'
   };
   saveStore();
   return { ok: true, appearance: store.preferences.appearance };
@@ -3490,7 +4117,7 @@ function buildCleanupPowerShell(mode, resolvedTargets, resultFile) {
 
 handleIpc('cleanup:get', () => ({
   items: CLEANUP_TARGETS.map((t) => ({ id: t.id, label: t.label, description: t.description, elevated: t.elevated, risk: t.risk, benefit: t.benefit, auto: t.auto, kind: t.kind })),
-  autoCleanup: store.preferences.autoCleanup || 'off',
+  autoCleanup: store.preferences.autoCleanup || 'off', autoCleanupConfirm: store.preferences.autoCleanupConfirm || 'ask',
   lastAutoCleanupAt: store.preferences.lastAutoCleanupAt || null
 }));
 
@@ -4224,13 +4851,29 @@ app.on('before-quit', () => {
 if (process.platform === 'win32') app.setAppUserModelId('app.opencrate.desktop');
 // Periodic cleanup: on launch, if enabled and the interval has elapsed, quietly
 // sweep only the safe, non-elevated locations (no UAC prompt, never the registry).
-function maybeRunAutoCleanup() {
-  if (process.platform !== 'win32') return;
+// Automatic cleanup. In "ask" mode (the default) OpenCrate does not clean on its own: it opens
+// its window (also from the background) and asks, with Clean now / Remind me tomorrow / Skip.
+// In "auto" mode it quietly clears the safe, non-admin locations, as before.
+function autoCleanupDue(now = Date.now()) {
   const mode = store.preferences.autoCleanup;
-  if (mode !== 'weekly' && mode !== 'monthly') return;
+  if (mode !== 'weekly' && mode !== 'monthly') return false;
   const intervalMs = (mode === 'weekly' ? 7 : 30) * 24 * 60 * 60 * 1000;
   const last = Date.parse(store.preferences.lastAutoCleanupAt || '') || 0;
-  if (Date.now() - last < intervalMs) return;
+  const snoozed = Date.parse(store.preferences.autoCleanupSnoozeUntil || '') || 0;
+  return now - last >= intervalMs && now >= snoozed;
+}
+let autoCleanupReminderShown = false;
+function maybeRunAutoCleanup() {
+  if (process.platform !== 'win32') return;
+  if (!autoCleanupDue()) return;
+  if (store.preferences.autoCleanupConfirm !== 'auto') {
+    if (autoCleanupReminderShown) return;
+    autoCleanupReminderShown = true;
+    showMainWindow();
+    const send = () => { if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send('cleanup:due', { interval: store.preferences.autoCleanup, last: store.preferences.lastAutoCleanupAt }); };
+    if (mainWindow?.webContents?.isLoading?.()) mainWindow.webContents.once('did-finish-load', () => setTimeout(send, 1500)); else send();
+    return;
+  }
   const targets = CLEANUP_TARGETS.filter((t) => t.auto && !t.elevated).map(resolveCleanupFolders);
   if (!targets.length) return;
   runOpenCrateScript(() => buildCleanupPowerShell('clean', targets, null), false, 240000)
@@ -4249,6 +4892,8 @@ app.whenReady().then(() => {
   createWindow();
   setTimeout(removeStaleTemporaryDownloads, 15000).unref?.();
   setTimeout(maybeRunAutoCleanup, 30000).unref?.();
+  // Re-check hourly too, so a reminder also appears while OpenCrate keeps running in the background.
+  setInterval(maybeRunAutoCleanup, 60 * 60 * 1000).unref?.();
   startAutoUpdateScheduler();
 }).catch((error) => {
   dialog.showErrorBox('OpenCrate could not start', `OpenCrate could not prepare its data folder:\n\n${error?.message || error}`);

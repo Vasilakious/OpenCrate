@@ -1,0 +1,75 @@
+3439¦Διόρθωση χαλασμένων καταχωρίσεων¦Reparar entradas rotas
+3440¦ΕΠΙΣΤΡΕΦΕΙ ΣΥΝΕΧΕΙΑ¦SIGUE VOLVIENDO
+3441¦Τι το επαναφέρει;¦¿Qué lo vuelve a poner?
+3442¦Το OpenCrate μόνο κοιτάζει — δεν αλλάζει υπηρεσίες ή εργασίες. Μπορείς να τις ελέγξεις στα εργαλεία των Windows παρακάτω.¦OpenCrate solo mira: no cambia servicios ni tareas. Puedes revisarlos en las herramientas de Windows de abajo.
+3443¦Υπηρεσίες¦Servicios
+3444¦Χρονοδιαγραμματιστής εργασιών¦Programador de tareas
+3445¦Εφαρμογές εκκίνησης¦Aplicaciones de inicio
+3446¦Εκτέλεση¦Abrir
+3447¦την εφαρμογή¦la aplicación
+3448¦Χαλασμένη καταχώριση · το πρόγραμμα απεγκατάστασης λείπει. Η Αφαίρεση την καθαρίζει.¦Entrada rota · falta su desinstalador. Quitar la limpia.
+3449¦Επέστρεψε αφού το αφαίρεσες.¦Volvió después de quitarlo.
+3450¦Αφαίρεση χαλασμένης καταχώρισης¦Quitar entrada rota
+3451¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{1}¦INSTALADO{1}
+3452¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{7}¦INSTALADO{7}
+3453¦ΧΑΛΑΣΜΕΝΗ ΚΑΤΑΧΩΡΙΣΗ¦ENTRADA ROTA
+3454¦ΕΞΟΔΟΣ ΑΠΕΓΚΑΤΑΣΤΑΣΗΣ¦SALIDA DE DESINSTALACIÓN
+3455¦Εκκίνηση του προγράμματος απεγκατάστασης…¦Iniciando el desinstalador…
+3456¦Το {0} προστατεύεται από τον εκδότη του¦{0} está protegido por su editor
+3457¦Το {0} εμφανίζεται ακόμα¦{0} sigue apareciendo
+3458¦{0}\n\nΑν ακύρωσες σκόπιμα το πρόγραμμα απεγκατάστασης, επίλεξε Διατήρηση.\n\nΔιαφορετικά, το OpenCrate μπορεί να αφαιρέσει την καταχώριση που έμεινε από τη λίστα εγκατεστημένων εφαρμογών (και, για προγράμματα Windows Installer, την εγγραφή του Windows Installer). Κάθε κλειδί αποθηκεύεται πρώτα σε αντίγραφο .reg. Μετά μπορείς να αναζητήσεις αρχεία που έμειναν.¦{0}\n\nSi cancelaste el desinstalador a propósito, elige Conservar.\n\nSi no, OpenCrate puede quitar la entrada sobrante de la lista de aplicaciones instaladas (y, en programas de Windows Installer, su registro en Windows Installer). Cada clave se guarda antes en una copia .reg. Después puedes buscar archivos sobrantes.
+3459¦Το πρόγραμμα απεγκατάστασης δεν το αφαίρεσε.¦El desinstalador no lo quitó.
+3460¦Αφαίρεση της καταχώρισης¦Quitar la entrada
+3461¦Διατήρηση¦Conservar
+3462¦Αφαίρεση χαλασμένης καταχώρισης: {0};¦¿Quitar la entrada rota: {0}?
+3463¦Αφαίρεση {0} χαλασμένων καταχωρίσεων;¦¿Quitar {0} entradas rotas?
+3464¦{0}Το OpenCrate θα αφαιρέσει {1} από τη λίστα εγκατεστημένων εφαρμογών, μαζί με όποια αντίστοιχη εγγραφή του Windows Installer. Κάθε κλειδί μητρώου αποθηκεύεται πρώτα σε αντίγραφο .reg. Τα αρχεία του προγράμματος δεν αγγίζονται — μπορείς να αναζητήσεις αρχεία που έμειναν μετά.{2}¦{0}OpenCrate quitará {1} de la lista de aplicaciones instaladas, junto con cualquier registro de Windows Installer que coincida. Cada clave del registro se guarda antes en una copia .reg. Los archivos del programa no se tocan: después puedes buscar archivos sobrantes.{2}
+3465¦Το πρόγραμμα απεγκατάστασης λείπει.¦Falta su desinstalador.
+3466¦{0}{1}\n\nΑυτά τα προγράμματα εμφανίζονται στα Windows, αλλά τα προγράμματα απεγκατάστασής τους λείπουν, οπότε τα Windows δεν μπορούν να τα αφαιρέσουν.¦{0}{1}\n\nWindows muestra estos programas, pero faltan sus desinstaladores, así que Windows no puede quitarlos.
+3467¦την καταχώριση¦la entrada
+3468¦αυτές τις καταχωρίσεις¦estas entradas
+3469¦Τα Windows θα ζητήσουν μία φορά έγκριση διαχειριστή.¦Windows pedirá una vez aprobación de administrador.
+3470¦Αφαίρεση καταχώρισης¦Quitar entrada
+3471¦Αφαίρεση {0} καταχωρίσεων¦Quitar {0} entradas
+3472¦Διόρθωση χαλασμένων καταχωρίσεων ({0})¦Reparar entradas rotas ({0})
+3473¦Εκκίνηση…¦Iniciando…
+3474¦Δεν ήταν δυνατή η εκκίνηση της εφαρμογής.¦No se pudo abrir la aplicación.
+3475¦Τι επαναφέρει το {0};¦¿Qué vuelve a poner {0}?
+3476¦Έλεγχος υπηρεσιών, προγραμματισμένων εργασιών και καταχωρίσεων εκκίνησης που αναφέρουν αυτή την εφαρμογή ή τον εκδότη της…¦Revisando servicios, tareas programadas y entradas de inicio que mencionan esta aplicación o su editor…
+3477¦Ο έλεγχος δεν μπόρεσε να εκτελεστεί.¦No se pudo hacer la comprobación.
+3478¦{0} στοιχεία αναφέρουν αυτή την εφαρμογή ή τον εκδότη της. Ένα από αυτά συνήθως την ξαναεγκαθιστά ή την ξανακαταχωρίζει μετά από επανεκκίνηση. Έλεγξέ τα πριν απενεργοποιήσεις κάτι — αν σβήσεις μια υπηρεσία που χρειάζεται άλλο πρόγραμμα, μπορεί να χαλάσει εκείνο το πρόγραμμα.{1}¦{0} elementos mencionan esta aplicación o su editor. Uno de ellos suele reinstalarla o volver a registrarla tras un reinicio. Revísalos antes de desactivar nada: apagar un servicio que necesita otro programa puede romper ese programa.{1}
+3479¦Για την Autodesk, το Genuine Service και η υπηρεσία αδειοδότησης επιστρέφουν όσο είναι εγκατεστημένο οποιοδήποτε προϊόν Autodesk· αφαίρεσε πρώτα αυτά τα προϊόντα (η Autodesk προτείνει το Uninstall Tool της) και μετά το Genuine Service.¦En el caso de Autodesk, Genuine Service y el servicio de licencias vuelven mientras haya cualquier producto de Autodesk instalado; quita primero esos productos (Autodesk recomienda su Uninstall Tool) y después Genuine Service.
+3480¦Τίποτα σε αυτόν τον υπολογιστή δεν αναφέρει αυτή την εφαρμογή ή τον εκδότη της. Αν επιστρέψει, ίσως τη συνοδεύει πρόγραμμα άλλου εκδότη.{0}¦Nada en este PC menciona esta aplicación o su editor. Si vuelve, puede que la incluya un programa de otro editor.{0}
+3481¦Για την Autodesk, το Genuine Service επιστρέφει όσο είναι εγκατεστημένο οποιοδήποτε προϊόν Autodesk.¦En el caso de Autodesk, Genuine Service vuelve mientras haya cualquier producto de Autodesk instalado.
+3482¦Υπηρεσία¦Servicio
+3483¦Προγραμματισμένη εργασία¦Tarea programada
+3484¦Ξεκινά μαζί με τα Windows¦Se inicia con Windows
+3487¦Ο Windows Installer δεν έχει πια καμία εγγραφή αυτού του προγράμματος, οπότε το πρόγραμμα απεγκατάστασης δεν μπορεί να εκτελεστεί. Έχει μείνει μόνο η καταχώριση στη λίστα.¦Windows Installer ya no tiene registro de este programa, así que su desinstalador no puede ejecutarse. Solo queda la entrada de la lista.
+3488¦Δεν έχει καταχωριστεί πρόγραμμα απεγκατάστασης για αυτή την καταχώριση.¦No hay ningún desinstalador registrado para esta entrada.
+3489¦Λείπουν και ο φάκελος του προγράμματος και το πρόγραμμα απεγκατάστασης — η εφαρμογή διαγράφηκε, αλλά τα Windows ακόμα τη δείχνουν.¦Faltan tanto su carpeta como su desinstalador: la aplicación se borró, pero Windows aún la muestra.
+3490¦Το αρχείο απεγκατάστασης λείπει, οπότε τα Windows δεν μπορούν να το αφαιρέσουν.¦Falta su archivo de desinstalación, así que Windows no puede quitarla.
+3492¦Η Autodesk ξαναεγκαθιστά το Genuine Service όσο είναι εγκατεστημένο οποιοδήποτε άλλο προϊόν Autodesk, και το πρόγραμμα απεγκατάστασής του αρνείται να εκτελεστεί όσο υπάρχουν δύο αρχεία αδειοδότησης. Το OpenCrate μεταφέρει πρώτα αυτά τα δύο αρχεία στον Κάδο Ανακύκλωσης.¦Autodesk reinstala Genuine Service mientras haya cualquier otro producto de Autodesk instalado, y su desinstalador se niega a ejecutarse mientras existan dos archivos de licencia. OpenCrate mueve primero esos dos archivos a la Papelera de reciclaje.
+3493¦Αυτή η καταχώριση είναι χαλασμένη.¦Esta entrada está rota.
+3494¦Το {0} δεν εμφανίζεται πια στα Windows.¦{0} ya no aparece en Windows.
+3495¦Το {0} διατηρείται — και επανέρχεται — από την Autodesk όσο είναι εγκατεστημένο άλλο λογισμικό Autodesk: {1}{2}. Αφαίρεσε πρώτα αυτά και μετά το {3}.¦Autodesk mantiene {0}, y lo vuelve a poner, mientras haya otro software de Autodesk instalado: {1}{2}. Quita esos primero y después {3}.
+3496¦{0}\nΜεταφορά στον Κάδο Ανακύκλωσης: {1}¦{0}\nMoviendo a la Papelera de reciclaje: {1}
+3497¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε τα αρχεία που μπλοκάρουν αυτό το πρόγραμμα απεγκατάστασης έμειναν στη θέση τους.¦Se rechazó la aprobación de administrador, así que los archivos que bloquean este desinstalador se dejaron en su sitio.
+3498¦Δεν ήταν δυνατή η μεταφορά των αρχείων που μπλοκάρουν αυτό το πρόγραμμα απεγκατάστασης: {0}¦No se pudieron mover los archivos que bloquean este desinstalador: {0}
+3499¦άγνωστο σφάλμα¦error desconocido
+3500¦Εκκίνηση του Windows Installer: msiexec /x {0}¦Iniciando Windows Installer: msiexec /x {0}
+3501¦Εκκίνηση του προγράμματος απεγκατάστασης του εκδότη: {0}¦Iniciando el desinstalador del editor: {0}
+3502¦Ο Windows Installer λέει ότι το {0} δεν είναι εγκατεστημένο (σφάλμα 1605), αλλά εμφανίζεται ακόμα. Η καταχώριση είναι υπόλειμμα.¦Windows Installer dice que {0} no está instalado (error 1605), pero sigue apareciendo. La entrada es un resto.
+3503¦Το πρόγραμμα απεγκατάστασης τελείωσε, αλλά το {0} εμφανίζεται ακόμα στα Windows.¦El desinstalador terminó, pero {0} sigue apareciendo en Windows.
+3504¦Κάνε πρώτα ξανά σάρωση των εγκατεστημένων εφαρμογών.¦Vuelve a buscar las aplicaciones instaladas primero.
+3505¦Το {0} έχει ακόμα πρόγραμμα απεγκατάστασης που λειτουργεί. Χρησιμοποίησε την Αφαίρεση ώστε να καθαρίσει σωστά.¦{0} aún tiene un desinstalador que funciona. Usa Quitar para que limpie correctamente.
+3506¦Δεν υπάρχει τίποτα για αφαίρεση.¦No hay nada que quitar.
+3507¦Δεν ήταν δυνατή η αφαίρεση της καταχώρισης.¦No se pudo quitar la entrada.
+3509¦Δεν ήταν δυνατή η αφαίρεση καμίας καταχώρισης.¦No se pudo quitar ninguna entrada.
+3510¦Δεν ήταν δυνατός ο έλεγχος υπηρεσιών και προγραμματισμένων εργασιών.¦No se pudieron revisar los servicios y las tareas programadas.
+3511¦Το OpenCrate δεν βρήκε πώς να ξεκινήσει αυτή την εφαρμογή. Κάνε ξανά σάρωση των εγκατεστημένων εφαρμογών.¦OpenCrate no encontró cómo abrir esta aplicación. Vuelve a buscar las aplicaciones instaladas.
+3512¦Δεν ήταν δυνατή η εκκίνηση του {0}: {1}¦No se pudo abrir {0}: {1}
+3513¦Άγνωστο εργαλείο.¦Herramienta desconocida.
+3514¦Το OpenCrate θα ξεκινήσει το καταχωρισμένο πρόγραμμα απεγκατάστασης για το {0}. Μπορεί να ανοίξει πίσω από το OpenCrate — ακολούθησέ το μέχρι το τέλος. Αν η εφαρμογή εμφανίζεται ακόμα μετά, το OpenCrate προτείνει να καθαρίσει την καταχώριση που έμεινε.{1}¦OpenCrate abrirá el desinstalador registrado de {0}. Puede abrirse detrás de OpenCrate: síguelo hasta el final. Si la aplicación sigue apareciendo después, OpenCrate ofrecerá limpiar la entrada sobrante.{1}
+3515¦Το πρόγραμμα απεγκατάστασης μπορεί να ανοίξει πίσω από το OpenCrate. Ακολούθησέ το μέχρι το τέλος.¦El desinstalador puede abrirse detrás de OpenCrate. Síguelo hasta el final.
+3516¦Αφαιρέθηκε 1 χαλασμένη καταχώριση από τη λίστα εγκατεστημένων. Αποθηκεύτηκε πρώτα αντίγραφο .reg.¦Se quitó 1 entrada rota de la lista de instaladas. Antes se guardó una copia .reg.
+3517¦Αφαιρέθηκαν {0} χαλασμένες καταχωρίσεις από τη λίστα εγκατεστημένων. Αποθηκεύτηκε πρώτα αντίγραφο .reg.¦Se quitaron {0} entradas rotas de la lista de instaladas. Antes se guardó una copia .reg.

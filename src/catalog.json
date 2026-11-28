@@ -1697,6 +1697,25 @@
       "chocoId": "aria2"
     },
     {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "publisher": "yt-dlp project",
+      "category": "p2p",
+      "kind": "Command-line video downloader",
+      "description": "Command-line tool that downloads video and audio from YouTube and thousands of other sites, with format selection, subtitles and playlist support.",
+      "strength": "The actively maintained successor to youtube-dl; pair it with FFmpeg to merge the best video and audio streams. Not a graphical app.",
+      "installId": "yt-dlp.yt-dlp",
+      "website": "https://github.com/yt-dlp/yt-dlp",
+      "tags": [
+        "cli",
+        "video",
+        "audio"
+      ],
+      "mark": "Y",
+      "notice": "Download only content you have the right to save; respect each site’s terms.",
+      "chocoId": "yt-dlp"
+    },
+    {
       "id": "syncthingtray",
       "name": "Syncthing Tray",
       "publisher": "Martchus",
@@ -13260,7 +13279,8 @@
         "privacy"
       ],
       "mark": "uBOL",
-      "notice": "For Firefox, the full uBlock Origin remains the more capable default. Use Lite where the browser requires Manifest V3; verify the publisher is Raymond Hill (gorhill) in the official store."
+      "notice": "For Firefox, the full uBlock Origin remains the more capable default. Use Lite where the browser requires Manifest V3; verify the publisher is Raymond Hill (gorhill) in the official store.",
+      "chromeWebStoreId": "ddkjiahejlhfcafbddmgiahcphecmpfh"
     },
     {
       "id": "adguard-extension",
@@ -13283,7 +13303,8 @@
       "mark": "A",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "bgnkhhnnamicmpeenaelnjfhikgbkllg"
     },
     {
       "id": "sponsorblock",
@@ -13307,7 +13328,8 @@
       "mark": "S",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "mnjggcdmjocbbbhaepdhchncahnbgone"
     },
     {
       "id": "dark-reader",
@@ -13331,7 +13353,8 @@
       "mark": "D",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "eimadpbcbfnmbkopoojfekhnkhdbieeh"
     },
     {
       "id": "consent-o-matic",
@@ -13350,7 +13373,8 @@
       "mark": "C",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome"
+      "browsersLabel": "Firefox, Chrome",
+      "chromeWebStoreId": "mdjildafknihdffpkfmmpnpoiajfjnjd"
     },
     {
       "id": "enhancer-youtube",
@@ -13374,7 +13398,8 @@
       "mark": "E",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "ponfpcnoihfmfllpaingbgckeeldkhle"
     },
     {
       "id": "bitwarden-extension",
@@ -13398,7 +13423,8 @@
       "mark": "B",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "nngceckbapebfimnlniiiahkandclblb"
     },
     {
       "id": "privacy-badger",
@@ -13421,7 +13447,8 @@
       "mark": "P",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "pkehgijcmpdhfbdbbnkijodmdjhbjlgp"
     },
     {
       "id": "languagetool",
@@ -13445,7 +13472,8 @@
       "mark": "L",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "oldceeleldhonbafppcapldpdifcinji"
     },
     {
       "id": "singlefile",
@@ -13469,7 +13497,8 @@
       "mark": "S",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "mpiodijhokgodhhofbcjdecpffjipkle"
     },
     {
       "id": "return-youtube-dislike",
@@ -13492,7 +13521,8 @@
       "mark": "R",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "gebbhagfogifgggkldgodflihgfeippi"
     },
     {
       "id": "video-speed-controller",
@@ -13515,7 +13545,8 @@
       "mark": "V",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
+      "chromeWebStoreId": "nffaoalbilbmmfgbnbgppjihopabppdk"
     },
     {
       "id": "multi-account-containers",
@@ -13557,7 +13588,8 @@
       "mark": "Z",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
+      "chromeWebStoreId": "ekhagklcjbdpajgpjgmbionohlpdbjgc"
     },
     {
       "id": "keepassxc-browser",
@@ -13580,7 +13612,8 @@
       "mark": "K",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
+      "chromeWebStoreId": "oboonakemofpalcgghocfoadofidjkkk"
     },
     {
       "id": "raindrop",
@@ -13604,7 +13637,8 @@
       "mark": "R",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "ldgfbffkinooeloadekpmfoklnobpien"
     },
     {
       "id": "onetab",
@@ -13625,7 +13659,8 @@
       "mark": "1",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "chromeWebStoreId": "chphlpgkkbolifaimnlloiipkdnihall"
     },
     {
       "id": "tab-session-manager",
@@ -13670,7 +13705,8 @@
       "mark": "T",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "dhdgffkkebhmkfjojejmpbldmpobfkfo"
     },
     {
       "id": "stylus",
@@ -13693,7 +13729,8 @@
       "mark": "S",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi"
+      "browsersLabel": "Firefox, Chrome, Edge, Brave, Vivaldi",
+      "chromeWebStoreId": "clngdbkpkpeebahjckkjfobafhncgmne"
     },
     {
       "id": "tabliss",
@@ -13714,7 +13751,8 @@
       "mark": "T",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "chromeWebStoreId": "hipekcciheckooncpjeljhnekcoolahp"
     },
     {
       "id": "leechblock-ng",
@@ -13735,7 +13773,8 @@
       "mark": "L",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "chromeWebStoreId": "blaaajhemilngeeffpbfkdjjoefldkok"
     },
     {
       "id": "noscript",
@@ -13794,7 +13833,8 @@
       "mark": "C",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome"
+      "browsersLabel": "Firefox, Chrome",
+      "chromeWebStoreId": "fhcgjolkccmbidfldomjliifgaodjagh"
     },
     {
       "id": "tree-style-tab",
@@ -13836,7 +13876,8 @@
       "mark": "V",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Chrome, Edge, Brave, Vivaldi, Opera"
+      "browsersLabel": "Chrome, Edge, Brave, Vivaldi, Opera",
+      "chromeWebStoreId": "dbepggeogbaibhgnhhndojpepiihcmeb"
     },
     {
       "id": "auto-tab-discard",
@@ -13857,7 +13898,8 @@
       "mark": "A",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "chromeWebStoreId": "jhnleheckmknfcgijgkadoemagpecfol"
     },
     {
       "id": "read-aloud",
@@ -13878,7 +13920,8 @@
       "mark": "R",
       "kind": "Browser extension",
       "category": "browser-extensions",
-      "browsersLabel": "Firefox, Chrome, Edge"
+      "browsersLabel": "Firefox, Chrome, Edge",
+      "chromeWebStoreId": "hdhinadidafjejdhmfkjgnolgimiaplp"
     }
   ],
   "tweakPresets": {

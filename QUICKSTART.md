@@ -1,4 +1,4 @@
-# OpenCrate 1.5.7 — Quick Start
+# OpenCrate 1.5.8 — Quick Start
 
 Welcome to OpenCrate!
 
@@ -27,10 +27,10 @@ Choose one of the Windows x64 installers:
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.5.7, the expected filenames are:
+For version 1.5.8, the expected filenames are:
 
-- `OpenCrate-1.5.7-x64.exe`
-- `OpenCrate-1.5.7-x64.msi`
+- `OpenCrate-1.5.8-x64.exe`
+- `OpenCrate-1.5.8-x64.msi`
 
 ### Installation steps
 
@@ -69,7 +69,9 @@ Some catalogue entries use WinGet for installation. Others open their official p
 
 The catalogue includes software categories covering utilities, productivity, privacy, security, drivers, emulation, Android, VR and more.
 
-The separate **Browser plugins** category contains curated extensions. These open their official publisher or browser-store pages. They do not enter the normal Windows application installation queue.
+The separate **Browser plugins** category contains curated extensions. They do not enter the normal Windows application installation queue.
+
+For most plugins, **Add to browser…** queues the plugin from its official Chrome Web Store listing in Chrome, Brave and other Chromium browsers, and in Microsoft Edge. The next time the browser starts, it asks you whether to turn the plugin on — nothing is enabled without your confirmation. **Undo** in the same window stops offering it. Firefox only installs add-ons from its own site, so for Firefox OpenCrate opens the project page.
 
 OpenCrate does not distribute console BIOS, firmware, encryption keys or game files.
 
@@ -108,6 +110,18 @@ View detected applications and available management actions.
 Supported WinGet packages can offer installation-related actions such as update, repair and uninstall.
 
 Some manually installed applications are detected through the Windows uninstall registry. Their available actions depend on their registered uninstall information.
+
+Each installed app has compact buttons: **▶ Run** starts the app (when OpenCrate finds it in the Start menu), the **arrow** updates it, the **wrench** repairs it and the **trash can** removes it. Hover over a button to see what it does.
+
+#### Apps that are listed but no longer installed
+
+Windows lists programs from their uninstall entries, not from what is on disk. If an app was deleted by hand, or its uninstaller failed half-way, the entry stays behind and Windows reports that it cannot find the uninstaller.
+
+- OpenCrate marks these cards **Broken entry**. **Remove** clears the entry — plus Windows Installer's record of it for MSI programs — after saving every registry key to a `.reg` backup. Program files are not touched; OpenCrate then offers to look for leftovers.
+- **Fix broken entries (N)** in the toolbar lists them all so you can choose which to clear. If one is not really broken, choose **Not broken** (or *Not broken?* on its card); it moves to *Marked as not broken*, where **Undo** brings it back at any time.
+- If an uninstaller finishes but the app is still listed, OpenCrate offers to clear the leftover entry. Choose **Keep** if you cancelled the uninstaller on purpose.
+- If something you removed comes back, its card says so. **What puts it back?** lists services, scheduled tasks and start-up entries that mention the app or its publisher. OpenCrate only shows them; it does not change them.
+- **Autodesk Genuine Service:** Autodesk keeps it installed while any other Autodesk product is present. OpenCrate tells you which ones. When none are left, it moves the two licensing files that make its uninstaller refuse to run to the Recycle Bin, then runs the uninstaller.
 
 ### Updates
 
@@ -167,6 +181,12 @@ Files in use and recently touched temporary files are skipped where applicable. 
 
 Some cleanup operations require administrator approval.
 
+### Leftovers from removed apps
+
+After you uninstall an app with OpenCrate, it offers to look for what the uninstaller left behind. You can also open **Leftovers from removed apps…** in Clean up & free space at any time.
+
+OpenCrate searches AppData (Roaming, Local and LocalLow), ProgramData, Program Files, Program Files (x86) and the matching registry keys. It skips folders that another installed program still uses, and refuses to scan an app that still appears to be installed. You review the list and choose what to remove. Folders go to the Recycle Bin. Registry keys are exported to a `.reg` backup first — **Open backups folder** shows them, and double-clicking one restores it.
+
 ### Optional settings & apps
 
 Review optional Windows settings and application-management options.
@@ -211,6 +231,13 @@ Open Settings → Automatic cleanup to choose:
 - Weekly
 - Monthly
 
+and what happens when a cleanup is due:
+
+- **Ask me first** (default): OpenCrate opens with a reminder showing how much can be freed, with *Clean now*, *Remind me tomorrow* and *Skip this time*.
+- **Clean without asking**: the cleanup runs silently.
+
+The same choices are in the **Automatic cleanup** button next to the cleanup scan.
+
 Automatic cleanup is Off by default.
 
 When enabled, OpenCrate clears only selected safe locations that do not require administrator approval, such as your temporary files folder and thumbnail cache. It runs when OpenCrate is opened and the selected interval has passed.
@@ -229,8 +256,8 @@ Open Settings → Appearance to customize the application.
 
 OpenCrate provides four layouts:
 
+- **Dock (default):** Full-width catalogue with a floating installation dock.
 - **Classic:** Traditional navigation, catalogue cards and installation plan panel.
-- **Dock:** Full-width catalogue with a floating installation dock.
 - **Rail:** Compact navigation and a dense application list.
 - **Gallery:** Category-focused navigation with large showcase tiles.
 
@@ -250,7 +277,9 @@ If you leave Settings with unsaved changes, OpenCrate asks whether to save and l
 
 Open Settings to configure application preferences.
 
-Keyboard shortcuts can be rebound. **Ctrl + F** is the default search shortcut.
+Keyboard shortcuts can be rebound. **Ctrl + F** is the default search shortcut and **Ctrl + R** rescans installed apps and updates.
+
+**🐵 Monkey mode** (Settings → Interface) explains tweaks, cleanup locations, Windows switches and the trickier settings as if you were five. It is off by default.
 
 You can also toggle in-app pop-up messages and configure task-completion sounds and Windows notifications.
 
@@ -380,4 +409,4 @@ Do not post passwords, license keys, private files or personal information.
 
 ---
 
-**OpenCrate 1.5.7 — Discover, install and maintain your Windows software in one place.**
+**OpenCrate 1.5.8 — Discover, install and maintain your Windows software in one place.**

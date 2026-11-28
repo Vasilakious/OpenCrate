@@ -1,0 +1,197 @@
+3225¦Αυτόματος καθαρισμός¦Limpieza automática
+3226¦Όταν έρθει η ώρα για καθαρισμό¦Cuando toque una limpieza
+3227¦Αυτόματος καθαρισμός: ανενεργός¦Limpieza automática: desactivada
+3228¦Καθαρίζει το %TEMP% και την προσωρινή μνήμη μικρογραφιών βάσει προγράμματος — ποτέ τοποθεσίες που απαιτούν διαχειριστή.¦Vacía %TEMP% y la caché de miniaturas de forma programada; nunca ubicaciones de nivel administrador.
+3229¦Όταν έρθει η ώρα¦Cuando toque
+3230¦Ρώτα με πρώτα — υπενθύμισέ μου και άνοιξε το OpenCrate¦Preguntarme antes: recordármelo y abrir OpenCrate
+3231¦Καθαρισμός χωρίς ερώτηση¦Limpiar sin preguntar
+3232¦Υπολείμματα από εφαρμογές που αφαιρέθηκαν…¦Restos de aplicaciones desinstaladas…
+3233¦🐵 Λειτουργία μαϊμούς¦🐵 Modo mono
+3234¦Εξηγεί οτιδήποτε έστω και λίγο περίπλοκο σαν να ήσουν πέντε χρονών — ρυθμίσεις βελτιστοποίησης, θέσεις καθαρισμού, διακόπτες των Windows και τις πιο δύσκολες ρυθμίσεις. Ενεργοποιείται μόνο από εδώ. Προεπιλογή: ανενεργή.¦Explica todo lo que sea mínimamente complicado como si tuvieras cinco años: ajustes, ubicaciones de limpieza, interruptores de Windows y las opciones más difíciles. Solo se puede activar aquí. Predeterminado: desactivado.
+3235¦Dock (προεπιλογή)¦Dock (predeterminado)
+3236¦Κλασική¦Clásico
+3237¦Βάσει προγράμματος, το OpenCrate καθαρίζει αθόρυβα τις ασφαλείς τοποθεσίες που δεν χρειάζονται έγκριση διαχειριστή — τον φάκελο %TEMP% και την προσωρινή μνήμη μικρογραφιών — όταν ανοίγεις την εφαρμογή και έχει περάσει το διάστημα. Δεν καθαρίζει ποτέ αυτόματα το μητρώο ή τοποθεσίες διαχειριστή· αυτά τα εκτελείς μόνος σου από τη Βελτιστοποίηση των Windows.¦De forma programada, OpenCrate limpia en silencio las ubicaciones seguras que no necesitan aprobación de administrador (tu carpeta %TEMP% y la caché de miniaturas) cuando abres la aplicación y ha pasado el intervalo. Nunca limpia automáticamente el registro ni ubicaciones de administrador; esas las ejecutas tú desde Optimizar Windows.
+3238¦Ρώτα με πρώτα¦Preguntarme antes
+3239¦(προεπιλογή) ανοίγει το OpenCrate με μια υπενθύμιση ώστε να αποφασίσεις εσύ·¦(predeterminado) abre OpenCrate con un recordatorio para que decidas tú;
+3240¦το κάνει αθόρυβα. Προεπιλογή: ανενεργό.¦lo hace en silencio. Predeterminado: desactivado.
+3241¦Ώρα για έναν γρήγορο καθαρισμό¦Es hora de una limpieza rápida
+3242¦Ήρθε η ώρα για τον προγραμματισμένο καθαρισμό. Το OpenCrate μπορεί να καθαρίσει τα προσωρινά αρχεία σου και την προσωρινή μνήμη μικρογραφιών.¦Toca la limpieza programada. OpenCrate puede vaciar tus archivos temporales y la caché de miniaturas.
+3243¦Παράλειψη αυτή τη φορά¦Omitir esta vez
+3244¦Υπενθύμιση αύριο¦Recordármelo mañana
+3245¦Καθαρισμός τώρα¦Limpiar ahora
+3246¦Προσθήκη στον browser σου¦Añadir a tu navegador
+3247¦Το OpenCrate λέει στον browser πού θα βρει το πρόσθετο στο επίσημο κατάστημά του. Την επόμενη φορά που θα ανοίξει, ο browser σε ρωτά αν θέλεις να ενεργοποιήσεις το πρόσθετο, οπότε τίποτα δεν ενεργοποιείται χωρίς να το ξέρεις.¦OpenCrate le indica al navegador dónde encontrar la extensión en su tienda oficial. La próxima vez que se abra, el navegador te preguntará si quieres activarla, así que nada se activa a tus espaldas.
+3248¦Προσθήκη στον browser¦Añadir al navegador
+3249¦ΚΑΘΑΡΙΣΜΟΣ¦LIMPIEZA
+3250¦Υπολείμματα¦Restos
+3251¦Οι φάκελοι μεταφέρονται στον Κάδο Ανακύκλωσης. Τα κλειδιά μητρώου αποθηκεύονται πρώτα σε αντίγραφο .reg, ώστε να επαναφέρονται με διπλό κλικ.¦Las carpetas se mueven a la Papelera de reciclaje. Las claves del registro se guardan antes en una copia .reg, para que puedas restaurarlas con un doble clic.
+3252¦Άνοιγμα φακέλου αντιγράφων¦Abrir carpeta de copias
+3253¦Αφαίρεση επιλεγμένων¦Quitar seleccionados
+3254¦ΣΕ ΑΝΑΜΟΝΗ ΣΤΟΝ BROWSER ΣΟΥ¦EN COLA EN TU NAVEGADOR
+3255¦ΕΠΙΣΗΜΟ ΚΑΤΑΣΤΗΜΑ¦TIENDA OFICIAL
+3256¦Προσθήκη στον browser…¦Añadir al navegador…
+3257¦Περισσότερες λεπτομέρειες¦Más detalles
+3258¦Επανασάρωση εγκατεστημένων εφαρμογών και ενημερώσεων¦Volver a buscar aplicaciones instaladas y actualizaciones
+3259¦Χρειάζεται το WinGet για τη σάρωση των εγκατεστημένων εφαρμογών.¦Se necesita WinGet para buscar las aplicaciones instaladas.
+3260¦Επανασάρωση εγκατεστημένων εφαρμογών και ενημερώσεων…¦Volviendo a buscar aplicaciones instaladas y actualizaciones…
+3261¦Εφαρμόστηκε¦Aplicado
+3262¦Επαναφορά¦Restaurar
+3263¦Αλλάζουν βαθύτερη συμπεριφορά των Windows και προορίζονται για έμπειρους χρήστες.¦Cambian el comportamiento profundo de Windows y están pensados para usuarios con experiencia.
+3264¦Εμφάνιση προηγμένων ρυθμίσεων¦Mostrar ajustes avanzados
+3265¦{0} προηγμένες ρυθμίσεις είναι κρυφές στην Απλή λειτουργία¦{0} ajustes avanzados están ocultos en el modo Sencillo
+3266¦Χειροκίνητη λήψη από τον εκδότη¦Descarga manual desde el editor
+3267¦Ιστότοπος¦Sitio web
+3268¦Λήψεις¦Descargas
+3269¦{0} (πακέτο Chocolatey «{1}»)¦{0} (paquete de Chocolatey «{1}»)
+3270¦Τα Windows μερικές φορές δείχνουν μικρές διαφημίσεις για εφαρμογές. Αυτό τους ζητά να σταματήσουν.¦Windows a veces muestra pequeños anuncios de aplicaciones. Esto le pide que pare.
+3271¦Τα Windows κοιτάζουν πώς χρησιμοποιείς τον υπολογιστή για να διαλέξουν συμβουλές και διαφημίσεις για σένα. Αυτό τους λέει να μην το κάνουν.¦Windows mira cómo usas el PC para elegir consejos y anuncios para ti. Esto le dice que no lo haga.
+3272¦Ο υπολογιστής σου έχει ένα μυστικό καρτελάκι με όνομα που βοηθά τις εφαρμογές να σου δείχνουν διαφημίσεις. Αυτό κρύβει το καρτελάκι.¦Tu PC lleva una etiqueta secreta con su nombre que ayuda a las aplicaciones a mostrarte anuncios. Esto esconde la etiqueta.
+3273¦Τα Windows έχουν μια κρυφή κάμερα που γράφει τα παιχνίδια σου μήπως θελήσεις ένα κλιπ. Αυτό σβήνει την κάμερα για να τρέχουν λίγο πιο ομαλά τα παιχνίδια.¦Windows tiene una cámara escondida que graba tus juegos por si quieres un clip. Esto apaga la cámara para que los juegos vayan un poco más fluidos.
+3274¦Κρύβει το μικρό κουμπί ειδήσεων και καιρού στη γραμμή εργασιών.¦Oculta el botoncito de noticias y tiempo de la barra de tareas.
+3275¦Σταματά το πλαίσιο αναζήτησης από το να δείχνει αστείες εικόνες και προτάσεις της ημέρας.¦Hace que el cuadro de búsqueda deje de mostrar dibujos y sugerencias del día.
+3276¦Αφαιρεί την εφαρμογή Ειδήσεις για σένα. Μπορείς να την ξαναπάρεις από το Microsoft Store.¦Quita la aplicación Noticias para ti. Puedes recuperarla en Microsoft Store.
+3277¦Αφαιρεί την εφαρμογή Καιρός για σένα. Μπορείς να την ξαναπάρεις από το Microsoft Store.¦Quita la aplicación El Tiempo para ti. Puedes recuperarla en Microsoft Store.
+3278¦Αφαιρεί την εφαρμογή Λήψη βοήθειας. Μπορείς ακόμα να βρεις βοήθεια στον ιστότοπο της Microsoft.¦Quita la aplicación Obtener ayuda. Puedes seguir encontrando ayuda en la web de Microsoft.
+3279¦Αφαιρεί την εφαρμογή Συμβουλές που δείχνει πώς να χρησιμοποιείς τα Windows.¦Quita la aplicación Consejos que te enseña a usar Windows.
+3280¦Αφαιρεί την εφαρμογή με τα παιχνίδια τράπουλας. Μπορείς να την ξαναεγκαταστήσεις όποτε θέλεις.¦Quita la aplicación de juegos de cartas. Puedes reinstalarla cuando quieras.
+3281¦Αφαιρεί το πρόγραμμα επεξεργασίας βίντεο Clipchamp. Μπορείς να το ξαναεγκαταστήσεις από το Store.¦Quita el editor de vídeo Clipchamp. Puedes reinstalarlo desde la Store.
+3282¦Αφαιρεί την εφαρμογή για αποστολή σχολίων στη Microsoft.¦Quita la aplicación para enviar comentarios a Microsoft.
+3283¦Δείχνει το τέλος των ονομάτων αρχείων, όπως .jpg ή .exe, ώστε να ξέρεις τι είναι πραγματικά ένα αρχείο. Σε βοηθά να εντοπίζεις ύπουλα αρχεία.¦Muestra el final de los nombres de archivo, como .jpg o .exe, para que sepas qué es de verdad un archivo. Te ayuda a detectar archivos tramposos.
+3284¦Κάνει τα παράθυρα συμπαγή αντί για διάφανα. Φαίνονται πιο απλά αλλά μπορεί να είναι λίγο πιο γρήγορα.¦Hace las ventanas sólidas en vez de transparentes. Se ven más sencillas, pero pueden ir un poquito más rápido.
+3285¦Σταματά την οθόνη κλειδώματος από το να δείχνει κουτάκια με προτάσεις πάνω στις εικόνες της.¦Hace que la pantalla de bloqueo deje de mostrar recuadros de sugerencias sobre sus imágenes.
+3286¦Σταματά την εφαρμογή Ρυθμίσεις από το να δείχνει προτάσεις.¦Hace que la aplicación Configuración deje de mostrar sugerencias.
+3287¦Σταματά τις οθόνες «καλώς ήρθες!» που εμφανίζονται μετά τις ενημερώσεις των Windows.¦Quita las pantallas de «¡bienvenido!» que aparecen tras las actualizaciones de Windows.
+3288¦Σταματά τα Windows από το να προτείνουν εφαρμογές άλλων εταιρειών.¦Hace que Windows deje de sugerir aplicaciones de otras empresas.
+3289¦Σταματά την Εξερεύνηση αρχείων από το να δείχνει τις παλιές σου αναζητήσεις σε αναδυόμενο πλαίσιο.¦Hace que el Explorador de archivos deje de mostrar tus búsquedas antiguas en una ventanita.
+3290¦Σταματά την Εξερεύνηση αρχείων από το να δείχνει τα αρχεία και τους φακέλους που άνοιξες πρόσφατα.¦Hace que el Explorador de archivos deje de mostrar los archivos y carpetas que abriste hace poco.
+3291¦Σταματά την Εξερεύνηση αρχείων από το να δείχνει διαφημίσεις για αποθήκευση στο cloud.¦Hace que el Explorador de archivos deje de mostrar anuncios de almacenamiento en la nube.
+3292¦Κρύβει το κουμπί που δείχνει όλα τα ανοιχτά σου παράθυρα. Μπορείς ακόμα να πατάς Windows + Tab.¦Oculta el botón que muestra todas tus ventanas abiertas. Puedes seguir pulsando Windows + Tab.
+3293¦Κρύβει το παλιό κουμπί συνομιλίας στη γραμμή εργασιών.¦Oculta el antiguo botón de chat de la barra de tareas.
+3294¦Αφαιρεί την εφαρμογή που συνδέει το κινητό σου με τον υπολογιστή.¦Quita la aplicación que conecta tu móvil con el PC.
+3295¦Αφαιρεί την εφαρμογή Χάρτες.¦Quita la aplicación Mapas.
+3296¦Αφαιρεί την εφαρμογή Microsoft 365 που μαζεύει συντομεύσεις του Office. Το ίδιο το Office μένει.¦Quita la aplicación Microsoft 365 que reúne accesos directos de Office. Office en sí se queda.
+3297¦Αφαιρεί την εφαρμογή για κράνη VR. Χρήσιμη μόνο αν έχεις κράνος Windows Mixed Reality.¦Quita la aplicación para gafas de realidad virtual. Solo sirve si tienes unas gafas Windows Mixed Reality.
+3298¦Αφαιρεί την εφαρμογή βοηθού AI Copilot.¦Quita la aplicación del asistente de IA Copilot.
+3299¦Αφαιρεί τη νέα εφαρμογή email Outlook για σένα.¦Quita la nueva aplicación de correo Outlook para ti.
+3300¦Αφαιρεί την εφαρμογή που δείχνει τρισδιάστατα μοντέλα.¦Quita la aplicación que muestra modelos en 3D.
+3301¦Κάνει πρώτα ένα «save game» των ρυθμίσεων των Windows. Αν κάτι πάει στραβά αργότερα, μπορείς να το φορτώσεις για να γυρίσεις πίσω.¦Primero guarda la partida de los ajustes de Windows. Si algo sale mal después, puedes cargarla para volver atrás.
+3302¦Πετάει παλιά αντίγραφα κομματιών ενημερώσεων των Windows που δεν χρειάζονται πια, για να ελευθερώσει χώρο. Δεν αναιρείται, αλλά είναι ασφαλές.¦Tira copias viejas de piezas de actualizaciones de Windows que ya no hacen falta, para liberar espacio. No se puede deshacer, pero es seguro.
+3303¦Σταματά τα Windows από το να κρατούν ημερολόγιο με ό,τι ανοίγεις και κάνεις.¦Hace que Windows deje de llevar un diario de lo que abres y haces.
+3304¦Σταματά τα Windows από το να εγκαθιστούν μόνα τους προτεινόμενες εφαρμογές και παιχνίδια.¦Hace que Windows deje de instalar por su cuenta aplicaciones y juegos sugeridos.
+3305¦Τα Windows στέλνουν στη Microsoft σημειώσεις για το πώς λειτουργούν. Αυτό κάνει αυτές τις σημειώσεις όσο πιο μικρές γίνεται.¦Windows envía a Microsoft notas sobre cómo funciona. Esto hace esas notas lo más pequeñas posible.
+3306¦Σταματά τις εφαρμογές και τα Windows από το να ξέρουν πού βρίσκεσαι.¦Hace que las aplicaciones y Windows dejen de saber dónde estás.
+3307¦Σταματά τον υπολογιστή σου από το να μοιράζεται ενημερώσεις των Windows με άλλους υπολογιστές στο internet.¦Hace que tu PC deje de compartir actualizaciones de Windows con otros ordenadores de internet.
+3308¦Σταματά τα Windows από το να κατεβάζουν επιπλέον εφαρμογές όταν συνδέεις πράγματα όπως εκτυπωτές.¦Hace que Windows deje de descargar aplicaciones extra cuando conectas cosas como impresoras.
+3309¦Μερικοί υπολογιστές κουβαλούν ένα κρυφό πρόγραμμα που εγκαθίσταται μόνο του στα Windows. Αυτό το σταματά. Μόνο για όσους ξέρουν ότι το θέλουν.¦Algunos ordenadores traen un programa escondido que se instala solo en Windows. Esto lo frena. Solo para quien sabe que lo quiere.
+3310¦Προσθέτει ένα κουμπί «Τερματισμός εργασίας» όταν κάνεις δεξί κλικ σε κολλημένη εφαρμογή στη γραμμή εργασιών, για να την κλείνεις γρήγορα.¦Añade un botón «Finalizar tarea» al hacer clic derecho en una aplicación colgada de la barra de tareas, para cerrarla rápido.
+3311¦Απενεργοποιεί τον βαθύ ύπνο και ελευθερώνει το μεγάλο αρχείο που χρησιμοποιεί. Ο υπολογιστής μπορεί ακόμα να κοιμάται κανονικά.¦Desactiva el sueño profundo y libera el archivo grande que usa. Tu PC puede seguir suspendiéndose con normalidad.
+3312¦Σταματά τις εφαρμογές του Store από το να τρέχουν όταν δεν τις χρησιμοποιείς.¦Hace que las aplicaciones de la Store dejen de funcionar cuando no las usas.
+3313¦Σταματά τα Windows από το να διαγράφουν μόνα τους παλιά αρχεία για εξοικονόμηση χώρου.¦Hace que Windows deje de borrar archivos viejos por su cuenta para ahorrar espacio.
+3314¦Επιστρέφει τον χώρο που κρατούν τα Windows για ενημερώσεις. Οι ενημερώσεις ίσως χρειαστούν περισσότερο χώρο αργότερα.¦Te devuelve el espacio que Windows guarda para actualizaciones. Puede que las actualizaciones necesiten más sitio después.
+3315¦Σβήνει τα φανταχτερά εφέ κίνησης και τις σκιές ώστε οι πιο αργοί υπολογιστές να μοιάζουν πιο γρήγοροι.¦Apaga las animaciones y sombras elegantes para que los PC lentos parezcan más rápidos.
+3316¦Μόνο για υπολογιστές που τρέχουν και Linux. Σταματά το ρολόι από το να πηδάει όταν αλλάζεις σύστημα.¦Solo para PC que también usan Linux. Evita que el reloj salte al cambiar de sistema.
+3317¦Επαναφέρει το πλήρες μενού δεξιού κλικ των Windows 10, χωρίς το «Εμφάνιση περισσότερων επιλογών».¦Recupera el menú completo de clic derecho de Windows 10, sin «Mostrar más opciones».
+3318¦Κρύβει τις σελίδες Αρχική και Συλλογή στην Εξερεύνηση αρχείων.¦Oculta las páginas Inicio y Galería del Explorador de archivos.
+3319¦Κρύβει τον πίνακα ειδοποιήσεων και ημερολογίου δίπλα στο ρολόι.¦Oculta el panel de notificaciones y calendario junto al reloj.
+3320¦Απενεργοποιεί ένα παλιό τούνελ internet που χρησιμοποιούσαν κάποια παιχνίδια και εφαρμογές. Οι περισσότεροι δεν το χρειάζονται ποτέ.¦Apaga un viejo túnel de internet que usaban algunos juegos y aplicaciones. La mayoría nunca lo necesita.
+3321¦Λέει στον υπολογιστή να χρησιμοποιεί πρώτα τον παλαιότερο, πιο συνηθισμένο τύπο διεύθυνσης internet. Μπορεί να διορθώσει κάποιες αργές συνδέσεις.¦Le dice a tu PC que use primero el tipo de dirección de internet más antiguo y común. Puede arreglar algunas conexiones lentas.
+3322¦Απενεργοποιεί τον νεότερο τύπο διεύθυνσης internet. Κάν' το μόνο αν κάτι χαλάει εξαιτίας του.¦Apaga el tipo de dirección de internet más nuevo. Hazlo solo si algo falla por su culpa.
+3323¦Απενεργοποιεί επιπλέον λειτουργίες και διαφημίσεις μέσα στον browser Edge.¦Apaga funciones extra y anuncios dentro del navegador Edge.
+3324¦Απενεργοποιεί πρόσθετα μέσα στο Brave, όπως το κρυπτοπορτοφόλι και τις ανταμοιβές του.¦Apaga extras dentro de Brave, como su monedero de criptomonedas y sus recompensas.
+3325¦Απενεργοποιεί το Copilot και το Recall, τους βοηθούς AI των Windows που μπορούν να τραβούν στιγμιότυπα της οθόνης σου.¦Apaga Copilot y Recall, los asistentes de IA de Windows que pueden hacer capturas de tu pantalla.
+3326¦Κομματάκια που αφήνουν πίσω οι εφαρμογές όσο δουλεύουν. Το να τα πετάξεις είναι σαν να αδειάζεις το συρτάρι του γραφείου σου.¦Recortes que las aplicaciones dejan mientras trabajan. Tirarlos es como vaciar el cajón del escritorio.
+3327¦Το ίδιο είδος κομματιών, αλλά από τα ίδια τα Windows.¦El mismo tipo de recortes, pero del propio Windows.
+3328¦Σημειώσεις που κρατούν τα Windows για να ανοίγουν πιο γρήγορα τις εφαρμογές. Αν τις σβήσεις, τα Windows γράφουν καινούριες.¦Notas que guarda Windows para abrir antes las aplicaciones. Si las borras, Windows escribe otras nuevas.
+3329¦Αδειάζει τον Κάδο Ανακύκλωσης οριστικά. Ό,τι υπάρχει μέσα δεν επιστρέφει μετά από αυτό.¦Vacía la Papelera de reciclaje para siempre. Lo que haya dentro no podrá volver después.
+3330¦Μικρές εικόνες προεπισκόπησης των αρχείων σου. Τα Windows απλώς φτιάχνουν καινούριες.¦Pequeñas imágenes de vista previa de tus archivos. Windows simplemente hace otras nuevas.
+3331¦Παλιά κουτιά ενημερώσεων των Windows που έχουν ήδη ανοιχτεί. Πετιούνται με ασφάλεια.¦Cajas viejas de actualizaciones de Windows que ya se desempaquetaron. Se pueden tirar sin peligro.
+3332¦Αντίγραφα ενημερώσεων που κρατιούνται για να μοιράζονται με άλλους υπολογιστές. Πετιούνται με ασφάλεια.¦Copias de actualizaciones guardadas para compartir con otros PC. Se pueden tirar sin peligro.
+3333¦Όταν τα Windows κρασάρουν, δείχνουν περισσότερες λεπτομέρειες στη μπλε οθόνη ώστε να βρεις το γιατί.¦Cuando Windows se cuelga, muestra más detalles en la pantalla azul para que averigües por qué.
+3334¦Κάνει τα Windows σκούρα αντί για λευκά. Πιο ξεκούραστα για τα μάτια το βράδυ.¦Pone Windows oscuro en vez de blanco. Más cómodo para los ojos por la noche.
+3335¦Επιτρέπει στα αρχεία να έχουν πολύ μεγάλες διευθύνσεις. Κάποια εργαλεία προγραμματιστών το χρειάζονται.¦Permite que los archivos tengan direcciones muy largas. Algunas herramientas de programación lo necesitan.
+3336¦Δείχνει το τέλος των ονομάτων αρχείων, όπως .jpg ή .exe.¦Muestra el final de los nombres de archivo, como .jpg o .exe.
+3337¦Δείχνει αρχεία που τα Windows κανονικά κρατούν κρυφά.¦Muestra archivos que Windows normalmente esconde.
+3338¦Αφήνει τα Windows να εστιάζουν στο παιχνίδι σου όσο παίζεις.¦Deja que Windows se centre en tu juego mientras juegas.
+3339¦Παραλείπει την οθόνη με την εικόνα πριν συνδεθείς.¦Se salta la pantalla con la imagen antes de iniciar sesión.
+3340¦Κάνει το φόντο σύνδεσης θολό ή καθαρό.¦Hace que el fondo de inicio de sesión sea borroso o nítido.
+3341¦Δείχνει με τι ασχολούνται τα Windows όσο ξεκινούν και κλείνουν.¦Muestra en qué está ocupado Windows mientras arranca y se apaga.
+3342¦Διαλέγει αν η Αλληλογραφία και το Ημερολόγιο ανοίγουν τη νέα εφαρμογή Outlook.¦Elige si Correo y Calendario abren la nueva aplicación Outlook.
+3343¦Όταν είναι ενεργό, αν κουνάς πιο γρήγορα το ποντίκι ο δείκτης πάει ακόμα πιο μακριά. Πολλοί gamers το κλείνουν.¦Si está activado, mover el ratón más rápido hace que el puntero llegue aún más lejos. Muchos jugadores lo desactivan.
+3344¦Ανάβει αυτόματα τα αριθμητικά πλήκτρα όταν ξεκινά ο υπολογιστής.¦Enciende solas las teclas numéricas cuando arranca tu PC.
+3345¦Αφήνει το laptop σου συνδεδεμένο στο internet όσο κοιμάται.¦Deja tu portátil conectado a internet mientras está en suspensión.
+3346¦Χρησιμοποιεί το παλιό, πιο βαθύ είδος ύπνου. Άλλαξέ το μόνο αν ο ύπνος δεν δουλεύει καλά.¦Usa el tipo de suspensión antiguo y más profundo. Cámbialo solo si la suspensión no funciona bien.
+3347¦Κρατά τις μπάρες κύλισης πάντα ορατές αντί να τις κρύβει.¦Mantiene las barras de desplazamiento siempre visibles en vez de esconderlas.
+3348¦Δείχνει ή κρύβει την αρχική σελίδα της εφαρμογής Ρυθμίσεις.¦Muestra u oculta la página de inicio de la aplicación Configuración.
+3349¦Όταν είναι ενεργό, η αναζήτηση στην Έναρξη ψάχνει και στο internet με το Bing.¦Si está activado, buscar en Inicio también busca en internet con Bing.
+3350¦Δείχνει ή κρύβει προτεινόμενα αρχεία και εφαρμογές στο μενού Έναρξη.¦Muestra u oculta archivos y aplicaciones sugeridos en el menú Inicio.
+3351¦Αν πατήσεις Shift πέντε φορές, ανοίγουν τα Μόνιμα πλήκτρα. Αυτός ο διακόπτης ελέγχει αυτή τη συντόμευση.¦Pulsar Mayús cinco veces activa las Teclas especiales. Este interruptor controla ese atajo.
+3352¦Δείχνει πόση μπαταρία έχει μείνει σε αριθμό.¦Muestra con un número cuánta batería queda.
+3353¦Βάζει τα εικονίδια της γραμμής εργασιών στη μέση ή αριστερά όπως στα παλιότερα Windows.¦Pone los iconos de la barra de tareas en el centro, o a la izquierda como en Windows antiguo.
+3354¦Δείχνει ή κρύβει το εικονίδιο αναζήτησης στη γραμμή εργασιών.¦Muestra u oculta el icono de búsqueda en la barra de tareas.
+3355¦Δείχνει ή κρύβει το κουμπί που δείχνει όλα τα ανοιχτά σου παράθυρα.¦Muestra u oculta el botón que enseña todas tus ventanas abiertas.
+3356¦Σε αφήνει να σέρνεις παράθυρα στις άκρες της οθόνης ώστε να γεμίζουν τη μισή.¦Te deja arrastrar ventanas a los bordes de la pantalla para que ocupen la mitad.
+3357¦Η Απλή δείχνει μόνο τα βασικά. Η Προηγμένη δείχνει κάθε κουμπί, σαν πιλοτήριο.¦Sencillo muestra solo lo principal. Avanzado muestra todos los botones, como una cabina de avión.
+3358¦Δείχνει περίπου πόσο δημοφιλής είναι κάθε εφαρμογή, μετρώντας λήψεις σε έναν ιστότοπο.¦Muestra más o menos lo popular que es cada aplicación, contando descargas en un sitio web.
+3359¦Μικρά μηνύματα που εμφανίζονται στη γωνία για να σου πουν ότι κάτι έγινε.¦Mensajitos que aparecen en la esquina para contarte que ha pasado algo.
+3360¦Τι γίνεται όταν πατάς το X: κλείνει το OpenCrate στ' αλήθεια ή το αφήνει να κρατά ένα ματάκι ανοιχτό στη γωνία της γραμμής εργασιών.¦Qué pasa al pulsar la X: cerrar OpenCrate de verdad, o dejar que mantenga un ojito abierto en la esquina de la barra de tareas.
+3361¦Το OpenCrate μπορεί να τακτοποιεί τα σκουπιδάκια για σένα κάθε εβδομάδα ή μήνα.¦OpenCrate puede ordenar los archivos basura por ti cada semana o cada mes.
+3362¦Πώς παίρνει το OpenCrate τις νέες του εκδόσεις: μόνο του, αφού σε ρωτήσει, ή μόνο όταν ελέγχεις εσύ.¦Cómo consigue OpenCrate sus versiones nuevas: solo, después de preguntarte, o solo cuando lo compruebes tú.
+3363¦Οι εκδόσεις beta είναι πρώιμες εκδόσεις. Είναι πιο νέες αλλά μπορεί να έχουν μικρά σφάλματα.¦Las versiones beta son versiones tempranas. Son más nuevas, pero pueden tener pequeños fallos.
+3364¦Κάποιες ενημερώσεις εφαρμογών μπορεί να χρειαστούν επανεκκίνηση. Αυτό λέει «εντάξει» μία φορά, ώστε το OpenCrate να μη ρωτά κάθε φορά.¦Algunas actualizaciones de aplicaciones pueden necesitar reiniciar el PC. Esto dice «vale» una vez, para que OpenCrate no pregunte cada vez.
+3365¦Όταν ξεκινά ο υπολογιστής, ξεκινά και το OpenCrate και ελέγχει αν οι εφαρμογές σου έχουν ενημερώσεις.¦Cuando arranca tu PC, OpenCrate arranca también y mira si tus aplicaciones tienen actualizaciones.
+3366¦Δείχνει το κείμενο πίσω από τα παρασκήνια για ό,τι κάνει το OpenCrate. Χρήσιμο για τους περίεργους.¦Muestra el texto entre bastidores de lo que hace OpenCrate. Útil para curiosos.
+3367¦Προσθήκη του {0} στον browser σου¦Añadir {0} a tu navegador
+3371¦Chrome · Brave¦Chrome · Brave
+3373¦Σε αναμονή ✓ — κάνε επανεκκίνηση του browser και αποδέξου το μήνυμά του¦En cola ✓: reinicia el navegador y acepta su aviso
+3374¦Εγκατεστημένο¦Instalado
+3375¦Δεν προσφέρεται για αυτόν τον browser¦No está disponible para este navegador
+3376¦Δεν βρέθηκε σε αυτόν τον υπολογιστή¦No se encontró en este PC
+3378¦Ο Firefox εγκαθιστά πρόσθετα μόνο από τη δική του σελίδα — ανοίγει τη σελίδα του έργου ↗¦Firefox solo instala complementos desde su propia página: abre la página del proyecto ↗
+3379¦Διάλεξε τουλάχιστον έναν browser.¦Elige al menos un navegador.
+3380¦Αναζήτηση υπολειμμάτων του {0};¦¿Buscar restos de {0}?
+3381¦Τα προγράμματα απεγκατάστασης συχνά αφήνουν πίσω φακέλους ρυθμίσεων και κλειδιά μητρώου. Το OpenCrate μπορεί να τα αναζητήσει στα AppData, ProgramData, Program Files και στο μητρώο. Εσύ επιλέγεις τι θα αφαιρεθεί· οι φάκελοι πάνε στον Κάδο Ανακύκλωσης και τα κλειδιά μητρώου αποθηκεύονται πρώτα σε αντίγραφο.¦Los desinstaladores suelen dejar carpetas de ajustes y claves del registro. OpenCrate puede buscarlas en AppData, ProgramData, Program Files y el registro. Tú eliges qué quitar; las carpetas van a la Papelera de reciclaje y las claves del registro se copian antes.
+3382¦Αναζήτηση υπολειμμάτων¦Buscar restos
+3383¦Υπολείμματα από εφαρμογές που αφαιρέθηκαν¦Restos de aplicaciones desinstaladas
+3384¦Διάλεξε μια εφαρμογή που αφαίρεσες με το OpenCrate για να αναζητήσεις ό,τι άφησε πίσω.¦Elige una aplicación que quitaste con OpenCrate para buscar lo que dejó atrás.
+3385¦Οι εφαρμογές που απεγκαθιστάς με το OpenCrate εμφανίζονται εδώ, ώστε να αναζητήσεις ό,τι άφησαν πίσω.¦Las aplicaciones que desinstalas con OpenCrate aparecen aquí, para que puedas buscar lo que dejaron atrás.
+3386¦Υπολείμματα του {0}¦Restos de {0}
+3387¦Αναζήτηση σε AppData, ProgramData, Program Files και στο μητρώο…¦Buscando en AppData, ProgramData, Program Files y el registro…
+3388¦Η σάρωση δεν μπόρεσε να εκτελεστεί.¦No se pudo hacer el análisis.
+3389¦Βρέθηκαν {0} στοιχεία που ταιριάζουν με το {1}. Έλεγξέ τα, ξετσέκαρε ό,τι θέλεις να κρατήσεις και μετά αφαίρεσε.¦Se encontraron {0} elementos que coinciden con {1}. Revísalos, desmarca lo que quieras conservar y luego quítalos.
+3390¦Το {0} δεν άφησε τίποτα πίσω. 🎉¦{0} no dejó nada atrás. 🎉
+3391¦Αφαίρεση επιλεγμένων ({0})¦Quitar seleccionados ({0})
+3392¦Αφαίρεση… Τα Windows θα ζητήσουν μία φορά έγκριση διαχειριστή για τα στοιχεία όλου του υπολογιστή.¦Quitando… Windows pedirá una vez aprobación de administrador para los elementos de todo el equipo.
+3393¦Αφαίρεση…¦Quitando…
+3394¦{0} δεν μπόρεσαν να αφαιρεθούν: {1}.¦No se pudieron quitar {0}: {1}.
+3395¦σε χρήση ή προστατευμένο¦en uso o protegido
+3396¦Αυτόματος καθαρισμός: {0} · {1}¦Limpieza automática: {0} · {1}
+3397¦ερώτηση πρώτα¦preguntar antes
+3398¦Το OpenCrate θα ρωτά πριν από κάθε προγραμματισμένο καθαρισμό.¦OpenCrate preguntará antes de cada limpieza programada.
+3399¦Οι προγραμματισμένοι καθαρισμοί θα γίνονται χωρίς ερώτηση.¦Las limpiezas programadas se harán sin preguntar.
+3400¦Μέτρηση…¦Midiendo…
+3401¦Μπορούν να ελευθερωθούν περίπου {0}.¦Se pueden liberar unos {0}.
+3402¦Δεν υπάρχουν πολλά για καθάρισμα αυτή τη στιγμή.¦Ahora mismo hay poco que limpiar.
+3403¦Το OpenCrate θα σου το υπενθυμίσει αύριο.¦OpenCrate te lo recordará mañana.
+3404¦Παραλείφθηκε — ο επόμενος καθαρισμός θα γίνει κανονικά βάσει προγράμματος.¦Omitida: la próxima limpieza será en la fecha habitual.
+3405¦🐵 Η λειτουργία μαϊμούς ενεργοποιήθηκε — τα δύσκολα εξηγούνται πλέον απλά.¦🐵 Modo mono activado: ahora lo complicado se explica de forma sencilla.
+3406¦Η λειτουργία μαϊμούς απενεργοποιήθηκε.¦Modo mono desactivado.
+3418¦Το OpenCrate δεν μπορεί να αναζητήσει με ασφάλεια υπολείμματα αυτής της εφαρμογής — το όνομά της είναι πολύ σύντομο ή πολύ γενικό.¦OpenCrate no puede buscar restos de esta aplicación con seguridad: su nombre es demasiado corto o genérico.
+3419¦Η σάρωση υπολειμμάτων δεν μπόρεσε να εκτελεστεί.¦No se pudo hacer el análisis de restos.
+3420¦Το {0} φαίνεται να είναι ακόμα εγκατεστημένο, οπότε το OpenCrate δεν θα αναζητήσει υπολείμματα. Απεγκατάστησέ το πρώτα.¦{0} parece seguir instalado, así que OpenCrate no buscará restos. Desinstálalo primero.
+3421¦Κάνε ξανά σάρωση πριν αφαιρέσεις υπολείμματα.¦Vuelve a analizar antes de quitar restos.
+3422¦Δεν επιλέχθηκε τίποτα.¦No se seleccionó nada.
+3423¦Η έγκριση διαχειριστή απορρίφθηκε.¦Se rechazó la aprobación de administrador.
+3424¦Δεν ήταν δυνατή η αφαίρεση.¦No se pudo quitar.
+3425¦Αφαιρέθηκαν {0} στοιχεία υπολειμμάτων.¦Se quitaron {0} restos.
+3426¦Δεν ήταν δυνατή η αφαίρεση κανενός υπολείμματος.¦No se pudo quitar ningún resto.
+3427¦Chrome, Brave και άλλοι browsers βασισμένοι στο Chromium¦Chrome, Brave y otros navegadores basados en Chromium
+3428¦Αυτό το πρόσθετο ανοίγει μόνο στο κατάστημά του.¦Esta extensión solo se puede abrir en su tienda.
+3429¦Δεν ήταν δυνατή η εγγραφή του κλειδιού μητρώου.¦No se pudo escribir la clave del registro.
+3430¦Το {0} είναι σε αναμονή. Κάνε επανεκκίνηση του browser και επιβεβαίωσε το μήνυμα «Προστέθηκε νέα επέκταση» για να το ενεργοποιήσεις.¦{0} está en cola. Reinicia el navegador y confirma el aviso «Nueva extensión añadida» para activarla.
+3431¦Δεν ήταν δυνατή η προετοιμασία του browser.¦No se pudo preparar el navegador.
+3432¦Άγνωστο πρόσθετο.¦Extensión desconocida.
+3433¦Το {0} δεν θα προσφέρεται πλέον στον browser. Αν είναι ήδη ενεργό, αφαίρεσέ το από τη σελίδα επεκτάσεων του browser.¦{0} ya no se ofrecerá al navegador. Si ya está activada, quítala desde la página de extensiones del navegador.
+3434¦Πρόγραμμα λήψης βίντεο γραμμής εντολών¦Descargador de vídeo por línea de comandos
+3435¦Εργαλείο γραμμής εντολών που κατεβάζει βίντεο και ήχο από το YouTube και χιλιάδες άλλους ιστότοπους, με επιλογή μορφής, υπότιτλους και υποστήριξη λιστών αναπαραγωγής.¦Herramienta de línea de comandos que descarga vídeo y audio de YouTube y miles de sitios más, con elección de formato, subtítulos y listas de reproducción.
+3436¦Ο ενεργά συντηρούμενος διάδοχος του youtube-dl· συνδύασέ το με το FFmpeg για να ενώνει τις καλύτερες ροές βίντεο και ήχου. Δεν είναι γραφική εφαρμογή.¦El sucesor con mantenimiento activo de youtube-dl; combínalo con FFmpeg para unir las mejores pistas de vídeo y audio. No es una aplicación gráfica.
+3437¦Κατέβαζε μόνο περιεχόμενο που έχεις δικαίωμα να αποθηκεύσεις· σεβάσου τους όρους κάθε ιστότοπου.¦Descarga solo contenido que tengas derecho a guardar; respeta las condiciones de cada sitio.
