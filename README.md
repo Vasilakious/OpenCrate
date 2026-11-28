@@ -58,7 +58,7 @@ OpenCrate is designed to make setting up and maintaining a Windows PC more organ
 
 Explore a curated catalogue of Windows applications organized into categories.
 
-<img width="2399" height="1407" alt="image" src="https://github.com/user-attachments/assets/3fc18966-60da-4bfb-8aef-0cff435de623" />
+<img width="3392" height="1411" alt="image" src="https://github.com/user-attachments/assets/d5c49b07-6d49-4f0e-aca2-734a326c8648" />
 
 - Search applications by name, publisher and tags.
 - Filter by multiple categories.
@@ -71,11 +71,13 @@ Explore a curated catalogue of Windows applications organized into categories.
 
 Supported package installations use Windows Package Manager (WinGet). Some entries, such as browser extensions and applications without a supported package installation, open their official publisher or store pages instead.
 
+<img width="2430" height="1404" alt="image" src="https://github.com/user-attachments/assets/19e24509-b69d-4d97-b317-5683688e0c8d" />
+
 ### 2. Installed application management
 
 OpenCrate can scan your system and help manage detected applications.
 
-<img width="1628" height="1154" alt="image" src="https://github.com/user-attachments/assets/1ee5f87b-d667-48dd-9be4-c226f03389ee" />
+<img width="3369" height="1264" alt="image" src="https://github.com/user-attachments/assets/0953f8b2-4f07-4b10-8d59-c384b495d108" />
 
 - View applications detected on your PC.
 - Review available application updates before installing them.
@@ -86,7 +88,7 @@ OpenCrate can scan your system and help manage detected applications.
 
 Updates are reviewed before execution. OpenCrate does not silently update every application without your selection.
 
-<img width="1629" height="982" alt="image" src="https://github.com/user-attachments/assets/88ded1bc-666b-440a-ad00-1d6ef63d00ba" />
+<img width="3357" height="1046" alt="image" src="https://github.com/user-attachments/assets/b56cdc77-0b26-4ba1-8c3d-34d831de5fbc" />
 
 ### 3. Windows Tune-up
 
@@ -94,7 +96,7 @@ Access practical Windows maintenance and customization features.
 
 **Clean up & free space**
 
-<img width="2011" height="1212" alt="image" src="https://github.com/user-attachments/assets/f606161d-3da8-4c6a-9dad-9fa01df61e5b" />
+<img width="3369" height="1053" alt="image" src="https://github.com/user-attachments/assets/01685461-319c-4721-b7b3-8d4e13c399a3" />
 
 - Scan supported temporary-file locations.
 - Review the amount of reclaimable space.
@@ -103,7 +105,7 @@ Access practical Windows maintenance and customization features.
 
 **Customize Windows**
 
-<img width="2033" height="1062" alt="image" src="https://github.com/user-attachments/assets/cab41cc7-4091-4a57-9e0c-10131e272c5a" />
+<img width="3367" height="866" alt="image" src="https://github.com/user-attachments/assets/cd8092da-8100-4e0a-a13b-7e45cd0030f1" />
 
 - Manage supported Windows preferences.
 - Configure display, taskbar, input and system options.
@@ -112,7 +114,7 @@ Access practical Windows maintenance and customization features.
 
 **Windows tweaks**
 
-<img width="2039" height="1320" alt="image" src="https://github.com/user-attachments/assets/de87e845-6e69-4a21-8d48-121033854da6" />
+<img width="3369" height="1264" alt="image" src="https://github.com/user-attachments/assets/22dfd545-17ab-4601-acc5-a26dd3f43da0" />
 
 - Apply selected system-level tweaks.
 - Review administrator, risk and restart requirements.
@@ -123,7 +125,7 @@ Some operations require administrator approval. Certain application removals are
 
 ### 4. Drivers, components and useful tools
 
-<img width="1625" height="244" alt="image" src="https://github.com/user-attachments/assets/00b24af3-de9f-495f-baf9-c2c1b3d85f2d" />
+<img width="3354" height="522" alt="image" src="https://github.com/user-attachments/assets/f568c29e-ef2b-4d90-8325-f3494c1db299" />
 
 Discover utilities for:
 
@@ -151,7 +153,7 @@ Examples include:
 
 ### 6. Personalization
 
-<img width="2369" height="1411" alt="image" src="https://github.com/user-attachments/assets/1a8d6f82-f07e-4d0d-be71-3c37305a8d0f" />
+<img width="2430" height="1404" alt="image" src="https://github.com/user-attachments/assets/258c04ce-10a4-48b6-99d8-93fe00fd76d5" />
 
 Choose how OpenCrate looks and behaves.
 
