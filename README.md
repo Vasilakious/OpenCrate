@@ -10,7 +10,7 @@
 
   <p>
     Discover useful software, manage installations, keep apps up to date,
-    maintain Windows or Linux and customize your PC — all in one desktop app.
+    maintain Windows or Linux and customize your device — all in one desktop app.
   </p>
 
   <p>
@@ -58,7 +58,7 @@ You don't need to search across many websites or keep track of every app yoursel
 
 Browse software and build installation plans. Manage and update installed apps, and clean up what uninstallers leave behind. Tune Windows with tweaks that explain their risks.
 
-OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
+OpenCrate is free, needs no account, and is designed to make setting up and maintaining a device more organized and straightforward.
 
 ### What's new in 1.6.1
 
@@ -110,11 +110,11 @@ Supported packages install through Windows Package Manager (WinGet). Some entrie
 
 ### 2. Installed application management
 
-OpenCrate scans your PC and helps you manage what it finds, including portable apps found through their Start-menu shortcut.
+OpenCrate scans your device and helps you manage what it finds, including portable apps found through their Start-menu shortcut.
 
 <img width="3369" height="1264" alt="image" src="https://github.com/user-attachments/assets/0953f8b2-4f07-4b10-8d59-c384b495d108" />
 
-- See the applications installed on your PC, and **Run**, **Repair**, **Update** or **Remove** them.
+- See the applications installed on your device, and **Run**, **Repair**, **Update** or **Remove** them.
 - Review available updates and choose which ones to install.
 - Create **auto-update groups** that keep chosen apps up to date on a schedule, even while OpenCrate runs in the background.
 - After an uninstall, find **leftover files and registry entries** and choose what to remove.
@@ -241,7 +241,7 @@ The installer includes everything OpenCrate needs to run. You don't need Node.js
 
 [Download OpenCrate 1.6.1 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x64.exe)
 
-The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
+The EXE installer lets you install OpenCrate for yourself or for everyone on the device, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
@@ -269,7 +269,7 @@ On Arch-based distributions, use the AppImage. To check a download, run `sha256s
 
 ### Why Windows may warn about OpenCrate
 
-When you open the installer, Windows may show a blue **"Windows protected your PC"** screen. **This doesn't mean a virus was found.** It's Microsoft Defender SmartScreen saying it hasn't seen enough people run this exact file yet. Every new release starts with no history, so the warning can appear for a while after each update, until enough people have used that version.
+When you open the installer, Windows may show a blue **"Windows protected your device"** screen. **This doesn't mean a virus was found.** It's Microsoft Defender SmartScreen saying it hasn't seen enough people run this exact file yet. Every new release starts with no history, so the warning can appear for a while after each update, until enough people have used that version.
 
 To continue:
 
