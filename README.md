@@ -195,8 +195,6 @@ Examples include:
 
 ### 6. Personalization
 
-<img width="2430" height="1404" alt="image" src="https://github.com/user-attachments/assets/258c04ce-10a4-48b6-99d8-93fe00fd76d5" />
-
 Choose how OpenCrate looks and behaves.
 
 - **Simple or Advanced mode**: Simple shows just the essentials, and Advanced shows every detail and tool.
