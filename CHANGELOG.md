@@ -1,3 +1,34 @@
+## 1.6.1 — System tools for Windows, tidier monitor
+
+### New on Windows: System monitor, Startup & services, Repair & maintenance
+
+The tune-up tabs added for Linux in 1.6.0 now work on Windows too. Windows tune-up has six tabs.
+
+- **System monitor:** live charts for processor (per-core bars and real clock speed), memory and page file, graphics (busiest engine and dedicated memory per GPU, like Task Manager), network and disk activity.
+  - **Temperatures:** Windows only shares ACPI thermal-zone readings with apps, plus NVIDIA GPU temperature through the driver's nvidia-smi. The card says so and points to HWiNFO or LibreHardwareMonitor for core temperatures and fans.
+  - **Spec sheet:** Windows edition and version, device, motherboard, BIOS, processor, memory, graphics (with real VRAM), drives (NVMe/SSD/HDD), volumes and battery health. A **Copy system specs** button copies it.
+  - **Processes:** a list with **End** (a normal close request) and **Force**. Both work only on your own session's programs. Windows itself (Explorer, DWM, svchost, Defender and others) and OpenCrate are protected.
+  - **How it reads data:** one hidden PowerShell sampler runs only while the tab is open. It stops when you leave the tab, when OpenCrate quits, and by itself after 15 seconds without OpenCrate asking. It reads WMI classes, never translated performance-counter names, so it works on Windows in any language.
+- **Startup apps:**
+  - Shows the same Run keys and Startup folders as Task Manager, and writes the same StartupApproved switches, so changes match Task Manager.
+  - Entries for all users ask for administrator approval once.
+  - Shortcuts in your own Startup folder can be moved to the Recycle Bin.
+- **Background services:** optional services only. Examples: Bluetooth, Print Spooler, Fax, Windows Search indexing, SysMain, telemetry, Xbox services, Geolocation, Remote Registry, Remote Desktop, OpenSSH server, TeamViewer, AnyDesk, Docker, VMware, database and web servers.
+  - Turning one off remembers how it used to start, and turning it back on restores that.
+  - Windows Update, Defender, the firewall, networking, audio and sign-in are never listed.
+- **Repair & maintenance:**
+  - **Admin repairs:** System File Checker, DISM RestoreHealth, an online check of drive C:, a network stack reset, clock sync, restarting the sound system, clearing a stuck print queue, and repairing WinGet sources.
+  - **No approval needed:** clearing the DNS cache, restarting Explorer, refreshing icons, and resetting the Microsoft Store cache.
+
+### Interface
+
+- **System monitor cards:** all cards are the same height. The Temperatures card keeps the row height and lists its sensors in two columns beside the chart, filling the rest of the row so the grid has no gaps.
+- **System monitor graph fix:** the Temperatures graph could grow past the bottom of its card and hide behind System specs, most visibly in the Classic and Gallery layouts and on high-resolution screens. The graphs now always stay inside their cards.
+- **Startup & services:** Startup apps and Background services now sit side by side, and stack again on narrow windows.
+- **Repair & maintenance:** more compact. Each group (Packages, Apps, Hardware and so on) is one box with tight rows, laid out in columns across the page.
+- **Layout audit:** a new automated check compares card heights, widths and corner radii across every layout (Dock, Classic, Gallery, Rail), Explore, Installed, Resources, Guides, Settings, About and every tune-up tab, on Windows and Linux. No inconsistencies were found.
+- **Installed app cards:** the "Not managed by WinGet" label (and its Linux equivalent) is gone. The remove and settings actions are unchanged.
+
 ## 1.6.0 — Linux support
 
 OpenCrate now runs on Linux as well as Windows. The Linux version uses the same window, views and settings, with a Linux catalogue and a Linux tune-up in place of the Windows-only parts.
@@ -47,11 +78,46 @@ Linux distributions run the same apps, but they differ in the parts OpenCrate ha
 - **Customise preferences:** live switches for GNOME (dark style, battery percentage, clock seconds and weekday, window buttons, hot corner, animations, Night Light, tap to click, natural scrolling, mouse acceleration, centred windows, hidden files) and KDE Plasma (Breeze Dark, single click, animations, Night Color). No password needed.
 - **DNS** switching through NetworkManager, and **power profiles** (Power saver / Balanced / Performance) through powerprofilesctl.
 
+### Linux tune-up: system monitor, startup apps, services and repairs
+
+These new tabs are modelled on the tools Linux users already reach for (Stacer, Mission Center, GNOME Tweaks, Ignition), gathered in one place:
+
+- **System monitor:** live charts for processor (with per-core bars, clock speed and load), memory and swap, each graphics card (AMD/Intel through the kernel, NVIDIA through nvidia-smi), network and disk activity. It also shows every temperature sensor and fan the kernel exposes.
+  - It reads `/proc` and `/sys` directly, so it works the same on every distribution.
+  - It refreshes every two seconds only while the tab is open, and stops when you leave the tab or minimise the window.
+- **System specs:** distribution, kernel, desktop, device, BIOS, processor, memory, graphics, drives, storage usage and battery health, with a **Copy system specs** button for forum posts and bug reports.
+- **Processes:** a Task Manager–style list (processor share and memory) with search and sorting.
+  - **End** and **Force** work only on your own programs. System services, other users' processes, OpenCrate itself and anything that would break your desktop session (GNOME Shell, KWin, Plasma, Xwayland, PipeWire and similar) are protected.
+- **Startup apps:** see and switch off what starts when you sign in. System entries are turned off with a standard per-user override, so they can be turned back on at any time. Entries you or your apps added can also be removed (to the Trash).
+- **Background services:** a short list of optional services many people never use. It includes Bluetooth, printing, network printer and device discovery, mobile modems, wait-online at boot, SSH and Samba servers, Docker, libvirt, TeamViewer/AnyDesk, web and database servers, media servers, and GNOME's file indexer.
+  - Network-facing services are marked.
+  - Core services are never listed.
+- **Repair & maintenance:** the documented fix for common problems, one click each:
+  - **Debian/Ubuntu:** finish interrupted installs (dpkg --configure -a, apt --fix-broken), refresh sources.
+  - **Fedora:** rebuild the RPM database, distro-sync.
+  - **Arch:** fix keyring errors (including the Manjaro, EndeavourOS and CachyOS keyrings), remove a stale pacman lock, pick the fastest mirrors with reflector.
+  - **openSUSE:** zypper verify.
+  - **Everywhere:** repair Flatpak, refresh the app menu, rebuild the font cache, restart the sound system (PipeWire), restart networking, check for firmware updates (fwupd).
+  - **Desktop restarts:** Plasma and Cinnamon.
+- **More optional settings:** compressed RAM swap (zram) for Debian/Ubuntu and Arch, an 80% battery charge limit on laptops that support it, and automatic daily Flatpak updates. Also: emptying old Trash and temporary files automatically (GNOME), faster shutdown, more file watchers for developers and sync apps, and 32-bit packages for Steam and Wine (Arch multilib, Debian i386).
+- **More preferences:**
+  - **GNOME:** larger text, folders first, volume above 100%, workspace options, automatic sleep when plugged in, lock-screen notifications, week numbers.
+  - **Ubuntu dock and desktop icons:** always show the dock, panel mode, click to minimise, Trash and drives in the dock, Home and Trash on the desktop.
+  - **KDE Plasma:** Baloo file indexing, blur, wobbly windows, automatic screen lock, lock after sleep.
+  - **Cinnamon (Linux Mint), new:** dark style, clock seconds and date, Night Light, touchpad and mouse options, hidden files, and desktop icons.
+
+### Linux interface fixes
+
+- **Rail layout:** the focus-view (eye) button and the publisher-site ↗ button now sit on the right of each row, next to "Click to add", instead of overlapping the app name. This also affected Windows. Browser plugin rows in Rail now line up too.
+- **Linux distributions category:** it now appears at the top of the category list, including in Simple mode. "PC essentials" is called "Linux essentials" on Linux.
+- **Installed app cards on Linux:** they show their real source (Flatpak, distribution package or your own launcher) instead of "WinGet package".
+
 ### App, packaging and updates
 
 - **Linux packages:** AppImage, `.deb` and `.rpm` (x86_64), built by a new `build-linux` GitHub Actions job with `SHA256SUMS-linux.txt`. `npm run dist:linux` builds them locally.
 - **`start-opencrate.sh`** runs OpenCrate from source on Linux and installs dependencies on first run.
 - **Self-update on Linux:** the AppImage replaces itself; `.deb`/`.rpm` updates install through pkexec. Every download is checked against the published SHA-256 before use.
+- **Shortcuts (Settings → Shortcuts):** on first run, OpenCrate adds a desktop shortcut (Linux packages never create one, unlike the Windows installer), and adds itself to the app menu when running as an AppImage. Each can be switched off, and on GNOME OpenCrate can also be pinned to the dock. A moved AppImage gets its shortcuts updated; uninstalling removes them. The .deb and .rpm already put OpenCrate in the app menu.
 - **"Check for updates when I sign in"** writes `~/.config/autostart/opencrate.desktop`. The system tray, desktop notifications and the activity console work as on Windows.
 - **Uninstall OpenCrate** on Linux removes the package (or moves the AppImage to the Trash) and then deletes its data.
 - **Health Check** on Linux adds Linux distribution, Flatpak and administrator prompts (polkit), and checks the Linux catalogue and files.

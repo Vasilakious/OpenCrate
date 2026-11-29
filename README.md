@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
     &nbsp;
@@ -38,7 +38,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.6.0-16a34a" alt="Version 1.6.0">
+    <img src="https://img.shields.io/badge/version-1.6.1-16a34a" alt="Version 1.6.1">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%7C%20Linux-0078D4" alt="Windows 10 / 11 and Linux">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/Linux_catalogue-273_apps_%2B_21_distributions-E95420" alt="Linux catalogue: 273 apps and 21 distribution entries">
@@ -60,13 +60,19 @@ Browse software and build installation plans. Manage and update installed apps, 
 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
-### What's new in 1.6.0 — Linux support
+### What's new in 1.6.1
+
+- **System monitor, Startup & services and Repair & maintenance now on Windows too:** live charts for processor, memory, graphics, network and disk, a process list, a full spec sheet you can copy, startup apps (the same switches as Task Manager), optional background services, and one-click fixes such as System File Checker, DISM, a network reset and restarting Explorer.
+- Tidier System monitor: every card is the same height, and temperatures list their sensors side by side.
+- The "Not managed by WinGet" label is gone from installed app cards.
+
+### 1.6.0 — Linux support
 
 - **OpenCrate runs on Linux**: AppImage, `.deb` and `.rpm` packages, with the same window, views and settings as on Windows.
 - **Detects your distribution** and shows only the options that work on it. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda and openSUSE Tumbleweed/Leap, plus their derivatives. Image-based systems such as Silverblue, Bazzite and SteamOS get Flatpak apps and clean-up.
 - **A Linux catalogue**: 273 apps installed as Flatpaks from Flathub or from your distribution, with Linux alternatives in place of Windows-only apps.
 - **New Linux distributions category**: Distrochooser, DistroSea, DistroWatch and 18 distributions to explore.
-- **Linux tune-up**: clean-up, optional settings for your distribution, GNOME and KDE preferences, DNS and power profiles.
+- **Linux tune-up**: a live system monitor with temperatures and a process list, startup apps and services, one-click repairs, clean-up, optional settings for your distribution (zram, battery charge limit, automatic Flatpak updates and more), GNOME, KDE Plasma and Cinnamon preferences, DNS and power profiles.
 
 See [Linux at a glance](#linux-at-a-glance) and the [changelog](CHANGELOG.md).
 
@@ -123,6 +129,8 @@ Updates are reviewed before they run. OpenCrate never silently updates apps you 
 ### 3. Windows Tune-up
 
 Practical Windows maintenance and customization tools.
+
+Since 1.6.1 it also has a **System monitor** (live charts, processes and a copyable spec sheet), **Startup & services** (startup apps and optional background services), and **Repair & maintenance** (System File Checker, DISM, network reset, Explorer restart and more).
 
 On Linux this view is **Linux tune-up**, with clean-up, settings and preferences for your distribution. See [Linux at a glance](#linux-at-a-glance).
 
@@ -217,7 +225,7 @@ OpenCrate on Linux keeps the same layout as on Windows. The parts that differ:
 |---|---|
 | **Explore** | 273 apps. Desktop apps install as Flatpaks from Flathub for your account, with no password. Tools and drivers come from your distribution (apt, dnf, pacman or zypper). Cards show Flathub install counts. A **Linux distributions** category links to Distrochooser, DistroSea, DistroWatch and 18 distributions. |
 | **Installed** | Lists Flatpak, Snap, distribution packages and your own launchers (AppImages). Update, reinstall or remove each one. Before removing a package, OpenCrate checks whether other packages depend on it, and stops if they do. Leftover folders go to the Trash. |
-| **Linux tune-up** | **Clean up:** caches, Trash, unused Flatpak runtimes, package caches, unneeded packages, old logs, crash dumps and old Snap revisions. **Optional settings** (each shown only where it applies): firewall, Flathub, codecs, automatic security updates, SSD trim, RPM Fusion, faster package downloads, privacy switches and more. **Preferences:** live GNOME and KDE Plasma switches, DNS and power profiles. |
+| **Linux tune-up** | **System monitor:** live charts for processor, memory, graphics, network and disk, plus temperatures and fans, a process list and a full spec sheet you can copy. **Startup & services:** turn off startup apps and optional background services. **Repair & maintenance:** one-click fixes for broken packages, keyrings, Flatpak, the app menu, sound and networking. **Clean up:** caches, Trash, unused Flatpak runtimes, package caches, unneeded packages, old logs, crash dumps and old Snap revisions. **Optional settings** (each shown only where it applies): firewall, Flathub, codecs, automatic security updates, SSD trim, RPM Fusion, faster package downloads, privacy switches and more. **Preferences:** live GNOME and KDE Plasma switches, DNS and power profiles. |
 | **Guides** | 18 Linux guides: choosing a distribution, Flatpak or distribution packages, gaming, Windows apps through Wine and Bottles, drivers and more. |
 
 Distributions handle packages, power, firewalls and desktops differently, so OpenCrate reads `/etc/os-release` and shows only the options that fit. On a distribution outside the supported list, OpenCrate says so; Flatpak apps and clean-up of your own files still work. Actions that need administrator rights ask for your password once per batch, through polkit.
@@ -233,21 +241,23 @@ The installer includes everything OpenCrate needs to run. You don't need Node.js
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.6.0 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.exe)
+[Download OpenCrate 1.6.1 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x64.exe)
 
 The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.6.0 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.msi)
+[Download OpenCrate 1.6.1 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
 
 ### Option 3 — Linux (AppImage, .deb or .rpm)
 
-- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.0-x86_64.AppImage`), then open it. It updates itself.
-- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-amd64.deb): `sudo apt install ./OpenCrate-1.6.0-amd64.deb`
-- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.0-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.0-x86_64.rpm` (openSUSE)
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.1-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-amd64.deb): `sudo apt install ./OpenCrate-1.6.1-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.1/OpenCrate-1.6.1-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.1-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.1-x86_64.rpm` (openSUSE)
+
+After installing, find OpenCrate in your app menu (press the Super key and type **OpenCrate**). Downloaded `.deb` and `.rpm` files don't appear in Ubuntu's App Center, which only lists store apps. The first time OpenCrate runs, it adds a desktop shortcut; you can change this, or pin it to the dock, in **Settings → Shortcuts**.
 
 On Arch-based distributions, use the AppImage. To check a download, run `sha256sum` on it and compare the result with `SHA256SUMS-linux.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 
@@ -271,7 +281,7 @@ To continue:
 
 To check that your download is the official file:
 
-- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.0-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.1-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 - **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
 - **Only download from this repository's Releases page.** Copies on other websites are not official.
 

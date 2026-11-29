@@ -1,0 +1,113 @@
+5380¦Παρακολούθησε τον υπολογιστή σου ζωντανά, καθάρισε χώρο στον δίσκο, εφάρμοσε μεμονωμένες ρυθμίσεις των Windows και προαιρετικές αφαιρέσεις εφαρμογών, άλλαξε καθημερινές προτιμήσεις, διαχειρίσου εφαρμογές εκκίνησης και υπηρεσίες και τρέξε επισκευές με ένα κλικ. Τίποτα δεν αλλάζει αν δεν το επιλέξεις.¦Observa tu PC en directo, libera espacio en disco, aplica ajustes individuales de Windows y eliminaciones opcionales de aplicaciones, cambia preferencias, gestiona aplicaciones de inicio y servicios y ejecuta reparaciones con un clic. Nada cambia hasta que tú lo elijas.
+5381¦Ζωντανή δραστηριότητα επεξεργαστή, μνήμης, γραφικών, δικτύου και δίσκου μαζί με θερμοκρασίες, από τα δεδομένα απόδοσης των Windows. Ανανεώνεται κάθε δύο δευτερόλεπτα όσο είναι ανοιχτή αυτή η καρτέλα και σταματά όταν φεύγεις.¦Actividad en directo del procesador, la memoria, los gráficos, la red y el disco, además de las temperaturas, a partir de los datos de rendimiento de Windows. Se actualiza cada dos segundos mientras esta pestaña está abierta y se detiene al salir.
+5382¦Προγράμματα που ξεκινούν αυτόματα όταν συνδέεσαι — η ίδια λίστα με τη Διαχείριση εργασιών, και οι αλλαγές εδώ εμφανίζονται κι εκεί. Οι καταχωρίσεις για όλους τους χρήστες ζητούν έγκριση διαχειριστή. Λιγότερες εφαρμογές εκκίνησης σημαίνουν πιο γρήγορη, πιο ελαφριά σύνδεση.¦Programas que se inician automáticamente al iniciar sesión: la misma lista que el Administrador de tareas, y los cambios hechos aquí también aparecen allí. Las entradas para todos los usuarios piden aprobación de administrador. Menos aplicaciones de inicio significa un inicio de sesión más rápido y ligero.
+5383¦Προαιρετικές υπηρεσίες που πολλοί δεν χρησιμοποιούν ποτέ. Η απενεργοποίηση μιας υπηρεσίας τη σταματά τώρα και δεν την αφήνει να ξεκινήσει ξανά, και ζητά έγκριση διαχειριστή μία φορά. Όταν την ενεργοποιείς ξανά, επανέρχεται ο τρόπος εκκίνησης που είχε. Το Windows Update, το Defender, το τείχος προστασίας, το δίκτυο, ο ήχος και η σύνδεση δεν εμφανίζονται ποτέ.¦Servicios opcionales que mucha gente nunca usa. Desactivar uno lo detiene ahora e impide que vuelva a iniciarse, y pide aprobación de administrador una vez. Al volver a activarlo se restaura cómo se iniciaba antes. Windows Update, Defender, el cortafuegos, la red, el sonido y el inicio de sesión nunca aparecen.
+5384¦Η τυπική, τεκμηριωμένη λύση για συνηθισμένα προβλήματα των Windows, με ένα κλικ η καθεμία. Οι επισκευές με¦La solución estándar y documentada para problemas habituales de Windows, con un clic cada una. Las reparaciones marcadas
+5385¦ζητούν έγκριση διαχειριστή μία φορά. Κάποιες διαρκούν αρκετά λεπτά.¦piden aprobación de administrador una vez. Algunas tardan varios minutos.
+5386¦Χρησιμοποίησε τις Ρυθμίσεις των Windows για να αλλάξεις ή να αφαιρέσεις αυτή την εφαρμογή.¦Usa la Configuración de Windows para cambiar o quitar esta aplicación.
+5387¦αρχείο σελιδοποίησης {0}¦archivo de paginación {0}
+5388¦Αρχείο σελιδοποίησης {0} / {1}¦Archivo de paginación {0} / {1}
+5389¦Τα Windows δεν παρέχουν αισθητήρες θερμοκρασίας σε αυτόν τον υπολογιστή.¦Windows no comparte sensores de temperatura en este PC.
+5390¦Έκδοση¦Versión
+5391¦Λειτουργικό: {0} (έκδοση {1}, {2})¦SO: {0} (versión {1}, {2})
+5392¦Για όλους τους χρήστες του υπολογιστή¦Para todos los usuarios de este PC
+5393¦Μόνο για σένα¦Solo para ti
+5395¦ξεκινά όταν χρειάζεται¦se inicia cuando hace falta
+5397¦Η Παρακολούθηση συστήματος, ο Καθαρισμός & ελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις & εφαρμογές, η Προσαρμογή προτιμήσεων, η Εκκίνηση & υπηρεσίες και η Επισκευή & συντήρηση έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν έγκριση από τα Windows μία φορά ανά ομάδα, και οι αναστρέψιμες ρυθμίσεις αναιρούνται.¦Monitor del sistema, Limpiar y liberar espacio, Ajustes y aplicaciones opcionales, Personalizar preferencias, Inicio y servicios y Reparación y mantenimiento tienen cada una su pestaña. Los cambios que necesitan permisos de administrador piden aprobación a Windows una vez por lote, y los ajustes reversibles se pueden deshacer.
+5400¦Αυτή η ενότητα δεν είναι διαθέσιμη σε αυτό το σύστημα.¦Esta sección no está disponible en este sistema.
+5403¦Δίσκος {0}¦Disco {0}
+5404¦Μονάδα USB¦Unidad USB
+5407¦Ο τερματισμός του θα έκλεινε ή θα χαλούσε μέρος των Windows.¦Cerrarlo cerraría o rompería parte de Windows.
+5408¦Το OpenCrate τερματίζει μόνο τα δικά σου προγράμματα. Τις διεργασίες συστήματος τις διαχειρίζονται τα Windows.¦OpenCrate solo cierra tus propios programas. Los procesos del sistema los gestiona Windows.
+5409¦Δεν ήταν δυνατό να σταματήσει το {0}. Μπορεί να ανήκει σε άλλον χρήστη ή να είναι προστατευμένο.¦No se pudo detener {0}. Puede pertenecer a otro usuario o estar protegido.
+5410¦Το {0} δεν δέχτηκε το αίτημα να κλείσει. Χρησιμοποίησε το «Αναγκαστικά» αν δεν αποκρίνεται.¦{0} no aceptó la petición de cerrarse. Usa Forzar si no responde.
+5411¦Μόνο οι συντομεύσεις στον δικό σου φάκελο Εκκίνησης αφαιρούνται. Απενεργοποίησε αντί γι' αυτό τις άλλες καταχωρίσεις.¦Solo se pueden quitar los accesos directos de tu propia carpeta Inicio. Desactiva las demás entradas en su lugar.
+5413¦Αυτή η συντόμευση δεν είναι στον φάκελο Εκκίνησης.¦Ese acceso directo no está en tu carpeta Inicio.
+5414¦Το {0} μετακινήθηκε στον Κάδο Ανακύκλωσης.¦{0} se movió a la Papelera de reciclaje.
+5415¦Εκτύπωση (Ουρά εκτύπωσης)¦Impresión (Cola de impresión)
+5416¦Εκτυπώνει σε τοπικούς και δικτυακούς εκτυπωτές και σε εκτυπωτές PDF.¦Imprime en impresoras locales y de red, y en impresoras PDF.
+5417¦Στέλνει και λαμβάνει φαξ με μόντεμ φαξ.¦Envía y recibe faxes con un módem de fax.
+5418¦Ασφαλές να απενεργοποιηθεί σχεδόν σε κάθε υπολογιστή.¦Se puede desactivar sin riesgo en casi cualquier PC.
+5419¦Ευρετηρίαση Windows Search¦Indexación de Windows Search
+5420¦Δημιουργεί ευρετήριο των αρχείων σου ώστε η αναζήτηση στο Έναρξη και στην Εξερεύνηση αρχείων να τα βρίσκει με βάση το περιεχόμενο.¦Indexa tus archivos para que la búsqueda de Inicio y del Explorador de archivos los encuentre por su contenido.
+5421¦Απενεργοποίησέ το για λιγότερη δραστηριότητα δίσκου σε πιο αργούς υπολογιστές· η αναζήτηση λειτουργεί ακόμα, απλώς πιο αργά.¦Desactívalo para reducir la actividad del disco en PC lentos; la búsqueda sigue funcionando, solo que más despacio.
+5422¦SysMain (προφόρτωση εφαρμογών)¦SysMain (precarga de aplicaciones)
+5423¦Φορτώνει εκ των προτέρων στη μνήμη τις εφαρμογές που χρησιμοποιείς συχνά ώστε να ανοίγουν πιο γρήγορα.¦Precarga en memoria las aplicaciones que usas a menudo para que se abran más rápido.
+5424¦Συνήθως καλύτερα να μένει ενεργό. Κάποιοι το απενεργοποιούν σε υπολογιστές με λίγη μνήμη ή αργό σκληρό δίσκο.¦Normalmente es mejor dejarlo activado. Algunas personas lo desactivan en PC con poca memoria o un disco duro lento.
+5425¦Εμπειρίες συνδεδεμένου χρήστη και τηλεμετρία¦Experiencias del usuario conectado y telemetría
+5426¦Στέλνει διαγνωστικά δεδομένα και δεδομένα χρήσης στη Microsoft.¦Envía datos de diagnóstico y uso a Microsoft.
+5427¦Απενεργοποίησέ το για ιδιωτικότητα. Το Windows Update δεν επηρεάζεται.¦Desactívalo por privacidad. Windows Update no se ve afectado.
+5428¦Δρομολόγηση μηνυμάτων διαχείρισης συσκευών¦Enrutamiento de mensajes de administración de dispositivos
+5429¦Δρομολογεί μηνύματα διαχείρισης συσκευών και διαγνωστικών.¦Enruta mensajes de administración de dispositivos y de diagnóstico.
+5430¦Ασφαλές να απενεργοποιηθεί σε οικιακούς υπολογιστές που δεν τους διαχειρίζεται κάποιος οργανισμός.¦Se puede desactivar sin riesgo en PC domésticos que no gestiona una organización.
+5431¦Υπηρεσίες Xbox Live¦Servicios de Xbox Live
+5432¦Σύνδεση, αποθηκεύσεις στο cloud και παιχνίδι πολλών παικτών για παιχνίδια Xbox και Game Pass στον υπολογιστή.¦Inicio de sesión, partidas en la nube y multijugador para juegos de Xbox y Game Pass en PC.
+5433¦Απενεργοποίησέ το αν δεν παίζεις ποτέ παιχνίδια Xbox ή Game Pass σε αυτόν τον υπολογιστή.¦Desactívalo si nunca juegas a juegos de Xbox o Game Pass en este PC.
+5434¦Αξεσουάρ Xbox¦Accesorios de Xbox
+5435¦Ρυθμίσεις και ενημερώσεις υλικολογισμικού για χειριστήρια και αξεσουάρ Xbox.¦Ajustes y actualizaciones de firmware para mandos y accesorios de Xbox.
+5436¦Απενεργοποίησέ το αν δεν χρησιμοποιείς αξεσουάρ Xbox. Τα χειριστήρια λειτουργούν ακόμα για παιχνίδι.¦Desactívalo si no usas accesorios de Xbox. Los mandos siguen funcionando para jugar.
+5437¦Διαχείριση ληφθέντων χαρτών¦Administrador de mapas descargados
+5438¦Κρατά ενημερωμένους τους χάρτες εκτός σύνδεσης της εφαρμογής Χάρτες.¦Mantiene actualizados los mapas sin conexión de la aplicación Mapas.
+5439¦Ασφαλές να απενεργοποιηθεί αν δεν χρησιμοποιείς χάρτες εκτός σύνδεσης.¦Se puede desactivar si no usas mapas sin conexión.
+5440¦Λέει στις εφαρμογές πού βρίσκεται ο υπολογιστής.¦Indica a las aplicaciones dónde está este PC.
+5441¦Απενεργοποίησέ το για ιδιωτικότητα αν καμία εφαρμογή δεν χρειάζεται την τοποθεσία σου.¦Desactívalo por privacidad si ninguna aplicación necesita tu ubicación.
+5442¦Επίδειξη καταστήματος¦Demostración comercial
+5443¦Τρέχει τη λειτουργία επίδειξης για βιτρίνες καταστημάτων.¦Ejecuta el modo de demostración para tiendas.
+5444¦Υπηρεσία τηλεφώνου¦Servicio telefónico
+5445¦Χειρίζεται τηλεφωνικές κλήσεις σε συσκευές που μπορούν να κάνουν κλήσεις.¦Gestiona las llamadas en dispositivos que pueden hacerlas.
+5446¦Ασφαλές να απενεργοποιηθεί σε υπολογιστές χωρίς τηλεφωνία.¦Se puede desactivar sin riesgo en PC sin telefonía.
+5447¦Κοινή χρήση δικτύου του Windows Media Player¦Uso compartido en red del Reproductor de Windows Media
+5448¦Μοιράζεται τη βιβλιοθήκη πολυμέσων σου με άλλες συσκευές στο δίκτυο.¦Comparte tu biblioteca multimedia con otros dispositivos de la red.
+5449¦Ασφαλές να απενεργοποιηθεί αν δεν μοιράζεσαι πολυμέσα.¦Se puede desactivar si no compartes contenido multimedia.
+5450¦Υπηρεσία Windows Insider¦Servicio de Windows Insider
+5451¦Χρειάζεται μόνο για τις δοκιμαστικές εκδόσεις Windows Insider.¦Solo es necesario para las versiones preliminares de Windows Insider.
+5452¦Ασφαλές να απενεργοποιηθεί αν δεν είσαι μέλος του Windows Insider.¦Se puede desactivar si no participas en Windows Insider.
+5453¦Βιομετρικά Windows (Hello)¦Biometría de Windows (Hello)
+5454¦Σύνδεση με δακτυλικό αποτύπωμα και πρόσωπο μέσω Windows Hello.¦Inicio de sesión con huella y rostro mediante Windows Hello.
+5455¦Άφησέ το ενεργό αν συνδέεσαι με το πρόσωπο ή το δακτυλικό σου αποτύπωμα.¦Déjalo activado si inicias sesión con tu cara o tu huella.
+5456¦Απομακρυσμένο μητρώο¦Registro remoto
+5457¦Επιτρέπει σε άλλους υπολογιστές να αλλάζουν τις ρυθμίσεις αυτού του υπολογιστή μέσω δικτύου.¦Permite que otros equipos cambien la configuración de este PC a través de la red.
+5458¦Κράτησέ το απενεργοποιημένο εκτός αν το χρειάζεται το τμήμα IT σου.¦Mantenlo desactivado salvo que lo necesite tu departamento de TI.
+5459¦Απομακρυσμένη επιφάνεια εργασίας¦Escritorio remoto
+5460¦Επιτρέπει σε άλλους υπολογιστές να συνδέονται σε αυτόν με Απομακρυσμένη επιφάνεια εργασίας.¦Permite que otros equipos se conecten a este con Escritorio remoto.
+5461¦Επιτρέπει σε άλλους υπολογιστές να συνδέονται σε αυτόν μέσω SSH.¦Permite que otros equipos inicien sesión en este por SSH.
+5462¦Υπηρεσία Docker Desktop¦Servicio de Docker Desktop
+5463¦Υπηρεσία παρασκηνίου για το Docker Desktop.¦Servicio en segundo plano de Docker Desktop.
+5464¦Απενεργοποίησέ το για εξοικονόμηση μνήμης όταν δεν χρησιμοποιείς το Docker.¦Desactívalo para ahorrar memoria cuando no uses Docker.
+5466¦Υπηρεσίες VMware Workstation¦Servicios de VMware Workstation
+5467¦Υπηρεσίες παρασκηνίου για εικονικές μηχανές VMware.¦Servicios en segundo plano para máquinas virtuales VMware.
+5468¦Απενεργοποίησέ το όταν δεν τρέχεις εικονικές μηχανές.¦Desactívalo cuando no ejecutes máquinas virtuales.
+5469¦Υπηρεσία ενημερώσεων Plex¦Servicio de actualización de Plex
+5470¦Κρατά ενημερωμένο το Plex Media Server στο παρασκήνιο.¦Mantiene Plex Media Server actualizado en segundo plano.
+5471¦Απενεργοποίησέ το αν ενημερώνεις το Plex μόνος σου.¦Desactívalo si actualizas Plex tú mismo.
+5472¦Υπηρεσία ενημερώσεων Adobe Acrobat¦Servicio de actualización de Adobe Acrobat
+5473¦Ελέγχει για ενημερώσεις του Acrobat και του Reader στο παρασκήνιο.¦Busca actualizaciones de Acrobat y Reader en segundo plano.
+5474¦Το Acrobat μπορεί ακόμα να ενημερωθεί όταν είναι ανοιχτό.¦Acrobat todavía puede actualizarse cuando está abierto.
+5475¦ενεργή ξανά¦activado de nuevo
+5476¦σταμάτησε, και δεν ξεκινά πια με τα Windows¦detenido, y ya no se inicia con Windows
+5477¦Αρχεία συστήματος¦Archivos del sistema
+5478¦Έλεγχος και επισκευή αρχείων συστήματος των Windows¦Comprobar y reparar archivos del sistema de Windows
+5479¦Τρέχει τον Έλεγχο αρχείων συστήματος (sfc /scannow), που αντικαθιστά κατεστραμμένα ή χαμένα αρχεία των Windows με σωστά αντίγραφα. Διαρκεί 5–15 λεπτά.¦Ejecuta el Comprobador de archivos de sistema (sfc /scannow), que sustituye los archivos de Windows dañados o que faltan por copias correctas. Tarda de 5 a 15 minutos.
+5480¦Επισκευή του χώρου αποθήκευσης στοιχείων των Windows¦Reparar el almacén de componentes de Windows
+5481¦Τρέχει το DISM /RestoreHealth, που κατεβάζει νέα αντίγραφα κατεστραμμένων στοιχείων από το Windows Update. Τρέξ' το πριν από τον Έλεγχο αρχείων συστήματος αν εκείνος δεν μπορεί να τα διορθώσει όλα. Μπορεί να διαρκέσει 10–30 λεπτά.¦Ejecuta DISM /RestoreHealth, que descarga copias nuevas de los componentes dañados desde Windows Update. Ejecútalo antes del Comprobador de archivos de sistema si este no puede arreglarlo todo. Puede tardar de 10 a 30 minutos.
+5482¦Έλεγχος της μονάδας C: για σφάλματα¦Analizar la unidad C: en busca de errores
+5483¦Ελέγχει το σύστημα αρχείων της μονάδας C: ενώ τα Windows συνεχίζουν να λειτουργούν (chkdsk /scan). Ό,τι δεν διορθώνεται άμεσα διορθώνεται στην επόμενη επανεκκίνηση.¦Comprueba el sistema de archivos de la unidad C: mientras Windows sigue funcionando (chkdsk /scan). Lo que no pueda arreglar en línea se arregla en el siguiente reinicio.
+5484¦Εκκαθάριση της κρυφής μνήμης DNS¦Vaciar la caché DNS
+5485¦Ξεχνά τις αποθηκευμένες διευθύνσεις ιστότοπων (ipconfig /flushdns). Διορθώνει ιστότοπους που μετακινήθηκαν ή δεν φορτώνουν ενώ άλλοι φορτώνουν.¦Olvida las direcciones de sitios web guardadas (ipconfig /flushdns). Arregla sitios que se movieron o que no cargan mientras otros sí.
+5486¦Επαναφορά της στοίβας δικτύου¦Restablecer la pila de red
+5487¦Συγχρονισμός ρολογιού με το διαδίκτυο¦Sincronizar el reloj con internet
+5488¦Κάνει τα Windows να πάρουν τη σωστή ώρα τώρα (w32tm /resync). Ένα λάθος ρολόι χαλάει τους ασφαλείς ιστότοπους και τις συνδέσεις.¦Hace que Windows obtenga ahora la hora correcta (w32tm /resync). Un reloj incorrecto rompe los sitios web seguros y los inicios de sesión.
+5489¦Επανεκκίνηση της Εξερεύνησης των Windows¦Reiniciar el Explorador de Windows
+5490¦Επανεκκινεί τη γραμμή εργασιών, το μενού Έναρξη και την Εξερεύνηση αρχείων χωρίς αποσύνδεση. Διορθώνει παγωμένη γραμμή εργασιών ή εικονίδια που λείπουν από την περιοχή ειδοποιήσεων.¦Reinicia la barra de tareas, el menú Inicio y el Explorador de archivos sin cerrar sesión. Arregla una barra de tareas congelada o iconos que faltan en la bandeja.
+5491¦Ανανέωση εικονιδίων και μικρογραφιών¦Actualizar iconos y miniaturas
+5492¦Ζητά από τα Windows να ξαναχτίσουν την κρυφή μνήμη εικονιδίων (ie4uinit -show). Διορθώνει κενά ή λάθος εικονίδια.¦Pide a Windows que reconstruya su caché de iconos (ie4uinit -show). Arregla iconos en blanco o incorrectos.
+5493¦Επανεκκινεί τις υπηρεσίες ήχου των Windows. Η πιο γρήγορη λύση για έλλειψη ήχου ή ακουστικά που δεν εμφανίζονται χωρίς επανεκκίνηση του υπολογιστή.¦Reinicia los servicios de audio de Windows. La solución más rápida para la falta de sonido o unos auriculares que no aparecen sin reiniciar el PC.
+5494¦Εκκαθάριση κολλημένης ουράς εκτύπωσης¦Vaciar una cola de impresión atascada
+5495¦Σταματά την ουρά εκτύπωσης, διαγράφει τις κολλημένες εργασίες και την ξεκινά ξανά.¦Detiene la cola de impresión, borra los trabajos atascados y la vuelve a iniciar.
+5496¦Επισκευή πηγών WinGet¦Reparar los orígenes de WinGet
+5497¦Επαναφορά της κρυφής μνήμης του Microsoft Store¦Restablecer la caché de Microsoft Store
+5498¦Καθαρίζει την κρυφή μνήμη του Microsoft Store (wsreset). Διορθώνει κολλημένες λήψεις του Store. Το Store ανοίγει όταν τελειώσει.¦Vacía la caché de Microsoft Store (wsreset). Arregla descargas de la Store atascadas. La Store se abre cuando termina.
+5499¦Κωδικός εξόδου {0}.¦Código de salida {0}.
+5500¦Απενεργοποίησέ το αν δεν εκτυπώνεις ποτέ από αυτόν τον υπολογιστή, μαζί και το «Εκτύπωση σε PDF».¦Desactívalo si nunca imprimes desde este PC, incluido «Imprimir en PDF».
+5501¦Επαναφέρει τις ρυθμίσεις Winsock και TCP/IP στις προεπιλογές (netsh winsock reset, netsh int ip reset). Διορθώνει πολλά προβλήματα «συνδεδεμένο, χωρίς internet». Κάνε επανεκκίνηση μετά· εφαρμογές VPN και proxy μπορεί να χρειαστούν νέα ρύθμιση.¦Restablece la configuración de Winsock y TCP/IP a sus valores predeterminados (netsh winsock reset, netsh int ip reset). Arregla muchos problemas de «conectado, sin internet». Reinicia después; puede que tengas que volver a configurar apps de VPN y proxy.
+5502¦Επαναφέρει και ανανεώνει τις πηγές πακέτων του WinGet (winget source reset, μετά update). Διορθώνει το «failed when searching source» και εγκαταστάσεις που δεν βρίσκουν πακέτα.¦Restablece y actualiza los orígenes de paquetes de WinGet (winget source reset y después update). Arregla «failed when searching source» y las instalaciones que no encuentran paquetes.

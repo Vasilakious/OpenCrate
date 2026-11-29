@@ -1105,11 +1105,6 @@
   "text": "Revert to {2}"
  },
  {
-  "id": 238,
-  "origin": "renderer.js",
-  "text": "Not managed by WinGet"
- },
- {
   "id": 239,
   "origin": "renderer.js",
   "text": "Windows Settings"
@@ -1898,11 +1893,6 @@
   "id": 403,
   "origin": "renderer.js",
   "text": "Could not open Windows Apps settings."
- },
- {
-  "id": 404,
-  "origin": "renderer.js",
-  "text": "This copy is not managed by WinGet. Use Windows Settings to change it."
  },
  {
   "id": 405,
@@ -12295,11 +12285,6 @@
   "text": "Restore recorded version {1}"
  },
  {
-  "id": 2515,
-  "origin": "renderer.js",
-  "text": "This copy is not managed by WinGet, so Repair and Update are not available."
- },
- {
   "id": 2517,
   "origin": "renderer.js",
   "text": "Official project page"
@@ -13265,11 +13250,6 @@
   "text": "Multiplane overlay"
  },
  {
-  "id": 2740,
-  "origin": "index.html",
-  "text": "Clean up disk space, apply individual Windows tweaks and optional app removals, and switch everyday preferences. Nothing in the tweak list changes until you select items and press Apply selected."
- },
- {
   "id": 2742,
   "origin": "index.html",
   "text": "Recommended selections"
@@ -14166,7 +14146,7 @@
  },
  {
   "id": 2925,
-  "origin": "catalog",
+  "origin": "renderer.js",
   "text": "Network"
  },
  {
@@ -14603,16 +14583,6 @@
   "id": 3016,
   "origin": "renderer.js",
   "text": "Apps you add are collected here. Remove one with its ×, clear the whole list with Remove all, then choose install options when you are ready."
- },
- {
-  "id": 3017,
-  "origin": "renderer.js",
-  "text": "Three tune-up sections"
- },
- {
-  "id": 3018,
-  "origin": "renderer.js",
-  "text": "Clean up & free space, Optional settings & apps, and Customize preferences each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone."
  },
  {
   "id": 3019,
@@ -19970,11 +19940,6 @@
   "text": "Power profile"
  },
  {
-  "id": 4120,
-  "origin": "index.html",
-  "text": "OpenCrate 1.6.0"
- },
- {
   "id": 4121,
   "origin": "index.html",
   "text": "Choose between saving battery, a balanced setup and maximum performance. Uses power-profiles-daemon or tuned, the same switch as your desktop's quick settings."
@@ -20003,11 +19968,6 @@
   "id": 4126,
   "origin": "index.html",
   "text": "History is stored locally in your home folder. It records OpenCrate installation attempts, not a complete log of all software on the PC."
- },
- {
-  "id": 4127,
-  "origin": "index.html",
-  "text": "Clean up disk space, apply optional settings tailored to your distribution and switch everyday desktop preferences. Nothing in the settings list changes until you select items and press Apply selected."
  },
  {
   "id": 4128,
@@ -20188,21 +20148,6 @@
   "id": 4163,
   "origin": "renderer.js",
   "text": "Flathub installs (turn on in Settings)"
- },
- {
-  "id": 4164,
-  "origin": "renderer.js",
-  "text": "A launcher you or an app added (often an AppImage). Remove moves it to the Trash."
- },
- {
-  "id": 4165,
-  "origin": "renderer.js",
-  "text": "Your own launcher"
- },
- {
-  "id": 4166,
-  "origin": "renderer.js",
-  "text": "Not managed by a package manager"
  },
  {
   "id": 4167,
@@ -20518,21 +20463,6 @@
   "id": 4229,
   "origin": "renderer.js",
   "text": "Startup check complete: everything is up to date."
- },
- {
-  "id": 4230,
-  "origin": "renderer.js",
-  "text": "Clean up & free space, Optional settings for your distribution, and Customize preferences each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone."
- },
- {
-  "id": 4231,
-  "origin": "main.js",
-  "text": "OpenCrate/1.6.0 (verified qBittorrent package download)"
- },
- {
-  "id": 4232,
-  "origin": "main.js",
-  "text": "OpenCrate/1.6.0 (qBittorrent signing-key verification)"
  },
  {
   "id": 4233,
@@ -21495,11 +21425,6 @@
   "text": "Warmer screen colours at night to reduce eye strain."
  },
  {
-  "id": 4425,
-  "origin": "linux-backend.js",
-  "text": "Live preference switches are available for GNOME and KDE Plasma. Your desktop is {0}{1}; use its own Settings app instead."
- },
- {
   "id": 4426,
   "origin": "linux-backend.js",
   "text": ", which is not supported yet"
@@ -21643,11 +21568,6 @@
   "id": 4454,
   "origin": "linux-backend.js",
   "text": "Your settings, history and logs will be deleted."
- },
- {
-  "id": 4455,
-  "origin": "linux-backend.js",
-  "text": "{0} --opencrate-startup-check"
  },
  {
   "id": 4456,
@@ -23121,7 +23041,7 @@
  },
  {
   "id": 4750,
-  "origin": "catalog",
+  "origin": "index.html",
   "text": "System monitor"
  },
  {
@@ -23681,7 +23601,7 @@
  },
  {
   "id": 4862,
-  "origin": "catalog",
+  "origin": "renderer.js",
   "text": "Distribution"
  },
  {
@@ -24551,7 +24471,7 @@
  },
  {
   "id": 5036,
-  "origin": "catalog",
+  "origin": "renderer.js",
   "text": "Storage"
  },
  {
@@ -24593,5 +24513,2255 @@
   "id": 5044,
   "origin": "renderer.js",
   "text": "More details: {0}"
+ },
+ {
+  "id": 5045,
+  "origin": "index.html",
+  "text": "SHORTCUTS"
+ },
+ {
+  "id": 5046,
+  "origin": "index.html",
+  "text": "Show OpenCrate in the app menu"
+ },
+ {
+  "id": 5047,
+  "origin": "index.html",
+  "text": "Lets you find OpenCrate with the Super key or in your app list."
+ },
+ {
+  "id": 5048,
+  "origin": "index.html",
+  "text": "Desktop shortcut"
+ },
+ {
+  "id": 5049,
+  "origin": "index.html",
+  "text": "Puts an OpenCrate icon on your desktop. Linux packages never add desktop icons themselves, so OpenCrate adds one the first time it runs."
+ },
+ {
+  "id": 5050,
+  "origin": "index.html",
+  "text": "Pin to the dock"
+ },
+ {
+  "id": 5051,
+  "origin": "index.html",
+  "text": "Keeps OpenCrate in the dock (GNOME favourites) so it is one click away."
+ },
+ {
+  "id": 5052,
+  "origin": "renderer.js",
+  "text": "Your OpenCrate package (.deb or .rpm) adds this for you. Search for OpenCrate with the Super key."
+ },
+ {
+  "id": 5053,
+  "origin": "renderer.js",
+  "text": "Your desktop folder could not be found."
+ },
+ {
+  "id": 5054,
+  "origin": "renderer.js",
+  "text": "Your desktop does not show icons by default (plain GNOME), so the shortcut is saved in your Desktop folder but not shown. Use the app menu or the dock instead."
+ },
+ {
+  "id": 5055,
+  "origin": "renderer.js",
+  "text": "That did not work."
+ },
+ {
+  "id": 5056,
+  "origin": "main.js",
+  "text": "The Windows installer manages OpenCrate's shortcuts."
+ },
+ {
+  "id": 5057,
+  "origin": "linux-backend.js",
+  "text": "Your OpenCrate package already adds it to the app menu."
+ },
+ {
+  "id": 5058,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate is in your app menu. Search for it with the Super key."
+ },
+ {
+  "id": 5059,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate was removed from your app menu."
+ },
+ {
+  "id": 5060,
+  "origin": "linux-backend.js",
+  "text": "The desktop shortcut was removed."
+ },
+ {
+  "id": 5061,
+  "origin": "linux-backend.js",
+  "text": "Your desktop folder ({0}) does not exist."
+ },
+ {
+  "id": 5062,
+  "origin": "linux-backend.js",
+  "text": "A shortcut was added to your desktop."
+ },
+ {
+  "id": 5063,
+  "origin": "linux-backend.js",
+  "text": "Pinning to the dock is available on GNOME. On other desktops, right-click OpenCrate in the app menu or taskbar to pin it."
+ },
+ {
+  "id": 5064,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate is pinned to your dock."
+ },
+ {
+  "id": 5065,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate was unpinned from your dock."
+ },
+ {
+  "id": 5066,
+  "origin": "linux-backend.js",
+  "text": "Unknown shortcut."
+ },
+ {
+  "id": 5067,
+  "origin": "index.html",
+  "text": "Search processes…"
+ },
+ {
+  "id": 5068,
+  "origin": "index.html",
+  "text": "Search processes"
+ },
+ {
+  "id": 5069,
+  "origin": "index.html",
+  "text": "Sort processes"
+ },
+ {
+  "id": 5070,
+  "origin": "index.html",
+  "text": "Processes"
+ },
+ {
+  "id": 5071,
+  "origin": "index.html",
+  "text": "Startup & services"
+ },
+ {
+  "id": 5072,
+  "origin": "index.html",
+  "text": "Repair & maintenance"
+ },
+ {
+  "id": 5073,
+  "origin": "index.html",
+  "text": "Live processor, memory, graphics, network and disk activity plus temperatures, read straight from the Linux kernel. It refreshes every two seconds while this tab is open and stops when you leave it."
+ },
+ {
+  "id": 5074,
+  "origin": "index.html",
+  "text": "Copy system specs"
+ },
+ {
+  "id": 5075,
+  "origin": "index.html",
+  "text": "Reading your system…"
+ },
+ {
+  "id": 5076,
+  "origin": "index.html",
+  "text": "System specs"
+ },
+ {
+  "id": 5077,
+  "origin": "index.html",
+  "text": "Sort by processor"
+ },
+ {
+  "id": 5078,
+  "origin": "index.html",
+  "text": "Sort by memory"
+ },
+ {
+  "id": 5079,
+  "origin": "index.html",
+  "text": "Sort by name"
+ },
+ {
+  "id": 5080,
+  "origin": "index.html",
+  "text": "Processor use is a share of the whole machine, like Task Manager. OpenCrate only ends your own programs, never system services or parts of your desktop session. \"End\" asks the program to quit; \"Force\" stops it immediately and unsaved work is lost."
+ },
+ {
+  "id": 5081,
+  "origin": "index.html",
+  "text": "Programs that start automatically when you sign in. Turning one off only affects your account and can be turned back on at any time. Fewer startup apps means a faster, lighter sign-in."
+ },
+ {
+  "id": 5082,
+  "origin": "index.html",
+  "text": "Reading your startup apps…"
+ },
+ {
+  "id": 5083,
+  "origin": "index.html",
+  "text": "Background services"
+ },
+ {
+  "id": 5084,
+  "origin": "index.html",
+  "text": "Optional services that many people never use. Turning one off stops it now and at every boot, and asks for your password once. Core services — networking, sound, display, sign-in, updates and security — are never listed."
+ },
+ {
+  "id": 5085,
+  "origin": "index.html",
+  "text": "Reading services…"
+ },
+ {
+  "id": 5086,
+  "origin": "index.html",
+  "text": "The standard, documented fix for common problems on your distribution, one click each. Fixes marked"
+ },
+ {
+  "id": 5087,
+  "origin": "index.html",
+  "text": "ask for your password once. Progress appears in the activity console."
+ },
+ {
+  "id": 5088,
+  "origin": "index.html",
+  "text": "Loading repairs…"
+ },
+ {
+  "id": 5089,
+  "origin": "index.html",
+  "text": "Watch your system live, clean up disk space, apply optional settings tailored to your distribution, switch desktop preferences, manage startup apps and services, and run one-click repairs. Nothing changes until you choose it."
+ },
+ {
+  "id": 5090,
+  "origin": "renderer.js",
+  "text": "Linux app"
+ },
+ {
+  "id": 5091,
+  "origin": "renderer.js",
+  "text": "A launcher in your app menu."
+ },
+ {
+  "id": 5092,
+  "origin": "renderer.js",
+  "text": "Processor"
+ },
+ {
+  "id": 5093,
+  "origin": "renderer.js",
+  "text": "Memory"
+ },
+ {
+  "id": 5094,
+  "origin": "renderer.js",
+  "text": "Disk activity"
+ },
+ {
+  "id": 5095,
+  "origin": "renderer.js",
+  "text": "Temperatures"
+ },
+ {
+  "id": 5096,
+  "origin": "renderer.js",
+  "text": "Load {0}"
+ },
+ {
+  "id": 5097,
+  "origin": "renderer.js",
+  "text": "In use {0}%"
+ },
+ {
+  "id": 5098,
+  "origin": "renderer.js",
+  "text": "Load is not reported by this driver"
+ },
+ {
+  "id": 5099,
+  "origin": "renderer.js",
+  "text": "Download {0}"
+ },
+ {
+  "id": 5100,
+  "origin": "renderer.js",
+  "text": "Upload {0}"
+ },
+ {
+  "id": 5101,
+  "origin": "renderer.js",
+  "text": "Read {0}"
+ },
+ {
+  "id": 5102,
+  "origin": "renderer.js",
+  "text": "Write {0}"
+ },
+ {
+  "id": 5103,
+  "origin": "renderer.js",
+  "text": "Graphics"
+ },
+ {
+  "id": 5104,
+  "origin": "renderer.js",
+  "text": "No temperature sensors are exposed on this machine (common in virtual machines)."
+ },
+ {
+  "id": 5105,
+  "origin": "renderer.js",
+  "text": "Drive"
+ },
+ {
+  "id": 5106,
+  "origin": "renderer.js",
+  "text": "Motherboard"
+ },
+ {
+  "id": 5107,
+  "origin": "renderer.js",
+  "text": "Sensor"
+ },
+ {
+  "id": 5108,
+  "origin": "renderer.js",
+  "text": "{1} RPM"
+ },
+ {
+  "id": 5109,
+  "origin": "renderer.js",
+  "text": "System specs could not be read."
+ },
+ {
+  "id": 5110,
+  "origin": "renderer.js",
+  "text": "{1} · {2} free of {3}"
+ },
+ {
+  "id": 5111,
+  "origin": "renderer.js",
+  "text": "Battery {0}"
+ },
+ {
+  "id": 5112,
+  "origin": "renderer.js",
+  "text": "charge limit {0}%"
+ },
+ {
+  "id": 5113,
+  "origin": "renderer.js",
+  "text": "System"
+ },
+ {
+  "id": 5114,
+  "origin": "renderer.js",
+  "text": "Kernel"
+ },
+ {
+  "id": 5115,
+  "origin": "renderer.js",
+  "text": "Desktop"
+ },
+ {
+  "id": 5116,
+  "origin": "renderer.js",
+  "text": "Computer name"
+ },
+ {
+  "id": 5117,
+  "origin": "renderer.js",
+  "text": "Uptime"
+ },
+ {
+  "id": 5118,
+  "origin": "renderer.js",
+  "text": "Device"
+ },
+ {
+  "id": 5119,
+  "origin": "renderer.js",
+  "text": "BIOS"
+ },
+ {
+  "id": 5120,
+  "origin": "renderer.js",
+  "text": "Hardware"
+ },
+ {
+  "id": 5121,
+  "origin": "renderer.js",
+  "text": "Cores"
+ },
+ {
+  "id": 5124,
+  "origin": "renderer.js",
+  "text": "CPU governor"
+ },
+ {
+  "id": 5127,
+  "origin": "renderer.js",
+  "text": "{0} VRAM"
+ },
+ {
+  "id": 5128,
+  "origin": "renderer.js",
+  "text": "Drive {0}"
+ },
+ {
+  "id": 5129,
+  "origin": "renderer.js",
+  "text": "OS: {0} (kernel {1}, {2})"
+ },
+ {
+  "id": 5130,
+  "origin": "renderer.js",
+  "text": "Desktop: {0}"
+ },
+ {
+  "id": 5131,
+  "origin": "renderer.js",
+  "text": "Device: {0}"
+ },
+ {
+  "id": 5132,
+  "origin": "renderer.js",
+  "text": "Memory: {0}{1}"
+ },
+ {
+  "id": 5133,
+  "origin": "renderer.js",
+  "text": "GPU: {0}{1}"
+ },
+ {
+  "id": 5134,
+  "origin": "renderer.js",
+  "text": "Drive: {0} {1} {2}"
+ },
+ {
+  "id": 5135,
+  "origin": "renderer.js",
+  "text": "PID"
+ },
+ {
+  "id": 5136,
+  "origin": "renderer.js",
+  "text": "Owner"
+ },
+ {
+  "id": 5137,
+  "origin": "renderer.js",
+  "text": "Force"
+ },
+ {
+  "id": 5138,
+  "origin": "renderer.js",
+  "text": "No matching processes."
+ },
+ {
+  "id": 5139,
+  "origin": "renderer.js",
+  "text": "Added by your system or an installed package"
+ },
+ {
+  "id": 5140,
+  "origin": "renderer.js",
+  "text": "Added by you or an app"
+ },
+ {
+  "id": 5141,
+  "origin": "renderer.js",
+  "text": "Starts when you sign in"
+ },
+ {
+  "id": 5142,
+  "origin": "renderer.js",
+  "text": "Does not start"
+ },
+ {
+  "id": 5143,
+  "origin": "renderer.js",
+  "text": "Nothing starts automatically when you sign in, apart from your desktop itself."
+ },
+ {
+  "id": 5144,
+  "origin": "renderer.js",
+  "text": "Services could not be read."
+ },
+ {
+  "id": 5145,
+  "origin": "renderer.js",
+  "text": "running now"
+ },
+ {
+  "id": 5146,
+  "origin": "renderer.js",
+  "text": "not running"
+ },
+ {
+  "id": 5150,
+  "origin": "renderer.js",
+  "text": "None of the optional services OpenCrate knows about are installed here."
+ },
+ {
+  "id": 5151,
+  "origin": "renderer.js",
+  "text": "No repairs are available for this system."
+ },
+ {
+  "id": 5152,
+  "origin": "renderer.js",
+  "text": "Six tune-up sections"
+ },
+ {
+  "id": 5153,
+  "origin": "renderer.js",
+  "text": "System monitor, Clean up & free space, Optional settings, Customize preferences, Startup & services, and Repair & maintenance each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone."
+ },
+ {
+  "id": 5154,
+  "origin": "renderer.js",
+  "text": "Resume"
+ },
+ {
+  "id": 5155,
+  "origin": "renderer.js",
+  "text": "System specs are still loading."
+ },
+ {
+  "id": 5156,
+  "origin": "renderer.js",
+  "text": "System specs copied. Paste them into a forum post or bug report."
+ },
+ {
+  "id": 5157,
+  "origin": "renderer.js",
+  "text": "Force {0} to quit? Unsaved work in it will be lost."
+ },
+ {
+  "id": 5158,
+  "origin": "renderer.js",
+  "text": "Running…"
+ },
+ {
+  "id": 5160,
+  "origin": "linux-backend.js",
+  "text": "swapoff /dev/zram0 2>/dev/null; systemctl stop systemd-zram-setup@zram0.service 2>/dev/null; grep -q '^# OpenCrate' /etc/systemd/zram-generator.conf 2>/dev/null && rm -f /etc/systemd/zram-generator.conf; systemctl daemon-reload; true"
+ },
+ {
+  "id": 5161,
+  "origin": "linux-backend.js",
+  "text": "{0}\n{1}\nsystemctl daemon-reload && systemctl restart systemd-zram-setup@zram0.service"
+ },
+ {
+  "id": 5162,
+  "origin": "linux-backend.js",
+  "text": "systemctl disable --now opencrate-charge-limit.service 2>/dev/null; rm -f /etc/systemd/system/opencrate-charge-limit.service; systemctl daemon-reload; {0}"
+ },
+ {
+  "id": 5163,
+  "origin": "linux-backend.js",
+  "text": "rm -f /etc/systemd/system.conf.d/50-opencrate-timeout.conf && systemctl daemon-reload"
+ },
+ {
+  "id": 5164,
+  "origin": "linux-backend.js",
+  "text": "rm -f /etc/sysctl.d/99-opencrate-inotify.conf && sysctl --system >/dev/null"
+ },
+ {
+  "id": 5165,
+  "origin": "linux-backend.js",
+  "text": "dpkg --add-architecture i386 && apt-get update"
+ },
+ {
+  "id": 5166,
+  "origin": "linux-backend.js",
+  "text": "Flatpak apps will update once a day."
+ },
+ {
+  "id": 5167,
+  "origin": "linux-backend.js",
+  "text": "Folders before files"
+ },
+ {
+  "id": 5168,
+  "origin": "linux-backend.js",
+  "text": "List folders above files in Files and file dialogs."
+ },
+ {
+  "id": 5169,
+  "origin": "linux-backend.js",
+  "text": "Larger text"
+ },
+ {
+  "id": 5170,
+  "origin": "linux-backend.js",
+  "text": "Makes all text 25% bigger, for high-resolution screens or easier reading."
+ },
+ {
+  "id": 5171,
+  "origin": "linux-backend.js",
+  "text": "Allow volume above 100%"
+ },
+ {
+  "id": 5172,
+  "origin": "linux-backend.js",
+  "text": "Lets the volume slider go past 100% for quiet laptop speakers. Very loud levels can distort."
+ },
+ {
+  "id": 5173,
+  "origin": "linux-backend.js",
+  "text": "Dynamic workspaces"
+ },
+ {
+  "id": 5174,
+  "origin": "linux-backend.js",
+  "text": "Add and remove workspaces automatically as you need them."
+ },
+ {
+  "id": 5175,
+  "origin": "linux-backend.js",
+  "text": "Workspaces on the main display only"
+ },
+ {
+  "id": 5176,
+  "origin": "linux-backend.js",
+  "text": "With several monitors, only the main one switches workspaces; the others stay put."
+ },
+ {
+  "id": 5177,
+  "origin": "linux-backend.js",
+  "text": "Sleep automatically when plugged in"
+ },
+ {
+  "id": 5178,
+  "origin": "linux-backend.js",
+  "text": "Put the PC to sleep after a while without use, even when on mains power."
+ },
+ {
+  "id": 5179,
+  "origin": "linux-backend.js",
+  "text": "Notifications on the lock screen"
+ },
+ {
+  "id": 5180,
+  "origin": "linux-backend.js",
+  "text": "Show notification banners while the screen is locked. Turn off for privacy."
+ },
+ {
+  "id": 5181,
+  "origin": "linux-backend.js",
+  "text": "Week numbers in the calendar"
+ },
+ {
+  "id": 5182,
+  "origin": "linux-backend.js",
+  "text": "Show ISO week numbers in the top-bar calendar."
+ },
+ {
+  "id": 5183,
+  "origin": "linux-backend.js",
+  "text": "Always show the dock"
+ },
+ {
+  "id": 5184,
+  "origin": "linux-backend.js",
+  "text": "Keep the Ubuntu dock visible. Off hides it until you move the pointer to the edge."
+ },
+ {
+  "id": 5185,
+  "origin": "linux-backend.js",
+  "text": "Dock fills the screen edge"
+ },
+ {
+  "id": 5186,
+  "origin": "linux-backend.js",
+  "text": "Stretch the dock along the whole edge, like a panel. Off makes it a floating dock."
+ },
+ {
+  "id": 5187,
+  "origin": "linux-backend.js",
+  "text": "Click a dock icon to minimize"
+ },
+ {
+  "id": 5188,
+  "origin": "linux-backend.js",
+  "text": "Clicking the icon of the focused app minimizes it, like on Windows."
+ },
+ {
+  "id": 5189,
+  "origin": "linux-backend.js",
+  "text": "Trash in the dock"
+ },
+ {
+  "id": 5190,
+  "origin": "linux-backend.js",
+  "text": "Show the Trash at the end of the dock."
+ },
+ {
+  "id": 5191,
+  "origin": "linux-backend.js",
+  "text": "Drives in the dock"
+ },
+ {
+  "id": 5192,
+  "origin": "linux-backend.js",
+  "text": "Show USB drives and other mounted volumes in the dock."
+ },
+ {
+  "id": 5193,
+  "origin": "linux-backend.js",
+  "text": "Home folder on the desktop"
+ },
+ {
+  "id": 5194,
+  "origin": "linux-backend.js",
+  "text": "Show your Home folder as a desktop icon (Ubuntu desktop icons)."
+ },
+ {
+  "id": 5195,
+  "origin": "linux-backend.js",
+  "text": "Trash on the desktop"
+ },
+ {
+  "id": 5196,
+  "origin": "linux-backend.js",
+  "text": "Show the Trash as a desktop icon (Ubuntu desktop icons)."
+ },
+ {
+  "id": 5197,
+  "origin": "linux-backend.js",
+  "text": "Prefer the dark style in Cinnamon and apps that follow it."
+ },
+ {
+  "id": 5198,
+  "origin": "linux-backend.js",
+  "text": "Add seconds to the panel clock."
+ },
+ {
+  "id": 5199,
+  "origin": "linux-backend.js",
+  "text": "Show the date in the clock"
+ },
+ {
+  "id": 5200,
+  "origin": "linux-backend.js",
+  "text": "Show the date next to the time in the panel."
+ },
+ {
+  "id": 5201,
+  "origin": "linux-backend.js",
+  "text": "Show files and folders whose names start with a dot in Nemo."
+ },
+ {
+  "id": 5202,
+  "origin": "linux-backend.js",
+  "text": "Show your Home folder as a desktop icon."
+ },
+ {
+  "id": 5203,
+  "origin": "linux-backend.js",
+  "text": "Computer on the desktop"
+ },
+ {
+  "id": 5204,
+  "origin": "linux-backend.js",
+  "text": "Show the Computer icon on the desktop."
+ },
+ {
+  "id": 5205,
+  "origin": "linux-backend.js",
+  "text": "Show the Trash as a desktop icon."
+ },
+ {
+  "id": 5206,
+  "origin": "linux-backend.js",
+  "text": "File search indexing (Baloo)"
+ },
+ {
+  "id": 5207,
+  "origin": "linux-backend.js",
+  "text": "Indexes your files so search finds them by content. Off saves CPU and disk activity."
+ },
+ {
+  "id": 5208,
+  "origin": "linux-backend.js",
+  "text": "Basic Settings"
+ },
+ {
+  "id": 5209,
+  "origin": "linux-backend.js",
+  "text": "Blur behind panels and menus"
+ },
+ {
+  "id": 5210,
+  "origin": "linux-backend.js",
+  "text": "The frosted-glass effect. Off is lighter on older graphics."
+ },
+ {
+  "id": 5211,
+  "origin": "linux-backend.js",
+  "text": "Wobbly windows"
+ },
+ {
+  "id": 5212,
+  "origin": "linux-backend.js",
+  "text": "Windows wobble like jelly while you drag them. Just for fun."
+ },
+ {
+  "id": 5213,
+  "origin": "linux-backend.js",
+  "text": "Lock the screen automatically"
+ },
+ {
+  "id": 5214,
+  "origin": "linux-backend.js",
+  "text": "Lock the screen after a few minutes without use."
+ },
+ {
+  "id": 5215,
+  "origin": "linux-backend.js",
+  "text": "Lock after waking from sleep"
+ },
+ {
+  "id": 5216,
+  "origin": "linux-backend.js",
+  "text": "Ask for your password when the PC wakes up."
+ },
+ {
+  "id": 5217,
+  "origin": "linux-backend.js",
+  "text": "Live preference switches are available for GNOME, KDE Plasma and Cinnamon. Your desktop is {0}{1}; use its own Settings app instead."
+ },
+ {
+  "id": 5218,
+  "origin": "linux-system.js",
+  "text": "Virtual (virtio)"
+ },
+ {
+  "id": 5219,
+  "origin": "linux-system.js",
+  "text": "Virtual (QEMU)"
+ },
+ {
+  "id": 5220,
+  "origin": "linux-system.js",
+  "text": "Unknown processor"
+ },
+ {
+  "id": 5221,
+  "origin": "linux-system.js",
+  "text": "NVMe SSD"
+ },
+ {
+  "id": 5222,
+  "origin": "linux-system.js",
+  "text": "Hard disk"
+ },
+ {
+  "id": 5223,
+  "origin": "linux-system.js",
+  "text": "other user"
+ },
+ {
+  "id": 5224,
+  "origin": "linux-system.js",
+  "text": "Owned by the system or another user."
+ },
+ {
+  "id": 5225,
+  "origin": "linux-system.js",
+  "text": "This is part of OpenCrate."
+ },
+ {
+  "id": 5226,
+  "origin": "linux-system.js",
+  "text": "Ending this would close or break your desktop session."
+ },
+ {
+  "id": 5227,
+  "origin": "linux-system.js",
+  "text": "Unknown process."
+ },
+ {
+  "id": 5228,
+  "origin": "linux-system.js",
+  "text": "That process has already ended."
+ },
+ {
+  "id": 5229,
+  "origin": "linux-system.js",
+  "text": "OpenCrate only ends your own programs. System processes are managed by the system."
+ },
+ {
+  "id": 5230,
+  "origin": "linux-system.js",
+  "text": "The process list changed. Refresh and try again."
+ },
+ {
+  "id": 5231,
+  "origin": "linux-system.js",
+  "text": "{0} was forced to quit."
+ },
+ {
+  "id": 5232,
+  "origin": "linux-system.js",
+  "text": "{0} was asked to quit."
+ },
+ {
+  "id": 5233,
+  "origin": "linux-system.js",
+  "text": "Unknown startup entry."
+ },
+ {
+  "id": 5234,
+  "origin": "linux-system.js",
+  "text": "{0} will start when you sign in."
+ },
+ {
+  "id": 5235,
+  "origin": "linux-system.js",
+  "text": "{0} will no longer start when you sign in."
+ },
+ {
+  "id": 5236,
+  "origin": "linux-system.js",
+  "text": "Only startup entries you or your apps added can be removed. Turn system entries off instead."
+ },
+ {
+  "id": 5237,
+  "origin": "linux-system.js",
+  "text": "{0} was moved to the Trash."
+ },
+ {
+  "id": 5238,
+  "origin": "linux-system.js",
+  "text": "Lets you use Bluetooth headphones, mice, keyboards and controllers."
+ },
+ {
+  "id": 5239,
+  "origin": "linux-system.js",
+  "text": "Turn off if this PC has no Bluetooth devices."
+ },
+ {
+  "id": 5240,
+  "origin": "linux-system.js",
+  "text": "Printing (CUPS)"
+ },
+ {
+  "id": 5241,
+  "origin": "linux-system.js",
+  "text": "Prints to local and network printers."
+ },
+ {
+  "id": 5242,
+  "origin": "linux-system.js",
+  "text": "Turn off if you never print from this PC."
+ },
+ {
+  "id": 5243,
+  "origin": "linux-system.js",
+  "text": "Automatic network printer discovery"
+ },
+ {
+  "id": 5244,
+  "origin": "linux-system.js",
+  "text": "Finds shared printers on your network and adds them automatically."
+ },
+ {
+  "id": 5245,
+  "origin": "linux-system.js",
+  "text": "Turn off if you add printers yourself or never print."
+ },
+ {
+  "id": 5246,
+  "origin": "linux-system.js",
+  "text": "Local network discovery (Avahi)"
+ },
+ {
+  "id": 5247,
+  "origin": "linux-system.js",
+  "text": "Finds printers, file shares and other devices on your home network (.local names)."
+ },
+ {
+  "id": 5248,
+  "origin": "linux-system.js",
+  "text": "Turn off on networks you do not trust if you do not need device discovery."
+ },
+ {
+  "id": 5249,
+  "origin": "linux-system.js",
+  "text": "Mobile broadband modems"
+ },
+ {
+  "id": 5250,
+  "origin": "linux-system.js",
+  "text": "Manages 4G/5G modems and SIM cards."
+ },
+ {
+  "id": 5251,
+  "origin": "linux-system.js",
+  "text": "Turn off if this PC has no mobile broadband modem."
+ },
+ {
+  "id": 5252,
+  "origin": "linux-system.js",
+  "text": "Wait for the network at boot"
+ },
+ {
+  "id": 5253,
+  "origin": "linux-system.js",
+  "text": "Delays startup until the network is connected, for services that need it."
+ },
+ {
+  "id": 5254,
+  "origin": "linux-system.js",
+  "text": "Turning it off usually makes boot several seconds faster on desktops."
+ },
+ {
+  "id": 5255,
+  "origin": "linux-system.js",
+  "text": "Remote login server (SSH)"
+ },
+ {
+  "id": 5256,
+  "origin": "linux-system.js",
+  "text": "Lets other computers log in to this one over the network."
+ },
+ {
+  "id": 5257,
+  "origin": "linux-system.js",
+  "text": "Turn off unless you connect to this PC remotely."
+ },
+ {
+  "id": 5258,
+  "origin": "linux-system.js",
+  "text": "Windows file sharing server (Samba)"
+ },
+ {
+  "id": 5259,
+  "origin": "linux-system.js",
+  "text": "Shares folders from this PC with other computers."
+ },
+ {
+  "id": 5260,
+  "origin": "linux-system.js",
+  "text": "Turn off if you do not share folders from this PC."
+ },
+ {
+  "id": 5261,
+  "origin": "linux-system.js",
+  "text": "Kernel crash reporting"
+ },
+ {
+  "id": 5262,
+  "origin": "linux-system.js",
+  "text": "Sends anonymous kernel crash reports (Ubuntu)."
+ },
+ {
+  "id": 5263,
+  "origin": "linux-system.js",
+  "text": "Safe to turn off."
+ },
+ {
+  "id": 5264,
+  "origin": "linux-system.js",
+  "text": "Ubuntu error reporting"
+ },
+ {
+  "id": 5265,
+  "origin": "linux-system.js",
+  "text": "Sends crash reports to Ubuntu."
+ },
+ {
+  "id": 5266,
+  "origin": "linux-system.js",
+  "text": "Runs containers in the background from the moment you boot."
+ },
+ {
+  "id": 5267,
+  "origin": "linux-system.js",
+  "text": "Virtual machines (libvirt)"
+ },
+ {
+  "id": 5268,
+  "origin": "linux-system.js",
+  "text": "Background service for virt-manager and GNOME Boxes system VMs."
+ },
+ {
+  "id": 5269,
+  "origin": "linux-system.js",
+  "text": "Turn off if you do not use virtual machines."
+ },
+ {
+  "id": 5270,
+  "origin": "linux-system.js",
+  "text": "TeamViewer background service"
+ },
+ {
+  "id": 5271,
+  "origin": "linux-system.js",
+  "text": "Lets TeamViewer accept remote connections even when the app is closed."
+ },
+ {
+  "id": 5272,
+  "origin": "linux-system.js",
+  "text": "Turn off unless you need unattended remote access."
+ },
+ {
+  "id": 5273,
+  "origin": "linux-system.js",
+  "text": "AnyDesk background service"
+ },
+ {
+  "id": 5274,
+  "origin": "linux-system.js",
+  "text": "Lets AnyDesk accept remote connections even when the app is closed."
+ },
+ {
+  "id": 5275,
+  "origin": "linux-system.js",
+  "text": "Apache web server"
+ },
+ {
+  "id": 5276,
+  "origin": "linux-system.js",
+  "text": "A web server, usually installed for development."
+ },
+ {
+  "id": 5277,
+  "origin": "linux-system.js",
+  "text": "Turn off when you are not developing websites."
+ },
+ {
+  "id": 5278,
+  "origin": "linux-system.js",
+  "text": "nginx web server"
+ },
+ {
+  "id": 5279,
+  "origin": "linux-system.js",
+  "text": "A database server, usually installed for development."
+ },
+ {
+  "id": 5280,
+  "origin": "linux-system.js",
+  "text": "Turn off when you are not using it."
+ },
+ {
+  "id": 5281,
+  "origin": "linux-system.js",
+  "text": "Plex Media Server"
+ },
+ {
+  "id": 5282,
+  "origin": "linux-system.js",
+  "text": "Streams your media library to other devices."
+ },
+ {
+  "id": 5283,
+  "origin": "linux-system.js",
+  "text": "Turn off if you do not stream from this PC."
+ },
+ {
+  "id": 5284,
+  "origin": "linux-system.js",
+  "text": "Jellyfin media server"
+ },
+ {
+  "id": 5285,
+  "origin": "linux-system.js",
+  "text": "File search indexing (GNOME)"
+ },
+ {
+  "id": 5286,
+  "origin": "linux-system.js",
+  "text": "Indexes your files so search in Files and Activities finds them by content."
+ },
+ {
+  "id": 5287,
+  "origin": "linux-system.js",
+  "text": "Turn off to save CPU and disk activity; file search then finds names only in open folders."
+ },
+ {
+  "id": 5288,
+  "origin": "linux-system.js",
+  "text": "This system does not use systemd, so OpenCrate cannot list services."
+ },
+ {
+  "id": 5289,
+  "origin": "linux-system.js",
+  "text": "OpenCrate only changes the services it lists."
+ },
+ {
+  "id": 5290,
+  "origin": "linux-system.js",
+  "text": "systemctl unmask {0} 2>/dev/null; systemctl enable --now {1}"
+ },
+ {
+  "id": 5291,
+  "origin": "linux-system.js",
+  "text": "systemctl disable --now {0}"
+ },
+ {
+  "id": 5292,
+  "origin": "linux-system.js",
+  "text": "on, and starts at boot"
+ },
+ {
+  "id": 5293,
+  "origin": "linux-system.js",
+  "text": "stopped, and no longer starts at boot"
+ },
+ {
+  "id": 5294,
+  "origin": "linux-system.js",
+  "text": "Could not change {0}. {1}"
+ },
+ {
+  "id": 5295,
+  "origin": "linux-system.js",
+  "text": "Finish interrupted installs and fix broken packages"
+ },
+ {
+  "id": 5296,
+  "origin": "linux-system.js",
+  "text": "Refresh software sources"
+ },
+ {
+  "id": 5297,
+  "origin": "linux-system.js",
+  "text": "apt-get update"
+ },
+ {
+  "id": 5298,
+  "origin": "linux-system.js",
+  "text": "Repair the package database"
+ },
+ {
+  "id": 5299,
+  "origin": "linux-system.js",
+  "text": "Rebuilds the RPM database and refreshes dnf metadata. Use it when dnf reports a corrupted database or stale metadata."
+ },
+ {
+  "id": 5300,
+  "origin": "linux-system.js",
+  "text": "rpm --rebuilddb && dnf clean metadata && dnf makecache"
+ },
+ {
+  "id": 5301,
+  "origin": "linux-system.js",
+  "text": "Re-sync packages with Fedora"
+ },
+ {
+  "id": 5302,
+  "origin": "linux-system.js",
+  "text": "Brings every package to the version Fedora currently ships (dnf distro-sync). The usual fix after a failed update or mixed repositories."
+ },
+ {
+  "id": 5303,
+  "origin": "linux-system.js",
+  "text": "dnf distro-sync -y"
+ },
+ {
+  "id": 5304,
+  "origin": "linux-system.js",
+  "text": "Fix signature and keyring errors"
+ },
+ {
+  "id": 5305,
+  "origin": "linux-system.js",
+  "text": "pacman -Sy --needed --noconfirm {0} && pacman -Su --noconfirm"
+ },
+ {
+  "id": 5306,
+  "origin": "linux-system.js",
+  "text": "manjaro-keyring archlinux-keyring"
+ },
+ {
+  "id": 5307,
+  "origin": "linux-system.js",
+  "text": "endeavouros-keyring archlinux-keyring"
+ },
+ {
+  "id": 5308,
+  "origin": "linux-system.js",
+  "text": "cachyos-keyring archlinux-keyring"
+ },
+ {
+  "id": 5309,
+  "origin": "linux-system.js",
+  "text": "Remove a stale pacman lock"
+ },
+ {
+  "id": 5310,
+  "origin": "linux-system.js",
+  "text": "Pick the fastest mirrors"
+ },
+ {
+  "id": 5311,
+  "origin": "linux-system.js",
+  "text": "Uses reflector to choose the 20 fastest up-to-date HTTPS mirrors. Your current list is backed up first."
+ },
+ {
+  "id": 5312,
+  "origin": "linux-system.js",
+  "text": "cp /etc/pacman.d/mirrorlist /etc/pacman.d/mirrorlist.opencrate-backup && reflector --latest 20 --protocol https --sort rate --save /etc/pacman.d/mirrorlist"
+ },
+ {
+  "id": 5313,
+  "origin": "linux-system.js",
+  "text": "Verify and fix package dependencies"
+ },
+ {
+  "id": 5314,
+  "origin": "linux-system.js",
+  "text": "Checks every installed package and installs anything missing (zypper verify)."
+ },
+ {
+  "id": 5315,
+  "origin": "linux-system.js",
+  "text": "zypper --non-interactive refresh && zypper --non-interactive verify"
+ },
+ {
+  "id": 5316,
+  "origin": "linux-system.js",
+  "text": "Repair Flatpak apps"
+ },
+ {
+  "id": 5317,
+  "origin": "linux-system.js",
+  "text": "Checks every Flatpak app and runtime for missing or damaged files and fixes them (flatpak repair). Use it when a Flatpak app will not start."
+ },
+ {
+  "id": 5318,
+  "origin": "linux-system.js",
+  "text": "flatpak repair --system"
+ },
+ {
+  "id": 5319,
+  "origin": "linux-system.js",
+  "text": "Refresh the app menu"
+ },
+ {
+  "id": 5320,
+  "origin": "linux-system.js",
+  "text": "Rebuilds the list of apps and their icons. Use it when a newly installed app does not appear in your menu."
+ },
+ {
+  "id": 5321,
+  "origin": "linux-system.js",
+  "text": "Rebuild the font cache"
+ },
+ {
+  "id": 5322,
+  "origin": "linux-system.js",
+  "text": "Fixes fonts that do not show up or look wrong after installing them (fc-cache)."
+ },
+ {
+  "id": 5323,
+  "origin": "linux-system.js",
+  "text": "Restart the sound system"
+ },
+ {
+  "id": 5324,
+  "origin": "linux-system.js",
+  "text": "Restarts PipeWire and WirePlumber. The quickest fix for no sound, a missing headset or crackling audio — without signing out."
+ },
+ {
+  "id": 5325,
+  "origin": "linux-system.js",
+  "text": "Restart networking"
+ },
+ {
+  "id": 5326,
+  "origin": "linux-system.js",
+  "text": "Turns networking off and on again (nmcli). Fixes a stuck Wi-Fi or wired connection. You will be offline for a few seconds."
+ },
+ {
+  "id": 5327,
+  "origin": "linux-system.js",
+  "text": "Check for firmware updates"
+ },
+ {
+  "id": 5328,
+  "origin": "linux-system.js",
+  "text": "Asks the Linux Vendor Firmware Service for BIOS, SSD, dock and peripheral updates (fwupdmgr). Nothing is installed; install updates from GNOME Firmware, Software or Discover."
+ },
+ {
+  "id": 5329,
+  "origin": "linux-system.js",
+  "text": "Restart the Plasma desktop"
+ },
+ {
+  "id": 5330,
+  "origin": "linux-system.js",
+  "text": "Restarts the panel and desktop (plasmashell) without closing your apps. Fixes a frozen panel or widgets."
+ },
+ {
+  "id": 5331,
+  "origin": "linux-system.js",
+  "text": "Restart the Cinnamon desktop"
+ },
+ {
+  "id": 5332,
+  "origin": "linux-system.js",
+  "text": "Reloads Cinnamon without closing your apps. Fixes a frozen panel or applets."
+ },
+ {
+  "id": 5333,
+  "origin": "linux-system.js",
+  "text": "This repair is not available on this system."
+ },
+ {
+  "id": 5334,
+  "origin": "linux-system.js",
+  "text": "{0}: did not finish. {1}"
+ },
+ {
+  "id": 5335,
+  "origin": "catalog",
+  "text": "Linux essentials"
+ },
+ {
+  "id": 5336,
+  "origin": "catalog",
+  "text": "Use compressed RAM as swap (zram)"
+ },
+ {
+  "id": 5337,
+  "origin": "catalog",
+  "text": "Sets up zram, a compressed swap area in memory, sized to half your RAM (up to 8 GB). The PC slows down far less when memory runs low, and SSDs get fewer writes. Fedora already does this by default."
+ },
+ {
+  "id": 5338,
+  "origin": "catalog",
+  "text": "Limit battery charge to 80%"
+ },
+ {
+  "id": 5339,
+  "origin": "catalog",
+  "text": "Stops charging at 80% so the battery lasts more years when the laptop is mostly plugged in. Only shown when your laptop supports it (many ThinkPad, ASUS, Dell, Framework, Huawei and LG models). Undo to charge to 100% again."
+ },
+ {
+  "id": 5340,
+  "origin": "catalog",
+  "text": "Battery"
+ },
+ {
+  "id": 5341,
+  "origin": "catalog",
+  "text": "Update Flatpak apps automatically"
+ },
+ {
+  "id": 5342,
+  "origin": "catalog",
+  "text": "Adds a daily background job for your account that updates the Flatpak apps you installed (flatpak update). Runs quietly and catches up if the PC was off. No password needed."
+ },
+ {
+  "id": 5343,
+  "origin": "catalog",
+  "text": "Empty old Trash and temporary files automatically"
+ },
+ {
+  "id": 5344,
+  "origin": "catalog",
+  "text": "Lets GNOME delete files that have been in the Trash or in temporary folders for more than 30 days."
+ },
+ {
+  "id": 5345,
+  "origin": "catalog",
+  "text": "Faster shutdown and restart"
+ },
+ {
+  "id": 5346,
+  "origin": "catalog",
+  "text": "Waits at most 15 seconds (instead of up to 90) for a stuck service before shutting down. Takes effect after the next restart."
+ },
+ {
+  "id": 5347,
+  "origin": "catalog",
+  "text": "More file watchers for developers and sync apps"
+ },
+ {
+  "id": 5348,
+  "origin": "catalog",
+  "text": "Raises the number of files apps can watch for changes (fs.inotify.max_user_watches to 524288). Fixes \"too many open files\" or missed changes in VS Code, IDEs, Syncthing and Dropbox on large folders."
+ },
+ {
+  "id": 5349,
+  "origin": "catalog",
+  "text": "Enable 32-bit (multilib) packages"
+ },
+ {
+  "id": 5350,
+  "origin": "catalog",
+  "text": "Turns on the multilib repository that Steam, Wine and many games need, then updates the system so it can be used. Most Arch-based distributions besides plain Arch already enable it."
+ },
+ {
+  "id": 5351,
+  "origin": "catalog",
+  "text": "Gaming"
+ },
+ {
+  "id": 5352,
+  "origin": "catalog",
+  "text": "Enable 32-bit packages for Steam and Wine"
+ },
+ {
+  "id": 5353,
+  "origin": "catalog",
+  "text": "Adds the i386 architecture (dpkg --add-architecture i386) and refreshes package lists. Needed for the distribution packages of Steam and 32-bit Wine."
+ },
+ {
+  "id": 5354,
+  "origin": "renderer.js",
+  "text": "Charging"
+ },
+ {
+  "id": 5355,
+  "origin": "renderer.js",
+  "text": "Discharging"
+ },
+ {
+  "id": 5356,
+  "origin": "renderer.js",
+  "text": "Full"
+ },
+ {
+  "id": 5357,
+  "origin": "renderer.js",
+  "text": "Not charging"
+ },
+ {
+  "id": 5358,
+  "origin": "renderer.js",
+  "text": "Packages"
+ },
+ {
+  "id": 5359,
+  "origin": "renderer.js",
+  "text": "Fan"
+ },
+ {
+  "id": 5360,
+  "origin": "renderer.js",
+  "text": "up to {0} GHz"
+ },
+ {
+  "id": 5361,
+  "origin": "renderer.js",
+  "text": "no swap"
+ },
+ {
+  "id": 5362,
+  "origin": "renderer.js",
+  "text": "Graphics {0}"
+ },
+ {
+  "id": 5363,
+  "origin": "renderer.js",
+  "text": "starts at boot"
+ },
+ {
+  "id": 5364,
+  "origin": "renderer.js",
+  "text": "turned off"
+ },
+ {
+  "id": 5365,
+  "origin": "renderer.js",
+  "text": "does not start at boot"
+ },
+ {
+  "id": 5366,
+  "origin": "renderer.js",
+  "text": "Supported"
+ },
+ {
+  "id": 5367,
+  "origin": "renderer.js",
+  "text": "{0} cores"
+ },
+ {
+  "id": 5368,
+  "origin": "renderer.js",
+  "text": "{0} threads"
+ },
+ {
+  "id": 5369,
+  "origin": "renderer.js",
+  "text": "swap {0}"
+ },
+ {
+  "id": 5370,
+  "origin": "renderer.js",
+  "text": "driver {0}"
+ },
+ {
+  "id": 5371,
+  "origin": "renderer.js",
+  "text": "removable"
+ },
+ {
+  "id": 5372,
+  "origin": "renderer.js",
+  "text": "health {0}%"
+ },
+ {
+  "id": 5373,
+  "origin": "renderer.js",
+  "text": "{0} cycles"
+ },
+ {
+  "id": 5374,
+  "origin": "linux-system.js",
+  "text": "Turn off to save memory; start it yourself with “sudo systemctl start docker” when you need it."
+ },
+ {
+  "id": 5375,
+  "origin": "linux-system.js",
+  "text": "Use this when apt says “dpkg was interrupted” or reports unmet dependencies. Runs dpkg --configure -a and apt-get --fix-broken install."
+ },
+ {
+  "id": 5376,
+  "origin": "linux-system.js",
+  "text": "Downloads the latest package lists (apt-get update). Fixes “package not found” right after installing the system or adding a source."
+ },
+ {
+  "id": 5377,
+  "origin": "linux-system.js",
+  "text": "Updates the Arch keyring first and then the whole system (pacman -Sy archlinux-keyring, then -Su). The standard fix for “invalid or corrupted package (PGP signature)”."
+ },
+ {
+  "id": 5378,
+  "origin": "linux-system.js",
+  "text": "Fixes “unable to lock database” after a crash. The lock is only removed when no pacman is running."
+ },
+ {
+  "id": 5379,
+  "origin": "index.html",
+  "text": "OpenCrate 1.6.1"
+ },
+ {
+  "id": 5380,
+  "origin": "index.html",
+  "text": "Watch your PC live, clean up disk space, apply individual Windows tweaks and optional app removals, switch everyday preferences, manage startup apps and services, and run one-click repairs. Nothing changes until you choose it."
+ },
+ {
+  "id": 5381,
+  "origin": "index.html",
+  "text": "Live processor, memory, graphics, network and disk activity plus temperatures, read from Windows performance data. It refreshes every two seconds while this tab is open and stops when you leave it."
+ },
+ {
+  "id": 5382,
+  "origin": "index.html",
+  "text": "Programs that start automatically when you sign in — the same list as Task Manager, and changes here show up there too. Entries for all users ask for administrator approval. Fewer startup apps means a faster, lighter sign-in."
+ },
+ {
+  "id": 5383,
+  "origin": "index.html",
+  "text": "Optional services that many people never use. Turning one off stops it now and stops it from starting again, and asks for administrator approval once. Turning it back on restores how it started before. Windows Update, Defender, the firewall, networking, sound and sign-in are never listed."
+ },
+ {
+  "id": 5384,
+  "origin": "index.html",
+  "text": "The standard, documented fix for common Windows problems, one click each. Fixes marked"
+ },
+ {
+  "id": 5385,
+  "origin": "index.html",
+  "text": "ask for administrator approval once. Some take several minutes."
+ },
+ {
+  "id": 5386,
+  "origin": "renderer.js",
+  "text": "Use Windows Settings to change or remove this app."
+ },
+ {
+  "id": 5387,
+  "origin": "renderer.js",
+  "text": "page file {0}"
+ },
+ {
+  "id": 5388,
+  "origin": "renderer.js",
+  "text": "Page file {0} / {1}"
+ },
+ {
+  "id": 5389,
+  "origin": "renderer.js",
+  "text": "Windows shares no temperature sensors on this PC."
+ },
+ {
+  "id": 5390,
+  "origin": "renderer.js",
+  "text": "Version"
+ },
+ {
+  "id": 5391,
+  "origin": "renderer.js",
+  "text": "OS: {0} (version {1}, {2})"
+ },
+ {
+  "id": 5392,
+  "origin": "renderer.js",
+  "text": "For all users of this PC"
+ },
+ {
+  "id": 5393,
+  "origin": "renderer.js",
+  "text": "Just for you"
+ },
+ {
+  "id": 5394,
+  "origin": "renderer.js",
+  "text": "Manual"
+ },
+ {
+  "id": 5395,
+  "origin": "renderer.js",
+  "text": "starts when needed"
+ },
+ {
+  "id": 5396,
+  "origin": "renderer.js",
+  "text": "Disabled"
+ },
+ {
+  "id": 5397,
+  "origin": "renderer.js",
+  "text": "System monitor, Clean up & free space, Optional settings & apps, Customize preferences, Startup & services, and Repair & maintenance each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone."
+ },
+ {
+  "id": 5398,
+  "origin": "main.js",
+  "text": "OpenCrate/1.6.1 (verified qBittorrent package download)"
+ },
+ {
+  "id": 5399,
+  "origin": "main.js",
+  "text": "OpenCrate/1.6.1 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 5400,
+  "origin": "main.js",
+  "text": "This section is not available on this system."
+ },
+ {
+  "id": 5401,
+  "origin": "windows-system.js",
+  "text": "Zone {0}"
+ },
+ {
+  "id": 5402,
+  "origin": "windows-system.js",
+  "text": "GPU {0}"
+ },
+ {
+  "id": 5403,
+  "origin": "windows-system.js",
+  "text": "Disk {0}"
+ },
+ {
+  "id": 5404,
+  "origin": "windows-system.js",
+  "text": "USB drive"
+ },
+ {
+  "id": 5405,
+  "origin": "windows-system.js",
+  "text": "memory compression"
+ },
+ {
+  "id": 5406,
+  "origin": "windows-system.js",
+  "text": "secure system"
+ },
+ {
+  "id": 5407,
+  "origin": "windows-system.js",
+  "text": "Ending this would close or break part of Windows."
+ },
+ {
+  "id": 5408,
+  "origin": "windows-system.js",
+  "text": "OpenCrate only ends your own programs. System processes are managed by Windows."
+ },
+ {
+  "id": 5409,
+  "origin": "windows-system.js",
+  "text": "{0} could not be stopped. It may belong to another user or be protected."
+ },
+ {
+  "id": 5410,
+  "origin": "windows-system.js",
+  "text": "{0} did not accept the request to close. Use Force if it is not responding."
+ },
+ {
+  "id": 5411,
+  "origin": "windows-system.js",
+  "text": "Only shortcuts in your own Startup folder can be removed. Turn other entries off instead."
+ },
+ {
+  "id": 5412,
+  "origin": "windows-system.js",
+  "text": "Start Menu"
+ },
+ {
+  "id": 5413,
+  "origin": "windows-system.js",
+  "text": "That shortcut is not in your Startup folder."
+ },
+ {
+  "id": 5414,
+  "origin": "windows-system.js",
+  "text": "{0} was moved to the Recycle Bin."
+ },
+ {
+  "id": 5415,
+  "origin": "windows-system.js",
+  "text": "Printing (Print Spooler)"
+ },
+ {
+  "id": 5416,
+  "origin": "windows-system.js",
+  "text": "Prints to local and network printers, and PDF printers."
+ },
+ {
+  "id": 5417,
+  "origin": "windows-system.js",
+  "text": "Sends and receives faxes with a fax modem."
+ },
+ {
+  "id": 5418,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off on almost every PC."
+ },
+ {
+  "id": 5419,
+  "origin": "windows-system.js",
+  "text": "Windows Search indexing"
+ },
+ {
+  "id": 5420,
+  "origin": "windows-system.js",
+  "text": "Indexes your files so Start and File Explorer search find them by content."
+ },
+ {
+  "id": 5421,
+  "origin": "windows-system.js",
+  "text": "Turn off to save disk activity on slower PCs; search still works, only more slowly."
+ },
+ {
+  "id": 5422,
+  "origin": "windows-system.js",
+  "text": "SysMain (app preloading)"
+ },
+ {
+  "id": 5423,
+  "origin": "windows-system.js",
+  "text": "Preloads apps you use often into memory so they open faster."
+ },
+ {
+  "id": 5424,
+  "origin": "windows-system.js",
+  "text": "Usually best left on. Some people turn it off on PCs with little memory or a slow hard disk."
+ },
+ {
+  "id": 5425,
+  "origin": "windows-system.js",
+  "text": "Connected User Experiences and Telemetry"
+ },
+ {
+  "id": 5426,
+  "origin": "windows-system.js",
+  "text": "Sends diagnostic and usage data to Microsoft."
+ },
+ {
+  "id": 5427,
+  "origin": "windows-system.js",
+  "text": "Turn off for privacy. Windows Update is not affected."
+ },
+ {
+  "id": 5428,
+  "origin": "windows-system.js",
+  "text": "Device management message routing"
+ },
+ {
+  "id": 5429,
+  "origin": "windows-system.js",
+  "text": "Routes device-management and diagnostic messages."
+ },
+ {
+  "id": 5430,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off on home PCs that are not managed by an organisation."
+ },
+ {
+  "id": 5431,
+  "origin": "windows-system.js",
+  "text": "Xbox Live services"
+ },
+ {
+  "id": 5432,
+  "origin": "windows-system.js",
+  "text": "Sign-in, cloud saves and multiplayer for Xbox and Game Pass PC games."
+ },
+ {
+  "id": 5433,
+  "origin": "windows-system.js",
+  "text": "Turn off if you never play Xbox or Game Pass games on this PC."
+ },
+ {
+  "id": 5434,
+  "origin": "windows-system.js",
+  "text": "Xbox accessories"
+ },
+ {
+  "id": 5435,
+  "origin": "windows-system.js",
+  "text": "Settings and firmware updates for Xbox controllers and accessories."
+ },
+ {
+  "id": 5436,
+  "origin": "windows-system.js",
+  "text": "Turn off if you do not use Xbox accessories. Controllers still work for playing."
+ },
+ {
+  "id": 5437,
+  "origin": "windows-system.js",
+  "text": "Downloaded maps manager"
+ },
+ {
+  "id": 5438,
+  "origin": "windows-system.js",
+  "text": "Keeps offline maps for the Maps app up to date."
+ },
+ {
+  "id": 5439,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off if you do not use offline maps."
+ },
+ {
+  "id": 5440,
+  "origin": "windows-system.js",
+  "text": "Tells apps where this PC is."
+ },
+ {
+  "id": 5441,
+  "origin": "windows-system.js",
+  "text": "Turn off for privacy if no app needs your location."
+ },
+ {
+  "id": 5442,
+  "origin": "windows-system.js",
+  "text": "Retail demo"
+ },
+ {
+  "id": 5443,
+  "origin": "windows-system.js",
+  "text": "Runs the shop-display demo mode."
+ },
+ {
+  "id": 5444,
+  "origin": "windows-system.js",
+  "text": "Phone service"
+ },
+ {
+  "id": 5445,
+  "origin": "windows-system.js",
+  "text": "Handles phone calls on devices that can make them."
+ },
+ {
+  "id": 5446,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off on PCs without telephony."
+ },
+ {
+  "id": 5447,
+  "origin": "windows-system.js",
+  "text": "Windows Media Player network sharing"
+ },
+ {
+  "id": 5448,
+  "origin": "windows-system.js",
+  "text": "Shares your media library with other devices on the network."
+ },
+ {
+  "id": 5449,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off if you do not share media."
+ },
+ {
+  "id": 5450,
+  "origin": "windows-system.js",
+  "text": "Windows Insider service"
+ },
+ {
+  "id": 5451,
+  "origin": "windows-system.js",
+  "text": "Needed only for Windows Insider preview builds."
+ },
+ {
+  "id": 5452,
+  "origin": "windows-system.js",
+  "text": "Safe to turn off if you are not a Windows Insider."
+ },
+ {
+  "id": 5453,
+  "origin": "windows-system.js",
+  "text": "Windows Biometric (Hello)"
+ },
+ {
+  "id": 5454,
+  "origin": "windows-system.js",
+  "text": "Fingerprint and face sign-in with Windows Hello."
+ },
+ {
+  "id": 5455,
+  "origin": "windows-system.js",
+  "text": "Leave on if you sign in with your face or a fingerprint."
+ },
+ {
+  "id": 5456,
+  "origin": "windows-system.js",
+  "text": "Remote Registry"
+ },
+ {
+  "id": 5457,
+  "origin": "windows-system.js",
+  "text": "Lets other computers change this PC's settings over the network."
+ },
+ {
+  "id": 5458,
+  "origin": "windows-system.js",
+  "text": "Keep it off unless your IT department needs it."
+ },
+ {
+  "id": 5459,
+  "origin": "windows-system.js",
+  "text": "Remote Desktop"
+ },
+ {
+  "id": 5460,
+  "origin": "windows-system.js",
+  "text": "Lets other computers connect to this one with Remote Desktop."
+ },
+ {
+  "id": 5461,
+  "origin": "windows-system.js",
+  "text": "Lets other computers log in to this one over SSH."
+ },
+ {
+  "id": 5462,
+  "origin": "windows-system.js",
+  "text": "Docker Desktop service"
+ },
+ {
+  "id": 5463,
+  "origin": "windows-system.js",
+  "text": "Background service for Docker Desktop."
+ },
+ {
+  "id": 5464,
+  "origin": "windows-system.js",
+  "text": "Turn off to save memory when you are not using Docker."
+ },
+ {
+  "id": 5465,
+  "origin": "windows-system.js",
+  "text": "VMware NAT Service"
+ },
+ {
+  "id": 5466,
+  "origin": "windows-system.js",
+  "text": "VMware Workstation services"
+ },
+ {
+  "id": 5467,
+  "origin": "windows-system.js",
+  "text": "Background services for VMware virtual machines."
+ },
+ {
+  "id": 5468,
+  "origin": "windows-system.js",
+  "text": "Turn off when you are not running virtual machines."
+ },
+ {
+  "id": 5469,
+  "origin": "windows-system.js",
+  "text": "Plex update service"
+ },
+ {
+  "id": 5470,
+  "origin": "windows-system.js",
+  "text": "Keeps Plex Media Server up to date in the background."
+ },
+ {
+  "id": 5471,
+  "origin": "windows-system.js",
+  "text": "Turn off if you update Plex yourself."
+ },
+ {
+  "id": 5472,
+  "origin": "windows-system.js",
+  "text": "Adobe Acrobat update service"
+ },
+ {
+  "id": 5473,
+  "origin": "windows-system.js",
+  "text": "Checks for Acrobat and Reader updates in the background."
+ },
+ {
+  "id": 5474,
+  "origin": "windows-system.js",
+  "text": "Acrobat can still update itself when it is open."
+ },
+ {
+  "id": 5475,
+  "origin": "windows-system.js",
+  "text": "on again"
+ },
+ {
+  "id": 5476,
+  "origin": "windows-system.js",
+  "text": "stopped, and no longer starts with Windows"
+ },
+ {
+  "id": 5477,
+  "origin": "windows-system.js",
+  "text": "System files"
+ },
+ {
+  "id": 5478,
+  "origin": "windows-system.js",
+  "text": "Check and repair Windows system files"
+ },
+ {
+  "id": 5479,
+  "origin": "windows-system.js",
+  "text": "Runs System File Checker (sfc /scannow), which replaces damaged or missing Windows files with good copies. Takes 5–15 minutes."
+ },
+ {
+  "id": 5480,
+  "origin": "windows-system.js",
+  "text": "Repair the Windows component store"
+ },
+ {
+  "id": 5481,
+  "origin": "windows-system.js",
+  "text": "Runs DISM /RestoreHealth, which downloads fresh copies of damaged components from Windows Update. Run it before System File Checker if that one cannot fix everything. Can take 10–30 minutes."
+ },
+ {
+  "id": 5482,
+  "origin": "windows-system.js",
+  "text": "Scan drive C: for errors"
+ },
+ {
+  "id": 5483,
+  "origin": "windows-system.js",
+  "text": "Checks the file system on drive C: while Windows keeps running (chkdsk /scan). Anything it cannot fix online is fixed at the next restart."
+ },
+ {
+  "id": 5484,
+  "origin": "windows-system.js",
+  "text": "Clear the DNS cache"
+ },
+ {
+  "id": 5485,
+  "origin": "windows-system.js",
+  "text": "Forgets cached website addresses (ipconfig /flushdns). Fixes sites that moved or will not load while others do."
+ },
+ {
+  "id": 5486,
+  "origin": "windows-system.js",
+  "text": "Reset the network stack"
+ },
+ {
+  "id": 5487,
+  "origin": "windows-system.js",
+  "text": "Sync the clock with the internet"
+ },
+ {
+  "id": 5488,
+  "origin": "windows-system.js",
+  "text": "Makes Windows fetch the correct time now (w32tm /resync). A wrong clock breaks secure websites and sign-ins."
+ },
+ {
+  "id": 5489,
+  "origin": "windows-system.js",
+  "text": "Restart Windows Explorer"
+ },
+ {
+  "id": 5490,
+  "origin": "windows-system.js",
+  "text": "Restarts the taskbar, Start menu and File Explorer without signing out. Fixes a frozen taskbar or missing tray icons."
+ },
+ {
+  "id": 5491,
+  "origin": "windows-system.js",
+  "text": "Refresh icons and thumbnails"
+ },
+ {
+  "id": 5492,
+  "origin": "windows-system.js",
+  "text": "Asks Windows to rebuild its icon cache (ie4uinit -show). Fixes blank or wrong icons."
+ },
+ {
+  "id": 5493,
+  "origin": "windows-system.js",
+  "text": "Restarts the Windows Audio services. The quickest fix for no sound or a missing headset without restarting the PC."
+ },
+ {
+  "id": 5494,
+  "origin": "windows-system.js",
+  "text": "Clear a stuck print queue"
+ },
+ {
+  "id": 5495,
+  "origin": "windows-system.js",
+  "text": "Stops the print spooler, deletes jobs that are stuck and starts it again."
+ },
+ {
+  "id": 5496,
+  "origin": "windows-system.js",
+  "text": "Repair WinGet sources"
+ },
+ {
+  "id": 5497,
+  "origin": "windows-system.js",
+  "text": "Reset the Microsoft Store cache"
+ },
+ {
+  "id": 5498,
+  "origin": "windows-system.js",
+  "text": "Clears the Microsoft Store cache (wsreset). Fixes Store downloads that are stuck. The Store opens when it is done."
+ },
+ {
+  "id": 5499,
+  "origin": "windows-system.js",
+  "text": "Exit code {0}."
+ },
+ {
+  "id": 5500,
+  "origin": "windows-system.js",
+  "text": "Turn off if you never print from this PC, including “Print to PDF”."
+ },
+ {
+  "id": 5501,
+  "origin": "windows-system.js",
+  "text": "Resets Winsock and TCP/IP settings to their defaults (netsh winsock reset, netsh int ip reset). Fixes many “connected, no internet” problems. Restart afterwards; VPN and proxy apps may need reconfiguring."
+ },
+ {
+  "id": 5502,
+  "origin": "windows-system.js",
+  "text": "Resets and refreshes WinGet's package sources (winget source reset, then update). Fixes “failed when searching source” and installs that cannot find packages."
  }
 ]

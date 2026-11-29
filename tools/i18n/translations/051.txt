@@ -1,0 +1,22 @@
+5045¦ΣΥΝΤΟΜΕΥΣΕΙΣ¦ACCESOS DIRECTOS
+5046¦Εμφάνιση του OpenCrate στο μενού εφαρμογών¦Mostrar OpenCrate en el menú de aplicaciones
+5047¦Σου επιτρέπει να βρίσκεις το OpenCrate με το πλήκτρο Super ή στη λίστα εφαρμογών σου.¦Te permite encontrar OpenCrate con la tecla Super o en tu lista de aplicaciones.
+5048¦Συντόμευση στην επιφάνεια εργασίας¦Acceso directo en el escritorio
+5049¦Βάζει ένα εικονίδιο του OpenCrate στην επιφάνεια εργασίας σου. Τα πακέτα Linux δεν προσθέτουν ποτέ μόνα τους εικονίδια στην επιφάνεια εργασίας, οπότε το OpenCrate προσθέτει ένα την πρώτη φορά που τρέχει.¦Pone un icono de OpenCrate en tu escritorio. Los paquetes de Linux nunca añaden iconos al escritorio por sí mismos, así que OpenCrate añade uno la primera vez que se ejecuta.
+5050¦Καρφίτσωμα στο dock¦Anclar al dock
+5051¦Κρατά το OpenCrate στο dock (αγαπημένα του GNOME) ώστε να είναι ένα κλικ μακριά.¦Mantiene OpenCrate en el dock (favoritos de GNOME) para tenerlo a un clic.
+5052¦Το πακέτο του OpenCrate (.deb ή .rpm) το προσθέτει για σένα. Αναζήτησε το OpenCrate με το πλήκτρο Super.¦Tu paquete de OpenCrate (.deb o .rpm) lo añade por ti. Busca OpenCrate con la tecla Super.
+5053¦Δεν βρέθηκε ο φάκελος της επιφάνειας εργασίας σου.¦No se encontró la carpeta de tu escritorio.
+5054¦Η επιφάνεια εργασίας σου δεν δείχνει εικονίδια από προεπιλογή (απλό GNOME), οπότε η συντόμευση αποθηκεύεται στον φάκελο Επιφάνεια εργασίας αλλά δεν εμφανίζεται. Χρησιμοποίησε το μενού εφαρμογών ή το dock.¦Tu escritorio no muestra iconos por defecto (GNOME estándar), así que el acceso directo se guarda en la carpeta Escritorio pero no se ve. Usa el menú de aplicaciones o el dock.
+5055¦Δεν λειτούργησε.¦No funcionó.
+5056¦Το πρόγραμμα εγκατάστασης των Windows διαχειρίζεται τις συντομεύσεις του OpenCrate.¦El instalador de Windows gestiona los accesos directos de OpenCrate.
+5057¦Το πακέτο του OpenCrate το προσθέτει ήδη στο μενού εφαρμογών.¦Tu paquete de OpenCrate ya lo añade al menú de aplicaciones.
+5058¦Το OpenCrate είναι στο μενού εφαρμογών σου. Αναζήτησέ το με το πλήκτρο Super.¦OpenCrate está en tu menú de aplicaciones. Búscalo con la tecla Super.
+5059¦Το OpenCrate αφαιρέθηκε από το μενού εφαρμογών σου.¦OpenCrate se quitó de tu menú de aplicaciones.
+5060¦Η συντόμευση στην επιφάνεια εργασίας αφαιρέθηκε.¦Se quitó el acceso directo del escritorio.
+5061¦Ο φάκελος της επιφάνειας εργασίας σου ({0}) δεν υπάρχει.¦La carpeta de tu escritorio ({0}) no existe.
+5062¦Προστέθηκε συντόμευση στην επιφάνεια εργασίας σου.¦Se añadió un acceso directo a tu escritorio.
+5063¦Το καρφίτσωμα στο dock είναι διαθέσιμο στο GNOME. Σε άλλες επιφάνειες εργασίας, κάνε δεξί κλικ στο OpenCrate στο μενού εφαρμογών ή στη γραμμή εργασιών για να το καρφιτσώσεις.¦Anclar al dock está disponible en GNOME. En otros escritorios, haz clic derecho en OpenCrate en el menú de aplicaciones o en la barra de tareas para anclarlo.
+5064¦Το OpenCrate καρφιτσώθηκε στο dock σου.¦OpenCrate se ancló a tu dock.
+5065¦Το OpenCrate ξεκαρφιτσώθηκε από το dock σου.¦OpenCrate se desancló de tu dock.
+5066¦Άγνωστη συντόμευση.¦Acceso directo desconocido.

@@ -672,7 +672,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.6.0 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.6.1 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -749,7 +749,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.6.0 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.6.1 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -1713,7 +1713,7 @@ handleIpc('app:repair', async () => {
   let manifest = null;
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); checks.push(repairCheck('Integrity manifest', true, 'SHA-256 manifest is present and readable.')); }
   catch (error) { checks.push(repairCheck('Integrity manifest', false, `Missing or unreadable: ${error.message}`)); }
-  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', 'catalog-linux.json', 'linux-backend.js', 'assets/opencrate.ico', 'assets/opencrate.png', 'assets/opencrate-64.png', 'assets/opencrate-tray.png', '../package.json'];
+  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', 'catalog-linux.json', 'linux-backend.js', 'linux-system.js', 'windows-system.js', 'assets/opencrate.ico', 'assets/opencrate.png', 'assets/opencrate-64.png', 'assets/opencrate-tray.png', '../package.json'];
   const manifestFormatOk = Boolean(manifest && manifest.algorithm === 'sha256' && manifest.version === app.getVersion() && manifest.files && typeof manifest.files === 'object');
   checks.push(repairCheck('Integrity manifest format', manifestFormatOk, manifestFormatOk ? `SHA-256 manifest for OpenCrate ${manifest.version}.` : 'Manifest version, algorithm or file map is invalid. Extract a fresh release ZIP.'));
   const checkedFiles = { ...(manifest?.files || {}) };
@@ -1734,7 +1734,7 @@ handleIpc('app:repair', async () => {
     }
     checks.push(repairCheck(`File · ${relative}`, ok, detail));
   }
-  for (const relative of ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'linux-backend.js', 'locales/el.js', 'locales/es.js']) {
+  for (const relative of ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'linux-backend.js', 'linux-system.js', 'windows-system.js', 'locales/el.js', 'locales/es.js']) {
     try { new vm.Script(fs.readFileSync(path.join(__dirname, relative), 'utf8'), { filename: relative }); checks.push(repairCheck(`JavaScript syntax · ${relative}`, true, 'Parsed successfully.')); }
     catch (error) { checks.push(repairCheck(`JavaScript syntax · ${relative}`, false, error.message)); }
   }
@@ -4098,6 +4098,7 @@ handleIpc('app:update-state', () => publicUpdateState());
 // In "download and install automatically" mode, a verified update that was not installed
 // with "Restart to update" is installed silently when OpenCrate is closed.
 app.on('will-quit', () => {
+  try { windowsToolsInstance?.stopSampler(); } catch { /* best effort */ }
   if (installingUpdateOnQuit) return;
   if (store.preferences.appUpdates !== 'auto') return;
   const pending = store.pendingAppUpdate;
@@ -5009,6 +5010,29 @@ function ultimateSchemes(schemes) {
   const known = new Set((store.preferences.ultimatePlanGuids || []).map((g) => String(g).toLowerCase()));
   return schemes.filter((s) => known.has(s.guid) || /ultimate performance/i.test(s.name));
 }
+// Linux only (the Windows installer creates its own shortcuts); the Linux backend replaces these handlers.
+handleIpc('shortcuts:get', async () => ({ ok: true, supported: false }));
+// System tools (system monitor, startup apps, services, repairs). Windows uses windows-system.js;
+// on Linux the Linux backend replaces these handlers with linux-system.js.
+let windowsToolsInstance = null;
+function windowsTools() {
+  if (process.platform !== 'win32') return null;
+  if (!windowsToolsInstance) {
+    windowsToolsInstance = require('./windows-system').createWindowsSystemTools({
+      runPowerShell, runOpenCrateScript, powershellLiteral, extractPowerShellJson, runProcess, shell, app,
+      getStore: () => store, saveStore, notifyRenderer
+    });
+  }
+  return windowsToolsInstance;
+}
+for (const channel of ['sysmon:specs', 'sysmon:sample', 'sysmon:processes', 'sysmon:end-process', 'sysmon:stop', 'startup:list', 'startup:set', 'startup:remove', 'services:list', 'services:set', 'repairs:list', 'repairs:run']) {
+  handleIpc(channel, async (event, payload) => {
+    const tools = windowsTools();
+    if (tools?.handlers[channel]) return tools.handlers[channel](event, payload);
+    return { ok: channel === 'sysmon:stop', supported: false, items: [], message: 'This section is not available on this system.' };
+  });
+}
+handleIpc('shortcuts:set', async () => ({ ok: false, message: 'The Windows installer manages OpenCrate\'s shortcuts.' }));
 handleIpc('system:get-power-plan', async () => {
   ensureWindows();
   const result = await runProcess('powercfg.exe', ['/list'], { timeout: 20000, maxOutput: 20000 });
@@ -5201,6 +5225,7 @@ app.whenReady().then(() => {
   loadStore();
   try { cleanupInstalledUpdate(); } catch { /* best effort */ }
   createWindow();
+  if (IS_LINUX) setTimeout(() => { linuxBackend().ensureShortcuts().catch(() => {}); }, 4000).unref?.();
   setTimeout(removeStaleTemporaryDownloads, 15000).unref?.();
   setTimeout(maybeRunAutoCleanup, 30000).unref?.();
   // Re-check hourly too, so a reminder also appears while OpenCrate keeps running in the background.

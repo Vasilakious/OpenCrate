@@ -72,6 +72,8 @@ for (const m of html.matchAll(/\bdata-linux-html="([^"]+)"/g)) for (const seg of
 fromCode(path.join(src, 'renderer.js'), true);
 fromCode(path.join(src, 'main.js'), false);
 fromCode(path.join(src, 'linux-backend.js'), false);
+fromCode(path.join(src, 'linux-system.js'), false);
+fromCode(path.join(src, 'windows-system.js'), false);
 // 3. Catalog content (product, publisher and resource names stay in their original form)
 for (const catalogFile of ['catalog.json', 'catalog-linux.json']) {
 const c = JSON.parse(fs.readFileSync(path.join(src, catalogFile), 'utf8'));
@@ -87,7 +89,7 @@ c.debloat.forEach((x) => pick(x, ['title', 'description', 'category', 'risk']));
 }
 add('BY {0}', 'renderer.js'); // card publisher line
 // Short template fragments the prose filter cannot recognise on its own.
-['Updating {0}…', '{0} h ago', 'Delete “{0}”?'].forEach((t) => add(t, 'renderer.js'));
+['Updating {0}…', '{0} h ago', 'Delete “{0}”?', '{0} cores', '{0} threads', 'swap {0}', '{0} VRAM', 'driver {0}', 'removable', 'health {0}%', '{0} cycles', 'Drive {0}', 'Battery {0}', 'Graphics {0}', 'page file {0}'].forEach((t) => add(t, 'renderer.js'));
 // Catalog tags are lowercase single words; they were added above regardless of the prose filter.
 // Keep the ids of strings already in the output file so existing translations stay aligned.
 let previous = []; try { previous = JSON.parse(fs.readFileSync(process.argv[3], 'utf8')); } catch { /* first run */ }

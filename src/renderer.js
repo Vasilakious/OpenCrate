@@ -215,7 +215,7 @@ function commitView(view) {
   updateNavState();
   if (view === 'apps' && state.category === 'installed') loadHistory().catch(() => {});
   updateScanIndicators();
-  if (view === 'debloat') setTuneupTab(state.tuneupTab);
+  if (view === 'debloat') setTuneupTab(state.tuneupTab); else stopMonitor();
   if (view === 'settings') loadSettings();
   if (state.pendingWelcomeGuideStart && view === 'apps') { state.pendingWelcomeGuideStart = false; window.setTimeout(startWelcomeTour, 0); }
 }
@@ -250,7 +250,7 @@ function renderCategories() {
   $('#category-filters').classList.toggle('show-all', Boolean(state.showAllCategories));
 }
 // Simple mode shows these categories up front; the rest sit behind "More categories".
-const SIMPLE_CATEGORIES = new Set(['all', 'essentials', 'communication', 'media', 'privacy', 'creative', 'music', 'gaming', 'browser-extensions']);
+const SIMPLE_CATEGORIES = new Set(['all', 'distributions', 'essentials', 'communication', 'media', 'privacy', 'creative', 'music', 'gaming', 'browser-extensions']);
 function selectCategory(id) {
   // Selecting a single category resets any multiselection to just that one (unless it is a special mode).
   state.pickedCategories = id === 'all' || id === 'installed' ? new Set() : new Set([id]);
@@ -498,9 +498,9 @@ function renderInstalledCardFoot(item, entry) {
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
-    actions = `<span class="card-hint" title="${escapeHtml(L('This copy is not managed by WinGet, so Repair and Update are not available.', 'A launcher you or an app added (often an AppImage). Remove moves it to the Trash.'))}">${escapeHtml(L('Not managed by WinGet', 'Your own launcher'))}</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
+    actions = `<span class="card-actions-fill" aria-hidden="true"></span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
   } else {
-    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Not managed by a package manager'))}</span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-card-action="settings">Windows Settings</button>'}`;
+    actions = `<span class="card-actions-fill" aria-hidden="true"></span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-card-action="settings">Windows Settings</button>'}`;
   }
   return `${brokenNotice(entry)}<div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div>`;
 }
@@ -1198,13 +1198,13 @@ function renderInventoryCard(entry) {
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
-    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Your own launcher'))}</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', `data-uninstall-registry="${escapeHtml(entry.registryPath)}"`, 'mini-action-danger')}`;
+    actions = `<span class="card-actions-fill" aria-hidden="true"></span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', `data-uninstall-registry="${escapeHtml(entry.registryPath)}"`, 'mini-action-danger')}`;
   } else {
-    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Not managed by a package manager'))}</span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-open-app-settings>Windows Settings</button>'}`;
+    actions = `<span class="card-actions-fill" aria-hidden="true"></span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-open-app-settings>Windows Settings</button>'}`;
   }
   const mark = escapeHtml(String(entry.name || '?').trim().charAt(0).toUpperCase() || '?');
   const notices = `${brokenNotice(entry)}${entry.installationPathMissing && !entry.broken ? '<div class="card-notice">Recorded install folder missing · try Repair</div>' : ''}${entry.usesQuietUninstaller ? '<div class="card-notice">Quiet uninstaller: the app may be removed without its usual wizard.</div>' : ''}`;
-  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}"><div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : entry.startMenuOnly ? 'PORTABLE' : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM')}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : 'Listed in Windows installed programs.'}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
+  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}"><div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : entry.startMenuOnly ? 'PORTABLE' : (IS_LINUX ? String(entry.source || 'Linux app').toUpperCase() : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM'))}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : L('Listed in Windows installed programs.', 'A launcher in your app menu.')}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
 }
 function renderInstalled() {
   updateBrokenButton();
@@ -1492,7 +1492,7 @@ function runInstalledCardAction(appId, action) {
   if (action === 'remove' && entry.broken && entry.registryPath) { doRegistryUninstall(entry.registryPath); return; }
   if (entry.id && ['update', 'repair', 'remove'].includes(action)) { doPackageAction(action === 'remove' ? 'uninstall' : action, entry.id, appId); return; }
   if (action === 'remove' && entry.registryPath && entry.canUninstall) { doRegistryUninstall(entry.registryPath); return; }
-  notify(L('This copy is not managed by WinGet. Use Windows Settings to change it.', 'This app is not managed by a package manager OpenCrate knows.'), 'info');
+  notify(L('Use Windows Settings to change or remove this app.', 'This app is not managed by a package manager OpenCrate knows.'), 'info');
 }
 // Buttons on installed-program cards (and Revert on catalog cards).
 function handleInventoryButton(e) {
@@ -1914,7 +1914,173 @@ function handleShortcutKey(event) {
   const def = SHORTCUT_DEFS.find((d) => shortcutFor(d.id) === combo); if (!def) return false;
   event.preventDefault(); runShortcut(def.id); return true;
 }
-const TUNEUP_TABS = ['cleanup', 'tweaks', 'prefs'];
+
+// ---------------------------------------------------------------- Linux: system monitor
+const MON_POINTS = 60; // two minutes at one sample every two seconds
+const mon = { timer: null, procTimer: null, busy: false, paused: false, specs: null, last: null, hist: { cpu: [], mem: [], swap: [], rx: [], tx: [], rd: [], wr: [], cpuT: [], gpuT: [], gpu: [] }, procs: [], procSort: 'cpu' };
+const pushHist = (key, v) => { const a = mon.hist[key]; a.push(Number.isFinite(v) ? v : null); if (a.length > MON_POINTS) a.shift(); };
+function formatRate(bps) { return Number.isFinite(bps) ? `${formatBytes(bps)}/s` : '—'; }
+function formatUptime(sec) { const d = Math.floor(sec / 86400); const h = Math.floor((sec % 86400) / 3600); const m = Math.floor((sec % 3600) / 60); return d ? `${d} d ${h} h` : h ? `${h} h ${m} min` : `${m} min`; }
+function cssVar(name, fallback) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback; }
+// Small dependency-free line chart. series: [{ data, color, fill }]; max: fixed top or 'auto'.
+function drawChart(canvas, series, { max = 100 } = {}) {
+  if (!canvas || !canvas.isConnected) return;
+  const dpr = window.devicePixelRatio || 1; const w = canvas.clientWidth; const h = canvas.clientHeight; if (!w || !h) return;
+  if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
+  const ctx = canvas.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, w, h);
+  const top = max === 'auto' ? Math.max(1, ...series.flatMap((x) => x.data.filter(Number.isFinite))) * 1.15 : max;
+  ctx.strokeStyle = cssVar('--line', '#232c38'); ctx.lineWidth = 1;
+  for (let i = 1; i < 4; i++) { const y = Math.round((h / 4) * i) + 0.5; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(w, y); ctx.stroke(); }
+  for (const s of series) {
+    const pts = s.data.map((v, i) => (Number.isFinite(v) ? [w - ((s.data.length - 1 - i) * w) / (MON_POINTS - 1), h - 2 - (Math.min(v, top) / top) * (h - 4)] : null));
+    const runs = []; let cur = []; for (const p of pts) { if (p) cur.push(p); else if (cur.length) { runs.push(cur); cur = []; } } if (cur.length) runs.push(cur);
+    for (const r of runs) {
+      if (s.fill) { ctx.beginPath(); ctx.moveTo(r[0][0], h); for (const [x, y] of r) ctx.lineTo(x, y); ctx.lineTo(r[r.length - 1][0], h); ctx.closePath(); ctx.globalAlpha = 0.14; ctx.fillStyle = s.color; ctx.fill(); ctx.globalAlpha = 1; }
+      ctx.beginPath(); r.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.strokeStyle = s.color; ctx.lineWidth = 1.6; ctx.stroke();
+    }
+  }
+}
+function monCard(id, title, extra = '') { return `<article class="monitor-card" id="mon-${id}"><div class="monitor-card-head"><span>${escapeHtml(title)}</span><strong id="mon-${id}-value">—</strong></div><small id="mon-${id}-sub">&nbsp;</small><canvas class="monitor-chart" id="mon-${id}-chart" aria-hidden="true"></canvas>${extra}</article>`; }
+function renderMonitorShell(sample) {
+  const gpus = sample?.gpus || [];
+  $('#monitor-grid').innerHTML = monCard('cpu', 'Processor', '<div class="core-bars" id="mon-cores" aria-hidden="true"></div>') + monCard('mem', 'Memory')
+    + gpus.map((g, i) => monCard(`gpu${i}`, `Graphics · ${g.vendor}`)).join('') + monCard('net', 'Network') + monCard('disk', 'Disk activity')
+    + `<article class="monitor-card monitor-temps" id="mon-temps"><div class="monitor-card-head"><span>Temperatures</span><strong id="mon-temps-value">—</strong></div><small id="mon-temps-sub">&nbsp;</small><canvas class="monitor-chart" id="mon-temps-chart" aria-hidden="true"></canvas><div class="sensor-list" id="mon-sensors"></div></article>`;
+  mon.gpuCount = gpus.length;
+  layoutMonitorGrid();
+}
+// Each part in its own text node, so the interface translation can match every part separately.
+function joinParts(list, sep = ' · ') { return list.filter(Boolean).map((p) => `<span>${escapeHtml(String(p))}</span>`).join(`<span class="sep">${sep}</span>`); }
+const SPEC = {
+  cores: (n) => `${n} cores`, threads: (n) => `${n} threads`, upTo: (ghz) => `up to ${ghz} GHz`, swap: (size) => `swap ${size}`, pageFile: (size) => `page file ${size}`, noSwap: () => 'no swap',
+  vram: (size) => `${size} VRAM`, vramUse: (used, total) => `VRAM ${used} / ${total}`, driver: (name) => `driver ${name}`, removable: () => 'removable',
+  health: (pct) => `health ${pct}%`, cycles: (n) => `${n} cycles`, chargeLimit: (pct) => `charge limit ${pct}%`, graphicsN: (n) => `Graphics ${n}`, driveN: (name) => `Drive ${name}`, batteryN: (name) => `Battery ${name}`
+};
+const BATTERY_STATUS = { Charging: 'Charging', Discharging: 'Discharging', Full: 'Full', 'Not charging': 'Not charging', Unknown: 'Unknown' };
+const REPAIR_GROUPS = { Packages: 'Packages', Apps: 'Apps', Hardware: 'Hardware', Desktop: 'Desktop', 'System files': 'System files', Network: 'Network' };
+// Keep the monitor grid free of gaps: the temperatures card takes the rest of the last row
+// (at least two columns); if only one column would be left, the card before it widens instead.
+function layoutMonitorGrid() {
+  const grid = $('#monitor-grid'); const temps = $('#mon-temps'); if (!grid || !temps) return;
+  const cols = getComputedStyle(grid).gridTemplateColumns.split(' ').filter(Boolean).length || 1;
+  const cards = [...grid.querySelectorAll('.monitor-card:not(.monitor-temps)')];
+  cards.forEach((c) => { c.style.gridColumn = ''; });
+  if (cols < 2) { temps.style.gridColumn = ''; return; }
+  const used = cards.length % cols; let left = cols - used;
+  if (left === 1 && cards.length) { cards[cards.length - 1].style.gridColumn = 'span 2'; left = cols; }
+  temps.style.gridColumn = `span ${Math.max(2, left)}`;
+}
+function legend(items) { return items.map(([tone, label]) => `<i class="lg lg-${tone}"></i>${escapeHtml(label)}`).join(' '); }
+function renderMonitorSample(s) {
+  if (!s?.ok) return;
+  if (!$('#mon-cpu') || mon.gpuCount !== (s.gpus || []).length) renderMonitorShell(s);
+  const green = cssVar('--green', '#b7f36b'); const cyan = cssVar('--cyan', '#84d8d0'); const orange = cssVar('--orange', '#ffb779');
+  const set = (id, value, sub) => { const v = $(`#mon-${id}-value`); if (v) v.textContent = value; const t = $(`#mon-${id}-sub`); if (t && sub !== undefined) t.innerHTML = sub || '&nbsp;'; };
+  pushHist('cpu', s.cpu.total);
+  set('cpu', Number.isFinite(s.cpu.total) ? `${Math.round(s.cpu.total)}%` : '…', joinParts([s.cpu.mhz ? `${(s.cpu.mhz / 1000).toFixed(2)} GHz` : '', Number.isFinite(s.cpu.celsius) ? `${Math.round(s.cpu.celsius)} °C` : '', s.cpu.load?.length ? `Load ${s.cpu.load.map((x) => x.toFixed(2)).join(' / ')}` : '']));
+  drawChart($('#mon-cpu-chart'), [{ data: mon.hist.cpu, color: green, fill: true }]);
+  const cores = $('#mon-cores'); if (cores) { const per = s.cpu.perCore || []; if (cores.children.length !== per.length) cores.innerHTML = per.map(() => '<span></span>').join(''); per.forEach((v, i) => { const el = cores.children[i]; const pct = Number.isFinite(v) ? v : 0; el.style.setProperty('--v', `${pct}%`); el.title = `${Math.round(pct)}%`; }); }
+  const m = s.memory; const memPct = m.total ? (m.used / m.total) * 100 : null; pushHist('mem', memPct); pushHist('swap', m.swapTotal ? (m.swapUsed / m.swapTotal) * 100 : null);
+  set('mem', `${formatBytes(m.used)} / ${formatBytes(m.total)}`, `${legend([['cyan', `In use ${Math.round(memPct || 0)}%`]])}${m.swapTotal ? `  ${legend([['orange', IS_LINUX ? `Swap ${formatBytes(m.swapUsed)} / ${formatBytes(m.swapTotal)}` : `Page file ${formatBytes(m.swapUsed)} / ${formatBytes(m.swapTotal)}`]])}` : ''}`);
+  drawChart($('#mon-mem-chart'), [{ data: mon.hist.mem, color: cyan, fill: true }, { data: mon.hist.swap, color: orange }]);
+  (s.gpus || []).forEach((g, i) => {
+    const key = `gpu${i}`; mon.hist[key] = mon.hist[key] || []; mon.hist[`${key}t`] = mon.hist[`${key}t`] || [];
+    pushHist(key, g.busy); pushHist(`${key}t`, g.celsius);
+    set(key, Number.isFinite(g.busy) ? `${Math.round(g.busy)}%` : (Number.isFinite(g.celsius) ? `${Math.round(g.celsius)} °C` : '—'), joinParts([g.name, g.vramTotal ? SPEC.vramUse(formatBytes(g.vramUsed), formatBytes(g.vramTotal)) : '', Number.isFinite(g.celsius) ? `${Math.round(g.celsius)} °C` : '', Number.isFinite(g.watts) ? `${Math.round(g.watts)} W` : '', Number.isFinite(g.busy) ? '' : 'Load is not reported by this driver']));
+    drawChart($(`#mon-${key}-chart`), Number.isFinite(g.busy) ? [{ data: mon.hist[key], color: green, fill: true }] : [{ data: mon.hist[`${key}t`], color: orange }], { max: Number.isFinite(g.busy) ? 100 : 110 });
+  });
+  pushHist('rx', s.network.rxPerSec); pushHist('tx', s.network.txPerSec);
+  set('net', `↓ ${formatRate(s.network.rxPerSec)}`, `${legend([['green', `Download ${formatRate(s.network.rxPerSec)}`], ['cyan', `Upload ${formatRate(s.network.txPerSec)}`]])}`);
+  drawChart($('#mon-net-chart'), [{ data: mon.hist.rx, color: green, fill: true }, { data: mon.hist.tx, color: cyan }], { max: 'auto' });
+  pushHist('rd', s.disk.readPerSec); pushHist('wr', s.disk.writePerSec);
+  set('disk', formatRate((s.disk.readPerSec || 0) + (s.disk.writePerSec || 0)), `${legend([['green', `Read ${formatRate(s.disk.readPerSec)}`], ['orange', `Write ${formatRate(s.disk.writePerSec)}`]])}`);
+  drawChart($('#mon-disk-chart'), [{ data: mon.hist.rd, color: green, fill: true }, { data: mon.hist.wr, color: orange }], { max: 'auto' });
+  const gpuT = (s.gpus || []).map((g) => g.celsius).find(Number.isFinite);
+  pushHist('cpuT', Number.isFinite(s.cpu.celsius) ? s.cpu.celsius : (s.temps || []).filter((t) => t.kind === 'system').map((t) => t.celsius)[0]); pushHist('gpuT', gpuT);
+  const temps = s.temps || [];
+  set('temps', Number.isFinite(s.cpu.celsius) ? `${Math.round(s.cpu.celsius)} °C` : (temps.length ? `${Math.round(Math.max(...temps.map((t) => t.celsius)))} °C` : '—'), temps.length ? legend([...(Number.isFinite(s.cpu.celsius) ? [['orange', 'Processor']] : []), ...(Number.isFinite(gpuT) ? [['cyan', 'Graphics']] : [])]) : (IS_LINUX ? 'No temperature sensors are exposed on this machine (common in virtual machines).' : 'Windows shares no temperature sensors on this PC.'));
+  drawChart($('#mon-temps-chart'), [{ data: mon.hist.cpuT, color: orange }, { data: mon.hist.gpuT, color: cyan }], { max: 110 });
+  const order = { cpu: 0, gpu: 1, disk: 2, system: 3, wifi: 4, other: 5 };
+  const kindLabel = { cpu: 'Processor', gpu: 'Graphics', disk: 'Drive', system: 'Motherboard', wifi: 'Wi-Fi', other: 'Sensor' };
+  const sensors = [...temps].sort((a, b) => order[a.kind] - order[b.kind] || b.celsius - a.celsius).slice(0, 12);
+  const fans = (s.fans || []).filter((f) => f.rpm > 0).slice(0, 6);
+  const sensorNote = s.note && !temps.some((t) => t.kind === 'cpu') ? `<p class="sensor-note">${escapeHtml(s.note)}</p>` : '';
+  $('#mon-sensors').innerHTML = sensorNote + sensors.map((t) => { const hot = (t.critical && t.celsius >= t.critical - 10) || (!t.critical && t.celsius >= 90); return `<div class="sensor${hot ? ' hot' : ''}"><span>${joinParts([kindLabel[t.kind], t.label])}</span><b>${t.celsius.toFixed(0)} °C</b></div>`; }).join('') + fans.map((f) => `<div class="sensor"><span>${joinParts(['Fan', f.label])}</span><b>${f.rpm} RPM</b></div>`).join('');
+}
+function renderSpecs(sp) {
+  if (!sp?.ok) { $('#monitor-specs-body').innerHTML = '<div class="empty-panel">System specs could not be read.</div>'; return; }
+  const row = (k, v) => (v ? `<div class="spec-row"><span>${escapeHtml(k)}</span><b>${Array.isArray(v) ? joinParts(v) : escapeHtml(String(v))}</b></div>` : '');
+  const rowParts = (k, list) => (list.filter(Boolean).length ? row(k, list.filter(Boolean)) : '');
+  const vols = (sp.volumes || []).map((v) => { const pct = v.size ? Math.round((v.used / v.size) * 100) : 0; return `<div class="spec-volume"><div><b>${escapeHtml(v.mount)}</b><span>${escapeHtml(v.type)} · ${formatBytes(v.free)} free of ${formatBytes(v.size)}</span></div><div class="spec-bar${pct >= 90 ? ' full' : ''}"><i data-pct="${pct}"></i></div></div>`; }).join('');
+  const bats = (sp.batteries || []).map((b) => rowParts(SPEC.batteryN(b.name), [Number.isFinite(b.capacity) ? `${b.capacity}%` : '', BATTERY_STATUS[b.status] || b.status, Number.isFinite(b.health) ? SPEC.health(b.health) : '', Number.isFinite(b.cycles) && b.cycles > 0 ? SPEC.cycles(b.cycles) : '', Number.isFinite(b.chargeLimit) && b.chargeLimit < 100 ? SPEC.chargeLimit(b.chargeLimit) : ''])).join('');
+  $('#monitor-specs-body').innerHTML = `<div class="spec-columns"><div class="spec-group"><h4>System</h4>${row(L('Windows', 'Distribution'), sp.system.distro)}${row(L('Version', 'Kernel'), sp.system.kernel)}${rowParts('Desktop', [sp.system.desktop, sp.system.session ? sp.system.session.toUpperCase() : ''])}${row('Computer name', sp.system.hostname)}${row('Uptime', formatUptime(sp.system.uptime))}${row('Device', [sp.device.vendor, sp.device.product].filter(Boolean).join(' '))}${row('Motherboard', sp.device.board)}${row('BIOS', sp.device.bios)}</div>`
+    + `<div class="spec-group"><h4>Hardware</h4>${row('Processor', sp.cpu.model)}${rowParts('Cores', [SPEC.cores(sp.cpu.cores), SPEC.threads(sp.cpu.threads), sp.cpu.maxMHz ? SPEC.upTo((sp.cpu.maxMHz / 1000).toFixed(2)) : ''])}${row('CPU governor', sp.cpu.governor)}${rowParts('Memory', [formatBytes(sp.memory.total), sp.memory.swapTotal ? (IS_LINUX ? SPEC.swap(`${formatBytes(sp.memory.swapTotal)}${sp.memory.zram ? ' (zram)' : ''}`) : SPEC.pageFile(formatBytes(sp.memory.swapTotal))) : (IS_LINUX ? SPEC.noSwap() : '')])}${(sp.gpus || []).map((g, i) => rowParts(sp.gpus.length > 1 ? SPEC.graphicsN(i + 1) : 'Graphics', [g.name, g.vram ? SPEC.vram(formatBytes(g.vram)) : '', g.driver ? SPEC.driver(g.driver) : ''])).join('')}${(sp.disks || []).map((d) => rowParts(SPEC.driveN(d.name), [d.model, d.kind, formatBytes(d.size), d.removable ? SPEC.removable() : ''])).join('')}${bats}</div></div>`
+    + (vols ? `<h4 class="spec-volumes-title">Storage</h4><div class="spec-volumes">${vols}</div>` : '');
+  $$('#monitor-specs-body .spec-bar i[data-pct]').forEach((el) => { el.style.width = `${Number(el.dataset.pct) || 0}%`; });
+}
+function specsText() {
+  const sp = mon.specs; if (!sp?.ok) return '';
+  const lines = [IS_LINUX ? `OS: ${sp.system.distro} (kernel ${sp.system.kernel}, ${sp.system.arch})` : `OS: ${sp.system.distro} (version ${sp.system.kernel}, ${sp.system.arch})`, sp.system.desktop ? `Desktop: ${[sp.system.desktop, sp.system.session].filter(Boolean).join(' / ')}` : '', sp.device.vendor || sp.device.product ? `Device: ${[sp.device.vendor, sp.device.product].filter(Boolean).join(' ')}` : '', `CPU: ${sp.cpu.model} (${sp.cpu.cores}C/${sp.cpu.threads}T)`, `Memory: ${formatBytes(sp.memory.total)}${sp.memory.swapTotal ? `, swap ${formatBytes(sp.memory.swapTotal)}` : ''}`,
+    ...(sp.gpus || []).map((g) => `GPU: ${g.name}${g.driver ? ` (driver ${g.driver})` : ''}`), ...(sp.disks || []).map((d) => `Drive: ${d.model} ${d.kind} ${formatBytes(d.size)}`)];
+  return lines.filter(Boolean).join('\n');
+}
+async function monitorTick() {
+  if (mon.busy || mon.paused || document.hidden) return;
+  mon.busy = true;
+  try { const s = await api.getSystemSample(); mon.last = s; renderMonitorSample(s); } catch { /* next tick */ } finally { mon.busy = false; }
+}
+async function loadProcesses() {
+  if (mon.paused || document.hidden || !$('#proc-table')) return;
+  let r; try { r = await api.getProcesses({ sort: mon.procSort, limit: 150 }); } catch { return; }
+  if (!r?.ok) return; mon.procs = r.items || []; if ($('#procs-count')) $('#procs-count').textContent = String(r.count || ''); renderProcesses();
+}
+function renderProcesses() {
+  const q = ($('#proc-search')?.value || '').trim().toLowerCase();
+  const rows = mon.procs.filter((p) => !q || p.name.toLowerCase().includes(q) || String(p.pid) === q).slice(0, 80);
+  $('#proc-table').innerHTML = `<div class="proc-row proc-head" role="row"><span role="columnheader">Name</span><span role="columnheader">PID</span><span role="columnheader">Processor</span><span role="columnheader">Memory</span><span role="columnheader">Owner</span><span></span></div>`
+    + (rows.length ? rows.map((p) => `<div class="proc-row" role="row"><span role="cell" class="proc-name" title="${escapeHtml(p.name)}">${escapeHtml(p.name)}</span><span role="cell">${p.pid}</span><span role="cell">${Number.isFinite(p.cpu) ? `${p.cpu.toFixed(1)}%` : '…'}</span><span role="cell">${formatBytes(p.memory)}</span><span role="cell">${escapeHtml(p.user)}</span><span role="cell" class="proc-actions">${p.canEnd ? `<button class="text-button" data-proc-end="${p.pid}" data-proc-name="${escapeHtml(p.name)}">End</button><button class="text-button danger" data-proc-kill="${p.pid}" data-proc-name="${escapeHtml(p.name)}">Force</button>` : `<span class="proc-locked" title="${escapeHtml(p.why)}">🔒</span>`}</span></div>`).join('') : '<div class="empty-panel">No matching processes.</div>');
+}
+async function startMonitor() {
+  if (!api.getSystemSample) return;
+  if (!mon.specs) { api.getSystemSpecs().then((sp) => { mon.specs = sp; renderSpecs(sp); }).catch(() => renderSpecs(null)); }
+  if (mon.timer) return;
+  await monitorTick(); window.setTimeout(monitorTick, 700);
+  mon.timer = window.setInterval(monitorTick, 2000);
+  loadProcesses(); mon.procTimer = window.setInterval(loadProcesses, 4000);
+}
+function stopMonitor() {
+  if (mon.timer && api.stopMonitor) api.stopMonitor().catch(() => {});
+  if (mon.timer) { window.clearInterval(mon.timer); mon.timer = null; }
+  if (mon.procTimer) { window.clearInterval(mon.procTimer); mon.procTimer = null; }
+}
+
+// ---------------------------------------------------------------- Linux: startup apps and services
+async function loadStartupAndServices() {
+  if (!api.getStartupApps) return;
+  const [st, sv] = await Promise.all([api.getStartupApps().catch(() => null), api.getServices().catch(() => null)]);
+  renderStartup(st); renderServices(sv);
+}
+function renderStartup(r) {
+  const items = r?.items || [];
+  $('#startup-list').innerHTML = items.length ? items.map((x) => `<div class="startup-row${x.enabled ? '' : ' is-off'}"><div class="settings-copy"><strong>${escapeHtml(x.name)}${x.admin ? ' <span class="admin-badge">🛡 admin</span>' : ''}</strong><p>${escapeHtml(x.comment || x.exec)}</p><small>${x.source === 'system' ? L('For all users of this PC', 'Added by your system or an installed package') : L('Just for you', 'Added by you or an app')}</small></div><div class="startup-actions">${x.removable ? `<button class="text-button" data-startup-remove="${escapeHtml(x.id)}">Remove</button>` : ''}<label class="switch" title="${x.enabled ? 'Starts when you sign in' : 'Does not start'}"><input type="checkbox" data-startup-toggle="${escapeHtml(x.id)}" ${x.enabled ? 'checked' : ''} aria-label="${escapeHtml(x.name)}"><span class="switch-slider"></span></label></div></div>`).join('')
+    : '<div class="empty-panel">Nothing starts automatically when you sign in, apart from your desktop itself.</div>';
+}
+function renderServices(r) {
+  const items = r?.items || [];
+  $('#services-list').innerHTML = !r?.ok ? `<div class="empty-panel">${escapeHtml(r?.message || 'Services could not be read.')}</div>` : items.length ? items.map((x) => `<div class="startup-row service-row${x.enabled ? '' : ' is-off'}"><div class="settings-copy"><strong>${escapeHtml(x.label)} ${x.admin ? '<span class="admin-badge">🛡 admin</span>' : ''}${x.security ? ' <span class="security-badge">network-facing</span>' : ''}</strong><p><span>${escapeHtml(x.description)}</span> <span>${escapeHtml(x.advice)}</span></p><small>${joinParts([x.unit, x.running ? 'running now' : 'not running', x.startType === 'Manual' ? 'starts when needed' : x.enabled ? 'starts at boot' : x.masked || x.startType === 'Disabled' ? 'turned off' : 'does not start at boot'])}</small></div><label class="switch"><input type="checkbox" data-service-toggle="${escapeHtml(x.unit)}" ${x.enabled ? 'checked' : ''} aria-label="${escapeHtml(x.label)}"><span class="switch-slider"></span></label></div>`).join('')
+    : '<div class="empty-panel">None of the optional services OpenCrate knows about are installed here.</div>';
+}
+
+// ---------------------------------------------------------------- Linux: repairs
+async function loadRepairs() {
+  if (!api.getRepairs) return;
+  const r = await api.getRepairs().catch(() => null); const items = r?.items || [];
+  const groups = [...new Set(items.map((x) => x.group))];
+  $('#repair-grid').innerHTML = items.length ? groups.map((g) => `<section class="repair-box"><h3 class="repair-group">${escapeHtml(REPAIR_GROUPS[g] || g)}</h3>${items.filter((x) => x.group === g).map((x) => `<article class="repair-card"><div><strong>${escapeHtml(x.title)}${x.admin || x.mixed ? ' <span class="admin-badge">🛡 admin</span>' : ''}</strong><p title="${escapeHtml(x.description)}">${escapeHtml(x.description)}</p></div><button class="button button-quiet" data-repair="${escapeHtml(x.id)}">Run</button></article>`).join('')}</section>`).join('')
+    : '<div class="empty-panel">No repairs are available for this system.</div>';
+}
+
+const TUNEUP_TABS = ['monitor', 'cleanup', 'tweaks', 'prefs', 'startup', 'repair'];
 // Windows tune-up is split into three tabs (like Installed), so each section is one click away.
 function setTuneupTab(tab) {
   state.tuneupTab = TUNEUP_TABS.includes(tab) ? tab : 'tweaks';
@@ -1927,6 +2093,9 @@ function setTuneupTab(tab) {
   if (state.tuneupTab === 'tweaks' && !state.debloat.length) loadDebloat();
   if (state.tuneupTab === 'cleanup' && !state.cleanup.length) loadCleanup();
   if (state.tuneupTab === 'prefs' && !state.prefsLoaded) loadPreferences();
+  if (state.tuneupTab === 'monitor') startMonitor(); else stopMonitor();
+  if (state.tuneupTab === 'startup') loadStartupAndServices();
+  if (state.tuneupTab === 'repair') loadRepairs();
   updateTuneupCounts();
 }
 function updateTuneupCounts() {
@@ -2077,6 +2246,30 @@ async function loadPowerPlan() {
     $('#power-plan-add').disabled = Boolean(r.installed && r.active); $('#power-plan-remove').disabled = !r.installed;
   } catch { /* leave defaults */ }
 }
+async function loadLauncherShortcuts(state0) {
+  if (!IS_LINUX || !api.getShortcuts) return;
+  let r = state0;
+  if (!r) { try { r = await api.getShortcuts(); } catch { return; } }
+  if (!r?.ok || !r.supported) return;
+  const menu = $('#launcher-menu-toggle'); const desk = $('#launcher-desktop-toggle'); const dock = $('#launcher-dock-toggle');
+  if (menu) { menu.checked = Boolean(r.menu?.on); menu.disabled = Boolean(r.menu?.managedByPackage); }
+  if ($('#launcher-menu-note')) $('#launcher-menu-note').textContent = r.menu?.managedByPackage ? 'Your OpenCrate package (.deb or .rpm) adds this for you. Search for OpenCrate with the Super key.' : 'Lets you find OpenCrate with the Super key or in your app list.';
+  if (desk) { desk.checked = Boolean(r.desktop?.on); desk.disabled = r.desktop?.available === false; }
+  if ($('#launcher-desktop-note')) {
+    $('#launcher-desktop-note').textContent = r.desktop?.available === false ? 'Your desktop folder could not be found.'
+      : (r.desktop?.iconsShown === false ? 'Your desktop does not show icons by default (plain GNOME), so the shortcut is saved in your Desktop folder but not shown. Use the app menu or the dock instead.' : 'Puts an OpenCrate icon on your desktop. Linux packages never add desktop icons themselves, so OpenCrate adds one the first time it runs.');
+  }
+  $('#launcher-dock-card')?.classList.toggle('hidden', !r.dock?.supported);
+  if (dock) dock.checked = Boolean(r.dock?.on);
+}
+async function setLauncherShortcut(target, input) {
+  input.disabled = true;
+  let r; try { r = await api.setShortcut(target, input.checked); } catch (error) { r = { ok: false, message: error.message }; }
+  input.disabled = false;
+  if (!r?.ok) input.checked = !input.checked;
+  notify(r?.message || (r?.ok ? 'Done.' : 'That did not work.'), r?.ok ? 'success' : 'error');
+  await loadLauncherShortcuts(r?.state);
+}
 async function loadPowerProfile() {
   try {
     const r = await api.getPowerPlan(); const select = $('#power-profile-select'); if (!r?.ok || !select) return;
@@ -2092,7 +2285,7 @@ function renderDistroBanner() {
   const full = d.supportLevel === 'full';
   const level = full ? `Supported · ${d.familyLabel}` : d.immutable ? 'Image-based system · Flatpak apps only' : 'Not in the supported list yet';
   host.className = `distro-banner linux-only ${full ? 'is-supported' : 'is-limited'}`;
-  host.innerHTML = `<span class="distro-mark" aria-hidden="true">🐧</span><div><strong>${escapeHtml(d.prettyName || d.name || 'Linux')} · ${escapeHtml(d.desktopLabel || '')}</strong><span>${escapeHtml(level)}</span>${full ? '' : `<p>${escapeHtml(d.immutable ? 'OpenCrate leaves image-based systems to their own updater; cleanup and Flatpak tools still work.' : `Sorry — OpenCrate's system options are tailored to ${(d.supportedDistros || []).slice(0, 8).join(', ')} and their relatives. Cleanup of your own files and Flatpak apps still work.`)}</p>`}</div>`;
+  host.innerHTML = `<span class="distro-mark" aria-hidden="true">🐧</span><div><strong>${escapeHtml(d.prettyName || d.name || 'Linux')} · ${escapeHtml(d.desktopLabel || '')}</strong><span>${full ? joinParts(['Supported', d.familyLabel]) : escapeHtml(level)}</span>${full ? '' : `<p>${escapeHtml(d.immutable ? 'OpenCrate leaves image-based systems to their own updater; cleanup and Flatpak tools still work.' : `Sorry — OpenCrate's system options are tailored to ${(d.supportedDistros || []).slice(0, 8).join(', ')} and their relatives. Cleanup of your own files and Flatpak apps still work.`)}</p>`}</div>`;
 }
 async function runSystemControl(button, call, after) {
   button.disabled = true;
@@ -2355,6 +2548,7 @@ async function loadSettings() {
   $('#start-hidden-toggle').checked = state.settings.startHiddenInTray !== false;
   $('#toasts-toggle').checked = state.settings.toastsEnabled;
   applyShortcutSettings(state.settings.shortcuts);
+  loadLauncherShortcuts();
   { const v = ($('.version-line span')?.textContent || '').replace(/^v/i, ''); if (v && $('#about-version')) $('#about-version').textContent = v; }
   // Automatic cleanup interval + last-run note
   try {
@@ -3115,7 +3309,7 @@ const ALL_WELCOME_TOUR_STEPS = [
   { advanced: true, view: 'apps', category: 'all', selector: '#apps-grid .companion-panel', icon: '✦', kicker: 'PERSONALIZE YOUR SETUP', title: 'Explore companion picks', body: 'Open this highlighted section on an app card to discover related tools, add-ons, browser extensions and integrations. Tick only the options you want.' },
   { view: 'apps', category: 'all', openPlan: true, selector: '#plan-panel', icon: '＋', kicker: 'YOUR SETUP', title: 'Your installation plan', body: 'Apps you add are collected here. Remove one with its ×, clear the whole list with Remove all, then choose install options when you are ready.' },
   { view: 'apps', category: 'installed', selector: '#category-filters .chip-installed', icon: '▣', kicker: 'YOUR SOFTWARE', title: 'Installed apps', body: 'The highlighted Installed category shows the software detected on this PC. Its tabs show your apps, available updates (pick which ones to install), companion picks for your apps and your installation history.' },
-  { view: 'debloat', tuneupTab: 'tweaks', selector: '#tuneup-tabs', icon: '🛠', kicker: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), title: 'Three tune-up sections', body: L('Clean up & free space, Optional settings & apps, and Customize preferences each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone.', 'Clean up & free space, Optional settings for your distribution, and Customize preferences each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone.') },
+  { view: 'debloat', tuneupTab: 'tweaks', selector: '#tuneup-tabs', icon: '🛠', kicker: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), title: 'Six tune-up sections', body: L('System monitor, Clean up & free space, Optional settings & apps, Customize preferences, Startup & services, and Repair & maintenance each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone.', 'System monitor, Clean up & free space, Optional settings, Customize preferences, Startup & services, and Repair & maintenance each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone.') },
   { view: 'settings', selector: '#view-settings .appearance-settings', icon: '⚙', kicker: 'MAKE IT YOURS', title: 'Appearance', body: 'Set your theme, layout, scale, text size, spacing and language. Appearance changes stay pending until you save them.' },
   { view: 'settings', selector: '#experience-card', simple: true, icon: '☺', kicker: 'INTERFACE', title: 'Simple or Advanced', body: 'OpenCrate is in Simple mode. Switch to Advanced here whenever you want every detail, tweak and setting.' },
   { advanced: true, view: 'settings', selector: '#shortcuts-card', icon: '⌨', kicker: 'INTERFACE', title: 'Shortcuts and pop-ups', body: 'Change any keyboard shortcut here, and turn the small pop-up messages in the corner on or off.' },
@@ -3642,6 +3836,44 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   $('#prefs-grid').addEventListener('change', (e) => { const cb = e.target.closest('[data-pref]'); if (cb) togglePreference(cb.dataset.pref, cb.checked); });
   $('#prefs-refresh').addEventListener('click', () => { state.prefsLoaded = false; loadPreferences(); });
   $('#dns-apply').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setDns({ provider: $('#dns-select').value }), loadDns));
+  $('#monitor-pause')?.addEventListener('click', (e) => { mon.paused = !mon.paused; e.currentTarget.setAttribute('aria-pressed', String(mon.paused)); e.currentTarget.textContent = mon.paused ? 'Resume' : 'Pause'; });
+  $('#monitor-copy')?.addEventListener('click', async () => { const text = specsText(); if (!text) { notify('System specs are still loading.', 'info'); return; } try { await navigator.clipboard.writeText(text); notify('System specs copied. Paste them into a forum post or bug report.', 'success'); } catch { notify('Clipboard unavailable.', 'error'); } });
+  $('#proc-search')?.addEventListener('input', renderProcesses);
+  $('#proc-sort')?.addEventListener('change', (e) => { mon.procSort = e.target.value; loadProcesses(); });
+  $('#proc-table')?.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-proc-end], [data-proc-kill]'); if (!b) return;
+    const force = b.hasAttribute('data-proc-kill'); const pid = b.dataset.procEnd || b.dataset.procKill; const name = b.dataset.procName;
+    if (force && !window.confirm(`Force ${name} to quit? Unsaved work in it will be lost.`)) return;
+    b.disabled = true; const r = await api.endProcess(pid, name, force).catch((error) => ({ ok: false, message: error.message }));
+    notify(r?.message || 'Done.', r?.ok ? 'success' : 'error'); window.setTimeout(loadProcesses, 600);
+  });
+  $('#startup-refresh')?.addEventListener('click', loadStartupAndServices);
+  $('#startup-list')?.addEventListener('change', async (e) => {
+    const t = e.target.closest('[data-startup-toggle]'); if (!t) return; t.disabled = true;
+    const r = await api.setStartupApp(t.dataset.startupToggle, t.checked).catch((error) => ({ ok: false, message: error.message }));
+    if (!r?.ok) t.checked = !t.checked; t.disabled = false; notify(r?.message || 'Done.', r?.ok ? 'success' : 'error'); if (r?.items) renderStartup(r);
+  });
+  $('#startup-list')?.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-startup-remove]'); if (!b) return; b.disabled = true;
+    const r = await api.removeStartupApp(b.dataset.startupRemove).catch((error) => ({ ok: false, message: error.message }));
+    notify(r?.message || 'Done.', r?.ok ? 'success' : 'error'); if (r?.items) renderStartup(r); else b.disabled = false;
+  });
+  $('#services-list')?.addEventListener('change', async (e) => {
+    const t = e.target.closest('[data-service-toggle]'); if (!t) return; t.disabled = true;
+    const r = await api.setService(t.dataset.serviceToggle, t.checked).catch((error) => ({ ok: false, message: error.message }));
+    if (!r?.ok) t.checked = !t.checked; t.disabled = false; notify(r?.message || 'Done.', r?.ok ? 'success' : (r?.declined ? 'info' : 'error'));
+    const sv = await api.getServices().catch(() => null); if (sv) renderServices(sv);
+  });
+  $('#repair-grid')?.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-repair]'); if (!b) return; b.disabled = true; const label = b.textContent; b.textContent = 'Running…';
+    const r = await api.runRepair(b.dataset.repair).catch((error) => ({ ok: false, message: error.message }));
+    b.disabled = false; b.textContent = label; notify(r?.message || 'Done.', r?.ok ? 'success' : (r?.declined ? 'info' : 'error'));
+  });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && mon.timer) monitorTick(); });
+  window.addEventListener('resize', () => { if (mon.timer) layoutMonitorGrid(); });
+  $('#launcher-menu-toggle')?.addEventListener('change', (e) => setLauncherShortcut('menu', e.target));
+  $('#launcher-desktop-toggle')?.addEventListener('change', (e) => setLauncherShortcut('desktop', e.target));
+  $('#launcher-dock-toggle')?.addEventListener('change', (e) => setLauncherShortcut('dock', e.target));
   $('#power-profile-apply')?.addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setPowerPlan({ profile: $('#power-profile-select').value }), loadPowerProfile));
   $('#mpo-apply').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setMultiplaneOverlay({ mode: $('#mpo-select').value }), (r) => { if (r.mode) $('#mpo-select').value = r.mode; }));
   $('#power-plan-add').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setPowerPlan({ action: 'add' }), loadPowerPlan));

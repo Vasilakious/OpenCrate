@@ -1,0 +1,25 @@
+5354¦Φορτίζει¦Cargando
+5355¦Αποφορτίζεται¦Descargando
+5356¦Πλήρης¦Completa
+5357¦Δεν φορτίζει¦No se está cargando
+5358¦Πακέτα¦Paquetes
+5359¦Ανεμιστήρας¦Ventilador
+5360¦έως {0} GHz¦hasta {0} GHz
+5361¦χωρίς swap¦sin swap
+5362¦Γραφικά {0}¦Gráficos {0}
+5363¦ξεκινά με την εκκίνηση¦se inicia al arrancar
+5364¦απενεργοποιημένη¦desactivado
+5365¦δεν ξεκινά με την εκκίνηση¦no se inicia al arrancar
+5366¦Υποστηρίζεται¦Compatible
+5367¦{0} πυρήνες¦{0} núcleos
+5368¦{0} νήματα¦{0} hilos
+5369¦swap {0}¦swap {0}
+5370¦πρόγραμμα οδήγησης {0}¦controlador {0}
+5371¦αφαιρούμενος¦extraíble
+5372¦υγεία {0}%¦salud {0}%
+5373¦{0} κύκλοι¦{0} ciclos
+5374¦Απενεργοποίησέ το για εξοικονόμηση μνήμης· ξεκίνα το μόνος σου με «sudo systemctl start docker» όταν το χρειάζεσαι.¦Desactívalo para ahorrar memoria; inícialo tú con «sudo systemctl start docker» cuando lo necesites.
+5375¦Χρησιμοποίησέ το όταν το apt λέει «dpkg was interrupted» ή αναφέρει ανικανοποίητες εξαρτήσεις. Τρέχει dpkg --configure -a και apt-get --fix-broken install.¦Úsalo cuando apt diga «dpkg was interrupted» o informe de dependencias sin resolver. Ejecuta dpkg --configure -a y apt-get --fix-broken install.
+5376¦Κατεβάζει τις πιο πρόσφατες λίστες πακέτων (apt-get update). Διορθώνει το «package not found» αμέσως μετά την εγκατάσταση του συστήματος ή την προσθήκη πηγής.¦Descarga las listas de paquetes más recientes (apt-get update). Arregla «package not found» justo después de instalar el sistema o añadir una fuente.
+5377¦Ενημερώνει πρώτα το keyring του Arch και μετά όλο το σύστημα (pacman -Sy archlinux-keyring, μετά -Su). Η τυπική λύση για το «invalid or corrupted package (PGP signature)».¦Actualiza primero el llavero de Arch y luego todo el sistema (pacman -Sy archlinux-keyring y después -Su). La solución estándar para «invalid or corrupted package (PGP signature)».
+5378¦Διορθώνει το «unable to lock database» μετά από κατάρρευση. Το κλείδωμα αφαιρείται μόνο όταν δεν τρέχει κανένα pacman.¦Arregla «unable to lock database» tras un fallo. El bloqueo solo se quita si no hay ningún pacman en ejecución.

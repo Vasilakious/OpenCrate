@@ -30,14 +30,14 @@ Choose one of the Windows x64 installers:
 
 For version 1.6.0, the expected filenames are:
 
-- `OpenCrate-1.6.0-x64.exe`
-- `OpenCrate-1.6.0-x64.msi`
+- `OpenCrate-1.6.1-x64.exe`
+- `OpenCrate-1.6.1-x64.msi`
 
 On Linux, choose one of these instead:
 
-- `OpenCrate-1.6.0-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.0-x86_64.AppImage`, then open it.
-- `OpenCrate-1.6.0-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.0-amd64.deb`.
-- `OpenCrate-1.6.0-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.0-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
+- `OpenCrate-1.6.1-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.1-x86_64.AppImage`, then open it.
+- `OpenCrate-1.6.1-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.1-amd64.deb`.
+- `OpenCrate-1.6.1-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.1-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
 
 Compare `sha256sum` of the file with `SHA256SUMS-linux.txt` on the release page.
 
@@ -58,7 +58,7 @@ The Linux version works like the Windows one, with these differences:
 
 - **Your distribution is detected.** OpenCrate reads `/etc/os-release` and shows only the options that work there. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda, openSUSE Tumbleweed and Leap, and their derivatives. Image-based systems (Silverblue, Bazzite, SteamOS and others) get Flatpak apps and clean-up only. Other distributions see a "not in the supported list yet" message; Flatpak apps still work.
 - **Apps** install as Flatpaks from Flathub for your account (no password), or from your distribution's repositories (password once per batch). The **Linux distributions** category in Explore helps you compare and try distributions.
-- **Windows Tune-up becomes Linux tune-up:** clean-up, optional settings for your distribution, GNOME and KDE preferences, DNS and power profiles.
+- **Windows Tune-up becomes Linux tune-up**, with six tabs: System monitor (live loads, temperatures, processes and specs), Clean up, Optional settings for your distribution, Customize preferences (GNOME, KDE Plasma and Cinnamon), Startup & services, and Repair & maintenance.
 - Some Windows-only options are hidden: MPO, the Ultimate power plan, custom install folders and moving the data folder. OpenCrate's data lives in `~/.config/OpenCrate`.
 - To run from source, use `./start-opencrate.sh`.
 

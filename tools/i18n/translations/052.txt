@@ -1,0 +1,262 @@
+5067¦Αναζήτηση διεργασιών…¦Buscar procesos…
+5068¦Αναζήτηση διεργασιών¦Buscar procesos
+5069¦Ταξινόμηση διεργασιών¦Ordenar procesos
+5070¦Διεργασίες¦Procesos
+5071¦Εκκίνηση & υπηρεσίες¦Inicio y servicios
+5072¦Επισκευή & συντήρηση¦Reparación y mantenimiento
+5073¦Ζωντανή δραστηριότητα επεξεργαστή, μνήμης, γραφικών, δικτύου και δίσκου μαζί με θερμοκρασίες, απευθείας από τον πυρήνα Linux. Ανανεώνεται κάθε δύο δευτερόλεπτα όσο είναι ανοιχτή αυτή η καρτέλα και σταματά όταν φεύγεις.¦Actividad en directo del procesador, la memoria, los gráficos, la red y el disco, además de las temperaturas, leídas directamente del kernel de Linux. Se actualiza cada dos segundos mientras esta pestaña está abierta y se detiene al salir.
+5074¦Αντιγραφή προδιαγραφών συστήματος¦Copiar especificaciones del sistema
+5075¦Ανάγνωση του συστήματός σου…¦Leyendo tu sistema…
+5076¦Προδιαγραφές συστήματος¦Especificaciones del sistema
+5077¦Ταξινόμηση κατά επεξεργαστή¦Ordenar por procesador
+5078¦Ταξινόμηση κατά μνήμη¦Ordenar por memoria
+5079¦Ταξινόμηση κατά όνομα¦Ordenar por nombre
+5080¦Η χρήση επεξεργαστή είναι μερίδιο ολόκληρου του υπολογιστή, όπως στη Διαχείριση εργασιών. Το OpenCrate τερματίζει μόνο τα δικά σου προγράμματα, ποτέ υπηρεσίες συστήματος ή μέρη της συνεδρίας της επιφάνειας εργασίας. Το «Τερματισμός» ζητά από το πρόγραμμα να κλείσει· το «Αναγκαστικά» το σταματά αμέσως και χάνονται όσα δεν αποθηκεύτηκαν.¦El uso del procesador es una parte del total del equipo, como en el Administrador de tareas. OpenCrate solo cierra tus propios programas, nunca servicios del sistema ni partes de tu sesión de escritorio. «Finalizar» pide al programa que se cierre; «Forzar» lo detiene al instante y se pierde lo no guardado.
+5081¦Προγράμματα που ξεκινούν αυτόματα όταν συνδέεσαι. Αν απενεργοποιήσεις ένα, επηρεάζεται μόνο ο λογαριασμός σου και μπορείς να το ενεργοποιήσεις ξανά όποτε θέλεις. Λιγότερες εφαρμογές εκκίνησης σημαίνουν πιο γρήγορη, πιο ελαφριά σύνδεση.¦Programas que se inician automáticamente al iniciar sesión. Desactivar uno solo afecta a tu cuenta y puedes volver a activarlo cuando quieras. Menos aplicaciones de inicio significa un inicio de sesión más rápido y ligero.
+5082¦Ανάγνωση των εφαρμογών εκκίνησης…¦Leyendo tus aplicaciones de inicio…
+5083¦Υπηρεσίες παρασκηνίου¦Servicios en segundo plano
+5084¦Προαιρετικές υπηρεσίες που πολλοί δεν χρησιμοποιούν ποτέ. Η απενεργοποίηση μιας υπηρεσίας τη σταματά τώρα και σε κάθε εκκίνηση, και ζητά τον κωδικό σου μία φορά. Οι βασικές υπηρεσίες — δίκτυο, ήχος, οθόνη, σύνδεση, ενημερώσεις και ασφάλεια — δεν εμφανίζονται ποτέ.¦Servicios opcionales que mucha gente nunca usa. Desactivar uno lo detiene ahora y en cada arranque, y pide tu contraseña una vez. Los servicios básicos —red, sonido, pantalla, inicio de sesión, actualizaciones y seguridad— nunca aparecen.
+5085¦Ανάγνωση υπηρεσιών…¦Leyendo servicios…
+5086¦Η τυπική, τεκμηριωμένη λύση για συνηθισμένα προβλήματα στη διανομή σου, με ένα κλικ η καθεμία. Οι επισκευές με¦La solución estándar y documentada para problemas habituales de tu distribución, con un clic cada una. Las reparaciones marcadas
+5087¦ζητούν τον κωδικό σου μία φορά. Η πρόοδος εμφανίζεται στην κονσόλα δραστηριότητας.¦piden tu contraseña una vez. El progreso aparece en la consola de actividad.
+5088¦Φόρτωση επισκευών…¦Cargando reparaciones…
+5089¦Παρακολούθησε το σύστημά σου ζωντανά, καθάρισε χώρο στον δίσκο, εφάρμοσε προαιρετικές ρυθμίσεις για τη διανομή σου, άλλαξε προτιμήσεις της επιφάνειας εργασίας, διαχειρίσου εφαρμογές εκκίνησης και υπηρεσίες και τρέξε επισκευές με ένα κλικ. Τίποτα δεν αλλάζει αν δεν το επιλέξεις.¦Observa tu sistema en directo, libera espacio en disco, aplica ajustes opcionales para tu distribución, cambia preferencias del escritorio, gestiona aplicaciones de inicio y servicios y ejecuta reparaciones con un clic. Nada cambia hasta que tú lo elijas.
+5090¦Εφαρμογή Linux¦Aplicación de Linux
+5091¦Ένας εκκινητής στο μενού εφαρμογών σου.¦Un lanzador en tu menú de aplicaciones.
+5092¦Επεξεργαστής¦Procesador
+5093¦Μνήμη¦Memoria
+5094¦Δραστηριότητα δίσκου¦Actividad del disco
+5095¦Θερμοκρασίες¦Temperaturas
+5096¦Φορτίο {0}¦Carga {0}
+5097¦Σε χρήση {0}%¦En uso {0}%
+5098¦Το φορτίο δεν αναφέρεται από αυτό το πρόγραμμα οδήγησης¦Este controlador no informa de la carga
+5099¦Λήψη {0}¦Descarga {0}
+5100¦Αποστολή {0}¦Subida {0}
+5101¦Ανάγνωση {0}¦Lectura {0}
+5102¦Εγγραφή {0}¦Escritura {0}
+5103¦Γραφικά¦Gráficos
+5104¦Αυτός ο υπολογιστής δεν παρέχει αισθητήρες θερμοκρασίας (συνηθισμένο σε εικονικές μηχανές).¦Este equipo no expone sensores de temperatura (habitual en máquinas virtuales).
+5105¦Δίσκος¦Unidad
+5106¦Μητρική¦Placa base
+5107¦Αισθητήρας¦Sensor
+5108¦{1} RPM¦{1} RPM
+5109¦Δεν ήταν δυνατή η ανάγνωση των προδιαγραφών συστήματος.¦No se pudieron leer las especificaciones del sistema.
+5110¦{1} · {2} ελεύθερα από {3}¦{1} · {2} libres de {3}
+5111¦Μπαταρία {0}¦Batería {0}
+5112¦όριο φόρτισης {0}%¦límite de carga {0}%
+5113¦Σύστημα¦Sistema
+5114¦Πυρήνας¦Kernel
+5115¦Επιφάνεια εργασίας¦Escritorio
+5116¦Όνομα υπολογιστή¦Nombre del equipo
+5117¦Χρόνος λειτουργίας¦Tiempo encendido
+5118¦Συσκευή¦Dispositivo
+5119¦BIOS¦BIOS
+5120¦Υλικό¦Hardware
+5121¦Πυρήνες¦Núcleos
+5122¦{0} πυρήνες · {1} νήματα{2}¦{0} núcleos · {1} hilos{2}
+5123¦· έως {0} GHz¦· hasta {0} GHz
+5124¦Ρυθμιστής CPU¦Gobernador de CPU
+5125¦· χωρίς swap¦· sin swap
+5126¦Γραφικά{0}¦Gráficos{0}
+5127¦{0} VRAM¦{0} de VRAM
+5128¦Δίσκος {0}¦Unidad {0}
+5135¦PID¦PID
+5136¦Κάτοχος¦Propietario
+5137¦Αναγκαστικά¦Forzar
+5138¦Δεν βρέθηκαν διεργασίες.¦No hay procesos que coincidan.
+5139¦Προστέθηκε από το σύστημα ή ένα εγκατεστημένο πακέτο¦Añadido por tu sistema o un paquete instalado
+5140¦Προστέθηκε από εσένα ή μια εφαρμογή¦Añadido por ti o por una aplicación
+5141¦Ξεκινά όταν συνδέεσαι¦Se inicia al iniciar sesión
+5142¦Δεν ξεκινά¦No se inicia
+5143¦Τίποτα δεν ξεκινά αυτόματα όταν συνδέεσαι, εκτός από την ίδια την επιφάνεια εργασίας.¦Nada se inicia automáticamente al iniciar sesión, aparte del propio escritorio.
+5144¦Δεν ήταν δυνατή η ανάγνωση των υπηρεσιών.¦No se pudieron leer los servicios.
+5145¦τρέχει τώρα¦en ejecución
+5146¦δεν τρέχει¦detenido
+5147¦· ξεκινά με την εκκίνηση¦· se inicia al arrancar
+5148¦· απενεργοποιημένη¦· desactivado
+5149¦· δεν ξεκινά με την εκκίνηση¦· no se inicia al arrancar
+5150¦Καμία από τις προαιρετικές υπηρεσίες που γνωρίζει το OpenCrate δεν είναι εγκατεστημένη εδώ.¦Ninguno de los servicios opcionales que conoce OpenCrate está instalado aquí.
+5151¦Δεν υπάρχουν διαθέσιμες επισκευές για αυτό το σύστημα.¦No hay reparaciones disponibles para este sistema.
+5152¦Έξι ενότητες ρυθμίσεων¦Seis secciones de optimización
+5153¦Η Παρακολούθηση συστήματος, ο Καθαρισμός & ελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις, η Προσαρμογή προτιμήσεων, η Εκκίνηση & υπηρεσίες και η Επισκευή & συντήρηση έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν τον κωδικό σου μία φορά ανά ομάδα, και οι αναστρέψιμες ρυθμίσεις αναιρούνται.¦Monitor del sistema, Limpiar y liberar espacio, Ajustes opcionales, Personalizar preferencias, Inicio y servicios y Reparación y mantenimiento tienen cada una su pestaña. Los cambios que necesitan permisos de administrador piden tu contraseña una vez por lote, y los ajustes reversibles se pueden deshacer.
+5154¦Συνέχεια¦Reanudar
+5155¦Οι προδιαγραφές συστήματος φορτώνουν ακόμα.¦Las especificaciones del sistema aún se están cargando.
+5156¦Οι προδιαγραφές συστήματος αντιγράφηκαν. Επικόλλησέ τες σε ανάρτηση σε φόρουμ ή αναφορά σφάλματος.¦Especificaciones copiadas. Pégalas en un foro o en un informe de errores.
+5157¦Αναγκαστικός τερματισμός του {0}; Ό,τι δεν έχει αποθηκευτεί σε αυτό θα χαθεί.¦¿Forzar el cierre de {0}? Se perderá lo que no esté guardado.
+5158¦Εκτελείται…¦Ejecutando…
+5159¦Αυτή η ενότητα είναι μέρος της έκδοσης Linux του OpenCrate.¦Esta sección forma parte de la versión de Linux de OpenCrate.
+5166¦Οι εφαρμογές Flatpak θα ενημερώνονται μία φορά την ημέρα.¦Las aplicaciones Flatpak se actualizarán una vez al día.
+5167¦Φάκελοι πριν από τα αρχεία¦Carpetas antes que archivos
+5168¦Εμφάνιση των φακέλων πάνω από τα αρχεία στα Αρχεία και στα παράθυρα επιλογής αρχείων.¦Muestra las carpetas por encima de los archivos en Archivos y en los diálogos de archivos.
+5169¦Μεγαλύτερο κείμενο¦Texto más grande
+5170¦Κάνει όλο το κείμενο 25% μεγαλύτερο, για οθόνες υψηλής ανάλυσης ή πιο εύκολη ανάγνωση.¦Hace todo el texto un 25% más grande, para pantallas de alta resolución o para leer mejor.
+5171¦Ένταση πάνω από 100%¦Permitir volumen por encima del 100%
+5172¦Επιτρέπει στο ρυθμιστικό έντασης να ξεπεράσει το 100% για αδύναμα ηχεία laptop. Πολύ δυνατές τιμές μπορεί να παραμορφώνουν.¦Deja que el control de volumen pase del 100% para altavoces de portátil flojos. Niveles muy altos pueden distorsionar.
+5173¦Δυναμικοί χώροι εργασίας¦Espacios de trabajo dinámicos
+5174¦Προσθήκη και αφαίρεση χώρων εργασίας αυτόματα όπως τους χρειάζεσαι.¦Añade y quita espacios de trabajo automáticamente según los necesites.
+5175¦Χώροι εργασίας μόνο στην κύρια οθόνη¦Espacios de trabajo solo en la pantalla principal
+5176¦Με πολλές οθόνες, μόνο η κύρια αλλάζει χώρο εργασίας· οι άλλες μένουν ίδιες.¦Con varios monitores, solo el principal cambia de espacio de trabajo; los demás se quedan igual.
+5177¦Αναστολή αυτόματα όταν είναι στην πρίζα¦Suspender automáticamente al estar enchufado
+5178¦Θέτει τον υπολογιστή σε αναστολή μετά από λίγη ώρα αδράνειας, ακόμα και στο ρεύμα.¦Suspende el equipo tras un rato sin uso, incluso conectado a la corriente.
+5179¦Ειδοποιήσεις στην οθόνη κλειδώματος¦Notificaciones en la pantalla de bloqueo
+5180¦Εμφάνιση ειδοποιήσεων όταν η οθόνη είναι κλειδωμένη. Απενεργοποίησέ το για ιδιωτικότητα.¦Muestra avisos con la pantalla bloqueada. Desactívalo por privacidad.
+5181¦Αριθμοί εβδομάδων στο ημερολόγιο¦Números de semana en el calendario
+5182¦Εμφάνιση αριθμών εβδομάδας ISO στο ημερολόγιο της πάνω μπάρας.¦Muestra los números de semana ISO en el calendario de la barra superior.
+5183¦Πάντα ορατό dock¦Mostrar siempre el dock
+5184¦Το dock του Ubuntu μένει ορατό. Όταν είναι ανενεργό, κρύβεται μέχρι να φέρεις τον δείκτη στην άκρη.¦Mantiene visible el dock de Ubuntu. Si está desactivado, se oculta hasta que llevas el puntero al borde.
+5185¦Το dock γεμίζει την άκρη της οθόνης¦El dock ocupa todo el borde
+5186¦Απλώνει το dock σε όλη την άκρη, σαν πάνελ. Όταν είναι ανενεργό, το dock είναι αιωρούμενο.¦Estira el dock por todo el borde, como un panel. Si está desactivado, es un dock flotante.
+5187¦Κλικ στο εικονίδιο του dock για ελαχιστοποίηση¦Clic en el icono del dock para minimizar
+5188¦Κλικ στο εικονίδιο της ενεργής εφαρμογής την ελαχιστοποιεί, όπως στα Windows.¦Hacer clic en el icono de la aplicación activa la minimiza, como en Windows.
+5189¦Κάδος στο dock¦Papelera en el dock
+5190¦Εμφάνιση του Κάδου στο τέλος του dock.¦Muestra la Papelera al final del dock.
+5191¦Δίσκοι στο dock¦Unidades en el dock
+5192¦Εμφάνιση USB και άλλων προσαρτημένων τόμων στο dock.¦Muestra memorias USB y otros volúmenes montados en el dock.
+5193¦Προσωπικός φάκελος στην επιφάνεια εργασίας¦Carpeta personal en el escritorio
+5194¦Εμφάνιση του προσωπικού σου φακέλου ως εικονίδιο στην επιφάνεια εργασίας (εικονίδια επιφάνειας εργασίας Ubuntu).¦Muestra tu carpeta personal como icono del escritorio (iconos del escritorio de Ubuntu).
+5195¦Κάδος στην επιφάνεια εργασίας¦Papelera en el escritorio
+5196¦Εμφάνιση του Κάδου ως εικονίδιο στην επιφάνεια εργασίας (εικονίδια επιφάνειας εργασίας Ubuntu).¦Muestra la Papelera como icono del escritorio (iconos del escritorio de Ubuntu).
+5197¦Προτίμηση του σκούρου στιλ στο Cinnamon και στις εφαρμογές που το ακολουθούν.¦Prefiere el estilo oscuro en Cinnamon y en las aplicaciones que lo siguen.
+5198¦Προσθέτει δευτερόλεπτα στο ρολόι του πάνελ.¦Añade los segundos al reloj del panel.
+5199¦Εμφάνιση ημερομηνίας στο ρολόι¦Mostrar la fecha en el reloj
+5200¦Εμφάνιση της ημερομηνίας δίπλα στην ώρα στο πάνελ.¦Muestra la fecha junto a la hora en el panel.
+5201¦Εμφάνιση αρχείων και φακέλων που ξεκινούν με τελεία στο Nemo.¦Muestra en Nemo los archivos y carpetas cuyo nombre empieza por punto.
+5202¦Εμφάνιση του προσωπικού σου φακέλου ως εικονίδιο στην επιφάνεια εργασίας.¦Muestra tu carpeta personal como icono del escritorio.
+5203¦Υπολογιστής στην επιφάνεια εργασίας¦Equipo en el escritorio
+5204¦Εμφάνιση του εικονιδίου Υπολογιστής στην επιφάνεια εργασίας.¦Muestra el icono Equipo en el escritorio.
+5205¦Εμφάνιση του Κάδου ως εικονίδιο στην επιφάνεια εργασίας.¦Muestra la Papelera como icono del escritorio.
+5206¦Ευρετηρίαση αρχείων για αναζήτηση (Baloo)¦Indexación de archivos para búsqueda (Baloo)
+5207¦Δημιουργεί ευρετήριο των αρχείων σου ώστε η αναζήτηση να τα βρίσκει με βάση το περιεχόμενο. Όταν είναι ανενεργό, εξοικονομεί CPU και δραστηριότητα δίσκου.¦Indexa tus archivos para que la búsqueda los encuentre por su contenido. Desactivado, ahorra CPU y actividad de disco.
+5209¦Θόλωμα πίσω από πάνελ και μενού¦Desenfoque detrás de paneles y menús
+5210¦Το εφέ θαμπού γυαλιού. Όταν είναι ανενεργό, ελαφρύνει τις παλιότερες κάρτες γραφικών.¦El efecto de cristal esmerilado. Desactivado, es más ligero en gráficos antiguos.
+5211¦Ζελεδένια παράθυρα¦Ventanas gelatinosas
+5212¦Τα παράθυρα κουνιούνται σαν ζελέ όταν τα σέρνεις. Απλώς για πλάκα.¦Las ventanas se tambalean como gelatina al arrastrarlas. Solo por diversión.
+5213¦Αυτόματο κλείδωμα οθόνης¦Bloquear la pantalla automáticamente
+5214¦Κλειδώνει την οθόνη μετά από λίγα λεπτά αδράνειας.¦Bloquea la pantalla tras unos minutos sin uso.
+5215¦Κλείδωμα μετά την αφύπνιση¦Bloquear al despertar
+5216¦Ζητά τον κωδικό σου όταν ο υπολογιστής ξυπνά.¦Pide tu contraseña cuando el equipo despierta.
+5217¦Οι ζωντανοί διακόπτες προτιμήσεων είναι διαθέσιμοι για GNOME, KDE Plasma και Cinnamon. Η επιφάνεια εργασίας σου είναι {0}{1}· χρησιμοποίησε τις δικές της Ρυθμίσεις.¦Los interruptores de preferencias en directo están disponibles para GNOME, KDE Plasma y Cinnamon. Tu escritorio es {0}{1}; usa su propia aplicación de Ajustes.
+5218¦Εικονικό (virtio)¦Virtual (virtio)
+5219¦Εικονικό (QEMU)¦Virtual (QEMU)
+5220¦Άγνωστος επεξεργαστής¦Procesador desconocido
+5221¦NVMe SSD¦SSD NVMe
+5222¦Σκληρός δίσκος¦Disco duro
+5223¦άλλος χρήστης¦otro usuario
+5224¦Ανήκει στο σύστημα ή σε άλλο χρήστη.¦Pertenece al sistema o a otro usuario.
+5225¦Αυτό είναι μέρος του OpenCrate.¦Esto forma parte de OpenCrate.
+5226¦Ο τερματισμός του θα έκλεινε ή θα χαλούσε τη συνεδρία της επιφάνειας εργασίας σου.¦Cerrarlo cerraría o rompería tu sesión de escritorio.
+5227¦Άγνωστη διεργασία.¦Proceso desconocido.
+5228¦Αυτή η διεργασία έχει ήδη τερματιστεί.¦Ese proceso ya ha terminado.
+5229¦Το OpenCrate τερματίζει μόνο τα δικά σου προγράμματα. Τις διεργασίες συστήματος τις διαχειρίζεται το σύστημα.¦OpenCrate solo cierra tus propios programas. Los procesos del sistema los gestiona el sistema.
+5230¦Η λίστα διεργασιών άλλαξε. Ανανέωσε και δοκίμασε ξανά.¦La lista de procesos cambió. Actualiza e inténtalo de nuevo.
+5231¦Το {0} τερματίστηκε αναγκαστικά.¦Se forzó el cierre de {0}.
+5232¦Ζητήθηκε από το {0} να κλείσει.¦Se pidió a {0} que se cerrara.
+5233¦Άγνωστη καταχώριση εκκίνησης.¦Entrada de inicio desconocida.
+5234¦Το {0} θα ξεκινά όταν συνδέεσαι.¦{0} se iniciará al iniciar sesión.
+5235¦Το {0} δεν θα ξεκινά πια όταν συνδέεσαι.¦{0} ya no se iniciará al iniciar sesión.
+5236¦Μόνο οι καταχωρίσεις εκκίνησης που πρόσθεσες εσύ ή οι εφαρμογές σου αφαιρούνται. Απενεργοποίησε αντί γι' αυτό όσες είναι του συστήματος.¦Solo se pueden quitar las entradas de inicio que añadiste tú o tus aplicaciones. Desactiva en su lugar las del sistema.
+5237¦Το {0} μετακινήθηκε στον Κάδο.¦{0} se movió a la Papelera.
+5238¦Σου επιτρέπει να χρησιμοποιείς Bluetooth ακουστικά, ποντίκια, πληκτρολόγια και χειριστήρια.¦Permite usar auriculares, ratones, teclados y mandos Bluetooth.
+5239¦Απενεργοποίησέ το αν ο υπολογιστής δεν έχει συσκευές Bluetooth.¦Desactívalo si este equipo no tiene dispositivos Bluetooth.
+5240¦Εκτύπωση (CUPS)¦Impresión (CUPS)
+5241¦Εκτυπώνει σε τοπικούς και δικτυακούς εκτυπωτές.¦Imprime en impresoras locales y de red.
+5242¦Απενεργοποίησέ το αν δεν εκτυπώνεις ποτέ από αυτόν τον υπολογιστή.¦Desactívalo si nunca imprimes desde este equipo.
+5243¦Αυτόματη ανίχνευση δικτυακών εκτυπωτών¦Detección automática de impresoras de red
+5244¦Βρίσκει κοινόχρηστους εκτυπωτές στο δίκτυό σου και τους προσθέτει αυτόματα.¦Encuentra impresoras compartidas en tu red y las añade automáticamente.
+5245¦Απενεργοποίησέ το αν προσθέτεις εκτυπωτές μόνος σου ή δεν εκτυπώνεις ποτέ.¦Desactívalo si añades las impresoras tú mismo o nunca imprimes.
+5246¦Ανίχνευση συσκευών τοπικού δικτύου (Avahi)¦Detección de dispositivos de red local (Avahi)
+5247¦Βρίσκει εκτυπωτές, κοινόχρηστους φακέλους και άλλες συσκευές στο οικιακό δίκτυο (ονόματα .local).¦Encuentra impresoras, carpetas compartidas y otros dispositivos en tu red doméstica (nombres .local).
+5248¦Απενεργοποίησέ το σε δίκτυα που δεν εμπιστεύεσαι αν δεν χρειάζεσαι ανίχνευση συσκευών.¦Desactívalo en redes que no sean de confianza si no necesitas detectar dispositivos.
+5249¦Μόντεμ κινητής ευρυζωνικότητας¦Módems de banda ancha móvil
+5250¦Διαχειρίζεται μόντεμ 4G/5G και κάρτες SIM.¦Gestiona módems 4G/5G y tarjetas SIM.
+5251¦Απενεργοποίησέ το αν ο υπολογιστής δεν έχει μόντεμ κινητής.¦Desactívalo si este equipo no tiene módem de banda ancha móvil.
+5252¦Αναμονή για το δίκτυο στην εκκίνηση¦Esperar a la red al arrancar
+5253¦Καθυστερεί την εκκίνηση μέχρι να συνδεθεί το δίκτυο, για υπηρεσίες που το χρειάζονται.¦Retrasa el arranque hasta que la red está conectada, para los servicios que la necesitan.
+5254¦Η απενεργοποίηση συνήθως κάνει την εκκίνηση μερικά δευτερόλεπτα πιο γρήγορη σε επιτραπέζιους.¦Desactivarlo suele acelerar el arranque unos segundos en equipos de sobremesa.
+5255¦Διακομιστής απομακρυσμένης σύνδεσης (SSH)¦Servidor de acceso remoto (SSH)
+5256¦Επιτρέπει σε άλλους υπολογιστές να συνδέονται σε αυτόν μέσω δικτύου.¦Permite que otros equipos inicien sesión en este a través de la red.
+5257¦Απενεργοποίησέ το εκτός αν συνδέεσαι απομακρυσμένα σε αυτόν τον υπολογιστή.¦Desactívalo salvo que te conectes a este equipo de forma remota.
+5258¦Διακομιστής κοινής χρήσης αρχείων Windows (Samba)¦Servidor para compartir archivos con Windows (Samba)
+5259¦Μοιράζεται φακέλους από αυτόν τον υπολογιστή με άλλους.¦Comparte carpetas de este equipo con otros.
+5260¦Απενεργοποίησέ το αν δεν μοιράζεσαι φακέλους από αυτόν τον υπολογιστή.¦Desactívalo si no compartes carpetas desde este equipo.
+5261¦Αναφορά καταρρεύσεων πυρήνα¦Informes de fallos del kernel
+5262¦Στέλνει ανώνυμες αναφορές καταρρεύσεων του πυρήνα (Ubuntu).¦Envía informes anónimos de fallos del kernel (Ubuntu).
+5263¦Ασφαλές να απενεργοποιηθεί.¦Se puede desactivar sin riesgo.
+5264¦Αναφορά σφαλμάτων Ubuntu¦Informes de errores de Ubuntu
+5265¦Στέλνει αναφορές καταρρεύσεων στο Ubuntu.¦Envía informes de fallos a Ubuntu.
+5266¦Τρέχει containers στο παρασκήνιο από τη στιγμή της εκκίνησης.¦Ejecuta contenedores en segundo plano desde el arranque.
+5267¦Εικονικές μηχανές (libvirt)¦Máquinas virtuales (libvirt)
+5268¦Υπηρεσία παρασκηνίου για τις εικονικές μηχανές συστήματος του virt-manager και του GNOME Boxes.¦Servicio en segundo plano para las máquinas virtuales del sistema de virt-manager y GNOME Boxes.
+5269¦Απενεργοποίησέ το αν δεν χρησιμοποιείς εικονικές μηχανές.¦Desactívalo si no usas máquinas virtuales.
+5270¦Υπηρεσία παρασκηνίου TeamViewer¦Servicio en segundo plano de TeamViewer
+5271¦Επιτρέπει στο TeamViewer να δέχεται απομακρυσμένες συνδέσεις ακόμα κι όταν η εφαρμογή είναι κλειστή.¦Permite que TeamViewer acepte conexiones remotas incluso con la aplicación cerrada.
+5272¦Απενεργοποίησέ το εκτός αν χρειάζεσαι απομακρυσμένη πρόσβαση χωρίς παρουσία.¦Desactívalo salvo que necesites acceso remoto desatendido.
+5273¦Υπηρεσία παρασκηνίου AnyDesk¦Servicio en segundo plano de AnyDesk
+5274¦Επιτρέπει στο AnyDesk να δέχεται απομακρυσμένες συνδέσεις ακόμα κι όταν η εφαρμογή είναι κλειστή.¦Permite que AnyDesk acepte conexiones remotas incluso con la aplicación cerrada.
+5275¦Διακομιστής web Apache¦Servidor web Apache
+5276¦Διακομιστής web, συνήθως εγκατεστημένος για ανάπτυξη.¦Un servidor web, normalmente instalado para desarrollo.
+5277¦Απενεργοποίησέ το όταν δεν αναπτύσσεις ιστότοπους.¦Desactívalo cuando no estés desarrollando sitios web.
+5278¦Διακομιστής web nginx¦Servidor web nginx
+5279¦Διακομιστής βάσεων δεδομένων, συνήθως εγκατεστημένος για ανάπτυξη.¦Un servidor de bases de datos, normalmente instalado para desarrollo.
+5280¦Απενεργοποίησέ το όταν δεν το χρησιμοποιείς.¦Desactívalo cuando no lo uses.
+5281¦Plex Media Server¦Plex Media Server
+5282¦Μεταδίδει τη βιβλιοθήκη πολυμέσων σου σε άλλες συσκευές.¦Transmite tu biblioteca multimedia a otros dispositivos.
+5283¦Απενεργοποίησέ το αν δεν κάνεις ροή από αυτόν τον υπολογιστή.¦Desactívalo si no transmites desde este equipo.
+5284¦Διακομιστής πολυμέσων Jellyfin¦Servidor multimedia Jellyfin
+5285¦Ευρετηρίαση αρχείων για αναζήτηση (GNOME)¦Indexación de archivos para búsqueda (GNOME)
+5286¦Δημιουργεί ευρετήριο των αρχείων σου ώστε η αναζήτηση στα Αρχεία και στις Δραστηριότητες να τα βρίσκει με βάση το περιεχόμενο.¦Indexa tus archivos para que la búsqueda en Archivos y Actividades los encuentre por su contenido.
+5287¦Απενεργοποίησέ το για εξοικονόμηση CPU και δραστηριότητας δίσκου· τότε η αναζήτηση βρίσκει μόνο ονόματα σε ανοιχτούς φακέλους.¦Desactívalo para ahorrar CPU y actividad de disco; entonces la búsqueda solo encuentra nombres en carpetas abiertas.
+5288¦Αυτό το σύστημα δεν χρησιμοποιεί systemd, οπότε το OpenCrate δεν μπορεί να εμφανίσει υπηρεσίες.¦Este sistema no usa systemd, así que OpenCrate no puede mostrar servicios.
+5289¦Το OpenCrate αλλάζει μόνο τις υπηρεσίες που εμφανίζει.¦OpenCrate solo cambia los servicios que muestra.
+5292¦ενεργή, και ξεκινά με την εκκίνηση¦activado, y se inicia al arrancar
+5293¦σταμάτησε, και δεν ξεκινά πια με την εκκίνηση¦detenido, y ya no se inicia al arrancar
+5294¦Δεν ήταν δυνατή η αλλαγή του {0}. {1}¦No se pudo cambiar {0}. {1}
+5295¦Ολοκλήρωση διακοπτόμενων εγκαταστάσεων και διόρθωση χαλασμένων πακέτων¦Terminar instalaciones interrumpidas y reparar paquetes rotos
+5296¦Ανανέωση πηγών λογισμικού¦Actualizar las fuentes de software
+5298¦Επισκευή της βάσης δεδομένων πακέτων¦Reparar la base de datos de paquetes
+5299¦Ξαναχτίζει τη βάση δεδομένων RPM και ανανεώνει τα μεταδεδομένα του dnf. Χρησιμοποίησέ το όταν το dnf αναφέρει κατεστραμμένη βάση ή παλιά μεταδεδομένα.¦Reconstruye la base de datos RPM y actualiza los metadatos de dnf. Úsalo cuando dnf informe de una base de datos dañada o metadatos obsoletos.
+5301¦Επανασυγχρονισμός πακέτων με το Fedora¦Volver a sincronizar los paquetes con Fedora
+5302¦Φέρνει κάθε πακέτο στην έκδοση που διαθέτει τώρα το Fedora (dnf distro-sync). Η συνηθισμένη λύση μετά από αποτυχημένη ενημέρωση ή ανάμεικτα αποθετήρια.¦Lleva cada paquete a la versión que Fedora ofrece ahora (dnf distro-sync). La solución habitual tras una actualización fallida o repositorios mezclados.
+5304¦Διόρθωση σφαλμάτων υπογραφών και κλειδιών¦Reparar errores de firmas y claves
+5309¦Αφαίρεση παλιού κλειδώματος του pacman¦Quitar un bloqueo antiguo de pacman
+5310¦Επιλογή των πιο γρήγορων καθρεφτών¦Elegir los espejos más rápidos
+5311¦Χρησιμοποιεί το reflector για να επιλέξει τους 20 πιο γρήγορους ενημερωμένους καθρέφτες HTTPS. Η τρέχουσα λίστα σου αποθηκεύεται πρώτα.¦Usa reflector para elegir los 20 espejos HTTPS actualizados más rápidos. Antes se guarda una copia de tu lista actual.
+5313¦Έλεγχος και διόρθωση εξαρτήσεων πακέτων¦Verificar y reparar dependencias de paquetes
+5314¦Ελέγχει κάθε εγκατεστημένο πακέτο και εγκαθιστά ό,τι λείπει (zypper verify).¦Comprueba todos los paquetes instalados e instala lo que falte (zypper verify).
+5316¦Επισκευή εφαρμογών Flatpak¦Reparar aplicaciones Flatpak
+5317¦Ελέγχει κάθε εφαρμογή και περιβάλλον Flatpak για αρχεία που λείπουν ή είναι κατεστραμμένα και τα διορθώνει (flatpak repair). Χρησιμοποίησέ το όταν μια εφαρμογή Flatpak δεν ξεκινά.¦Comprueba cada aplicación y entorno Flatpak en busca de archivos que falten o estén dañados y los repara (flatpak repair). Úsalo cuando una aplicación Flatpak no se inicie.
+5319¦Ανανέωση του μενού εφαρμογών¦Actualizar el menú de aplicaciones
+5320¦Ξαναχτίζει τη λίστα εφαρμογών και τα εικονίδιά τους. Χρησιμοποίησέ το όταν μια νέα εφαρμογή δεν εμφανίζεται στο μενού σου.¦Reconstruye la lista de aplicaciones y sus iconos. Úsalo cuando una aplicación recién instalada no aparezca en el menú.
+5321¦Ανακατασκευή της κρυφής μνήμης γραμματοσειρών¦Reconstruir la caché de fuentes
+5322¦Διορθώνει γραμματοσειρές που δεν εμφανίζονται ή φαίνονται λάθος μετά την εγκατάστασή τους (fc-cache).¦Arregla fuentes que no aparecen o se ven mal tras instalarlas (fc-cache).
+5323¦Επανεκκίνηση του συστήματος ήχου¦Reiniciar el sistema de sonido
+5324¦Επανεκκινεί τα PipeWire και WirePlumber. Η πιο γρήγορη λύση για έλλειψη ήχου, ακουστικά που δεν εμφανίζονται ή τριξίματα — χωρίς αποσύνδεση.¦Reinicia PipeWire y WirePlumber. La solución más rápida para la falta de sonido, unos auriculares que no aparecen o crujidos, sin cerrar sesión.
+5325¦Επανεκκίνηση δικτύου¦Reiniciar la red
+5326¦Απενεργοποιεί και ενεργοποιεί ξανά το δίκτυο (nmcli). Διορθώνει κολλημένη σύνδεση Wi-Fi ή καλωδιακή. Θα είσαι εκτός σύνδεσης για λίγα δευτερόλεπτα.¦Apaga y vuelve a encender la red (nmcli). Arregla una conexión Wi-Fi o por cable atascada. Estarás sin conexión unos segundos.
+5327¦Έλεγχος για ενημερώσεις υλικολογισμικού¦Buscar actualizaciones de firmware
+5328¦Ρωτά το Linux Vendor Firmware Service για ενημερώσεις BIOS, SSD, βάσεων σύνδεσης και περιφερειακών (fwupdmgr). Δεν εγκαθίσταται τίποτα· εγκατάστησε τις ενημερώσεις από το GNOME Firmware, το Λογισμικό ή το Discover.¦Consulta a Linux Vendor Firmware Service si hay actualizaciones de BIOS, SSD, bases y periféricos (fwupdmgr). No se instala nada; instala las actualizaciones desde GNOME Firmware, Software o Discover.
+5329¦Επανεκκίνηση της επιφάνειας εργασίας Plasma¦Reiniciar el escritorio Plasma
+5330¦Επανεκκινεί το πάνελ και την επιφάνεια εργασίας (plasmashell) χωρίς να κλείσει τις εφαρμογές σου. Διορθώνει παγωμένο πάνελ ή γραφικά στοιχεία.¦Reinicia el panel y el escritorio (plasmashell) sin cerrar tus aplicaciones. Arregla un panel o widgets congelados.
+5331¦Επανεκκίνηση της επιφάνειας εργασίας Cinnamon¦Reiniciar el escritorio Cinnamon
+5332¦Ξαναφορτώνει το Cinnamon χωρίς να κλείσει τις εφαρμογές σου. Διορθώνει παγωμένο πάνελ ή μικροεφαρμογές.¦Recarga Cinnamon sin cerrar tus aplicaciones. Arregla un panel o applets congelados.
+5333¦Αυτή η επισκευή δεν είναι διαθέσιμη σε αυτό το σύστημα.¦Esta reparación no está disponible en este sistema.
+5334¦{0}: δεν ολοκληρώθηκε. {1}¦{0}: no terminó. {1}
+5335¦Βασικά για Linux¦Imprescindibles para Linux
+5336¦Χρήση συμπιεσμένης RAM ως swap (zram)¦Usar RAM comprimida como swap (zram)
+5337¦Ρυθμίζει το zram, μια συμπιεσμένη περιοχή swap στη μνήμη, στο μισό της RAM σου (έως 8 GB). Ο υπολογιστής επιβραδύνεται πολύ λιγότερο όταν η μνήμη λιγοστεύει και οι SSD δέχονται λιγότερες εγγραφές. Το Fedora το κάνει ήδη από προεπιλογή.¦Configura zram, un área de swap comprimida en la memoria, de la mitad de tu RAM (hasta 8 GB). El equipo se ralentiza mucho menos cuando falta memoria y los SSD reciben menos escrituras. Fedora ya lo hace por defecto.
+5338¦Όριο φόρτισης μπαταρίας στο 80%¦Limitar la carga de la batería al 80%
+5339¦Σταματά τη φόρτιση στο 80% ώστε η μπαταρία να αντέξει περισσότερα χρόνια όταν το laptop είναι συνήθως στην πρίζα. Εμφανίζεται μόνο αν το υποστηρίζει το laptop σου (πολλά ThinkPad, ASUS, Dell, Framework, Huawei και LG). Αναίρεσε για φόρτιση ξανά στο 100%.¦Detiene la carga al 80% para que la batería dure más años si el portátil está casi siempre enchufado. Solo aparece si tu portátil lo admite (muchos ThinkPad, ASUS, Dell, Framework, Huawei y LG). Deshazlo para volver a cargar al 100%.
+5340¦Μπαταρία¦Batería
+5341¦Αυτόματη ενημέρωση εφαρμογών Flatpak¦Actualizar las aplicaciones Flatpak automáticamente
+5342¦Προσθέτει μια ημερήσια εργασία παρασκηνίου για τον λογαριασμό σου που ενημερώνει τις εφαρμογές Flatpak που εγκατέστησες (flatpak update). Τρέχει αθόρυβα και καλύπτει το χαμένο έδαφος αν ο υπολογιστής ήταν κλειστός. Δεν χρειάζεται κωδικός.¦Añade una tarea diaria en segundo plano para tu cuenta que actualiza las aplicaciones Flatpak que instalaste (flatpak update). Se ejecuta en silencio y se pone al día si el equipo estaba apagado. No hace falta contraseña.
+5343¦Αυτόματο άδειασμα παλιού Κάδου και προσωρινών αρχείων¦Vaciar automáticamente la Papelera y los temporales antiguos
+5344¦Επιτρέπει στο GNOME να διαγράφει αρχεία που είναι στον Κάδο ή σε προσωρινούς φακέλους για περισσότερες από 30 ημέρες.¦Permite que GNOME borre los archivos que llevan más de 30 días en la Papelera o en carpetas temporales.
+5345¦Πιο γρήγορος τερματισμός και επανεκκίνηση¦Apagado y reinicio más rápidos
+5346¦Περιμένει το πολύ 15 δευτερόλεπτα (αντί για έως 90) μια κολλημένη υπηρεσία πριν τον τερματισμό. Ισχύει μετά την επόμενη επανεκκίνηση.¦Espera como máximo 15 segundos (en lugar de hasta 90) a un servicio atascado antes de apagar. Se aplica tras el próximo reinicio.
+5347¦Περισσότεροι παρατηρητές αρχείων για προγραμματιστές και εφαρμογές συγχρονισμού¦Más vigilancia de archivos para desarrolladores y apps de sincronización
+5348¦Αυξάνει τον αριθμό αρχείων που μπορούν να παρακολουθούν οι εφαρμογές για αλλαγές (fs.inotify.max_user_watches σε 524288). Διορθώνει το «too many open files» ή χαμένες αλλαγές στο VS Code, σε IDE, στο Syncthing και στο Dropbox σε μεγάλους φακέλους.¦Aumenta el número de archivos que las aplicaciones pueden vigilar (fs.inotify.max_user_watches a 524288). Arregla «too many open files» o cambios no detectados en VS Code, IDE, Syncthing y Dropbox con carpetas grandes.
+5349¦Ενεργοποίηση πακέτων 32-bit (multilib)¦Activar paquetes de 32 bits (multilib)
+5350¦Ενεργοποιεί το αποθετήριο multilib που χρειάζονται το Steam, το Wine και πολλά παιχνίδια, και μετά ενημερώνει το σύστημα ώστε να μπορεί να χρησιμοποιηθεί. Οι περισσότερες διανομές βασισμένες στο Arch, εκτός από το καθαρό Arch, το έχουν ήδη ενεργό.¦Activa el repositorio multilib que necesitan Steam, Wine y muchos juegos, y luego actualiza el sistema para poder usarlo. La mayoría de distribuciones basadas en Arch, salvo Arch puro, ya lo traen activado.
+5351¦Gaming¦Juegos
+5352¦Ενεργοποίηση πακέτων 32-bit για Steam και Wine¦Activar paquetes de 32 bits para Steam y Wine
+5353¦Προσθέτει την αρχιτεκτονική i386 (dpkg --add-architecture i386) και ανανεώνει τις λίστες πακέτων. Χρειάζεται για τα πακέτα της διανομής του Steam και του Wine 32-bit.¦Añade la arquitectura i386 (dpkg --add-architecture i386) y actualiza las listas de paquetes. Es necesario para los paquetes de Steam y Wine de 32 bits de la distribución.

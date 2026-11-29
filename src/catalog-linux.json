@@ -13,7 +13,7 @@
     },
     {
       "id": "essentials",
-      "label": "PC essentials",
+      "label": "Linux essentials",
       "icon": "⌂"
     },
     {
@@ -7317,6 +7317,107 @@
       "risk": "Low",
       "reversible": false,
       "tier": "essential"
+    },
+    {
+      "id": "zram-swap",
+      "title": "Use compressed RAM as swap (zram)",
+      "description": "Sets up zram, a compressed swap area in memory, sized to half your RAM (up to 8 GB). The PC slows down far less when memory runs low, and SSDs get fewer writes. Fedora already does this by default.",
+      "category": "Performance",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "essential",
+      "admin": true,
+      "families": [
+        "debian",
+        "arch"
+      ]
+    },
+    {
+      "id": "battery-charge-limit",
+      "title": "Limit battery charge to 80%",
+      "description": "Stops charging at 80% so the battery lasts more years when the laptop is mostly plugged in. Only shown when your laptop supports it (many ThinkPad, ASUS, Dell, Framework, Huawei and LG models). Undo to charge to 100% again.",
+      "category": "Battery",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "essential",
+      "admin": true
+    },
+    {
+      "id": "flatpak-auto-update",
+      "title": "Update Flatpak apps automatically",
+      "description": "Adds a daily background job for your account that updates the Flatpak apps you installed (flatpak update). Runs quietly and catches up if the PC was off. No password needed.",
+      "category": "Apps",
+      "kind": "user",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "essential",
+      "admin": false
+    },
+    {
+      "id": "gnome-auto-clean",
+      "title": "Empty old Trash and temporary files automatically",
+      "description": "Lets GNOME delete files that have been in the Trash or in temporary folders for more than 30 days.",
+      "category": "Storage",
+      "kind": "desktop",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "essential",
+      "admin": false,
+      "desktops": [
+        "gnome"
+      ]
+    },
+    {
+      "id": "faster-shutdown",
+      "title": "Faster shutdown and restart",
+      "description": "Waits at most 15 seconds (instead of up to 90) for a stuck service before shutting down. Takes effect after the next restart.",
+      "category": "Performance",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "advanced",
+      "admin": true
+    },
+    {
+      "id": "inotify-watches",
+      "title": "More file watchers for developers and sync apps",
+      "description": "Raises the number of files apps can watch for changes (fs.inotify.max_user_watches to 524288). Fixes \"too many open files\" or missed changes in VS Code, IDEs, Syncthing and Dropbox on large folders.",
+      "category": "Performance",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": true,
+      "tier": "advanced",
+      "admin": true
+    },
+    {
+      "id": "arch-multilib",
+      "title": "Enable 32-bit (multilib) packages",
+      "description": "Turns on the multilib repository that Steam, Wine and many games need, then updates the system so it can be used. Most Arch-based distributions besides plain Arch already enable it.",
+      "category": "Gaming",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": false,
+      "tier": "essential",
+      "admin": true,
+      "families": [
+        "arch"
+      ]
+    },
+    {
+      "id": "debian-i386",
+      "title": "Enable 32-bit packages for Steam and Wine",
+      "description": "Adds the i386 architecture (dpkg --add-architecture i386) and refreshes package lists. Needed for the distribution packages of Steam and 32-bit Wine.",
+      "category": "Gaming",
+      "kind": "system",
+      "risk": "Low",
+      "reversible": false,
+      "tier": "advanced",
+      "admin": true,
+      "families": [
+        "debian"
+      ]
     }
   ],
   "recommendations": {
@@ -14689,7 +14790,9 @@
       "gnome-problem-reports-off",
       "dnf-parallel",
       "pacman-parallel",
-      "ubuntu-apt-news-off"
+      "ubuntu-apt-news-off",
+      "flatpak-auto-update",
+      "zram-swap"
     ]
   }
 }

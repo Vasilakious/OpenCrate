@@ -17,6 +17,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
 const { spawn } = require('node:child_process');
+const { createLinuxSystemTools } = require('./linux-system.js');
 
 const HOME = os.homedir();
 const FLATHUB_URL = 'https://dl.flathub.org/repo/flathub.flatpakrepo';
@@ -388,6 +389,7 @@ function createLinuxBackend(ctx) {
       const entry = parseDesktopEntry(readText(file));
       if (entry.Type !== 'Application' || entry.NoDisplay === 'true' || !entry.Name) continue;
       if (/flatpak run|snap run/.test(entry.Exec || '')) continue;
+      if (entry['X-OpenCrate-Managed'] === 'true') continue; // OpenCrate's own menu entry (Settings → Shortcuts)
       const program = execProgram(entry.TryExec || entry.Exec);
       const broken = Boolean(program) && !programExists(program);
       const ignored = broken && Array.isArray(ctx.getStore().brokenIgnored) && ctx.getStore().brokenIgnored.includes(file);
@@ -743,8 +745,14 @@ function createLinuxBackend(ctx) {
     if (t.id === 'ubuntu-apt-news-off' && !s.tools.pro) return false;
     if (t.id === 'flatpak-unused-cleanup' && !s.tools.flatpak) return false;
     if (t.id === 'flathub-enable' && !s.tools.flatpak && s.supportLevel !== 'full') return false;
+    if (t.id === 'flatpak-auto-update' && !(s.tools.flatpak && s.tools.systemctl)) return false;
+    if (t.id === 'battery-charge-limit' && !batteryLimitFiles().length) return false;
+    if (t.kind === 'user' && t.admin) return false;
     return true;
   }
+  function batteryLimitFiles() { try { return fs.readdirSync('/sys/class/power_supply').filter((b) => /^BAT/.test(b)).map((b) => `/sys/class/power_supply/${b}/charge_control_end_threshold`).filter((f) => fs.existsSync(f)); } catch { return []; } }
+  const FLATPAK_TIMER = homePath('.config', 'systemd', 'user', 'opencrate-flatpak-update.timer');
+  const FLATPAK_SERVICE = homePath('.config', 'systemd', 'user', 'opencrate-flatpak-update.service');
   async function systemctlState(unit) { const r = await run('systemctl', ['is-enabled', unit], { timeout: 15000 }); return String(r.stdout || '').trim(); }
   async function tweakApplied(id) {
     const s = sys(); const store = ctx.getStore();
@@ -764,6 +772,14 @@ function createLinuxBackend(ctx) {
       case 'paccache-timer': return (await systemctlState('paccache.timer')) === 'enabled';
       case 'journal-limit': return fs.existsSync('/etc/systemd/journald.conf.d/50-opencrate.conf');
       case 'swappiness-low': return fs.existsSync('/etc/sysctl.d/99-opencrate-swappiness.conf');
+      case 'zram-swap': return fs.existsSync('/etc/systemd/zram-generator.conf') || /zram/.test(readText('/proc/swaps') || '');
+      case 'battery-charge-limit': return fs.existsSync('/etc/systemd/system/opencrate-charge-limit.service');
+      case 'flatpak-auto-update': return fs.existsSync(FLATPAK_TIMER) && (await run('systemctl', ['--user', 'is-enabled', 'opencrate-flatpak-update.timer'], { timeout: 15000 })).ok;
+      case 'gnome-auto-clean': return (await gs.get('org.gnome.desktop.privacy', 'remove-old-trash-files')) === 'true' && (await gs.get('org.gnome.desktop.privacy', 'remove-old-temp-files')) === 'true';
+      case 'faster-shutdown': return fs.existsSync('/etc/systemd/system.conf.d/50-opencrate-timeout.conf');
+      case 'inotify-watches': return fs.existsSync('/etc/sysctl.d/99-opencrate-inotify.conf');
+      case 'arch-multilib': return /^\[multilib\]/m.test(readText('/etc/pacman.conf') || '');
+      case 'debian-i386': { const r = await run('dpkg', ['--print-foreign-architectures'], { timeout: 15000 }); return /^i386$/m.test(String(r.stdout || '')); }
       default: return Boolean(store.debloatState?.[id]?.applied);
     }
   }
@@ -805,13 +821,27 @@ function createLinuxBackend(ctx) {
       case 'paccache-timer': return undo ? 'systemctl disable --now paccache.timer' : `${pm.installScript(['pacman-contrib'])}\nsystemctl enable --now paccache.timer`;
       case 'journal-limit': return undo ? 'rm -f /etc/systemd/journald.conf.d/50-opencrate.conf && systemctl restart systemd-journald' : "mkdir -p /etc/systemd/journald.conf.d && printf '[Journal]\\nSystemMaxUse=500M\\n' > /etc/systemd/journald.conf.d/50-opencrate.conf && systemctl restart systemd-journald";
       case 'swappiness-low': return undo ? 'rm -f /etc/sysctl.d/99-opencrate-swappiness.conf && sysctl -w vm.swappiness=60 >/dev/null' : "printf 'vm.swappiness=10\\n' > /etc/sysctl.d/99-opencrate-swappiness.conf && sysctl -w vm.swappiness=10 >/dev/null";
+      case 'zram-swap': {
+        const conf = "printf '# OpenCrate: compressed swap in RAM\\n[zram0]\\nzram-size = min(ram / 2, 8192)\\ncompression-algorithm = zstd\\n' > /etc/systemd/zram-generator.conf";
+        if (undo) return "swapoff /dev/zram0 2>/dev/null; systemctl stop systemd-zram-setup@zram0.service 2>/dev/null; grep -q '^# OpenCrate' /etc/systemd/zram-generator.conf 2>/dev/null && rm -f /etc/systemd/zram-generator.conf; systemctl daemon-reload; true";
+        return `${pm.installScript([d === 'arch' ? 'zram-generator' : 'systemd-zram-generator'])}\n${conf}\nsystemctl daemon-reload && systemctl restart systemd-zram-setup@zram0.service`;
+      }
+      case 'battery-charge-limit': {
+        const write = (n) => `for f in /sys/class/power_supply/BAT*/charge_control_end_threshold; do [ -w "$f" ] && echo ${n} > "$f"; done; true`;
+        if (undo) return `systemctl disable --now opencrate-charge-limit.service 2>/dev/null; rm -f /etc/systemd/system/opencrate-charge-limit.service; systemctl daemon-reload; ${write(100)}`;
+        return `cat > /etc/systemd/system/opencrate-charge-limit.service <<'OPENCRATE_UNIT'\n[Unit]\nDescription=Battery charge limit (OpenCrate)\nAfter=multi-user.target\n\n[Service]\nType=oneshot\nExecStart=/bin/sh -c 'for f in /sys/class/power_supply/BAT*/charge_control_end_threshold; do [ -w "$f" ] && echo 80 > "$f"; done; true'\n\n[Install]\nWantedBy=multi-user.target\nOPENCRATE_UNIT\nsystemctl daemon-reload && systemctl enable --now opencrate-charge-limit.service`;
+      }
+      case 'faster-shutdown': return undo ? 'rm -f /etc/systemd/system.conf.d/50-opencrate-timeout.conf && systemctl daemon-reload' : "mkdir -p /etc/systemd/system.conf.d && printf '[Manager]\\nDefaultTimeoutStopSec=15s\\n' > /etc/systemd/system.conf.d/50-opencrate-timeout.conf && systemctl daemon-reload";
+      case 'inotify-watches': return undo ? 'rm -f /etc/sysctl.d/99-opencrate-inotify.conf && sysctl --system >/dev/null' : "printf 'fs.inotify.max_user_watches=524288\\n' > /etc/sysctl.d/99-opencrate-inotify.conf && sysctl -w fs.inotify.max_user_watches=524288 >/dev/null";
+      case 'arch-multilib': return "[ -f /etc/pacman.conf.opencrate-multilib ] || cp /etc/pacman.conf /etc/pacman.conf.opencrate-multilib\nif ! grep -q '^\\[multilib\\]' /etc/pacman.conf; then if grep -q '^#\\[multilib\\]' /etc/pacman.conf; then sed -i '/^#\\[multilib\\]/{s/^#//;n;s/^#//}' /etc/pacman.conf; else printf '\\n[multilib]\\nInclude = /etc/pacman.d/mirrorlist\\n' >> /etc/pacman.conf; fi; fi\npacman -Syu --noconfirm";
+      case 'debian-i386': return 'dpkg --add-architecture i386 && apt-get update';
       default: return null;
     }
   }
   async function userTweak(id, undo) {
     const store = ctx.getStore(); store.debloatState = store.debloatState || {};
     const state = store.debloatState[id] || {};
-    const pairs = { 'gnome-location-off': [['org.gnome.system.location', 'enabled', 'false']], 'gnome-problem-reports-off': [['org.gnome.desktop.privacy', 'report-technical-problems', 'false'], ['org.gnome.desktop.privacy', 'send-software-usage-stats', 'false']], 'gnome-recent-files-off': [['org.gnome.desktop.privacy', 'remember-recent-files', 'false']] }[id];
+    const pairs = { 'gnome-auto-clean': [['org.gnome.desktop.privacy', 'remove-old-trash-files', 'true'], ['org.gnome.desktop.privacy', 'remove-old-temp-files', 'true'], ['org.gnome.desktop.privacy', 'old-files-age', 'uint32 30']], 'gnome-location-off': [['org.gnome.system.location', 'enabled', 'false']], 'gnome-problem-reports-off': [['org.gnome.desktop.privacy', 'report-technical-problems', 'false'], ['org.gnome.desktop.privacy', 'send-software-usage-stats', 'false']], 'gnome-recent-files-off': [['org.gnome.desktop.privacy', 'remember-recent-files', 'false']] }[id];
     if (pairs) {
       if (!undo) {
         const backup = {}; for (const [schema, key] of pairs) backup[`${schema} ${key}`] = await gs.get(schema, key);
@@ -819,7 +849,7 @@ function createLinuxBackend(ctx) {
         if (id === 'gnome-recent-files-off') { try { fs.writeFileSync(homePath('.local', 'share', 'recently-used.xbel'), '<?xml version="1.0" encoding="UTF-8"?>\n<xbel version="1.0"/>\n'); } catch { /* none yet */ } }
         store.debloatState[id] = { applied: true, backup, at: new Date().toISOString() };
       } else {
-        for (const [schema, key] of pairs) { const value = state.backup?.[`${schema} ${key}`] || 'true'; await gs.set(schema, key, value === 'false' ? 'true' : value); }
+        for (const [schema, key, target] of pairs) { const saved = state.backup?.[`${schema} ${key}`]; if (target === 'true') { await gs.set(schema, key, saved && saved !== 'true' ? saved : 'false'); continue; } if (target.startsWith('uint32')) { if (saved) await gs.set(schema, key, saved); continue; } await gs.set(schema, key, !saved || saved === 'false' ? 'true' : saved); }
         store.debloatState[id] = { applied: false };
       }
       return { ok: true };
@@ -839,6 +869,22 @@ function createLinuxBackend(ctx) {
       const r = await flatpak.ensureFlathub(null);
       store.debloatState[id] = { applied: r.ok, backup: true };
       return { ok: r.ok, message: r.ok ? 'Flathub is ready. You may need to sign out and in once before new apps appear in your menu.' : lastLine(r) };
+    }
+    if (id === 'flatpak-auto-update') {
+      if (undo) {
+        await run('systemctl', ['--user', 'disable', '--now', 'opencrate-flatpak-update.timer'], { timeout: 30000 });
+        for (const f of [FLATPAK_TIMER, FLATPAK_SERVICE]) { try { fs.rmSync(f, { force: true }); } catch { /* none */ } }
+        await run('systemctl', ['--user', 'daemon-reload'], { timeout: 30000 });
+        store.debloatState[id] = { applied: false }; return { ok: true };
+      }
+      const flatpakBin = which('flatpak') || '/usr/bin/flatpak';
+      fs.mkdirSync(path.dirname(FLATPAK_TIMER), { recursive: true });
+      fs.writeFileSync(FLATPAK_SERVICE, `[Unit]\nDescription=Update Flatpak apps (OpenCrate)\nWants=network-online.target\nAfter=network-online.target\n\n[Service]\nType=oneshot\nExecStart=${flatpakBin} update --user --noninteractive -y\n`);
+      fs.writeFileSync(FLATPAK_TIMER, '[Unit]\nDescription=Update Flatpak apps daily (OpenCrate)\n\n[Timer]\nOnCalendar=daily\nPersistent=true\nRandomizedDelaySec=1h\n\n[Install]\nWantedBy=timers.target\n');
+      await run('systemctl', ['--user', 'daemon-reload'], { timeout: 30000 });
+      const r = await run('systemctl', ['--user', 'enable', '--now', 'opencrate-flatpak-update.timer'], { timeout: 30000 });
+      store.debloatState[id] = { applied: r.ok, backup: true };
+      return { ok: r.ok, message: r.ok ? 'Flatpak apps will update once a day.' : lastLine(r) };
     }
     if (id === 'flatpak-unused-cleanup') {
       for (const scope of ['--user', '--system']) await run('flatpak', ['uninstall', scope, '--unused', '-y', '--noninteractive'], { timeout: 30 * 60 * 1000, channel: 'installer:log', payload: { appId: 'tune-up' } });
@@ -904,18 +950,52 @@ function createLinuxBackend(ctx) {
     { id: 'gnome-natural-scroll', label: 'Natural scrolling (touchpad)', description: 'Content moves the way your fingers move, like on a phone.', schema: 'org.gnome.desktop.peripherals.touchpad', key: 'natural-scroll' },
     { id: 'gnome-mouse-acceleration', label: 'Mouse acceleration', description: 'Faster mouse movements move the pointer further. Gamers often prefer it off (flat).', schema: 'org.gnome.desktop.peripherals.mouse', key: 'accel-profile', on: "'default'", off: "'flat'", isOn: (v) => v !== "'flat'" },
     { id: 'gnome-center-windows', label: 'Open new windows centred', description: 'Place new windows in the middle of the screen.', schema: 'org.gnome.mutter', key: 'center-new-windows' },
-    { id: 'gnome-hidden-files', label: 'Show hidden files', description: 'Show files and folders whose names start with a dot in Files and file dialogs.', schema: 'org.gtk.gtk4.Settings.FileChooser', key: 'show-hidden', also: [['org.gtk.Settings.FileChooser', 'show-hidden']] }
+    { id: 'gnome-hidden-files', label: 'Show hidden files', description: 'Show files and folders whose names start with a dot in Files and file dialogs.', schema: 'org.gtk.gtk4.Settings.FileChooser', key: 'show-hidden', also: [['org.gtk.Settings.FileChooser', 'show-hidden']] },
+    { id: 'gnome-folders-first', label: 'Folders before files', description: 'List folders above files in Files and file dialogs.', schema: 'org.gtk.gtk4.Settings.FileChooser', key: 'sort-directories-first', also: [['org.gtk.Settings.FileChooser', 'sort-directories-first']] },
+    { id: 'gnome-large-text', label: 'Larger text', description: 'Makes all text 25% bigger, for high-resolution screens or easier reading.', schema: 'org.gnome.desktop.interface', key: 'text-scaling-factor', on: '1.25', off: '1.0', isOn: (v) => parseFloat(v) > 1.05 },
+    { id: 'gnome-over-amplify', label: 'Allow volume above 100%', description: 'Lets the volume slider go past 100% for quiet laptop speakers. Very loud levels can distort.', schema: 'org.gnome.desktop.sound', key: 'allow-volume-above-100-percent' },
+    { id: 'gnome-dynamic-workspaces', label: 'Dynamic workspaces', description: 'Add and remove workspaces automatically as you need them.', schema: 'org.gnome.mutter', key: 'dynamic-workspaces' },
+    { id: 'gnome-workspaces-primary', label: 'Workspaces on the main display only', description: 'With several monitors, only the main one switches workspaces; the others stay put.', schema: 'org.gnome.mutter', key: 'workspaces-only-on-primary' },
+    { id: 'gnome-auto-suspend', label: 'Sleep automatically when plugged in', description: 'Put the PC to sleep after a while without use, even when on mains power.', schema: 'org.gnome.settings-daemon.plugins.power', key: 'sleep-inactive-ac-type', on: "'suspend'", off: "'nothing'", isOn: (v) => v !== "'nothing'" },
+    { id: 'gnome-lock-notifications', label: 'Notifications on the lock screen', description: 'Show notification banners while the screen is locked. Turn off for privacy.', schema: 'org.gnome.desktop.notifications', key: 'show-in-lock-screen' },
+    { id: 'gnome-week-numbers', label: 'Week numbers in the calendar', description: 'Show ISO week numbers in the top-bar calendar.', schema: 'org.gnome.desktop.calendar', key: 'show-weekdate' },
+    { id: 'ubuntu-dock-fixed', label: 'Always show the dock', description: 'Keep the Ubuntu dock visible. Off hides it until you move the pointer to the edge.', schema: 'org.gnome.shell.extensions.dash-to-dock', key: 'dock-fixed' },
+    { id: 'ubuntu-dock-panel', label: 'Dock fills the screen edge', description: 'Stretch the dock along the whole edge, like a panel. Off makes it a floating dock.', schema: 'org.gnome.shell.extensions.dash-to-dock', key: 'extend-height' },
+    { id: 'ubuntu-dock-minimize', label: 'Click a dock icon to minimize', description: 'Clicking the icon of the focused app minimizes it, like on Windows.', schema: 'org.gnome.shell.extensions.dash-to-dock', key: 'click-action', on: "'minimize'", off: "'focus-or-previews'", isOn: (v) => v === "'minimize'" },
+    { id: 'ubuntu-dock-trash', label: 'Trash in the dock', description: 'Show the Trash at the end of the dock.', schema: 'org.gnome.shell.extensions.dash-to-dock', key: 'show-trash' },
+    { id: 'ubuntu-dock-drives', label: 'Drives in the dock', description: 'Show USB drives and other mounted volumes in the dock.', schema: 'org.gnome.shell.extensions.dash-to-dock', key: 'show-mounts' },
+    { id: 'gnome-desktop-home', label: 'Home folder on the desktop', description: 'Show your Home folder as a desktop icon (Ubuntu desktop icons).', schema: 'org.gnome.shell.extensions.ding', key: 'show-home' },
+    { id: 'gnome-desktop-trash', label: 'Trash on the desktop', description: 'Show the Trash as a desktop icon (Ubuntu desktop icons).', schema: 'org.gnome.shell.extensions.ding', key: 'show-trash' }
+  ];
+  // Linux Mint's Cinnamon desktop keeps the same kind of settings under its own schemas.
+  const CINNAMON_PREFS = [
+    { id: 'cinnamon-dark', label: 'Dark style', description: 'Prefer the dark style in Cinnamon and apps that follow it.', schema: 'org.x.apps.portal', key: 'color-scheme', on: "'prefer-dark'", off: "'default'", isOn: (v) => v === "'prefer-dark'" },
+    { id: 'cinnamon-clock-seconds', label: 'Show seconds in the clock', description: 'Add seconds to the panel clock.', schema: 'org.cinnamon.desktop.interface', key: 'clock-show-seconds' },
+    { id: 'cinnamon-clock-date', label: 'Show the date in the clock', description: 'Show the date next to the time in the panel.', schema: 'org.cinnamon.desktop.interface', key: 'clock-show-date' },
+    { id: 'cinnamon-night-light', label: 'Night Light', description: 'Warmer screen colours after sunset to reduce eye strain.', schema: 'org.cinnamon.settings-daemon.plugins.color', key: 'night-light-enabled' },
+    { id: 'cinnamon-tap-to-click', label: 'Tap to click', description: 'Tap the touchpad to click instead of pressing it.', schema: 'org.cinnamon.desktop.peripherals.touchpad', key: 'tap-to-click' },
+    { id: 'cinnamon-natural-scroll', label: 'Natural scrolling (touchpad)', description: 'Content moves the way your fingers move, like on a phone.', schema: 'org.cinnamon.desktop.peripherals.touchpad', key: 'natural-scroll' },
+    { id: 'cinnamon-mouse-acceleration', label: 'Mouse acceleration', description: 'Faster mouse movements move the pointer further. Gamers often prefer it off (flat).', schema: 'org.cinnamon.desktop.peripherals.mouse', key: 'accel-profile', on: "'default'", off: "'flat'", isOn: (v) => v !== "'flat'" },
+    { id: 'cinnamon-hidden-files', label: 'Show hidden files', description: 'Show files and folders whose names start with a dot in Nemo.', schema: 'org.nemo.preferences', key: 'show-hidden-files' },
+    { id: 'cinnamon-desktop-home', label: 'Home folder on the desktop', description: 'Show your Home folder as a desktop icon.', schema: 'org.nemo.desktop', key: 'home-icon-visible' },
+    { id: 'cinnamon-desktop-computer', label: 'Computer on the desktop', description: 'Show the Computer icon on the desktop.', schema: 'org.nemo.desktop', key: 'computer-icon-visible' },
+    { id: 'cinnamon-desktop-trash', label: 'Trash on the desktop', description: 'Show the Trash as a desktop icon.', schema: 'org.nemo.desktop', key: 'trash-icon-visible' }
   ];
   const KDE_PREFS = [
     { id: 'kde-dark', label: 'Dark colours (Breeze Dark)', description: 'Switch Plasma to the Breeze Dark colour scheme.', read: async () => { const k = kde('kreadconfig'); const r = k ? await run(k, ['--file', KDE_GLOBALS, '--group', 'General', '--key', 'ColorScheme'], { timeout: 15000 }) : null; return /dark/i.test(String(r?.stdout || '')); }, write: async (on) => run('plasma-apply-colorscheme', [on ? 'BreezeDark' : 'BreezeLight'], { timeout: 30000 }), needs: 'plasma-apply-colorscheme' },
     { id: 'kde-single-click', label: 'Open files with a single click', description: 'Single-click opens files and folders; double-click selects.', group: 'KDE', key: 'SingleClick', file: KDE_GLOBALS },
     { id: 'kde-animations', label: 'Animations', description: 'Window and desktop animations. Off makes Plasma feel snappier on slower PCs.', group: 'KDE', key: 'AnimationDurationFactor', file: KDE_GLOBALS, onValue: '1', offValue: '0', isOn: (v) => v !== '0' },
-    { id: 'kde-night-light', label: 'Night Light', description: 'Warmer screen colours at night to reduce eye strain.', group: 'NightColor', key: 'Active', file: 'kwinrc' }
+    { id: 'kde-night-light', label: 'Night Light', description: 'Warmer screen colours at night to reduce eye strain.', group: 'NightColor', key: 'Active', file: 'kwinrc' },
+    { id: 'kde-baloo', label: 'File search indexing (Baloo)', description: 'Indexes your files so search finds them by content. Off saves CPU and disk activity.', read: async () => { const k = kde('kreadconfig'); const r = k ? await run(k, ['--file', 'baloofilerc', '--group', 'Basic Settings', '--key', 'Indexing-Enabled'], { timeout: 15000 }) : null; return String(r?.stdout || '').trim() !== 'false'; }, write: async (on) => { const b = which('balooctl6') ? 'balooctl6' : (which('balooctl') ? 'balooctl' : null); if (b) return run(b, [on ? 'enable' : 'disable'], { timeout: 60000 }); return run(kde('kwriteconfig'), ['--file', 'baloofilerc', '--group', 'Basic Settings', '--key', 'Indexing-Enabled', '--type', 'bool', on ? 'true' : 'false'], { timeout: 15000 }); } },
+    { id: 'kde-blur', label: 'Blur behind panels and menus', description: 'The frosted-glass effect. Off is lighter on older graphics.', group: 'Plugins', key: 'blurEnabled', file: 'kwinrc', default: true },
+    { id: 'kde-wobbly', label: 'Wobbly windows', description: 'Windows wobble like jelly while you drag them. Just for fun.', group: 'Plugins', key: 'wobblywindowsEnabled', file: 'kwinrc', default: false },
+    { id: 'kde-autolock', label: 'Lock the screen automatically', description: 'Lock the screen after a few minutes without use.', group: 'Daemon', key: 'Autolock', file: 'kscreenlockerrc', default: true },
+    { id: 'kde-lock-on-resume', label: 'Lock after waking from sleep', description: 'Ask for your password when the PC wakes up.', group: 'Daemon', key: 'LockOnResume', file: 'kscreenlockerrc', default: true }
   ];
   async function prefsGet() {
     const s = sys(); const items = [];
-    if (s.desktop === 'gnome' && s.tools.gsettings) {
-      for (const p of GNOME_PREFS) {
+    if ((s.desktop === 'gnome' || s.desktop === 'cinnamon') && s.tools.gsettings) {
+      for (const p of s.desktop === 'cinnamon' ? CINNAMON_PREFS : GNOME_PREFS) {
         const v = await gs.get(p.schema, p.key); if (v === null) continue;
         items.push({ id: p.id, label: p.label, description: p.description, on: p.isOn ? p.isOn(v) : v === 'true', admin: false });
       }
@@ -924,16 +1004,16 @@ function createLinuxBackend(ctx) {
         if (p.needs && !s.tools[p.needs]) continue;
         let on;
         if (p.read) on = await p.read();
-        else { const r = await run(kde('kreadconfig'), ['--file', p.file, '--group', p.group, '--key', p.key], { timeout: 15000 }); const v = String(r.stdout || '').trim(); on = p.isOn ? p.isOn(v) : v === 'true'; }
+        else { const r = await run(kde('kreadconfig'), ['--file', p.file, '--group', p.group, '--key', p.key], { timeout: 15000 }); const v = String(r.stdout || '').trim(); on = v === '' && 'default' in p ? p.default : (p.isOn ? p.isOn(v) : v === 'true'); }
         items.push({ id: p.id, label: p.label, description: p.description, on, admin: false });
       }
     }
-    const note = items.length ? '' : `Live preference switches are available for GNOME and KDE Plasma. Your desktop is ${s.desktopLabel}${s.desktop === 'unknown' ? '' : ', which is not supported yet'}; use its own Settings app instead.`;
+    const note = items.length ? '' : `Live preference switches are available for GNOME, KDE Plasma and Cinnamon. Your desktop is ${s.desktopLabel}${s.desktop === 'unknown' ? '' : ', which is not supported yet'}; use its own Settings app instead.`;
     return { ok: true, items, platform: 'linux', desktop: s.desktopLabel, note, elevated: false };
   }
   async function prefsSet(_event, payload = {}) {
     const id = String(payload.id || ''); const on = Boolean(payload.on);
-    const g = GNOME_PREFS.find((p) => p.id === id);
+    const g = [...GNOME_PREFS, ...CINNAMON_PREFS].find((p) => p.id === id);
     if (g) {
       const value = on ? (g.on || 'true') : (g.off || 'false');
       const r = await gs.set(g.schema, g.key, value);
@@ -1060,6 +1140,7 @@ function createLinuxBackend(ctx) {
       } else note = ' OpenCrate is running from source, so only its data was removed.';
     }
     try { fs.rmSync(homePath('.config', 'autostart', 'opencrate.desktop'), { force: true }); } catch { /* none */ }
+    if (removedProgram) await removeShortcuts();
     if (!keep) scheduleDataRemoval(userData);
     setTimeout(() => ctx.app.quit(), 400);
     return { ok: true, message: `OpenCrate is closing.${removedProgram ? ' The program was removed.' : ''}${keep ? ' Your settings were kept.' : ' Your settings, history and logs will be deleted.'}${note}` };
@@ -1067,13 +1148,137 @@ function createLinuxBackend(ctx) {
   function setStartup(enabled) {
     const dir = homePath('.config', 'autostart'); const file = path.join(dir, 'opencrate.desktop');
     if (!enabled) { try { fs.rmSync(file, { force: true }); } catch { /* none */ } return { ok: true }; }
-    const exe = process.env.APPIMAGE || process.execPath;
-    const args = ctx.app.isPackaged ? '--opencrate-startup-check' : `${sq(ctx.app.getAppPath())} --opencrate-startup-check`;
     try {
       fs.mkdirSync(dir, { recursive: true });
-      fs.writeFileSync(file, `[Desktop Entry]\nType=Application\nName=OpenCrate\nComment=Check for app updates at sign-in\nExec=${exe.includes(' ') ? `"${exe}"` : exe} ${args}\nIcon=opencrate\nX-GNOME-Autostart-enabled=true\nNoDisplay=false\n`);
+      fs.writeFileSync(file, `[Desktop Entry]\nType=Application\nName=OpenCrate\nComment=Check for app updates at sign-in\nExec=${launchCommand(['--opencrate-startup-check'])}\nIcon=${shortcutIcon()}\nX-GNOME-Autostart-enabled=true\nNoDisplay=false\n`);
       return { ok: true };
     } catch (error) { return { ok: false, message: error.message }; }
+  }
+
+  // ---- shortcuts: app menu entry, desktop shortcut, dock pin ----
+  // The .deb and .rpm already put OpenCrate in the app menu (/usr/share/applications/opencrate.desktop).
+  // An AppImage or a source checkout has no menu entry, and no Linux package puts icons on the desktop,
+  // so OpenCrate offers these itself and creates the menu entry and desktop shortcut once on first run.
+  const DESKTOP_ID = 'opencrate.desktop';
+  const USER_MENU_FILE = path.join(DESKTOP_DIR_USER, DESKTOP_ID);
+  const USER_ICON_FILE = homePath('.local', 'share', 'icons', 'hicolor', '512x512', 'apps', 'opencrate.png');
+  // Desktop Entry spec quoting: double quotes, with " ` $ \ escaped.
+  function dq(value) { const v = String(value).replace(/[\u0000-\u001f]/g, ''); return /[\s"'`$\;&|<>()*?#~=%]/.test(v) ? `"${v.replace(/(["`$\\])/g, '\\$1')}"` : v; }
+  function launchCommand(extra = []) {
+    const parts = [process.env.APPIMAGE && fs.existsSync(process.env.APPIMAGE) ? process.env.APPIMAGE : process.execPath];
+    if (!ctx.app.isPackaged) parts.push(ctx.app.getAppPath());
+    return [...parts, ...extra].map(dq).join(' ');
+  }
+  // The package's own entry: normally opencrate.desktop, otherwise any system entry that starts this executable.
+  function systemMenuFile() {
+    const named = DESKTOP_DIRS_SYSTEM.map((d) => path.join(d, DESKTOP_ID)).find((f) => fs.existsSync(f));
+    if (named) return named;
+    if (!process.execPath.startsWith('/opt/') && !process.execPath.startsWith('/usr/')) return null;
+    for (const file of DESKTOP_DIRS_SYSTEM.flatMap(listDesktopFiles)) { try { if (execProgram(parseDesktopEntry(readText(file)).Exec) === process.execPath) return file; } catch { /* skip */ } }
+    return null;
+  }
+  const dockId = () => { const f = systemMenuFile(); return f ? path.basename(f) : DESKTOP_ID; };
+  function systemIconExists() {
+    try { return fs.readdirSync('/usr/share/icons/hicolor').some((size) => fs.existsSync(path.join('/usr/share/icons/hicolor', size, 'apps', 'opencrate.png'))); } catch { return false; }
+  }
+  function shortcutIcon() {
+    if (systemIconExists()) return 'opencrate';
+    try {
+      if (!fs.existsSync(USER_ICON_FILE)) { fs.mkdirSync(path.dirname(USER_ICON_FILE), { recursive: true }); fs.writeFileSync(USER_ICON_FILE, fs.readFileSync(path.join(__dirname, 'assets', 'opencrate.png'))); }
+      return USER_ICON_FILE;
+    } catch { return 'opencrate'; }
+  }
+  function shortcutEntry() {
+    return ['[Desktop Entry]', 'Type=Application', 'Version=1.0', 'Name=OpenCrate', 'GenericName=App manager',
+      'Comment=Discover, install and maintain apps', `Exec=${launchCommand()}`, `Icon=${shortcutIcon()}`, 'Terminal=false',
+      'Categories=Utility;System;PackageManager;', 'Keywords=apps;install;update;software;flatpak;', 'StartupWMClass=OpenCrate',
+      'StartupNotify=true', 'X-OpenCrate-Managed=true', ''].join('\n');
+  }
+  function desktopDir() {
+    const conf = readText(homePath('.config', 'user-dirs.dirs'));
+    const m = /^XDG_DESKTOP_DIR="?([^"\n]*)"?/m.exec(conf || '');
+    let dir = m ? m[1].replace(/^\$HOME/, HOME) : homePath('Desktop');
+    if (!path.isAbsolute(dir) || path.resolve(dir) === HOME || !insideHome(dir)) dir = homePath('Desktop');
+    return dir;
+  }
+  // Plain GNOME (Fedora, Arch, Debian) shows no desktop icons; Ubuntu and others add an extension that does.
+  function desktopIconsShown() {
+    if (sys().desktop !== 'gnome') return true;
+    const roots = ['/usr/share/gnome-shell/extensions', homePath('.local', 'share', 'gnome-shell', 'extensions')];
+    return roots.some((r) => { try { return fs.readdirSync(r).some((n) => /^(ding|gtk4-ding|desktopicons-neo|desktop-icons)@/.test(n)); } catch { return false; } });
+  }
+  function desktopShortcutFile() { return path.join(desktopDir(), 'OpenCrate.desktop'); }
+  function isManaged(file) { try { return parseDesktopEntry(readText(file))['X-OpenCrate-Managed'] === 'true'; } catch { return false; } }
+  async function trustLauncher(file) {
+    // GNOME's desktop icons only start a launcher that is executable and marked trusted ("Allow Launching").
+    try { fs.chmodSync(file, 0o755); } catch { /* best effort */ }
+    if (which('gio')) await run('gio', ['set', '-t', 'string', file, 'metadata::trusted', 'true'], { timeout: 10000 });
+  }
+  function writeLauncher(file) {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    const tmp = `${file}.opencrate-tmp`; fs.writeFileSync(tmp, shortcutEntry(), { mode: 0o755 }); fs.renameSync(tmp, file);
+  }
+  function parseFavorites(text) { const list = []; const re = /'((?:[^'\\]|\\.)*)'/g; let m; while ((m = re.exec(String(text || '')))) list.push(m[1].replace(/\\(.)/g, '$1')); return list; }
+  function formatFavorites(list) { return `[${list.map((x) => `'${x.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`).join(', ')}]`; }
+  const dockSupported = () => sys().desktop === 'gnome' && sys().tools.gsettings;
+  async function dockPinned() { if (!dockSupported()) return false; return parseFavorites(await gs.get('org.gnome.shell', 'favorite-apps')).includes(dockId()); }
+  async function shortcutsGet() {
+    const pkgMenu = Boolean(systemMenuFile());
+    const dir = desktopDir();
+    return {
+      ok: true, supported: true, desktopEnvironment: DESKTOP_LABEL[sys().desktop] || sys().desktop,
+      menu: { on: pkgMenu || fs.existsSync(USER_MENU_FILE), managedByPackage: pkgMenu },
+      desktop: { on: fs.existsSync(desktopShortcutFile()), available: fs.existsSync(dir), folder: dir, iconsShown: desktopIconsShown() },
+      dock: { supported: dockSupported(), on: await dockPinned() }
+    };
+  }
+  async function shortcutSet(target, enabled) {
+    try {
+      if (target === 'menu') {
+        if (systemMenuFile()) return { ok: true, message: 'Your OpenCrate package already adds it to the app menu.' };
+        if (enabled) writeLauncher(USER_MENU_FILE); else if (isManaged(USER_MENU_FILE)) fs.rmSync(USER_MENU_FILE, { force: true });
+        if (which('update-desktop-database')) run('update-desktop-database', [DESKTOP_DIR_USER], { timeout: 15000 }).catch(() => {});
+        return { ok: true, message: enabled ? 'OpenCrate is in your app menu. Search for it with the Super key.' : 'OpenCrate was removed from your app menu.' };
+      }
+      if (target === 'desktop') {
+        const file = desktopShortcutFile();
+        if (!enabled) { if (isManaged(file)) fs.rmSync(file, { force: true }); return { ok: true, message: 'The desktop shortcut was removed.' }; }
+        if (!fs.existsSync(path.dirname(file))) return { ok: false, message: `Your desktop folder (${path.dirname(file)}) does not exist.` };
+        writeLauncher(file); await trustLauncher(file);
+        return { ok: true, message: 'A shortcut was added to your desktop.' };
+      }
+      if (target === 'dock') {
+        if (!dockSupported()) return { ok: false, message: 'Pinning to the dock is available on GNOME. On other desktops, right-click OpenCrate in the app menu or taskbar to pin it.' };
+        if (enabled && !systemMenuFile() && !fs.existsSync(USER_MENU_FILE)) writeLauncher(USER_MENU_FILE);
+        const list = parseFavorites(await gs.get('org.gnome.shell', 'favorite-apps'));
+        const id = dockId(); const next = enabled ? (list.includes(id) ? list : [...list, id]) : list.filter((x) => x !== id);
+        const r = await gs.set('org.gnome.shell', 'favorite-apps', formatFavorites(next));
+        if (!r.ok) return { ok: false, message: `GNOME did not accept the change: ${lastLine(r)}` };
+        return { ok: true, message: enabled ? 'OpenCrate is pinned to your dock.' : 'OpenCrate was unpinned from your dock.' };
+      }
+      return { ok: false, message: 'Unknown shortcut.' };
+    } catch (error) { return { ok: false, message: error.message }; }
+  }
+  // Runs at every start of an installed build: first run creates the menu entry and desktop shortcut
+  // (like the Windows installer does); later runs only repair OpenCrate's own launchers, e.g. after the AppImage moved.
+  async function ensureShortcuts() {
+    if (!ctx.app.isPackaged) return;
+    const store = ctx.getStore(); store.preferences = store.preferences || {};
+    if (!store.preferences.linuxShortcutsSetUp) {
+      store.preferences.linuxShortcutsSetUp = true; ctx.saveStore();
+      if (!systemMenuFile()) await shortcutSet('menu', true);
+      if (fs.existsSync(desktopDir())) await shortcutSet('desktop', true);
+      return;
+    }
+    const expected = `Exec=${launchCommand()}`;
+    for (const file of [USER_MENU_FILE, desktopShortcutFile()]) {
+      if (fs.existsSync(file) && isManaged(file) && !readText(file).split('\n').includes(expected)) { try { writeLauncher(file); if (file !== USER_MENU_FILE) await trustLauncher(file); } catch { /* best effort */ } }
+    }
+  }
+  async function removeShortcuts() {
+    for (const file of [USER_MENU_FILE, desktopShortcutFile()]) if (isManaged(file)) { try { fs.rmSync(file, { force: true }); } catch { /* none */ } }
+    try { fs.rmSync(USER_ICON_FILE, { force: true }); } catch { /* none */ }
+    if (dockSupported()) { try { const list = parseFavorites(await gs.get('org.gnome.shell', 'favorite-apps')); const id = dockId(); if (list.includes(id)) await gs.set('org.gnome.shell', 'favorite-apps', formatFavorites(list.filter((x) => x !== id))); } catch { /* none */ } }
   }
 
   // ---- system status ----
@@ -1141,10 +1346,20 @@ function createLinuxBackend(ctx) {
     'install-folder:create': async () => ({ ok: false, message: 'Install destinations are chosen by Flatpak and your package manager on Linux.' }),
     'install-folder:rename': async () => ({ ok: false, message: 'Install destinations are chosen by Flatpak and your package manager on Linux.' }),
     'settings:move-data': async () => ({ ok: false, message: 'Moving OpenCrate\'s data folder is available on Windows only. On Linux it lives in ~/.config/OpenCrate.' }),
-    'app:uninstall': uninstallSelf
+    'app:uninstall': uninstallSelf,
+    'shortcuts:get': async () => shortcutsGet(),
+    'shortcuts:set': async (_e, payload = {}) => {
+      const target = ['menu', 'desktop', 'dock'].includes(payload?.target) ? payload.target : null;
+      if (!target) return { ok: false, message: 'Unknown shortcut.' };
+      const result = await shortcutSet(target, payload.enabled === true);
+      return { ...result, state: await shortcutsGet() };
+    }
   };
 
-  return { handlers, detect: sys, rootScriptFor, __setSystem: (value) => { system = value; }, status, scanInstalled, scanUpdates, packageAction, parsePackageId, installKind, setStartup, cleanupTargets, flatpak, pm, supportSummary: () => supportSummary(sys()), resetDetection: () => { system = null; } };
+  const systemTools = createLinuxSystemTools({ run, runRoot, sys, which, readText, parseDesktopEntry, homePath, stepResults, lastLine, shell: ctx.shell, log, root: ctx.sysRoot || '' });
+  Object.assign(handlers, systemTools.handlers);
+
+  return { handlers, systemTools, detect: sys, rootScriptFor, __setSystem: (value) => { system = value; }, status, scanInstalled, scanUpdates, packageAction, parsePackageId, installKind, setStartup, ensureShortcuts, shortcutsGet, shortcutSet, parseFavorites, formatFavorites, desktopEntryQuote: dq, cleanupTargets, flatpak, pm, supportSummary: () => supportSummary(sys()), resetDetection: () => { system = null; } };
 }
 
 // ---------- parsers (exported for tests) ----------
