@@ -1,0 +1,180 @@
+4193¦Τα αρχεία σε χρήση και τα πολύ πρόσφατα προσωρινά αρχεία παραλείπονται. Αυτό διαγράφει οριστικά τα¦Se omiten los archivos en uso y los temporales muy recientes. Esto borra definitivamente los
+4198¦Δεν ήταν δυνατή η ανάγνωση των τρεχουσών ρυθμίσεων των Windows¦No se pudieron leer los ajustes actuales de Windows
+4223¦(ή το πακέτο της διανομής σου)¦(o el paquete de tu distribución)
+4245¦Το {0} αντικαταστάθηκε με {1} ({2}).¦Se reemplazó {0} por {1} ({2}).
+4249¦Η ενημέρωση πακέτου απέτυχε: {0}¦La actualización del paquete falló: {0}
+4252¦Το {0} εγκαταστάθηκε με τον διαχειριστή πακέτων.¦{0} se instaló con el gestor de paquetes.
+4258¦Οικογένεια Debian/Ubuntu (apt)¦Familia Debian/Ubuntu (apt)
+4259¦Οικογένεια Fedora (dnf)¦Familia Fedora (dnf)
+4260¦Οικογένεια Arch (pacman)¦Familia Arch (pacman)
+4261¦Οικογένεια openSUSE (zypper)¦Familia openSUSE (zypper)
+4269¦άλλη επιφάνεια εργασίας¦otro escritorio
+4270¦άγνωστη επιφάνεια εργασίας¦un escritorio desconocido
+4272¦(πρέπει πρώτα να προστεθεί το Flatpak)¦(primero hay que añadir Flatpak)
+4291¦Flatpak (συστήματος)¦Flatpak (sistema)
+4292¦Ο εκκινητής σου¦Tu lanzador
+4295¦νεότερη έκδοση¦compilación más nueva
+4296¦Πακέτα συστήματος ({0})¦Paquetes del sistema ({0})
+4297¦{0} ενημέρωση/εις διαθέσιμες.{1}¦{0} actualización(es) disponible(s).{1}
+4299¦Το Flatpak δεν μπόρεσε να {0} το {1}. {2}¦Flatpak no pudo {0} {1}. {2}
+4302¦Το Snap δεν μπόρεσε να {0} το {1}. {2}¦Snap no pudo {0} {1}. {2}
+4310¦Το {0} δεν μπόρεσε να {1} το {2}. {3}¦{0} no pudo {1} {2}. {3}
+4311¦Άγνωστη καταχώριση καταλόγου.¦Entrada de catálogo desconocida.
+4312¦Το {0} δεν διατίθεται ως πακέτο για {1}.¦{0} no está empaquetado para {1}.
+4320¦η εγκατάσταση απέτυχε. {0}¦la instalación falló. {0}
+4467¦Διανομές Linux¦Distribuciones Linux
+4548¦Πρόγραμμα ανάγνωσης e-book¦Lector de libros electrónicos
+4562¦Εγγραφή οθόνης¦Grabador de pantalla
+4565¦εγγραφή οθόνης¦grabador de pantalla
+4569¦επεξεργαστής κειμένου¦editor de texto
+4574¦διανομές¦distros
+4580¦Τοπικό AI¦IA local
+4584¦Εκτέλεση εφαρμογών Windows¦Ejecutor de aplicaciones de Windows
+4589¦εφαρμογές windows¦aplicaciones de windows
+4590¦συμβατότητα¦compatibilidad
+4591¦Επίπεδο συμβατότητας¦Capa de compatibilidad
+4595¦Πρόγραμμα συμπίεσης¦Compresor
+4602¦χώρος εργασίας¦espacio de trabajo
+4608¦Εργαλεία συμβατότητας¦Herramientas de compatibilidad
+4613¦Διορθώσεις παιχνιδιών¦Arreglos para juegos
+4617¦Επικάλυψη απόδοσης¦Superposición de rendimiento
+4623¦ρυθμιστής cpu¦gobernador de cpu
+4624¦Έλεγχος GPU¦Control de GPU
+4629¦καμπύλη ανεμιστήρα¦curva de ventilador
+4630¦Έλεγχος ανεμιστήρων¦Control de ventiladores
+4634¦αντλία¦bomba
+4635¦καμπύλες¦curvas
+4640¦Μετεπεξεργασία¦Posprocesado
+4645¦όξυνση¦nitidez
+4646¦φίλτρα¦filtros
+4647¦Αντίγραφα αποθηκεύσεων¦Copias de partidas
+4650¦αποθηκεύσεις¦partidas guardadas
+4657¦οργάνωση¦organizador
+4659¦Ανοίγει τις φωτογραφίες αμέσως.¦Abre las fotos al instante.
+4666¦συγχρονισμός¦sincronización
+4667¦Εφέ ήχου¦Efectos de audio
+4670¦καταστολή θορύβου¦supresión de ruido
+4672¦Δρομολόγηση ήχου¦Enrutado de audio
+4675¦δρομολόγηση¦enrutado
+4676¦πίνακας συνδέσεων¦panel de conexiones
+4679¦συσκευές¦dispositivos
+4682¦Επεξεργασία ετικετών¦Editor de etiquetas
+4684¦Μαζική επεξεργασία ετικετών τύπου Mp3tag.¦Etiquetado por lotes al estilo Mp3tag.
+4685¦ετικέτες¦etiquetas
+4688¦Το TIDAL σε εγγενές παράθυρο.¦TIDAL en una ventana nativa.
+4691¦Αντιγραφή CD & μετατροπή¦Extractor de CD y conversor
+4694¦αντιγραφή cd¦extracción de cd
+4695¦μετατροπέας¦conversor
+4696¦Λήψη βίντεο¦Descargador de vídeo
+4698¦Το yt-dlp χωρίς τερματικό.¦yt-dlp sin terminal.
+4701¦λήψη¦descarga
+4702¦Πρόγραμμα torrent¦Cliente torrent
+4704¦Καθαρή, λιτή εφαρμογή torrent.¦Una aplicación de torrents limpia y minimalista.
+4706¦Σαρωτής ιών¦Analizador de virus
+4717¦Δικαιώματα¦Permisos
+4721¦δικαιώματα¦permisos
+4722¦Τείχος προστασίας εφαρμογών¦Cortafuegos de aplicaciones
+4726¦συνδέσεις¦conexiones
+4731¦Σαρωτής¦Escáner
+4733¦Σύνδεσε και σάρωσε.¦Conecta y escanea.
+4734¦Εγγραφή USB¦Grabador de USB
+4736¦Η απλή αντικατάσταση του Rufus.¦El sustituto sencillo de Rufus.
+4745¦υγεία δίσκου¦salud del disco
+4749¦μεταφορά¦transferencia
+4750¦Παρακολούθηση συστήματος¦Monitor del sistema
+4755¦Πληροφορίες υλικού¦Información del hardware
+4760¦ταχύτητα¦velocidad
+4761¦Ανάκτηση δεδομένων¦Recuperación de datos
+4765¦κατατμήσεις¦particiones
+4766¦Χρήση δίσκου¦Uso del disco
+4768¦Επισκόπηση τύπου WinDirStat.¦Vista general al estilo WinDirStat.
+4772¦Εργαλείο PDF¦Herramienta PDF
+4775¦συγχώνευση¦unir
+4776¦διαχωρισμός¦dividir
+4777¦Διαχειριστής Flatpak¦Gestor de Flatpak
+4780¦διαχειριστής¦gestor
+4781¦Ταπετσαρία βίντεο¦Fondo de vídeo
+4785¦ζωντανό¦animado
+4789¦Αντιστοίχιση πλήκτρων¦Reasignación de teclas
+4792¦ποντίκι¦ratón
+4793¦μακροεντολές¦macros
+4794¦Syncthing στην περιοχή ειδοποιήσεων¦Syncthing en la bandeja
+4798¦Στιγμιότυπα συστήματος¦Instantáneas del sistema
+4802¦στιγμιότυπα¦instantáneas
+4803¦επαναφορά¦restaurar
+4804¦Αντίγραφα ασφαλείας¦Copias de seguridad
+4807¦Ρυθμίσεις επιφάνειας εργασίας¦Ajustes del escritorio
+4809¦Ρυθμίσεις που το GNOME κρατά κρυφές.¦Ajustes que GNOME mantiene ocultos.
+4810¦Μόνο για το GNOME.¦Solo para el escritorio GNOME.
+4811¦γραμματοσειρές¦fuentes
+4812¦Επεκτάσεις GNOME¦Extensiones de GNOME
+4816¦βάση σύνδεσης¦dock
+4817¦Ενημερώσεις υλικολογισμικού¦Actualizaciones de firmware
+4821¦υλικολογισμικό¦firmware
+4824¦Πρόγραμμα οδήγησης γραφικών¦Controlador gráfico
+4828¦πρόγραμμα οδήγησης¦controlador
+4837¦εφαρμογές¦aplicaciones
+4838¦container¦contenedor
+4839¦Ροή VR¦Transmisión de RV
+4844¦Ρύθμιση VR¦Configuración de RV
+4851¦κουίζ¦cuestionario
+4852¦βοήθησέ με να διαλέξω¦ayúdame a elegir
+4853¦διανομή¦distribución
+4856¦δοκιμή¦probar
+4859¦νέα¦noticias
+4860¦κριτικές¦reseñas
+4861¦συγκρίσεις¦comparativas
+4862¦Διανομή¦Distribución
+4865¦αρχάριος¦principiante
+4867¦βασισμένο σε ubuntu¦basada en ubuntu
+4873¦σύγχρονο¦moderna
+4882¦σαν windows¦tipo windows
+4887¦σταθερό¦estable
+4888¦καθολικό¦universal
+4892¦αμετάβλητο¦inmutable
+4895¦βασισμένο σε arch¦basada en arch
+4898¦κυλιόμενο¦rolling
+4903¦φτιάξ' το μόνος σου¦hazlo tú mismo
+4907¦Ήρεμος και συνεπής σχεδιασμός.¦Diseño tranquilo y coherente.
+4908¦σαν macos¦tipo macos
+4910¦Γρήγορο σε μέτριους υπολογιστές.¦Rápida en PC modestos.
+4911¦παλιοί υπολογιστές¦pc antiguos
+4912¦βασισμένο σε debian¦basada en debian
+4915¦βασισμένο σε fedora¦basada en fedora
+4918¦δηλωτικό¦declarativa
+4919¦αναπαραγώγιμο¦reproducible
+4920¦Βοήθεια για Linux¦Ayuda de Linux
+4923¦Εφαρμογές Linux¦Aplicaciones Linux
+4925¦Κατάστημα εφαρμογών¦Tienda de aplicaciones
+4928¦Αναφορές συμβατότητας¦Informes de compatibilidad
+4931¦Λίστα συμβατότητας¦Lista de compatibilidad
+4934¦Δωρεάν μάθημα¦Curso gratuito
+4935¦Μάθε¦Aprende
+4941¦Κατάλογος¦Directorio
+4943¦Ένα ασφαλέστερο πρώτο στήσιμο στο Linux¦Una primera configuración más segura en Linux
+4950¦Διάλεξε διανομή Linux¦Elige una distribución Linux
+4964¦Παίξε τα παιχνίδια σου στο Linux¦Juega a tus juegos en Linux
+4971¦Συνέχισε να χρησιμοποιείς μια εφαρμογή Windows¦Sigue usando una aplicación de Windows
+4978¦Προγράμματα οδήγησης στο Linux¦Controladores en Linux
+4992¦Ασφαλή mod παιχνιδιών στο Linux¦Mods de juegos seguros en Linux
+5001¦Δημιουργία στιγμιότυπου συστήματος τώρα¦Crear una instantánea del sistema ahora
+5003¦Ασφάλεια¦Seguridad
+5004¦Προσθήκη του καταστήματος Flathub¦Añadir la tienda Flathub
+5006¦Ενεργοποίηση τείχους προστασίας¦Activar el cortafuegos
+5008¦Προστασία¦Protección
+5011¦Εβδομαδιαίο TRIM στους SSD¦Hacer TRIM a los SSD cada semana
+5013¦Εγκατάσταση codecs πολυμέσων¦Instalar códecs multimedia
+5015¦Πολυμέσα¦Multimedia
+5016¦Ενεργοποίηση αποθετηρίων RPM Fusion¦Activar los repositorios RPM Fusion
+5018¦Απενεργοποίηση υπηρεσιών τοποθεσίας¦Desactivar los servicios de ubicación
+5020¦Ιδιωτικότητα¦Privacidad
+5027¦Ακαταστασία¦Desorden
+5030¦Γρηγορότερες λήψεις dnf¦Descargas de dnf más rápidas
+5032¦Γρηγορότερες λήψεις pacman¦Descargas de pacman más rápidas
+5034¦Εβδομαδιαίος καθαρισμός κρυφής μνήμης pacman¦Limpiar la caché de pacman cada semana
+5036¦Αποθήκευση¦Almacenamiento
+5037¦Όριο αρχείων καταγραφής συστήματος στα 500 MB¦Limitar los registros del sistema a 500 MB
+5039¦Προτίμηση RAM αντί για swap¦Preferir RAM a la swap
+5041¦Αφαίρεση αχρησιμοποίητων περιβαλλόντων Flatpak¦Quitar entornos de ejecución de Flatpak sin usar
+5043¦Απόκρυψη λεπτομερειών: {0}¦Ocultar detalles: {0}
+5044¦Περισσότερες λεπτομέρειες: {0}¦Más detalles: {0}

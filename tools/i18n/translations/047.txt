@@ -1,0 +1,154 @@
+4276¦Αυτό χρειάζεται δικαιώματα διαχειριστή, αλλά το polkit (pkexec) δεν είναι εγκατεστημένο. Εγκατάστησε το πακέτο polkit της διανομής σου ή τρέξε την εντολή μόνος σου με sudo.¦Esto necesita permisos de administrador, pero polkit (pkexec) no está instalado. Instala el paquete polkit de tu distribución o ejecuta el comando tú mismo con sudo.
+4277¦Το αίτημα κωδικού ακυρώθηκε, οπότε δεν άλλαξε τίποτα.¦Se canceló la solicitud de contraseña, así que no se cambió nada.
+4278¦Δεν δόθηκε έγκριση διαχειριστή (το polkit αρνήθηκε ή δεν τρέχει πράκτορας ταυτοποίησης), οπότε δεν άλλαξε τίποτα.¦No se concedió la aprobación de administrador (polkit la rechazó o no hay ningún agente de autenticación en marcha), así que no se cambió nada.
+4293¦Το πρόγραμμα που ξεκινά ({0}) δεν υπάρχει πια.¦El programa que inicia ({0}) ya no existe.
+4294¦Βρέθηκαν {0} εγκατεστημένες εφαρμογές (Flatpak{1}{2} και οι δικοί σου εκκινητές).¦Se encontraron {0} aplicaciones instaladas (Flatpak{1}{2} y tus propios lanzadores).
+4298¦Άγνωστη αναφορά πακέτου. Κάνε ξανά σάρωση εγκατεστημένων εφαρμογών.¦Referencia de paquete desconocida. Vuelve a analizar las aplicaciones instaladas.
+4303¦Τα πακέτα του συστήματος ενημερώθηκαν. Κάνε επανεκκίνηση αν ενημερώθηκε ο πυρήνας ή το πρόγραμμα οδήγησης γραφικών.¦Paquetes del sistema actualizados. Reinicia si se actualizó el kernel o el controlador gráfico.
+4304¦Η ενημέρωση του συστήματος δεν ολοκληρώθηκε. {0}¦La actualización del sistema no terminó. {0}
+4305¦Χρησιμοποίησε Ρυθμίσεις → Συντήρηση για να ενημερώσεις ή να αφαιρέσεις το ίδιο το OpenCrate.¦Usa Ajustes → Mantenimiento para actualizar o quitar el propio OpenCrate.
+4309¦Η αφαίρεση του {0} θα αφαιρούσε και άλλα πακέτα που εξαρτώνται από αυτό (για παράδειγμα μέρη της επιφάνειας εργασίας σου). Το OpenCrate σταμάτησε για να συνεχίσει να λειτουργεί το σύστημά σου· χρησιμοποίησε τον διαχειριστή πακέτων αν είσαι σίγουρος.¦Quitar {0} también quitaría otros paquetes que dependen de él (por ejemplo partes de tu escritorio). OpenCrate se detuvo para que tu sistema siga funcionando; usa tu gestor de paquetes si estás seguro.
+4313¦Αυτό το στοιχείο είναι λήψη από τον εκδότη. Άνοιξε τον ιστότοπό του.¦Este elemento es una descarga del editor. Abre su sitio web.
+4314¦Εγκατάσταση του {0} από το Flathub για τον λογαριασμό σου (χωρίς κωδικό)…¦Instalando {0} desde Flathub para tu cuenta (sin contraseña)…
+4315¦{0}: δεν ήταν δυνατή η προσθήκη του Flathub. {1}¦{0}: no se pudo añadir Flathub. {1}
+4317¦Αν μόλις εγκατέστησες το σύστημα, ανανέωσε πρώτα τις λίστες πακέτων με μια ενημέρωση συστήματος.¦Si acabas de instalar el sistema, actualiza primero las listas de paquetes con una actualización del sistema.
+4318¦Παράλειψη των {0} (δεν υπάρχουν στα αποθετήριά σου).¦Se omite {0} (no está en tus repositorios).
+4319¦Εγκατάσταση του {0} με το {1}. Ο κωδικός σου χρειάζεται μία φορά.¦Instalando {0} con {1}. Se pide tu contraseña una vez.
+4321¦Αυτός ο εκκινητής δεν υπάρχει πια. Κάνε ξανά σάρωση εγκατεστημένων εφαρμογών.¦Este lanzador ya no está. Vuelve a analizar las aplicaciones instaladas.
+4322¦Δεν ήταν δυνατή η μετακίνηση του εκκινητή στον Κάδο: {0}¦No se pudo mover el lanzador a la Papelera: {0}
+4323¦Το {0} μετακινήθηκε στον Κάδο{1}. Επανάφερέ το από τον Κάδο αν αλλάξεις γνώμη.¦{0} se movió a la Papelera{1}. Restáuralo desde la Papelera si cambias de opinión.
+4324¦Η εφαρμογή¦La aplicación
+4325¦(εκκινητής και AppImage)¦(lanzador y AppImage)
+4326¦Δεν υπάρχει ούτε gtk-launch ούτε gio για την εκκίνηση εφαρμογών.¦No hay gtk-launch ni gio para iniciar aplicaciones.
+4327¦Ρυθμίσεις (~/.config)¦Ajustes (~/.config)
+4328¦Δεδομένα εφαρμογών (~/.local/share)¦Datos de aplicaciones (~/.local/share)
+4329¦Κρυφή μνήμη (~/.cache)¦Caché (~/.cache)
+4330¦Κατάσταση (~/.local/state)¦Estado (~/.local/state)
+4331¦Το {0} είναι ακόμα εγκατεστημένο, οπότε το OpenCrate δεν θα ψάξει για υπολείμματα. Απεγκατάστησέ το πρώτα.¦{0} sigue instalado, así que OpenCrate no buscará restos. Desinstálalo primero.
+4332¦Δεδομένα εφαρμογών Flatpak (~/.var/app)¦Datos de aplicaciones Flatpak (~/.var/app)
+4333¦Εκτός του προσωπικού σου φακέλου· απορρίφθηκε.¦Fuera de tu carpeta personal; rechazado.
+4334¦Μετακινήθηκαν {0} φάκελοι υπολειμμάτων στον Κάδο. Επανάφερέ τους από τον Κάδο αν κάτι χρειαζόταν ακόμα.¦Se movieron {0} carpeta(s) de restos a la Papelera. Restáuralas desde la Papelera si aún hacía falta algo.
+4335¦Κρυφή μνήμη μικρογραφιών¦Caché de miniaturas
+4336¦Εικόνες προεπισκόπησης που αποθήκευσε η διαχείριση αρχείων για φωτογραφίες και βίντεο (~/.cache/thumbnails). Δημιουργούνται ξανά όταν χρειαστούν.¦Imágenes de vista previa que tu gestor de archivos guardó para fotos y vídeos (~/.cache/thumbnails). Se vuelven a crear cuando hacen falta.
+4337¦Ελευθερώνει χώρο, ξαναφτιάχνεται όταν χρειαστεί¦Libera espacio, se regenera cuando hace falta
+4338¦Κρυφές μνήμες εφαρμογών (~/.cache)¦Cachés de aplicaciones (~/.cache)
+4339¦Κρυφές μνήμες που κρατούν οι εφαρμογές στον προσωπικό σου φάκελο: κρυφές μνήμες προγραμμάτων περιήγησης, λήψεις πακέτων, μεταγλωττισμένοι shaders και άλλα. Οι εφαρμογές τις ξαναφτιάχνουν, οπότε η πρώτη εκκίνηση μετά μπορεί να είναι λίγο πιο αργή. Τα αρχεία που άλλαξαν την τελευταία ώρα παραλείπονται.¦Cachés que las aplicaciones guardan en tu carpeta personal: cachés de navegadores, descargas de paquetes, shaders compilados y más. Las aplicaciones las regeneran, así que el primer inicio después puede ser algo más lento. Se omiten los archivos cambiados en la última hora.
+4340¦Συχνά ελευθερώνει αρκετά GB¦A menudo libera varios GB
+4341¦Οριστική διαγραφή όλων όσων βρίσκονται τώρα στον Κάδο σου.¦Borra definitivamente todo lo que hay ahora en tu Papelera.
+4342¦Αχρησιμοποίητα περιβάλλοντα εκτέλεσης Flatpak¦Entornos de ejecución de Flatpak sin usar
+4343¦Περιβάλλοντα εκτέλεσης και επεκτάσεις που δεν χρησιμοποιεί πια καμία εγκατεστημένη εφαρμογή Flatpak. Η αφαίρεσή τους είναι ασφαλής· κατεβαίνουν ξανά αν τα χρειαστεί μια εφαρμογή. Όσα είναι για όλο το σύστημα μπορεί να ζητήσουν τον κωδικό σου.¦Entornos de ejecución y extensiones que ya no usa ninguna aplicación Flatpak instalada. Quitarlos es seguro; se vuelven a descargar si una aplicación los necesita. Los de todo el sistema pueden pedir tu contraseña.
+4344¦Συχνά ελευθερώνει 1–5 GB¦A menudo libera 1–5 GB
+4345¦Κρυφή μνήμη λήψεων πακέτων ({0})¦Caché de descargas de paquetes ({0})
+4346¦Πακέτα εγκατάστασης που κατέβασε το {0} για παλιότερες εγκαταστάσεις και ενημερώσεις ({1}).{2} Χρειάζεται τον κωδικό σου.¦Paquetes de instalación que {0} descargó para instalaciones y actualizaciones anteriores ({1}).{2} Necesita tu contraseña.
+4347¦Κρατά την πιο πρόσφατη έκδοση κάθε εγκατεστημένου πακέτου ώστε να μπορείς ακόμα να γυρίσεις πίσω.¦Conserva la versión más reciente de cada paquete instalado para que aún puedas volver atrás.
+4348¦Ελευθερώνει χώρο από παλιές λήψεις¦Libera el espacio de descargas antiguas
+4349¦Πακέτα που δεν χρειάζονται¦Paquetes innecesarios
+4350¦Πακέτα που εγκαταστάθηκαν μόνο ως εξαρτήσεις λογισμικού που αφαίρεσες από τότε. Ο διαχειριστής πακέτων σου αποφασίζει τι δεν χρειάζεται. Χρειάζεται τον κωδικό σου.¦Paquetes que se instalaron solo como dependencias de software que ya quitaste. Tu gestor de paquetes decide qué no hace falta. Necesita tu contraseña.
+4351¦Αφαιρεί βιβλιοθήκες που περίσσεψαν¦Quita bibliotecas sobrantes
+4352¦Αρχεία καταγραφής συστήματος παλαιότερα των 2 εβδομάδων¦Registros del sistema de más de 2 semanas
+4353¦Παλιά αρχεία καταγραφής του systemd (/var/log/journal). Οι δύο τελευταίες εβδομάδες κρατιούνται για αντιμετώπιση προβλημάτων. Χρειάζεται τον κωδικό σου.¦Registros antiguos del diario de systemd (/var/log/journal). Se conservan las dos últimas semanas para solucionar problemas. Necesita tu contraseña.
+4354¦Τα αρχεία καταγραφής μπορεί να φτάσουν αρκετά GB¦Los registros pueden ocupar varios GB
+4355¦Αρχεία κατάρρευσης¦Volcados de fallos
+4356¦Αντίγραφα μνήμης που αποθηκεύτηκαν όταν κατέρρευσαν προγράμματα (/var/lib/systemd/coredump). Χρήσιμα μόνο σε προγραμματιστές που ερευνούν ένα σφάλμα. Χρειάζεται τον κωδικό σου.¦Volcados de memoria guardados cuando fallaron programas (/var/lib/systemd/coredump). Solo son útiles para desarrolladores que investigan un fallo. Necesita tu contraseña.
+4357¦Κάθε αρχείο μπορεί να είναι μεγάλο¦Cada volcado puede ser grande
+4358¦Παλιές εκδόσεις Snap¦Versiones antiguas de Snap
+4359¦Απενεργοποιημένες παλιότερες εκδόσεις που κρατά το Snap μετά τις ενημερώσεις (Ubuntu). Οι τρέχουσες εκδόσεις δεν αγγίζονται. Χρειάζεται τον κωδικό σου.¦Revisiones antiguas desactivadas que Snap guarda tras actualizar (Ubuntu). Las versiones actuales no se tocan. Necesita tu contraseña.
+4360¦Κάθε παλιά έκδοση είναι πλήρες αντίγραφο¦Cada revisión antigua es una copia completa
+4361¦το dnf αποφασίζει όταν τρέξει¦dnf lo decide al ejecutarse
+4370¦Το αίτημα κωδικού ακυρώθηκε, οπότε οι τοποθεσίες που χρειάζονται δικαιώματα διαχειριστή δεν καθαρίστηκαν.¦Se canceló la solicitud de contraseña, así que no se limpiaron las ubicaciones que necesitan permisos de administrador.
+4385¦Το GNOME δεν δέχτηκε το {0}: {1}¦GNOME no aceptó {0}: {1}
+4386¦Υπάρχουν ακόμα εφαρμογές από το Flathub εγκατεστημένες για τον λογαριασμό σου, οπότε το Flathub διατηρήθηκε. Αφαίρεσέ τες πρώτα.¦Aún hay aplicaciones de Flathub instaladas para tu cuenta, así que se mantuvo Flathub. Quítalas primero.
+4387¦Δεν ήταν δυνατή η εγκατάσταση του Flatpak. {0}¦No se pudo instalar Flatpak. {0}
+4388¦Το Flathub είναι έτοιμο. Ίσως χρειαστεί να αποσυνδεθείς και να συνδεθείς μία φορά πριν εμφανιστούν νέες εφαρμογές στο μενού σου.¦Flathub está listo. Quizá tengas que cerrar sesión y volver a entrar una vez para que las nuevas aplicaciones aparezcan en el menú.
+4389¦Αυτές οι επιλογές δεν είναι διαθέσιμες σε αυτό το σύστημα.¦Estas opciones no están disponibles en este sistema.
+4390¦Δεν ολοκληρώθηκε (κωδικός εξόδου {0}). Δες την κονσόλα δραστηριότητας για λεπτομέρειες.¦No terminó (código de salida {0}). Consulta la consola de actividad para más detalles.
+4391¦δεν ολοκληρώθηκε.¦no terminó.
+4392¦Εφαρμόστηκαν {0} από {1} αλλαγές.{2}¦Se aplicaron {0} de {1} cambio(s).{2}
+4393¦Κάποιες δεν ολοκληρώθηκαν· λεπτομέρειες στην κονσόλα δραστηριότητας.¦Algunos no terminaron; los detalles están en la consola de actividad.
+4394¦Αυτή η αλλαγή δεν αναιρείται αυτόματα.¦Este cambio no se puede deshacer automáticamente.
+4395¦Δεν ήταν δυνατή η αναίρεση αυτής της αλλαγής.¦No se pudo deshacer este cambio.
+4396¦Σκούρο στιλ¦Estilo oscuro
+4397¦Χρησιμοποίησε το σκούρο στιλ για το GNOME και τις εφαρμογές που το ακολουθούν.¦Usa el estilo oscuro en GNOME y en las aplicaciones que lo siguen.
+4398¦Εμφάνιση ποσοστού μπαταρίας¦Mostrar el porcentaje de batería
+4399¦Δείχνει το ακριβές φορτίο δίπλα στο εικονίδιο μπαταρίας στην πάνω μπάρα.¦Muestra la carga exacta junto al icono de la batería en la barra superior.
+4400¦Εμφάνιση δευτερολέπτων στο ρολόι¦Mostrar los segundos en el reloj
+4401¦Προσθέτει δευτερόλεπτα στο ρολόι της πάνω μπάρας.¦Añade los segundos al reloj de la barra superior.
+4402¦Εμφάνιση ημέρας της εβδομάδας στο ρολόι¦Mostrar el día de la semana en el reloj
+4403¦Δείχνει την ημέρα της εβδομάδας δίπλα στην ώρα.¦Muestra el día de la semana junto a la hora.
+4404¦Κουμπιά ελαχιστοποίησης και μεγιστοποίησης¦Botones de minimizar y maximizar
+4405¦Δείχνει κουμπιά ελαχιστοποίησης και μεγιστοποίησης στα παράθυρα, όχι μόνο κλεισίματος.¦Muestra botones de minimizar y maximizar en las ventanas, no solo el de cerrar.
+4406¦Ενεργή γωνία Δραστηριοτήτων¦Esquina activa de Actividades
+4407¦Ανοίγει την επισκόπηση Δραστηριοτήτων όταν το ποντίκι αγγίζει την πάνω αριστερή γωνία.¦Abre la vista de Actividades cuando el ratón toca la esquina superior izquierda.
+4408¦Κινήσεις παραθύρων και μενού. Απενεργοποίησέ τες για πιο γρήγορη αίσθηση σε πιο αργούς υπολογιστές.¦Animaciones de ventanas y menús. Desactívalas para que todo se sienta más ágil en PC lentos.
+4409¦Νυχτερινός φωτισμός¦Luz nocturna
+4410¦Πιο ζεστά χρώματα οθόνης μετά τη δύση για λιγότερη κούραση στα μάτια.¦Colores de pantalla más cálidos tras la puesta de sol para cansar menos la vista.
+4411¦Πάτημα για κλικ¦Tocar para hacer clic
+4412¦Άγγιξε την επιφάνεια αφής για κλικ αντί να την πατάς.¦Toca el panel táctil para hacer clic en lugar de pulsarlo.
+4413¦Φυσική κύλιση (επιφάνεια αφής)¦Desplazamiento natural (panel táctil)
+4414¦Το περιεχόμενο κινείται όπως τα δάχτυλά σου, όπως σε κινητό.¦El contenido se mueve como tus dedos, igual que en un móvil.
+4415¦Επιτάχυνση ποντικιού¦Aceleración del ratón
+4416¦Άνοιγμα νέων παραθύρων στο κέντρο¦Abrir ventanas nuevas centradas
+4417¦Τοποθετεί τα νέα παράθυρα στη μέση της οθόνης.¦Coloca las ventanas nuevas en el centro de la pantalla.
+4418¦Δείχνει αρχεία και φακέλους που τα ονόματά τους ξεκινούν με τελεία στα Αρχεία και στα παράθυρα επιλογής αρχείων.¦Muestra archivos y carpetas cuyos nombres empiezan por punto en Archivos y en los diálogos de archivos.
+4419¦Σκούρα χρώματα (Breeze Dark)¦Colores oscuros (Breeze Dark)
+4420¦Αλλάζει το Plasma στον χρωματικό συνδυασμό Breeze Dark.¦Cambia Plasma al esquema de colores Breeze Dark.
+4421¦Άνοιγμα αρχείων με ένα κλικ¦Abrir archivos con un clic
+4422¦Ένα κλικ ανοίγει αρχεία και φακέλους· το διπλό κλικ επιλέγει.¦Un clic abre archivos y carpetas; el doble clic selecciona.
+4423¦Κινήσεις παραθύρων και επιφάνειας εργασίας. Χωρίς αυτές το Plasma φαίνεται πιο γρήγορο σε πιο αργούς υπολογιστές.¦Animaciones de ventanas y escritorio. Sin ellas, Plasma se siente más ágil en PC lentos.
+4424¦Πιο ζεστά χρώματα οθόνης τη νύχτα για λιγότερη κούραση στα μάτια.¦Colores de pantalla más cálidos por la noche para cansar menos la vista.
+4425¦Οι ζωντανοί διακόπτες προτιμήσεων είναι διαθέσιμοι για GNOME και KDE Plasma. Η επιφάνεια εργασίας σου είναι {0}{1}· χρησιμοποίησε τις δικές της Ρυθμίσεις.¦Los interruptores de preferencias en directo están disponibles para GNOME y KDE Plasma. Tu escritorio es {0}{1}; usa su propia aplicación de Ajustes.
+4426¦, που δεν υποστηρίζεται ακόμα¦, que aún no es compatible
+4427¦Το GNOME δεν δέχτηκε την αλλαγή: {0}¦GNOME no aceptó el cambio: {0}
+4428¦Το Plasma δεν δέχτηκε την αλλαγή: {0}¦Plasma no aceptó el cambio: {0}
+4429¦Δεν βρέθηκε το NetworkManager (nmcli), οπότε το OpenCrate δεν μπορεί να αλλάξει το DNS σε αυτό το σύστημα.¦No se encontró NetworkManager (nmcli), así que OpenCrate no puede cambiar el DNS en este sistema.
+4430¦Δεν ήταν δυνατή η ανάγνωση των συνδέσεων δικτύου σου.¦No se pudieron leer tus conexiones de red.
+4431¦Δεν βρέθηκε το NetworkManager (nmcli).¦No se encontró NetworkManager (nmcli).
+4432¦Δεν βρέθηκε ενεργή σύνδεση δικτύου.¦No se encontró ninguna conexión de red activa.
+4434¦Κάποιες συνδέσεις δεν άλλαξαν: {0}¦Algunas conexiones no cambiaron: {0}
+4435¦Το DNS ορίστηκε σε {0} στο {1}.¦DNS configurado en {0} en {1}.
+4436¦Το DNS είναι ξανά αυτόματο στο {0}.¦El DNS vuelve a ser automático en {0}.
+4437¦Τα προφίλ ενέργειας χρειάζονται power-profiles-daemon ή tuned-ppd, που αυτό το σύστημα δεν έχει.¦Los perfiles de energía necesitan power-profiles-daemon o tuned-ppd, y este sistema no los tiene.
+4438¦Άγνωστο προφίλ ενέργειας.¦Perfil de energía desconocido.
+4439¦Το προφίλ ενέργειας ορίστηκε σε {0}.¦Perfil de energía cambiado a {0}.
+4440¦Δεν ήταν δυνατή η αλλαγή του προφίλ ενέργειας: {0}¦No se pudo cambiar el perfil de energía: {0}
+4441¦Μη έγκυρη διεύθυνση.¦Dirección no válida.
+4442¦Αυτό το πρόγραμμα περιήγησης δεν βρέθηκε, οπότε η σελίδα άνοιξε στο προεπιλεγμένο σου.¦No se encontró ese navegador, así que la página se abrió en tu navegador predeterminado.
+4444¦Δεν ήταν δυνατή η μετακίνηση του AppImage στον Κάδο: {0}¦No se pudo mover el AppImage a la Papelera: {0}
+4449¦Δεν ήταν δυνατή η αφαίρεση του πακέτου του OpenCrate. {0}¦No se pudo quitar el paquete de OpenCrate. {0}
+4450¦Το OpenCrate τρέχει από τον πηγαίο κώδικα, οπότε αφαιρέθηκαν μόνο τα δεδομένα του.¦OpenCrate se ejecuta desde el código fuente, así que solo se quitaron sus datos.
+4451¦Το OpenCrate κλείνει.{0}{1}{2}¦OpenCrate se está cerrando.{0}{1}{2}
+4452¦Το πρόγραμμα αφαιρέθηκε.¦Se quitó el programa.
+4453¦Οι ρυθμίσεις σου διατηρήθηκαν.¦Se conservaron tus ajustes.
+4454¦Οι ρυθμίσεις, το ιστορικό και τα αρχεία καταγραφής σου θα διαγραφούν.¦Se borrarán tus ajustes, historial y registros.
+4456¦Το Flatpak είναι έτοιμο¦Flatpak listo
+4457¦Το Flatpak δεν είναι εγκατεστημένο¦Flatpak no instalado
+4458¦Άγνωστο πακέτο.¦Paquete desconocido.
+4459¦Στο Linux, οι εφαρμογές επιστρέφουν μόνο αν τις ξαναεγκαταστήσει ένα πακέτο ή η διανομή σου· δες το ιστορικό του διαχειριστή πακέτων.¦En Linux, las aplicaciones solo vuelven si un paquete o tu distribución las reinstala; revisa el historial del gestor de paquetes.
+4460¦Αυτό το εργαλείο είναι μέρος των Windows.¦Esta herramienta forma parte de Windows.
+4461¦Το Multiplane overlay είναι ρύθμιση των Windows.¦La superposición multiplano es un ajuste de Windows.
+4462¦Δεν βρέθηκε κέντρο λογισμικού. Χρησιμοποίησε τον διαχειριστή πακέτων σου.¦No se encontró ningún centro de software. Usa tu gestor de paquetes.
+4463¦Στο Linux, πρόσθεσε πρόσθετα από τη σελίδα καταστήματος κάθε προγράμματος περιήγησης.¦En Linux, añade complementos desde la tienda de cada navegador.
+4464¦Στο Linux, αφαίρεσε πρόσθετα από τις ρυθμίσεις επεκτάσεων του προγράμματος περιήγησης.¦En Linux, quita complementos en los ajustes de extensiones del navegador.
+4465¦Στο Linux, τον προορισμό εγκατάστασης τον επιλέγουν το Flatpak και ο διαχειριστής πακέτων σου.¦En Linux, el destino de instalación lo eligen Flatpak y tu gestor de paquetes.
+4466¦Η μετακίνηση του φακέλου δεδομένων του OpenCrate είναι διαθέσιμη μόνο στα Windows. Στο Linux βρίσκεται στο ~/.config/OpenCrate.¦Mover la carpeta de datos de OpenCrate solo está disponible en Windows. En Linux está en ~/.config/OpenCrate.
+4468¦Μια πρακτική βάση για νέα εγκατάσταση Linux.¦Una base práctica para una instalación nueva de Linux.
+4469¦Έρχομαι από τα Windows¦Vengo de Windows
+4470¦Γνώριμα εργαλεία και τρόποι να συνεχίσεις να χρησιμοποιείς τις εφαρμογές Windows που ακόμα χρειάζεσαι.¦Herramientas conocidas y formas de seguir usando las aplicaciones de Windows que aún necesitas.
+4471¦Gaming στο Linux¦Juegos en Linux
+4472¦Steam με Proton, μαζί με εκκινητές, εργαλεία και overlays για όλα τα υπόλοιπα.¦Steam con Proton, más lanzadores, herramientas y superposiciones para todo lo demás.
+4473¦Εργαλεία αναπαραγωγής, μετατροπής, βιβλιοθήκης και ήχου.¦Herramientas de reproducción, conversión, biblioteca y audio.
+4474¦Ιδιωτική περιήγηση, κωδικοί, κρυπτογράφηση και δικαιώματα εφαρμογών.¦Navegación privada, contraseñas, cifrado y permisos de aplicaciones.
+4475¦Εικόνες, διανυσματικά, βίντεο και ήχος.¦Imágenes, vectores, vídeo y audio.
+4476¦Προγραμματιστής¦Desarrollador
+4477¦Επεξεργαστής, έλεγχος εκδόσεων, containers και περιβάλλοντα εκτέλεσης.¦Editor, control de versiones, contenedores y entornos de ejecución.
+4478¦Διαχειριστές λήψεων και προγράμματα BitTorrent για περιεχόμενο που έχεις δικαίωμα να αποκτήσεις.¦Gestores de descargas y clientes BitTorrent para contenido que tienes derecho a obtener.
+4479¦Στούντιο μουσικής¦Estudio musical
+4480¦Παραγωγή, σημειογραφία, δρομολόγηση και εφέ.¦Producción, notación, enrutado y efectos.
+4481¦Πρόγραμμα ανάγνωσης εγγράφων και e-book ανοιχτού κώδικα, σχεδιασμένο για συσκευές e-ink, που λειτουργεί και στον υπολογιστή για EPUB, PDF και DjVu.¦Lector de documentos y libros electrónicos de código abierto pensado para dispositivos e-ink, que también funciona en el escritorio con EPUB, PDF y DjVu.
+4482¦Πρόγραμμα Discord για υπολογιστή με ενσωματωμένο το Vencord: πρόσθετα, θέματα και καλύτερη κοινή χρήση οθόνης με ήχο στο Linux.¦Cliente de escritorio de Discord con Vencord integrado: complementos, temas y mejor uso compartido de pantalla con audio en Linux.
+4483¦Χειροκίνητη λήψη από την Blackmagic Design (με φόρμα εγγραφής). Η έκδοση Linux στοχεύει επίσημα το Rocky Linux· σε άλλες διανομές οι περισσότεροι χρησιμοποιούν βοηθό όπως το DaVinci Resolve Checker ή το distrobox. Η δωρεάν έκδοση στο Linux δεν αποκωδικοποιεί H.264/H.265 ή AAC, οπότε μετάτρεψε πρώτα τα αρχεία.¦Descarga manual desde Blackmagic Design (con formulario de registro). La versión de Linux está pensada oficialmente para Rocky Linux; en otras distribuciones se suele usar un asistente como DaVinci Resolve Checker o distrobox. La versión gratuita en Linux no decodifica H.264/H.265 ni AAC, así que convierte antes el material.
+4484¦Το Figma δεν έχει επίσημη εφαρμογή για Linux· λειτουργεί πλήρως στο πρόγραμμα περιήγησης. Χρειάζεται λογαριασμό Figma.¦Figma no tiene aplicación oficial para Linux; funciona por completo en el navegador. Requiere una cuenta de Figma.
+4485¦Το Flatpak τρέχει σε sandbox: τα τερματικά και οι μεταγλωττιστές του συστήματος προσεγγίζονται μέσω του flatpak-spawn. Αν σε εμποδίζει, εγκατάστησε το .deb/.rpm της Microsoft από τον ιστότοπο.¦El Flatpak se ejecuta aislado: los terminales y compiladores del sistema se alcanzan con flatpak-spawn. Si te estorba, instala el .deb/.rpm de Microsoft desde su web.
+4486¦Η Python είναι προεγκατεστημένη στις περισσότερες διανομές· αυτό προσθέτει το pip για να εγκαθιστάς πακέτα Python. Χρησιμοποίησε εικονικά περιβάλλοντα (python3 -m venv) για πακέτα έργων.¦Python viene preinstalado en la mayoría de distribuciones; esto añade pip para instalar paquetes de Python. Usa entornos virtuales (python3 -m venv) para los paquetes de proyectos.
+4487¦Τα αποθετήρια των διανομών μπορεί να καθυστερούν σε σχέση με την πιο πρόσφατη LTS. Για νεότερη έκδοση, χρησιμοποίησε το nvm ή τα πακέτα NodeSource.¦Los repositorios de las distribuciones pueden ir por detrás de la última LTS. Para una versión más nueva, usa nvm o los paquetes de NodeSource.
+4488¦Η μηχανή containers Docker και το Compose από τη διανομή σου. Το Docker Desktop είναι προαιρετικό στο Linux· η μηχανή κάνει τη δουλειά.¦El motor de contenedores Docker y Compose de tu distribución. Docker Desktop es opcional en Linux; el motor es lo que hace el trabajo.

@@ -1,6 +1,8 @@
 const { contextBridge, ipcRenderer } = require('electron');
 
 contextBridge.exposeInMainWorld('opencrate', {
+  // 'win32' or 'linux': the interface adapts its wording and controls (1.6.0).
+  platform: process.platform,
   getCatalog: () => ipcRenderer.invoke('catalog:get'),
   checkAppSource: (appId) => ipcRenderer.invoke('app:check-source', appId),
   repairOpenCrate: () => ipcRenderer.invoke('app:repair'),

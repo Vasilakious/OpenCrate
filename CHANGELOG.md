@@ -1,3 +1,69 @@
+## 1.6.0 — Linux support
+
+OpenCrate now runs on Linux as well as Windows. The Linux version uses the same window, views and settings, with a Linux catalogue and a Linux tune-up in place of the Windows-only parts.
+
+### Why OpenCrate detects your distribution
+
+Linux distributions run the same apps, but they differ in the parts OpenCrate has to drive: the package manager (apt, dnf, pacman, zypper), where package caches live, the power daemon (power-profiles-daemon, or tuned-ppd on Fedora 41+), the firewall (UFW on Debian/Ubuntu, firewalld on Fedora/openSUSE) and the desktop (GNOME, KDE Plasma and others). So OpenCrate reads `/etc/os-release` at start-up and only shows the options that work on your system.
+
+- **Supported list:** Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda, openSUSE Tumbleweed and openSUSE Leap. Other derivatives are recognised through `ID_LIKE` and grouped into the Debian/Ubuntu, Fedora, Arch or openSUSE family.
+- **Image-based systems** (Fedora Silverblue/Kinoite, Bazzite, SteamOS, openSUSE Aeon/MicroOS, NixOS) get Flatpak apps and clean-up only. OpenCrate leaves the system image to its own updater.
+- **Anything else** shows "Sorry — your distribution is not in OpenCrate's supported list yet". Flatpak apps and clean-up of your own files still work there.
+- A banner in Linux tune-up shows the detected distribution, family, desktop and package manager.
+
+### Installing and managing apps
+
+- **Desktop apps install as Flatpaks from Flathub** for your user account, with no password. Command-line tools and drivers come from your distribution's repositories. All the root steps of one action run behind a single polkit (pkexec) password prompt.
+- If Flatpak or Flathub is missing, OpenCrate offers to set them up.
+- **Installed** lists Flatpak (user and system), Snap, distribution packages that have a menu entry, and your own launchers (often AppImages).
+  - Update, reinstall and remove work for each source. "Update everything" runs a full system upgrade with your package manager.
+  - **Removal safety:** before removing a distribution package, OpenCrate does a dry run. If other packages (for example parts of your desktop) would be removed too, it stops and tells you instead.
+  - Your own launchers, and the AppImage behind them, are moved to the Trash, not deleted.
+- **Leftovers** searches `~/.config`, `~/.local/share`, `~/.cache`, `~/.local/state` and Flatpak's `~/.var/app`, and moves what you pick to the Trash.
+- **Auto-update groups** work for Flatpak apps.
+- **Flathub install counts** replace Chocolatey download counts on Linux, refreshed weekly from flathub.org.
+
+### The Linux catalogue
+
+- **273 apps** (184 Flatpaks, 36 distribution packages, 53 publisher downloads with clear instructions) plus 30 browser extensions. Every Flatpak ID was checked against Flathub.
+- Windows-only apps were replaced with the closest Linux tool, and the card explains what it stands in for. For example: Notepad++ → Kate, Paint.NET → Pinta, MSI Afterburner → LACT, Fan Control → CoolerControl, WinDirStat → Disk Usage Analyzer, Rufus → Impression, Equalizer APO → Easy Effects, AutoHotkey → Input Remapper, BlueStacks → Waydroid and Windhawk → Extension Manager. Timeshift fills the System Restore role.
+- New Linux essentials: Bottles, Wine, Lutris, Heroic, ProtonUp-Qt, Protontricks, MangoHud, GameMode, Flatseal, OpenSnitch, GUFW, Distrobox, the NVIDIA driver, Mesa Vulkan drivers, GNOME Firmware and more.
+- **New category: Linux distributions.** Distrochooser (a questionnaire that recommends distributions), DistroSea (try distributions in your browser), DistroWatch, and 18 distributions from beginner-friendly to DIY. The cards open each project's website.
+- **18 Linux guides**, such as choosing a distribution, Flatpak or distribution packages, gaming, running Windows apps, drivers and staying up to date. Linux resources include the ArchWiki, Flathub, ProtonDB, Are We Anti-Cheat Yet?, Linux Journey and AlternativeTo. Starter profiles are rebuilt for Linux.
+
+### Linux tune-up (replaces Windows Tune-up on Linux)
+
+- **Clean up & free space:**
+  - Locations: thumbnail cache, app caches in `~/.cache` (files changed in the last hour are skipped), Trash, unused Flatpak runtimes, package download cache, packages that are no longer needed, system logs older than two weeks, crash dumps, and old Snap revisions.
+  - Your package manager and systemd do the system clean-up; OpenCrate never deletes files there itself.
+  - Scheduled automatic clean-up only touches locations that need no password.
+- **Optional settings for your distribution.** Each option shows only on the distributions and desktops it applies to:
+  - system snapshot (Timeshift/Snapper), add Flathub, turn on the firewall, automatic security updates, weekly SSD trim and multimedia codecs
+  - RPM Fusion (Fedora), faster dnf/pacman downloads, weekly pacman cache clean-up
+  - GNOME privacy switches, hiding Ubuntu Pro adverts and Ubuntu crash reports
+  - a cap on journal size, swappiness, and removing unused Flatpak runtimes
+
+  Reversible options can be undone. OpenCrate never turns off updates or the firewall.
+- **Customise preferences:** live switches for GNOME (dark style, battery percentage, clock seconds and weekday, window buttons, hot corner, animations, Night Light, tap to click, natural scrolling, mouse acceleration, centred windows, hidden files) and KDE Plasma (Breeze Dark, single click, animations, Night Color). No password needed.
+- **DNS** switching through NetworkManager, and **power profiles** (Power saver / Balanced / Performance) through powerprofilesctl.
+
+### App, packaging and updates
+
+- **Linux packages:** AppImage, `.deb` and `.rpm` (x86_64), built by a new `build-linux` GitHub Actions job with `SHA256SUMS-linux.txt`. `npm run dist:linux` builds them locally.
+- **`start-opencrate.sh`** runs OpenCrate from source on Linux and installs dependencies on first run.
+- **Self-update on Linux:** the AppImage replaces itself; `.deb`/`.rpm` updates install through pkexec. Every download is checked against the published SHA-256 before use.
+- **"Check for updates when I sign in"** writes `~/.config/autostart/opencrate.desktop`. The system tray, desktop notifications and the activity console work as on Windows.
+- **Uninstall OpenCrate** on Linux removes the package (or moves the AppImage to the Trash) and then deletes its data.
+- **Health Check** on Linux adds Linux distribution, Flatpak and administrator prompts (polkit), and checks the Linux catalogue and files.
+- Not available on Linux (hidden there): MPO, the Ultimate power plan, custom install folders, browser-extension installs (they link to each browser's store) and moving the data folder.
+- Greek and Spanish translations cover all the new Linux text.
+
+### Testing
+
+- New Linux test suites cover distribution detection and parsing for every family, the generated root scripts (syntax-checked for each family), end-to-end runs with fake pkexec and package managers, and the Linux interface.
+- The security fuzz test now also runs against the Linux backend with hostile package names, paths and URLs. No hostile text reached a shell command unquoted.
+- All Windows test suites still pass.
+
 ## 1.5.9 — Trust & safety for downloads, sorting & filters, focus from the install list, 113 new apps
 
 ### Why Windows warns about OpenCrate, and what changed
@@ -40,6 +106,10 @@ The blue **"Windows protected your PC"** screen appears because OpenCrate's inst
 
 ### Other changes
 
+- **Fixed: "OpenCrate could not start its uninstaller".** The uninstall button ran a hidden PowerShell script from the Temp folder with `-ExecutionPolicy Bypass`, a pattern security software and Windows policies often block.
+  - With the .exe version and *Remove program files* ticked (the default), OpenCrate now opens its own Windows uninstaller directly, the same one Windows Settings uses. No PowerShell is involved, and your *Keep my user settings* choice is passed on.
+  - Data-only cleanup and the .msi version still use the cleanup script. It now starts in a way execution policies don't block, without the suspicious switches, and if Windows still blocks it the error message shows the reason.
+- **Uninstalling from Windows Settings can now remove your settings.** It used to always leave `%APPDATA%\OpenCrate` behind. The uninstaller now asks *"Also remove your OpenCrate settings, history and logs?"*. Updates, reinstalls and silent uninstalls never ask and always keep them.
 - **Settings cards are always fully rounded.** Previously, cards in a section joined into one box. When Simple mode or the settings search hid some of them, cards in Interface, Updates & automation and Background were left with only their top or bottom corners rounded. Each card is now its own rounded box with a small gap.
 - **Simple mode has no top header.** It only held the "?" button; guides are in the sidebar. The pages now use the full height. The header comes back only while it has something to show: an installed-apps scan, a hidden installation plan, or an OpenCrate update.
 - **Installation list → focus view.** Clicking an app's icon in the installation list opens its card in focus view, in every layout, so you can look it over again without leaving your list. Starting an install or update from a focus window closes it, so the progress console is visible.

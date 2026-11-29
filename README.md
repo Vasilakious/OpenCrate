@@ -10,16 +10,20 @@
 
   <p>
     Discover useful software, manage installations, keep apps up to date,
-    maintain Windows and customize your PC — all in one desktop app.
+    maintain Windows or Linux and customize your PC — all in one desktop app.
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
+    </a>
+    &nbsp;
+    <a href="#option-3--linux-appimage-deb-or-rpm">
+      <img src="https://img.shields.io/badge/DOWNLOAD-LINUX-E95420?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux">
     </a>
   </p>
 
@@ -34,9 +38,10 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.5.9-16a34a" alt="Version 1.5.9">
-    <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4" alt="Windows 10 / 11">
+    <img src="https://img.shields.io/badge/version-1.6.0-16a34a" alt="Version 1.6.0">
+    <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%7C%20Linux-0078D4" alt="Windows 10 / 11 and Linux">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
+    <img src="https://img.shields.io/badge/Linux_catalogue-273_apps_%2B_21_distributions-E95420" alt="Linux catalogue: 273 apps and 21 distribution entries">
     <img src="https://img.shields.io/badge/catalogue-314_apps_%2B_30_plugins-7c3aed" alt="314 apps and 30 browser plugins">
     <img src="https://img.shields.io/badge/license-Proprietary_Freeware-lightgrey" alt="Proprietary freeware license">
   </p>
@@ -47,15 +52,25 @@
 
 ## What is OpenCrate?
 
-OpenCrate is a Windows software discovery, setup, health-check and maintenance manager.
+OpenCrate is a software discovery, setup, health-check and maintenance manager for Windows and, since 1.6.0, Linux.
 
 You don't need to search across many websites or keep track of every app yourself. OpenCrate puts a hand-picked software catalogue and practical Windows maintenance tools together in one desktop app.
 
 Browse software and build installation plans. Manage and update installed apps, and clean up what uninstallers leave behind. Tune Windows with tweaks that explain their risks.
 
-OpenCrate is free, needs no account, and is designed to make setting up and maintaining a Windows PC more organized and straightforward.
+OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
-### What's new in 1.5.9
+### What's new in 1.6.0 — Linux support
+
+- **OpenCrate runs on Linux**: AppImage, `.deb` and `.rpm` packages, with the same window, views and settings as on Windows.
+- **Detects your distribution** and shows only the options that work on it. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda and openSUSE Tumbleweed/Leap, plus their derivatives. Image-based systems such as Silverblue, Bazzite and SteamOS get Flatpak apps and clean-up.
+- **A Linux catalogue**: 273 apps installed as Flatpaks from Flathub or from your distribution, with Linux alternatives in place of Windows-only apps.
+- **New Linux distributions category**: Distrochooser, DistroSea, DistroWatch and 18 distributions to explore.
+- **Linux tune-up**: clean-up, optional settings for your distribution, GNOME and KDE preferences, DNS and power profiles.
+
+See [Linux at a glance](#linux-at-a-glance) and the [changelog](CHANGELOG.md).
+
+### Earlier: 1.5.9
 
 - **Sorting and filters** for the catalogue: most popular (researched for every app), Chocolatey downloads, name, publisher or category. Filter by licence, install method, account requirement and what's already installed.
 - **113 new apps**: 314 apps and 30 browser plugins across 17 categories.
@@ -108,6 +123,8 @@ Updates are reviewed before they run. OpenCrate never silently updates apps you 
 ### 3. Windows Tune-up
 
 Practical Windows maintenance and customization tools.
+
+On Linux this view is **Linux tune-up**, with clean-up, settings and preferences for your distribution. See [Linux at a glance](#linux-at-a-glance).
 
 **Clean up & free space**
 
@@ -192,34 +209,54 @@ Choose how OpenCrate looks and behaves.
 
 ---
 
+## Linux at a glance
+
+OpenCrate on Linux keeps the same layout as on Windows. The parts that differ:
+
+| Area | On Linux |
+|---|---|
+| **Explore** | 273 apps. Desktop apps install as Flatpaks from Flathub for your account, with no password. Tools and drivers come from your distribution (apt, dnf, pacman or zypper). Cards show Flathub install counts. A **Linux distributions** category links to Distrochooser, DistroSea, DistroWatch and 18 distributions. |
+| **Installed** | Lists Flatpak, Snap, distribution packages and your own launchers (AppImages). Update, reinstall or remove each one. Before removing a package, OpenCrate checks whether other packages depend on it, and stops if they do. Leftover folders go to the Trash. |
+| **Linux tune-up** | **Clean up:** caches, Trash, unused Flatpak runtimes, package caches, unneeded packages, old logs, crash dumps and old Snap revisions. **Optional settings** (each shown only where it applies): firewall, Flathub, codecs, automatic security updates, SSD trim, RPM Fusion, faster package downloads, privacy switches and more. **Preferences:** live GNOME and KDE Plasma switches, DNS and power profiles. |
+| **Guides** | 18 Linux guides: choosing a distribution, Flatpak or distribution packages, gaming, Windows apps through Wine and Bottles, drivers and more. |
+
+Distributions handle packages, power, firewalls and desktops differently, so OpenCrate reads `/etc/os-release` and shows only the options that fit. On a distribution outside the supported list, OpenCrate says so; Flatpak apps and clean-up of your own files still work. Actions that need administrator rights ask for your password once per batch, through polkit.
+
 ## Download and installation
 
 **System requirements**
 
-- Windows 10 or Windows 11.
-- 64-bit (x64) processor.
-- WinGet / Microsoft App Installer for installing and updating supported apps.
+- **Windows:** Windows 10 or Windows 11, 64-bit (x64), and WinGet / Microsoft App Installer for installing and updating supported apps.
+- **Linux:** a 64-bit (x86_64) distribution from the last few years. Flatpak is recommended (OpenCrate can set it up), plus polkit for actions that need your password. Most desktop distributions include both.
 
 The installer includes everything OpenCrate needs to run. You don't need Node.js or npm.
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.5.9 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.exe)
+[Download OpenCrate 1.6.0 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.exe)
 
 The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.5.9 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.5.9/OpenCrate-1.5.9-x64.msi)
+[Download OpenCrate 1.6.0 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
+
+### Option 3 — Linux (AppImage, .deb or .rpm)
+
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.0-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-amd64.deb): `sudo apt install ./OpenCrate-1.6.0-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.0/OpenCrate-1.6.0-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.0-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.0-x86_64.rpm` (openSUSE)
+
+On Arch-based distributions, use the AppImage. To check a download, run `sha256sum` on it and compare the result with `SHA256SUMS-linux.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 
 ### Installation steps
 
 1. Download your preferred installer.
 2. Open the downloaded file. If Windows shows a blue warning, see [below](#why-windows-may-warn-about-opencrate).
 3. Follow the installer.
-4. Launch OpenCrate from the Start Menu or desktop.
+4. Launch OpenCrate from the Start Menu or desktop (on Linux, from your app menu).
 5. Choose **Simple** or **Advanced** mode, then follow the welcome guide or start exploring.
 
 ### Why Windows may warn about OpenCrate
@@ -234,7 +271,7 @@ To continue:
 
 To check that your download is the official file:
 
-- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.5.9-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.0-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 - **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
 - **Only download from this repository's Releases page.** Copies on other websites are not official.
 
@@ -254,7 +291,7 @@ OpenCrate updates itself. In **Settings → Updates & automation**, choose one o
 - **Notify me, then install with one click.**
 - **Only when I check.**
 
-Each update is downloaded from this repository's GitHub releases and checked against its published SHA-256 fingerprint before it runs. An update window shows the download, verification and installation steps. OpenCrate then reopens on its own, keeping your settings.
+Each update is downloaded from this repository's GitHub releases and checked against its published SHA-256 fingerprint before it runs. On Linux, the AppImage replaces itself; `.deb` and `.rpm` updates ask for your password once. An update window shows the download, verification and installation steps. OpenCrate then reopens on its own, keeping your settings.
 
 [Visit the latest GitHub release](https://github.com/Vasilakious/OpenCrate/releases/latest)
 
@@ -264,13 +301,13 @@ Each update is downloaded from this repository's GitHub releases and checked aga
 
 OpenCrate is built with Electron, JavaScript, HTML and CSS.
 
-The Windows application uses Node.js and integrates with Windows tools such as WinGet and PowerShell.
+On Windows it integrates with WinGet and PowerShell. On Linux it drives Flatpak, your distribution's package manager, polkit, gsettings/kwriteconfig, NetworkManager and powerprofilesctl (`src/linux-backend.js`).
 
 ### Requirements
 
 - Node.js 22 or newer.
 - npm.
-- Windows 10 or Windows 11.
+- Windows 10 or Windows 11, or a Linux distribution.
 
 ### Run locally
 
@@ -293,6 +330,8 @@ Start the application:
 npm start
 ```
 
+On Linux you can also run `./start-opencrate.sh`, which installs the dependencies on first run and then starts OpenCrate.
+
 ### Build Windows installers
 
 Generate both Windows installer formats:
@@ -304,6 +343,14 @@ npm run dist:win
 To build **code-signed** installers with a certificate in your Windows certificate store (for example a cloud signing certificate), set `OPENCRATE_CERT_SHA1` to its thumbprint and run `npm run dist:win:signed`. Release builds on GitHub Actions are signed automatically once signing secrets are configured. See [docs/WINDOWS-TRUST.md](docs/WINDOWS-TRUST.md).
 
 The generated installers are placed in the `dist` directory. Each release also publishes `SHA256SUMS.txt` and WinGet manifests (`npm run winget:manifest`).
+
+### Build Linux packages
+
+```bash
+npm run dist:linux
+```
+
+This builds the AppImage, `.deb` and `.rpm` in `dist`. Building the `.rpm` needs `rpmbuild` (the `rpm` package on Debian/Ubuntu). Releases build these automatically in the `build-linux` GitHub Actions job, which also writes `SHA256SUMS-linux.txt`.
 
 The project uses electron-builder to package the application.
 
@@ -341,7 +388,7 @@ See [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-  **OpenCrate — A better organized Windows setup.**
+  **OpenCrate — A better organized Windows and Linux setup.**
 
   <a href="https://github.com/Vasilakious/OpenCrate/releases/latest">Download the latest release</a>
 

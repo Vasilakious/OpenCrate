@@ -63,11 +63,18 @@ const html = fs.readFileSync(path.join(src, 'index.html'), 'utf8').replace(/<scr
 for (const m of html.matchAll(/\b(?:title|aria-label|placeholder)="([^"]*)"/g)) if (/[A-Za-z]{3,}/.test(m[1])) add(m[1].replace(/&amp;/g, '&'), 'index.html');
 for (const m of html.matchAll(/>([^<>]+)</g)) { const t = m[1].replace(/&amp;/g, '&').replace(/&nbsp;/g, ' '); if (/[A-Za-z]{2,}/.test(t)) add(t, 'index.html'); }
 for (const m of html.matchAll(/\b(?:placeholder|title|aria-label)="([^"]+)"/g)) add(m[1].replace(/&amp;/g, '&'), 'index.html');
+// Linux wording (1.6.0): data-linux / -title / -aria / -placeholder hold plain text, data-linux-html
+// holds markup whose text segments are translated like any other HTML text.
+const unescapeAttr = (v) => v.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+for (const m of html.matchAll(/\bdata-linux(?:-title|-aria|-placeholder)?="([^"]+)"/g)) add(unescapeAttr(m[1]), 'index.html');
+for (const m of html.matchAll(/\bdata-linux-html="([^"]+)"/g)) for (const seg of unescapeAttr(m[1]).split(/<[^>]+>/)) if (/[A-Za-z]{2,}/.test(seg)) add(seg, 'index.html');
 // 2. Code
 fromCode(path.join(src, 'renderer.js'), true);
 fromCode(path.join(src, 'main.js'), false);
+fromCode(path.join(src, 'linux-backend.js'), false);
 // 3. Catalog content (product, publisher and resource names stay in their original form)
-const c = JSON.parse(fs.readFileSync(path.join(src, 'catalog.json'), 'utf8'));
+for (const catalogFile of ['catalog.json', 'catalog-linux.json']) {
+const c = JSON.parse(fs.readFileSync(path.join(src, catalogFile), 'utf8'));
 const pick = (o, keys) => keys.forEach((k) => add(o?.[k], 'catalog'));
 c.categories.forEach((x) => pick(x, ['label']));
 c.profiles.forEach((x) => pick(x, ['name', 'description']));
@@ -77,6 +84,7 @@ Object.values(c.recommendations || {}).flat().forEach((x) => { pick(x, ['descrip
 c.resources.forEach((x) => pick(x, ['category', 'description', 'kind', 'badge', 'name']));
 c.guides.forEach((x) => { pick(x, ['title', 'summary', 'time']); (x.steps || []).forEach((t) => add(t, 'catalog')); });
 c.debloat.forEach((x) => pick(x, ['title', 'description', 'category', 'risk']));
+}
 add('BY {0}', 'renderer.js'); // card publisher line
 // Short template fragments the prose filter cannot recognise on its own.
 ['Updating {0}…', '{0} h ago', 'Delete “{0}”?'].forEach((t) => add(t, 'renderer.js'));

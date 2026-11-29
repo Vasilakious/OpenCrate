@@ -1,15 +1,16 @@
-# OpenCrate 1.5.9 — Quick Start
+# OpenCrate 1.6.0 — Quick Start
 
 Welcome to OpenCrate!
 
-OpenCrate is a Windows software discovery, installation, update and maintenance manager. It brings a curated software catalogue, installation planning, installed-app management and practical Windows tools into one desktop application.
+OpenCrate is a software discovery, installation, update and maintenance manager for Windows and Linux. It brings a curated software catalogue, installation planning, installed-app management and practical Windows tools into one desktop application.
 
 ## 1. Requirements
 
 For end users:
 
-- Windows 10 or Windows 11 (64-bit).
-- WinGet / Microsoft App Installer for supported application installation and update features.
+- Windows 10 or Windows 11 (64-bit), or a 64-bit (x86_64) Linux distribution.
+- Windows: WinGet / Microsoft App Installer for supported application installation and update features.
+- Linux: Flatpak (OpenCrate can set it up) and polkit for actions that need your password. Most desktop distributions include both.
 - An internet connection for downloading applications and checking releases.
 
 The published OpenCrate installer includes the application runtime. Node.js and npm are not required to install or run the published application.
@@ -27,10 +28,18 @@ Choose one of the Windows x64 installers:
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.5.9, the expected filenames are:
+For version 1.6.0, the expected filenames are:
 
-- `OpenCrate-1.5.9-x64.exe`
-- `OpenCrate-1.5.9-x64.msi`
+- `OpenCrate-1.6.0-x64.exe`
+- `OpenCrate-1.6.0-x64.msi`
+
+On Linux, choose one of these instead:
+
+- `OpenCrate-1.6.0-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.0-x86_64.AppImage`, then open it.
+- `OpenCrate-1.6.0-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.0-amd64.deb`.
+- `OpenCrate-1.6.0-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.0-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
+
+Compare `sha256sum` of the file with `SHA256SUMS-linux.txt` on the release page.
 
 ### Installation steps
 
@@ -42,6 +51,16 @@ For version 1.5.9, the expected filenames are:
 The current installers are not code-signed. Windows may display an unknown-publisher or SmartScreen warning. Only download OpenCrate from the official repository.
 
 You do not need to extract the source ZIP or install Node.js when using a published installer.
+
+### OpenCrate on Linux
+
+The Linux version works like the Windows one, with these differences:
+
+- **Your distribution is detected.** OpenCrate reads `/etc/os-release` and shows only the options that work there. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda, openSUSE Tumbleweed and Leap, and their derivatives. Image-based systems (Silverblue, Bazzite, SteamOS and others) get Flatpak apps and clean-up only. Other distributions see a "not in the supported list yet" message; Flatpak apps still work.
+- **Apps** install as Flatpaks from Flathub for your account (no password), or from your distribution's repositories (password once per batch). The **Linux distributions** category in Explore helps you compare and try distributions.
+- **Windows Tune-up becomes Linux tune-up:** clean-up, optional settings for your distribution, GNOME and KDE preferences, DNS and power profiles.
+- Some Windows-only options are hidden: MPO, the Ultimate power plan, custom install folders and moving the data folder. OpenCrate's data lives in `~/.config/OpenCrate`.
+- To run from source, use `./start-opencrate.sh`.
 
 ## 3. First launch and welcome guide
 
@@ -405,7 +424,7 @@ https://discord.gg/N3aQmxWYVr
 When reporting an issue, include:
 
 - Your OpenCrate version.
-- Your Windows version.
+- Your Windows version, or your Linux distribution and desktop.
 - The exact error message.
 - Relevant installation logs, when available.
 
@@ -413,4 +432,4 @@ Do not post passwords, license keys, private files or personal information.
 
 ---
 
-**OpenCrate 1.5.9 — Discover, install and maintain your Windows software in one place.**
+**OpenCrate 1.6.0 — Discover, install and maintain your Windows and Linux software in one place.**

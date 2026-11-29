@@ -1,7 +1,7 @@
 {
   "name": "opencrate",
-  "version": "1.5.9",
-  "description": "A curated Windows software discovery, setup, health-check and maintenance manager.",
+  "version": "1.6.0",
+  "description": "A curated software discovery, setup, health-check and maintenance manager for Windows and Linux.",
   "main": "src/main.js",
   "author": "Vasilakious",
   "license": "SEE LICENSE IN LICENSE",
@@ -11,7 +11,8 @@
     "dist:win:nsis": "electron-builder --win nsis --x64 --publish never",
     "dist:win:msi": "electron-builder --win msi --x64 --publish never",
     "dist:win:signed": "powershell -ExecutionPolicy Bypass -File scripts/build-signed.ps1",
-    "winget:manifest": "node scripts/make-winget-manifest.js"
+    "winget:manifest": "node scripts/make-winget-manifest.js",
+    "dist:linux": "electron-builder --linux AppImage deb rpm --x64 --publish never"
   },
   "devDependencies": {
     "electron": "^45.0.0",
@@ -67,6 +68,28 @@
       "shortcutName": "OpenCrate",
       "warningsAsErrors": false,
       "artifactName": "OpenCrate-${version}-${arch}.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm"
+      ],
+      "category": "Utility",
+      "icon": "assets/opencrate.png",
+      "executableName": "opencrate",
+      "synopsis": "Discover, install and maintain apps on Linux",
+      "maintainer": "Vasilakious <vasilakious@users.noreply.github.com>",
+      "vendor": "Vasilakious"
+    },
+    "appImage": {
+      "artifactName": "OpenCrate-${version}-x86_64.${ext}"
+    },
+    "deb": {
+      "artifactName": "OpenCrate-${version}-amd64.${ext}"
+    },
+    "rpm": {
+      "artifactName": "OpenCrate-${version}-x86_64.${ext}"
     },
     "copyright": "Copyright © 2026 Vasilakious"
   },

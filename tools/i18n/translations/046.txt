@@ -1,0 +1,131 @@
+4117¦Ρυθμίσεις Linux¦Optimización de Linux
+4118¦Αναζήτηση στις ρυθμίσεις Linux…¦Buscar opciones de optimización de Linux…
+4119¦Προφίλ ενέργειας¦Perfil de energía
+4121¦Επίλεξε ανάμεσα σε εξοικονόμηση μπαταρίας, ισορροπία και μέγιστη απόδοση. Χρησιμοποιεί το power-profiles-daemon ή το tuned, τον ίδιο διακόπτη με τις γρήγορες ρυθμίσεις της επιφάνειας εργασίας σου.¦Elige entre ahorrar batería, un modo equilibrado o el máximo rendimiento. Usa power-profiles-daemon o tuned, el mismo interruptor que los ajustes rápidos de tu escritorio.
+4122¦Εξοικονόμηση ενέργειας¦Ahorro de energía
+4123¦Ισορροπημένο¦Equilibrado
+4124¦Απόδοση¦Rendimiento
+4125¦Περιηγήσου σε έναν επιμελημένο κατάλογο εφαρμογών για Linux.¦Explora un catálogo seleccionado de aplicaciones para Linux.
+4126¦Το ιστορικό αποθηκεύεται τοπικά στον προσωπικό σου φάκελο. Καταγράφει τις εγκαταστάσεις του OpenCrate, όχι πλήρες αρχείο όλου του λογισμικού του υπολογιστή.¦El historial se guarda localmente en tu carpeta personal. Registra los intentos de instalación de OpenCrate, no todo el software del PC.
+4127¦Καθάρισε χώρο στον δίσκο, εφάρμοσε προαιρετικές ρυθμίσεις προσαρμοσμένες στη διανομή σου και άλλαξε καθημερινές προτιμήσεις της επιφάνειας εργασίας. Τίποτα στη λίστα ρυθμίσεων δεν αλλάζει μέχρι να επιλέξεις και να πατήσεις Εφαρμογή επιλεγμένων.¦Libera espacio en disco, aplica ajustes opcionales adaptados a tu distribución y cambia preferencias del escritorio. Nada de la lista de ajustes cambia hasta que elijas elementos y pulses Aplicar seleccionados.
+4128¦Ενότητες ρυθμίσεων Linux¦Secciones de optimización de Linux
+4129¦Καθαρίζει την κρυφή μνήμη μικρογραφιών και παλιές κρυφές μνήμες εφαρμογών σε πρόγραμμα — ποτέ τοποθεσίες που χρειάζονται τον κωδικό σου.¦Limpia la caché de miniaturas y las cachés antiguas de aplicaciones de forma programada; nunca ubicaciones que necesiten tu contraseña.
+4130¦Τα πρόσφατα αλλαγμένα αρχεία παραλείπονται. Τίποτα εκτός αυτών των τοποθεσιών δεν αγγίζεται, οι συμβολικοί σύνδεσμοι δεν ακολουθούνται ποτέ, και οι κρυφές μνήμες πακέτων και τα αρχεία καταγραφής καθαρίζονται από τον διαχειριστή πακέτων σου και το systemd.¦Se omiten los archivos modificados recientemente. No se toca nada fuera de estas ubicaciones, nunca se siguen enlaces simbólicos, y las cachés de paquetes y los registros los limpian tu gestor de paquetes y systemd.
+4131¦Εμφανίζονται μόνο επιλογές που ισχύουν για τη διανομή και την επιφάνεια εργασίας σου. Οι αναστρέψιμες ρυθμίσεις αναιρούνται, και όσα σημειώνονται admin ζητούν τον κωδικό σου μία φορά ανά ομάδα. Το OpenCrate δεν απενεργοποιεί ποτέ τις ενημερώσεις ή το τείχος προστασίας — πρόσθεσε το «Δημιουργία στιγμιότυπου συστήματος» για επιπλέον ασφάλεια.¦Solo se muestran opciones que se aplican a tu distribución y escritorio. Los ajustes reversibles se pueden deshacer, y los marcados como admin piden tu contraseña una vez por lote. OpenCrate nunca desactiva las actualizaciones ni el cortafuegos; añade «Crear una instantánea del sistema» para mayor seguridad.
+4132¦Κάθε διακόπτης δείχνει πώς είναι ρυθμισμένη τώρα η επιφάνεια εργασίας σου και το αλλάζει αμέσως για τον λογαριασμό σου. Δεν χρειάζεται κωδικός.¦Cada interruptor muestra cómo está configurado ahora tu escritorio y lo cambia al instante para tu cuenta. No hace falta contraseña.
+4133¦Ανάγνωση των τρεχουσών ρυθμίσεων της επιφάνειας εργασίας…¦Leyendo los ajustes actuales del escritorio…
+4134¦Σύντομοι, πρακτικοί οδηγοί για στήσιμο του Linux, gaming, ιδιωτικότητα, νόμιμη κοινή χρήση αρχείων και συντήρηση λογισμικού.¦Guías breves y prácticas para configurar Linux, jugar, privacidad, compartir archivos legalmente y mantener el software.
+4135¦Δείχνει πόσες φορές έχει εγκατασταθεί κάθε εφαρμογή από το Flathub — ένδειξη δημοτικότητας για εφαρμογές Flatpak (τα πακέτα των διανομών δεν δημοσιεύουν αριθμούς εγκαταστάσεων). Οι αριθμοί ανανεώνονται κάθε εβδομάδα από το flathub.org. Προεπιλογή: ενεργό.¦Muestra cuántas veces se ha instalado cada aplicación desde Flathub, una señal de popularidad para las aplicaciones Flatpak (los paquetes de las distribuciones no publican cifras). Se actualiza cada semana desde flathub.org. Predeterminado: activado.
+4136¦Έλεγχος ενημερώσεων όταν συνδέομαι¦Buscar actualizaciones al iniciar sesión
+4137¦Το OpenCrate ξεκινά όταν συνδέεσαι, ελέγχει το Flatpak και το σύστημά σου για ενημερώσεις και ρωτά αν θέλεις να ξεκινήσουν.¦OpenCrate se inicia al iniciar sesión, busca actualizaciones de Flatpak y del sistema y pregunta si quieres empezar.
+4138¦Επίλεξε τι κάνει το κουμπί × του παραθύρου. Το <b>Συνέχεια λειτουργίας στο παρασκήνιο</b> κρύβει το OpenCrate στην περιοχή κατάστασης συστήματος, ώστε οι ομάδες αυτόματων ενημερώσεων να συνεχίζουν· κάνε δεξί κλικ στο εικονίδιό του εκεί για άνοιγμα ή έξοδο. Ενεργοποίησε επίσης το «Έλεγχος ενημερώσεων όταν συνδέομαι» αν θέλεις το OpenCrate να ξεκινά και μετά τη σύνδεσή σου. Προεπιλογή: έξοδος.¦Elige qué hace el botón × de la ventana. <b>Seguir en segundo plano</b> oculta OpenCrate en el área de estado del sistema, para que los grupos de actualización automática sigan funcionando; haz clic derecho en su icono para abrirlo o salir. Activa también «Buscar actualizaciones al iniciar sesión» si quieres que OpenCrate se inicie al entrar. Predeterminado: salir.
+4139¦Εκκίνηση κρυφά όταν συνδέομαι¦Iniciar oculto al iniciar sesión
+4140¦Δείχνει λεπτομερή ζωντανή έξοδο ενώ εφαρμογές εγκαθίστανται, ενημερώνονται, επισκευάζονται ή απεγκαθίστανται και ενώ τρέχουν αλλαγές από τις ρυθμίσεις Linux. Όταν είναι ανενεργό, εμφανίζεται μια μικρή γραμμή προόδου. Η κονσόλα ελαχιστοποιείται και μετακινείται οπουδήποτε από τη γραμμή τίτλου της.¦Muestra la salida detallada en directo mientras se instalan, actualizan, reparan o desinstalan aplicaciones y mientras se aplican cambios de optimización de Linux. Si está desactivado, aparece una barra de progreso compacta. La consola se puede minimizar y arrastrar por su barra de título.
+4141¦Εμφάνιση ειδοποίησης επιφάνειας εργασίας¦Mostrar una notificación del escritorio
+4142¦Όταν τελειώνει μια σειρά εγκαταστάσεων ή ενημερώσεων, η επιφάνεια εργασίας σου δείχνει ειδοποίηση με τα αποτελέσματα, ακόμα κι αν το OpenCrate είναι στο παρασκήνιο. Κάνε κλικ για να επιστρέψεις στο OpenCrate.¦Cuando termina una cola de instalaciones o actualizaciones, el escritorio muestra una notificación con el resultado, aunque OpenCrate esté en segundo plano. Haz clic para volver a OpenCrate.
+4143¦Επαληθεύει τα αρχεία της εφαρμογής, τη σύνταξη JavaScript, την ακεραιότητα του καταλόγου, την πρόσβαση στα τοπικά δεδομένα, το περιβάλλον εκτέλεσης, τη διανομή σου, το Flatpak και τα αιτήματα κωδικού. Τα κατεστραμμένα τοπικά δεδομένα αντιγράφονται πριν επανέλθουν οι προεπιλογές.¦Comprueba los archivos de la aplicación, la sintaxis JavaScript, la integridad del catálogo, el acceso a los datos locales, el entorno de ejecución, tu distribución, Flatpak y las solicitudes de contraseña. Los datos locales dañados se guardan antes de restaurar los valores predeterminados.
+4144¦Οι εφαρμογές επιφάνειας εργασίας έρχονται από το Flathub και τα εργαλεία από τα αποθετήρια της διανομής σου, με ακριβή αναγνωριστικά από τον τοπικό κατάλογο.¦Las aplicaciones de escritorio vienen de Flathub y las herramientas de los repositorios de tu distribución, con identificadores exactos del catálogo local.
+4145¦Δες εφαρμογές Flatpak, Snap και της διανομής, έλεγξε για ενημερώσεις και δες το ιστορικό εγκαταστάσεων του OpenCrate.¦Consulta aplicaciones Flatpak, Snap y de la distribución, busca actualizaciones y revisa el historial de instalaciones de OpenCrate.
+4146¦Οι επιλογές στις ρυθμίσεις Linux τις κάνεις εσύ και περιορίζονται σε όσα υποστηρίζει η διανομή σου. Οι αναστρέψιμες αλλαγές κρατούν αντίγραφο ώστε να αναιρούνται.¦Las opciones de optimización de Linux las eliges tú y se limitan a lo que admite tu distribución. Los cambios reversibles guardan una copia para poder deshacerlos.
+4147¦Linux¦Linux
+4148¦Flatpak + ο διαχειριστής πακέτων σου¦Flatpak + tu gestor de paquetes
+4149¦Μόνο οι χαλασμένοι εκκινητές στον δικό σου φάκελο εφαρμογών μετακινούνται στον Κάδο. Τα πακέτα του συστήματος δεν αγγίζονται.¦Solo se mueven a la Papelera los lanzadores rotos de tu propia carpeta de aplicaciones. No se tocan los paquetes del sistema.
+4150¦Οι φάκελοι μετακινούνται στον Κάδο, ώστε να τους επαναφέρεις αν κάτι χρειαζόταν ακόμα.¦Las carpetas se mueven a la Papelera, para que puedas restaurarlas si aún hacía falta algo.
+4151¦ΟΜΑΔΑ ΕΓΚΑΤΑΣΤΑΣΗΣ¦GRUPO DE INSTALACIÓN
+4152¦Έτοιμο για εγκατάσταση¦Listo para instalar
+4153¦Δώσε όνομα σε αυτή την ομάδα εγκατάστασης για να τη βρίσκεις στο ιστορικό. Οι εφαρμογές Flatpak εγκαθίστανται για τον λογαριασμό σου· τα πακέτα της διανομής ζητούν τον κωδικό σου μία φορά.¦Pon nombre a este grupo de instalación para encontrarlo en tu historial. Las aplicaciones Flatpak se instalan para tu cuenta; los paquetes de la distribución piden tu contraseña una vez.
+4154¦Προετοιμασία εγκατάστασης¦Preparando la instalación
+4155¦Αυτό θα κλείσει το OpenCrate και θα αφαιρέσει τα δεδομένα του. Οι εφαρμογές που εγκατέστησες μέσω του OpenCrate δεν αφαιρούνται. Οι αλλαγές από τις ρυθμίσεις Linux δεν αναιρούνται αυτόματα· χρησιμοποίησε πρώτα την Αναίρεση αν θέλεις να επανέλθουν.¦Esto cerrará OpenCrate y quitará sus datos. Las aplicaciones instaladas con OpenCrate no se quitan. Los cambios de optimización de Linux que aplicaste no se revierten automáticamente; usa antes sus controles de Deshacer si quieres restaurarlos.
+4156¦Αφαιρεί το πακέτο του OpenCrate (.deb/.rpm, ζητά τον κωδικό σου) ή μετακινεί το AppImage στον Κάδο.¦Quita el paquete de OpenCrate (.deb/.rpm, pide tu contraseña) o mueve el AppImage a la Papelera.
+4157¦Ασφαλείς, γνωστές τοποθεσίες κρυφής μνήμης και προσωρινών αρχείων. Κάνε σάρωση για να δεις τι ανακτάται και μετά καθάρισε μόνο όσα επιλέγεις. Οι τοποθεσίες με¦Ubicaciones de caché y temporales seguras y conocidas. Analiza para ver cuánto se puede recuperar y limpia solo lo que marques. Las ubicaciones marcadas
+4158¦ζητούν τον κωδικό σου μία φορά.¦piden tu contraseña una vez.
+4159¦Σε πρόγραμμα, το OpenCrate καθαρίζει αθόρυβα τις ασφαλείς τοποθεσίες που δεν χρειάζονται κωδικό — την κρυφή μνήμη μικρογραφιών και κρυφές μνήμες εφαρμογών παλαιότερες της μίας ημέρας — όταν ανοίγεις την εφαρμογή και έχει περάσει το διάστημα. Οι κρυφές μνήμες πακέτων και τα αρχεία καταγραφής δεν καθαρίζονται ποτέ αυτόματα· τρέξε τα μόνος σου από τις ρυθμίσεις Linux.¦De forma programada, OpenCrate limpia en silencio las ubicaciones seguras que no necesitan tu contraseña —la caché de miniaturas y las cachés de aplicaciones de más de un día— al abrir la aplicación cuando ha pasado el intervalo. Las cachés de paquetes y los registros nunca se limpian automáticamente; hazlo tú desde Optimización de Linux.
+4160¦καθαρίζει αθόρυβα.¦limpia en silencio.
+4161¦ΡΥΘΜΙΣΕΙΣ LINUX¦OPTIMIZACIÓN DE LINUX
+4162¦Εγκαταστάσεις Flathub¦Instalaciones de Flathub
+4163¦Εγκαταστάσεις Flathub (ενεργοποίησέ τες στις Ρυθμίσεις)¦Instalaciones de Flathub (actívalas en Ajustes)
+4164¦Εκκινητής που πρόσθεσες εσύ ή κάποια εφαρμογή (συχνά AppImage). Η Αφαίρεση τον μετακινεί στον Κάδο.¦Un lanzador que añadiste tú o una aplicación (a menudo un AppImage). Quitar lo mueve a la Papelera.
+4165¦Δικός σου εκκινητής¦Tu propio lanzador
+4166¦Δεν διαχειρίζεται από διαχειριστή πακέτων¦No lo gestiona un gestor de paquetes
+4167¦Άνοιγμα ιστότοπου ↗¦Abrir sitio web ↗
+4168¦ΙΣΤΟΤΟΠΟΣ ΟΔΗΓΟΣ¦SITIO DE AYUDA
+4169¦ΕΠΙΣΗΜΟΣ ΙΣΤΟΤΟΠΟΣ¦SITIO OFICIAL
+4170¦FLATPAK · FLATHUB¦FLATPAK · FLATHUB
+4171¦ΠΑΚΕΤΟ ΔΙΑΝΟΜΗΣ¦PAQUETE DE LA DISTRIBUCIÓN
+4172¦Δεν υποστηρίζεται ακόμα¦Aún no compatible
+4173¦Οι εγκαταστάσεις με ένα κλικ δεν είναι διαθέσιμες σε αυτό το σύστημα. Άνοιξαν οι σελίδες των εκδοτών και το πλάνο καθαρίστηκε.¦Las instalaciones con un clic no están disponibles en este sistema. Se abrieron las páginas de los editores y se vació el plan.
+4174¦Οι εφαρμογές επιφάνειας εργασίας εγκαθίστανται από το Flathub για τον λογαριασμό σου χωρίς κωδικό. Τα εργαλεία της διανομής σου εγκαθίστανται με τον διαχειριστή πακέτων και ζητούν τον κωδικό σου. Μπορείς να ακυρώσεις τη σειρά ανάμεσα στις εφαρμογές.¦Las aplicaciones de escritorio se instalan desde Flathub para tu cuenta sin contraseña. Las herramientas de tu distribución se instalan con su gestor de paquetes y piden tu contraseña. Puedes cancelar la cola entre aplicaciones.
+4175¦Το {0} δεν μπορεί να εγκατασταθεί εδώ¦{0} no se puede instalar aquí
+4176¦{0} ενημέρωση/εις διαθέσιμες αυτή τη στιγμή.¦{0} actualización(es) disponible(s) ahora.
+4177¦Όλα είναι ενημερωμένα.¦Todo está al día.
+4178¦Έλεγχος του Flatpak και του συστήματός σου για νεότερες εκδόσεις…¦Buscando versiones nuevas en Flatpak y en tu sistema…
+4179¦Δεν υπάρχουν ενημερώσεις. Οι εφαρμογές και το σύστημά σου είναι ενημερωμένα.¦No hay actualizaciones. Tus aplicaciones y tu sistema están al día.
+4180¦Το OpenCrate θα ανανεώσει τις λίστες πακέτων και θα εγκαταστήσει κάθε διαθέσιμη ενημέρωση του συστήματος με τον διαχειριστή πακέτων σου. Ο κωδικός σου χρειάζεται μία φορά. Κάνε επανεκκίνηση μετά αν ενημερώθηκε ο πυρήνας ή το πρόγραμμα οδήγησης γραφικών.¦OpenCrate actualizará las listas de paquetes e instalará todas las actualizaciones del sistema con tu gestor de paquetes. Se pide tu contraseña una vez. Reinicia después si se actualizó el kernel o el controlador gráfico.
+4181¦Το OpenCrate θα εγκαταστήσει ξανά το {0}{1}. Οι ρυθμίσεις σου διατηρούνται.¦OpenCrate reinstalará {0}{1}. Tus ajustes se conservan.
+4182¦από το Flathub¦desde Flathub
+4183¦με τον διαχειριστή πακέτων σου (ζητά τον κωδικό σου)¦con tu gestor de paquetes (pide tu contraseña)
+4184¦Το OpenCrate θα αφαιρέσει το {0}{1}. Οι προσωπικές σου ρυθμίσεις μένουν· το OpenCrate μπορεί να ψάξει για υπολείμματα μετά.¦OpenCrate quitará {0}{1}. Tus ajustes personales se quedan; OpenCrate puede buscar restos después.
+4185¦με το Flatpak¦con Flatpak
+4186¦με τον διαχειριστή πακέτων σου (ζητά τον κωδικό σου). Αν άλλα πακέτα εξαρτώνται από αυτό, το OpenCrate σταματά αντί να τα αφαιρέσει κι αυτά¦con tu gestor de paquetes (pide tu contraseña). Si otros paquetes dependen de él, OpenCrate se detiene en lugar de quitarlos también
+4187¦Το OpenCrate θα ενημερώσει το {0}{1}.¦OpenCrate actualizará {0}{1}.
+4188¦Αυτή η εφαρμογή δεν διαχειρίζεται από διαχειριστή πακέτων που γνωρίζει το OpenCrate.¦Esta aplicación no la gestiona ningún gestor de paquetes que OpenCrate conozca.
+4189¦Μετάβαση στις ρυθμίσεις Linux¦Ir a Optimización de Linux
+4190¦Αυτό το σύστημα δεν υποστηρίζεται ακόμα για σάρωση εγκατεστημένων εφαρμογών.¦Este sistema aún no es compatible con el análisis de aplicaciones instaladas.
+4192¦Ο κωδικός σου χρειάζεται μία φορά για τις τοποθεσίες με σήμανση admin.¦Se pide tu contraseña una vez para las ubicaciones marcadas como admin.
+4194¦Τα πρόσφατα αλλαγμένα αρχεία παραλείπονται. Αυτό διαγράφει οριστικά τα αρχεία κρυφής μνήμης της λίστας· οι κρυφές μνήμες πακέτων και τα αρχεία καταγραφής καθαρίζονται από τον διαχειριστή πακέτων σου και το systemd.¦Se omiten los archivos modificados recientemente. Esto borra definitivamente los archivos de caché de la lista; las cachés de paquetes y los registros los limpian tu gestor de paquetes y systemd.
+4195¦σε {0} στοιχεία¦en {0} elemento(s)
+4196¦· {0} στοιχεία δεν καθαρίστηκαν¦· {0} elemento(s) no se pudieron limpiar
+4197¦Δεν ήταν δυνατή η ανάγνωση των ρυθμίσεων της επιφάνειας εργασίας σου.¦No se pudieron leer los ajustes de tu escritorio.
+4199¦Δεν ήταν δυνατή η ανάγνωση των ρυθμίσεων της επιφάνειας εργασίας σου¦No se pudieron leer los ajustes de tu escritorio
+4200¦Δεν υπάρχουν διαθέσιμοι διακόπτες για αυτή την επιφάνεια εργασίας.¦No hay interruptores disponibles para este escritorio.
+4201¦Η επιφάνεια εργασίας σου δεν δέχτηκε την αλλαγή.¦Tu escritorio no aceptó el cambio.
+4202¦Ενεργό προφίλ: {0}. Η Απόδοση καταναλώνει περισσότερη ενέργεια και ζεσταίνει τα laptop· η Εξοικονόμηση ενέργειας μειώνει την ταχύτητα για να κρατά η μπαταρία.¦Perfil activo: {0}. Rendimiento gasta más energía y calienta más los portátiles; Ahorro de energía reduce la velocidad para ahorrar batería.
+4203¦Τα προφίλ ενέργειας δεν είναι διαθέσιμα σε αυτό το σύστημα.¦Los perfiles de energía no están disponibles en este sistema.
+4204¦Σύστημα βασισμένο σε εικόνα · μόνο εφαρμογές Flatpak¦Sistema basado en imagen · solo aplicaciones Flatpak
+4205¦Δεν είναι ακόμα στη λίστα υποστήριξης¦Aún no está en la lista de compatibles
+4207¦Το OpenCrate αφήνει τα συστήματα που βασίζονται σε εικόνα στο δικό τους πρόγραμμα ενημέρωσης· ο καθαρισμός και τα εργαλεία Flatpak λειτουργούν κανονικά.¦OpenCrate deja los sistemas basados en imagen a su propio actualizador; la limpieza y las herramientas de Flatpak siguen funcionando.
+4208¦Λυπούμαστε — οι επιλογές συστήματος του OpenCrate είναι προσαρμοσμένες για {0} και τις συγγενικές τους διανομές. Ο καθαρισμός των δικών σου αρχείων και οι εφαρμογές Flatpak λειτουργούν κανονικά.¦Lo sentimos: las opciones del sistema de OpenCrate están pensadas para {0} y sus derivadas. La limpieza de tus propios archivos y las aplicaciones Flatpak siguen funcionando.
+4209¦Η αλλαγή δεν έγινε δεκτή.¦El cambio no se aceptó.
+4210¦{0} επιλογές για το σύστημά σου · {1} αναστρέψιμες · {2} ζητούν τον κωδικό σου¦{0} opciones para tu sistema · {1} reversibles · {2} piden tu contraseña
+4211¦Αυτές αλλάζουν βαθύτερη συμπεριφορά του συστήματος ή χρειάζονται τον κωδικό σου. Κάποιες δεν αναιρούνται με ένα κλικ. Εφάρμοσε μόνο όσα καταλαβαίνεις και δημιούργησε πρώτα στιγμιότυπο συστήματος.¦Estos cambian el comportamiento profundo del sistema o necesitan tu contraseña. Algunos no se deshacen con un clic. Aplica solo lo que entiendas y crea antes una instantánea del sistema.
+4212¦Αλλάζουν βαθύτερη συμπεριφορά του συστήματος και προορίζονται για έμπειρους χρήστες.¦Cambian el comportamiento profundo del sistema y son para usuarios con experiencia.
+4213¦Ο κωδικός σου χρειάζεται μία φορά για τις αλλαγές σε επίπεδο συστήματος.¦Se pide tu contraseña una vez para los cambios del sistema.
+4214¦Εφαρμογή επιλεγμένων αλλαγών;¦¿Aplicar los cambios seleccionados?
+4215¦Εφαρμογή (εισαγωγή κωδικού)¦Aplicar (introducir contraseña)
+4216¦Εφαρμογή {0} αλλαγών ρυθμίσεων Linux¦Aplicando {0} cambio(s) de optimización de Linux
+4217¦Εφαρμογή {0} επιλεγμένων αλλαγών…¦Aplicando {0} cambio(s) seleccionado(s)…
+4218¦Κάνε επανεκκίνηση για να ολοκληρωθούν κάποιες αλλαγές.¦Reinicia para terminar algunos cambios.
+4219¦Οι ρυθμίσεις Linux ολοκληρώθηκαν¦Optimización de Linux terminada
+4220¦Το OpenCrate θα επαναφέρει την προηγούμενη ρύθμιση. Ο κωδικός σου χρειάζεται μία φορά.¦OpenCrate restaurará el ajuste anterior. Se pide tu contraseña una vez.
+4221¦Το OpenCrate θα επαναφέρει την προηγούμενη ρύθμιση για τον λογαριασμό σου.¦OpenCrate restaurará el ajuste anterior para tu cuenta.
+4222¦Η αλλαγή στις ρυθμίσεις Linux αναιρέθηκε¦Cambio de optimización de Linux deshecho
+4224¦Η διανομή σου · {0}¦Tu distribución · {0}
+4225¦{0} εγκαταστάσεις από το Flathub¦{0} instalaciones desde Flathub
+4226¦Οι εφαρμογές που αφαιρέθηκαν συχνά αφήνουν φακέλους ρυθμίσεων και δεδομένων στον προσωπικό σου φάκελο (~/.config, ~/.local/share, ~/.cache και το ~/.var/app του Flatpak). Το OpenCrate μπορεί να τους ψάξει. Εσύ επιλέγεις τι αφαιρείται, και οι φάκελοι πηγαίνουν στον Κάδο.¦Las aplicaciones quitadas suelen dejar carpetas de ajustes y datos en tu carpeta personal (~/.config, ~/.local/share, ~/.cache y ~/.var/app de Flatpak). OpenCrate puede buscarlas. Tú eliges qué quitar, y las carpetas van a la Papelera.
+4227¦Δεν βρέθηκαν εφαρμογές ακόμα. Κάνε πρώτα σάρωση εγκατεστημένων εφαρμογών.¦Aún no se han encontrado aplicaciones. Analiza primero las aplicaciones instaladas.
+4228¦{0} εγκαταστάσεις του {1} από το Flathub. Δεν μετρώνται τα πακέτα των διανομών.¦{0} instalaciones de {1} desde Flathub. No cuenta los paquetes de las distribuciones.
+4229¦Ο έλεγχος εκκίνησης ολοκληρώθηκε: όλα είναι ενημερωμένα.¦Comprobación de inicio terminada: todo está al día.
+4230¦Ο Καθαρισμός & ελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις για τη διανομή σου και η Προσαρμογή προτιμήσεων έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν τον κωδικό σου μία φορά ανά ομάδα, και οι αναστρέψιμες ρυθμίσεις αναιρούνται.¦Limpiar y liberar espacio, Ajustes opcionales para tu distribución y Personalizar preferencias tienen cada una su pestaña. Los cambios que necesitan permisos de administrador piden tu contraseña una vez por lote, y los ajustes reversibles se pueden deshacer.
+4233¦Διανομή Linux¦Distribución Linux
+4234¦Το Flatpak είναι εγκατεστημένο, οπότε οι εφαρμογές εγκαθίστανται από το Flathub.¦Flatpak está instalado, así que las aplicaciones se pueden instalar desde Flathub.
+4235¦Αιτήματα διαχειριστή (polkit)¦Solicitudes de administrador (polkit)
+4236¦Το pkexec είναι διαθέσιμο για αιτήματα κωδικού.¦pkexec está disponible para pedir la contraseña.
+4237¦Δεν βρέθηκε το pkexec (polkit), οπότε τα πακέτα συστήματος και οι ρυθμίσεις δεν μπορούν να ζητήσουν τον κωδικό σου.¦No se encontró pkexec (polkit), así que los paquetes del sistema y los ajustes no pueden pedir tu contraseña.
+4238¦Υποστηριζόμενο σύστημα¦Sistema compatible
+4239¦Οι λειτουργίες εγκατάστασης του OpenCrate απαιτούν Windows ή Linux· εντοπίστηκε {0}.¦Las funciones de instalación de OpenCrate requieren Windows o Linux; se detectó {0}.
+4240¦Λείπει το περιβάλλον εκτέλεσης Electron. Τρέξε ./start-opencrate.sh (εγκαθιστά τις εξαρτήσεις) ή npm install.¦Falta el entorno de ejecución de Electron. Ejecuta ./start-opencrate.sh (instala las dependencias) o npm install.
+4241¦Ολοκληρώθηκαν {0} από {1} ενέργειες πακέτων.¦Terminaron {0} de {1} acciones de paquetes.
+4242¦Η ενημέρωση που κατέβηκε δεν βρίσκεται στον φάκελο ενημερώσεων του OpenCrate.¦La actualización descargada no está en la carpeta de actualizaciones de OpenCrate.
+4243¦Η ενημέρωση που κατέβηκε άλλαξε μετά την επαλήθευση, οπότε διαγράφηκε. Κατέβασέ την ξανά.¦La actualización descargada cambió después de verificarse, así que se eliminó. Descárgala de nuevo.
+4244¦Δεν ήταν δυνατή η αντικατάσταση του AppImage: {0}. Έλεγξε ότι μπορείς να γράψεις στο {1}.¦No se pudo reemplazar el AppImage: {0}. Comprueba que puedes escribir en {1}.
+4250¦Το αίτημα κωδικού ακυρώθηκε, οπότε το OpenCrate δεν ενημερώθηκε.¦Se canceló la solicitud de contraseña, así que OpenCrate no se actualizó.
+4251¦Ο διαχειριστής πακέτων δεν μπόρεσε να εγκαταστήσει την ενημέρωση. {0}¦El gestor de paquetes no pudo instalar la actualización. {0}
+4253¦Οι αυτόματες ενημερώσεις είναι διαθέσιμες μόνο για την εγκατεστημένη εφαρμογή.¦Las actualizaciones automáticas solo están disponibles para la aplicación instalada.
+4254¦Το OpenCrate ενημερώθηκε και θα ανοίξει ξανά.¦OpenCrate se actualizó y se volverá a abrir.
+4255¦Δεν ήταν δυνατή η εγγραφή της καταχώρισης αυτόματης εκκίνησης· η προτίμηση δεν άλλαξε: {0}¦No se pudo escribir la entrada de inicio automático; la preferencia no cambió: {0}
+4256¦Το OpenCrate θα ξεκινά όταν συνδέεσαι και θα ρωτά πριν εφαρμόσει διαθέσιμες ενημερώσεις.¦OpenCrate se iniciará al iniciar sesión y preguntará antes de aplicar actualizaciones.
+4257¦Το OpenCrate δεν θα ξεκινά αυτόματα όταν συνδέεσαι.¦OpenCrate no se iniciará automáticamente al iniciar sesión.
+4271¦{0} · {1}. Οι εφαρμογές εγκαθίστανται από το Flathub{2} και από τη διανομή σου ({3}).¦{0} · {1}. Las aplicaciones se instalan desde Flathub{2} y desde tu distribución ({3}).
+4273¦Το {0} είναι σύστημα βασισμένο σε εικόνα, οπότε το OpenCrate εγκαθιστά εφαρμογές μόνο ως Flatpak και αφήνει την εικόνα του συστήματος στο δικό της πρόγραμμα ενημέρωσης. Οι ρυθμίσεις συστήματος δεν είναι διαθέσιμες.¦{0} es un sistema basado en imagen, así que OpenCrate instala aplicaciones solo como Flatpak y deja la imagen del sistema a su propio actualizador. Los ajustes del sistema no están disponibles.
+4274¦Λυπούμαστε — το {0} δεν είναι ακόμα στη λίστα υποστήριξης του OpenCrate, οπότε οι ρυθμίσεις συστήματος και τα πακέτα της διανομής δεν είναι διαθέσιμα. Οι εφαρμογές Flatpak από το Flathub λειτουργούν κανονικά.¦Lo sentimos: {0} aún no está en la lista de compatibles de OpenCrate, así que los ajustes del sistema y los paquetes de la distribución no están disponibles. Las aplicaciones Flatpak de Flathub siguen funcionando.
+4275¦Λυπούμαστε — το {0} δεν είναι ακόμα στη λίστα υποστήριξης του OpenCrate και το Flatpak δεν είναι εγκατεστημένο, οπότε το OpenCrate δεν μπορεί να εγκαταστήσει εφαρμογές εδώ.¦Lo sentimos: {0} aún no está en la lista de compatibles de OpenCrate y Flatpak no está instalado, así que OpenCrate no puede instalar aplicaciones aquí.

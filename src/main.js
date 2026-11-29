@@ -9,7 +9,9 @@ const vm = require('node:vm');
 const os = require('node:os');
 const { clipboard } = require('electron');
 const openpgp = require('openpgp');
-const catalog = require('./catalog.json');
+const IS_LINUX = process.platform === 'linux';
+// Linux (1.6.0) has its own catalogue: Flatpak/distribution packages, Linux alternatives and distributions.
+const catalog = IS_LINUX ? require('./catalog-linux.json') : require('./catalog.json');
 
 const SHORTCUT_ACTIONS = ['search', 'rescan', 'explore', 'tuneup', 'library', 'guides', 'settings', 'plan', 'install'];
 const SHORTCUT_PATTERN = /^(?:(?:Ctrl\+)?(?:Alt\+)?(?:Shift\+)?(?:[A-Z0-9]|F(?:[1-9]|1[0-2])|Comma|Period|Slash|Enter|Space)|)$/;
@@ -33,6 +35,11 @@ let inventoryGeneration = 0;
 function changesInstalledSoftware(command, args) {
   const name = path.basename(String(command || '')).toLowerCase();
   if (name === 'winget.exe') return ['install', 'uninstall', 'upgrade', 'repair'].includes(String(args?.[0] || '').toLowerCase());
+  if (process.platform === 'linux') {
+    // Linux: only installs, removals and updates change the inventory; queries do not.
+    if (name === 'flatpak') return ['install', 'uninstall', 'update'].includes(String(args?.[0] || ''));
+    return name === 'pkexec';
+  }
   return !['powershell.exe', 'taskkill.exe'].includes(name);
 }
 const activeDownloads = new Map();
@@ -418,15 +425,39 @@ function isTrustedIpcSender(event) {
   if (!frame || frame !== event.sender.mainFrame) return false;
   return isAppPageUrl(frame.url);
 }
+// On Linux the platform-specific requests are answered by linux-backend.js; everything
+// platform-neutral (settings, history, updates of OpenCrate itself…) stays here.
+let linuxBackendInstance = null;
+function linuxBackend() {
+  if (!IS_LINUX) return null;
+  if (!linuxBackendInstance) {
+    linuxBackendInstance = require('./linux-backend').createLinuxBackend({
+      runProcess, notifyRenderer, catalog, isPlainObject, normalizeOperationId, validGroupId, randomUUID, app, shell,
+      DNS_PROVIDERS, EXTENSION_STORE_HOSTS, recordInstallation, saveStore,
+      getStore: () => store,
+      bumpInventory: () => { inventoryGeneration++; },
+      rememberUninstall: (payload) => {
+        try {
+          const entry = { packageId: String(payload.packageId).slice(0, 160), name: String(payload.displayName || payload.packageId).slice(0, 120), publisher: String(payload.publisher || '').slice(0, 120), catalogId: typeof payload.catalogId === 'string' ? payload.catalogId.slice(0, 80) : null, uninstalledAt: new Date().toISOString() };
+          store.recentUninstalls = [entry, ...(store.recentUninstalls || []).filter((x) => x.packageId.toLowerCase() !== entry.packageId.toLowerCase())].slice(0, 25);
+          for (const group of store.historyGroups || []) for (const item of group.items || []) if (item.packageId === entry.packageId && item.status !== 'uninstalled') { item.status = 'uninstalled'; item.uninstalledAt = entry.uninstalledAt; }
+          saveStore();
+        } catch { /* optional */ }
+      }
+    });
+  }
+  return linuxBackendInstance;
+}
 function handleIpc(channel, handler) {
   ipcMain.handle(channel, (event, ...args) => {
     if (!isTrustedIpcSender(event)) throw new Error('Request refused: it did not come from the OpenCrate interface.');
-    return handler(event, ...args);
+    const linuxImpl = IS_LINUX ? linuxBackend().handlers[channel] : null;
+    return (linuxImpl || handler)(event, ...args);
   });
 }
 
 function runProcess(command, args, options = {}) {
-  const { timeout = 5 * 60 * 1000, downloadIdleTimeout = 0, channel = null, payload = {}, operationId = null, maxOutput = 30000, visible = false } = options;
+  const { timeout = 5 * 60 * 1000, downloadIdleTimeout = 0, channel = null, payload = {}, operationId = null, maxOutput = 30000, visible = false, env = null } = options;
   return new Promise((resolve) => {
     let output = '';
     let stdoutOutput = '';
@@ -467,7 +498,7 @@ function runProcess(command, args, options = {}) {
     try {
       // Publisher uninstallers are GUI programs: starting them hidden made their wizard (or Windows
       // Installer's prompts) invisible, so the uninstall seemed to hang forever.
-      child = spawn(command, args, { windowsHide: !visible, shell: false });
+      child = spawn(command, args, { windowsHide: !visible, shell: false, ...(env ? { env } : {}) });
       if (operationId) activeProcesses.set(operationId, child);
     } catch (error) {
       finish({ ok: false, code: null, message: error.message });
@@ -641,7 +672,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.5.9 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.6.0 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -718,7 +749,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.5.9 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.6.0 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;
@@ -1682,12 +1713,12 @@ handleIpc('app:repair', async () => {
   let manifest = null;
   try { manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8')); checks.push(repairCheck('Integrity manifest', true, 'SHA-256 manifest is present and readable.')); }
   catch (error) { checks.push(repairCheck('Integrity manifest', false, `Missing or unreadable: ${error.message}`)); }
-  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', 'assets/opencrate.ico', 'assets/opencrate.png', 'assets/opencrate-64.png', 'assets/opencrate-tray.png', '../package.json'];
+  const expectedRuntimeFiles = ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js', 'index.html', 'styles.css', 'catalog.json', 'catalog-linux.json', 'linux-backend.js', 'assets/opencrate.ico', 'assets/opencrate.png', 'assets/opencrate-64.png', 'assets/opencrate-tray.png', '../package.json'];
   const manifestFormatOk = Boolean(manifest && manifest.algorithm === 'sha256' && manifest.version === app.getVersion() && manifest.files && typeof manifest.files === 'object');
   checks.push(repairCheck('Integrity manifest format', manifestFormatOk, manifestFormatOk ? `SHA-256 manifest for OpenCrate ${manifest.version}.` : 'Manifest version, algorithm or file map is invalid. Extract a fresh release ZIP.'));
   const checkedFiles = { ...(manifest?.files || {}) };
   if (!app.isPackaged) Object.assign(checkedFiles, manifest?.sourceFiles || {});
-  const expectedSourceFiles = ['../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../build/installer.nsh', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE', '../scripts/ci-build.ps1', '../scripts/verify-signatures.ps1', '../scripts/build-signed.ps1', '../scripts/make-winget-manifest.js', '../docs/WINDOWS-TRUST.md', '../docs/RELEASE-NOTES-TEMPLATE.md'];
+  const expectedSourceFiles = ['../start-opencrate.sh', '../START-OPENCRATE.bat', '../INSTALL-DEPENDENCIES.bat', '../INSTALL-DEPENDENCIES.ps1', '../REPAIR-OPENCRATE.bat', '../REPAIR-OPENCRATE.ps1', '../CHECK-OPENCRATE.bat', '../BUILD-WINDOWS-INSTALLERS.bat', '../.github/workflows/windows-release.yml', '../build/installer.nsh', '../assets/opencrate.ico', '../assets/opencrate.png', '../README.md', '../QUICKSTART.md', '../CHANGELOG.md', '../CATALOG-SOURCES.md', '../RELEASE-GUIDE.md', '../PACKAGE-DOWNLOAD-RELIABILITY.md', '../WINDOWS-RELIABILITY-TESTS.md', '../LICENSE', '../scripts/ci-build.ps1', '../scripts/verify-signatures.ps1', '../scripts/build-signed.ps1', '../scripts/make-winget-manifest.js', '../docs/WINDOWS-TRUST.md', '../docs/RELEASE-NOTES-TEMPLATE.md'];
   const missingManifestEntries = expectedRuntimeFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(checkedFiles, relative));
   const missingSourceManifestEntries = !app.isPackaged ? expectedSourceFiles.filter((relative) => !Object.prototype.hasOwnProperty.call(manifest?.sourceFiles || {}, relative)) : [];
   checks.push(repairCheck('Integrity coverage', missingManifestEntries.length === 0 && missingSourceManifestEntries.length === 0, [...missingManifestEntries, ...missingSourceManifestEntries].length ? `Files are not covered by the manifest: ${[...missingManifestEntries, ...missingSourceManifestEntries].join(', ')}.` : `${expectedRuntimeFiles.length} runtime files${app.isPackaged ? '' : ` and ${expectedSourceFiles.length} source support files`} are covered by SHA-256 checks.`));
@@ -1703,13 +1734,13 @@ handleIpc('app:repair', async () => {
     }
     checks.push(repairCheck(`File · ${relative}`, ok, detail));
   }
-  for (const relative of ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'locales/el.js', 'locales/es.js']) {
+  for (const relative of ['main.js', 'preload.js', 'renderer.js', 'i18n.js', 'linux-backend.js', 'locales/el.js', 'locales/es.js']) {
     try { new vm.Script(fs.readFileSync(path.join(__dirname, relative), 'utf8'), { filename: relative }); checks.push(repairCheck(`JavaScript syntax · ${relative}`, true, 'Parsed successfully.')); }
     catch (error) { checks.push(repairCheck(`JavaScript syntax · ${relative}`, false, error.message)); }
   }
   let localCatalog = null;
   try {
-    localCatalog = JSON.parse(fs.readFileSync(path.join(__dirname, 'catalog.json'), 'utf8'));
+    localCatalog = JSON.parse(fs.readFileSync(path.join(__dirname, IS_LINUX ? 'catalog-linux.json' : 'catalog.json'), 'utf8'));
     const ids = localCatalog.apps.map((item) => item.id);
     const appIds = new Set(ids);
     const browserExtensions = Array.isArray(localCatalog.browserExtensions) ? localCatalog.browserExtensions : [];
@@ -1771,14 +1802,19 @@ handleIpc('app:repair', async () => {
       else if (sig.status === 'HashMismatch' || sig.status === 'NotTrusted') checks.push(repairCheck('Code signature', false, `The signature of OpenCrate.exe is ${sig.status}. The file may have been altered — reinstall OpenCrate from the official GitHub releases page.`));
       else checks.push(repairCheck('Code signature', true, `Signature status: ${sig.status}.`));
     }
-  } else checks.push(repairCheck('Windows support', false, `OpenCrate installation features require Windows; detected ${process.platform}.`, 'warning'));
+  } else if (IS_LINUX) {
+    const sysInfo = linuxBackend().detect();
+    checks.push(repairCheck('Linux distribution', sysInfo.supportLevel === 'full', linuxBackend().supportSummary(), sysInfo.supportLevel === 'none' ? 'error' : 'warning'));
+    checks.push(repairCheck('Flatpak', sysInfo.tools.flatpak, sysInfo.tools.flatpak ? 'Flatpak is installed, so apps can be installed from Flathub.' : 'Flatpak is not installed. Linux tune-up → Optional settings → "Add the Flathub app store" sets it up.', 'warning'));
+    checks.push(repairCheck('Administrator prompts (polkit)', sysInfo.tools.pkexec, sysInfo.tools.pkexec ? 'pkexec is available for password prompts.' : 'pkexec (polkit) was not found, so system packages and tweaks cannot ask for your password.', 'warning'));
+  } else checks.push(repairCheck('Supported system', false, `OpenCrate installation features require Windows or Linux; detected ${process.platform}.`, 'warning'));
   if (!app.isPackaged) {
     const root = projectRootForRepair();
-    const electronExe = path.join(root, 'node_modules', 'electron', 'dist', 'electron.exe');
-    const sourceSupportFiles = ['START-OPENCRATE.bat', 'INSTALL-DEPENDENCIES.bat', 'INSTALL-DEPENDENCIES.ps1', 'REPAIR-OPENCRATE.bat', 'REPAIR-OPENCRATE.ps1', 'CHECK-OPENCRATE.bat', 'assets/opencrate.ico', 'assets/opencrate.png'];
+    const electronExe = path.join(root, 'node_modules', 'electron', 'dist', process.platform === 'win32' ? 'electron.exe' : 'electron');
+    const sourceSupportFiles = process.platform === 'win32' ? ['START-OPENCRATE.bat', 'INSTALL-DEPENDENCIES.bat', 'INSTALL-DEPENDENCIES.ps1', 'REPAIR-OPENCRATE.bat', 'REPAIR-OPENCRATE.ps1', 'CHECK-OPENCRATE.bat', 'assets/opencrate.ico', 'assets/opencrate.png'] : ['start-opencrate.sh', 'assets/opencrate.png'];
     const missingSupportFiles = sourceSupportFiles.filter((relative) => !fs.existsSync(path.join(root, relative)));
     checks.push(repairCheck('Source launcher & assets', missingSupportFiles.length === 0, missingSupportFiles.length ? `Missing: ${missingSupportFiles.join(', ')}.` : `${sourceSupportFiles.length} launcher, repair and icon files are present.`));
-    checks.push(repairCheck('Electron runtime', fs.existsSync(electronExe), fs.existsSync(electronExe) ? 'Local Electron runtime is present.' : 'Electron runtime is missing. Run INSTALL-DEPENDENCIES.bat or Repair dependencies.', 'warning'));
+    checks.push(repairCheck('Electron runtime', fs.existsSync(electronExe), fs.existsSync(electronExe) ? 'Local Electron runtime is present.' : (process.platform === 'win32' ? 'Electron runtime is missing. Run INSTALL-DEPENDENCIES.bat or Repair dependencies.' : 'Electron runtime is missing. Run ./start-opencrate.sh (it installs dependencies) or npm install.'), 'warning'));
   } else checks.push(repairCheck('Electron runtime', true, `Packaged runtime ${process.versions.electron || 'available'} is running.`));
   const failed = checks.filter((entry) => !entry.ok);
   const ok = failed.length === 0;
@@ -2020,7 +2056,7 @@ finally {
     $ownerForm.Close()
   } catch { }
   foreach ($file in @($PayloadPath, [string]$data.startedMarker)) { if ($file) { Remove-Item -LiteralPath $file -Force -ErrorAction SilentlyContinue } }
-  Remove-Item -LiteralPath $PSCommandPath -Force -ErrorAction SilentlyContinue
+  foreach ($self in @($PSCommandPath, [string]$data.scriptPath)) { if ($self) { Remove-Item -LiteralPath $self -Force -ErrorAction SilentlyContinue } }
 }
 `;
 
@@ -2038,11 +2074,34 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
     // The old Windows startup registration points to the old executable path.
     startupUpdateCheckEnabled: false
   };
+  // EXE (NSIS) installs: hand over to OpenCrate's own Windows uninstaller, the same one Windows
+  // Settings runs. No PowerShell or script is involved, so security software and execution
+  // policies cannot block it. installer.nsh removes or keeps the settings as chosen here.
+  const nsisUninstaller = programRoot && app.isPackaged ? path.join(programRoot, 'Uninstall OpenCrate.exe') : null;
+  if (nsisUninstaller && fs.existsSync(nsisUninstaller)) {
+    const defaultData = path.join(app.getPath('appData'), 'OpenCrate');
+    const movedData = path.resolve(userData).toLowerCase() !== path.resolve(defaultData).toLowerCase();
+    try {
+      const child = spawn(nsisUninstaller, [keepSettings ? '--keep-app-data' : '--delete-app-data'], { detached: true, stdio: 'ignore', windowsHide: false });
+      const started = await new Promise((resolve) => { child.once('error', (error) => resolve(error)); child.once('spawn', () => resolve(true)); });
+      if (started !== true) throw started;
+      child.unref();
+    } catch (error) {
+      return { ok: false, offerWindowsSettings: true, message: `Windows did not start OpenCrate's uninstaller (${error.code || error.message}). Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; it will ask whether to remove your settings too.` };
+    }
+    try { app.setLoginItemSettings({ openAtLogin: false, path: process.execPath, name: 'OpenCrate' }); store.preferences.startupUpdateCheckEnabled = false; saveStore(); } catch { /* best effort */ }
+    setTimeout(() => app.quit(), 400);
+    const message = keepSettings ? 'OpenCrate\'s uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings will be kept.'
+      : movedData ? `OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish. Your data folder was moved to ${userData}; delete that folder yourself afterwards.`
+        : 'OpenCrate\'s uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings, history and logs will be removed too.';
+    return { ok: true, message };
+  }
   const id = randomUUID();
   const tempRoot = app.getPath('temp');
   const scriptPath = path.join(tempRoot, `OpenCrate-uninstall-${id}.ps1`);
   const payloadPath = path.join(tempRoot, `OpenCrate-uninstall-${id}.json`);
   const startedMarker = path.join(tempRoot, `OpenCrate-uninstall-${id}.started`);
+  const errorLog = path.join(tempRoot, `OpenCrate-uninstall-${id}.error.txt`);
   const cleanupFiles = () => { for (const file of [scriptPath, payloadPath, startedMarker]) { try { fs.unlinkSync(file); } catch { /* not created */ } } };
   const payload = {
     pid: process.pid,
@@ -2054,7 +2113,8 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
     upgradeCode: OPENCRATE_MSI_UPGRADE_CODE,
     dataLocationConfig: DATA_LOCATION_CONFIG,
     backupDataPaths: dataLocationBackupPaths,
-    startedMarker
+    startedMarker,
+    scriptPath
   };
   try {
     // UTF-8 with BOM so Windows PowerShell 5.1 never misreads the script in a non-English code page.
@@ -2064,7 +2124,7 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
     cleanupFiles();
     return { ok: false, message: `Could not prepare the uninstaller: ${error.message}` };
   }
-  const blockedMessage = 'Windows did not start OpenCrate\'s cleanup script. PowerShell may be blocked by policy or security software. Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps.';
+  const blockedMessage = 'Windows did not start OpenCrate\'s cleanup script. PowerShell may be blocked by policy or security software. Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; for the .exe version it asks whether to remove your settings too.';
   return new Promise((resolve) => {
     let settled = false;
     let poll = null;
@@ -2075,9 +2135,20 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
       if (poll) clearInterval(poll);
       resolve(result);
     };
-    const fail = (message) => { killProcessTree(child); cleanupFiles(); finish({ ok: false, offerWindowsSettings: app.isPackaged, message }); };
+    const fail = (message) => {
+      killProcessTree(child); cleanupFiles();
+      let detail = '';
+      try { detail = fs.readFileSync(errorLog, 'utf8').replace(/^\uFEFF/, '').split(/\r?\n/).map((line) => line.trim()).filter(Boolean)[0] || ''; } catch { /* no error was recorded */ }
+      if (detail) appendUpdateLog(`Uninstall script did not start: ${detail}`);
+      finish({ ok: false, offerWindowsSettings: app.isPackaged, message: detail ? `${message}\n\nWindows reported: ${detail.slice(0, 300)}` : message });
+    };
     try {
-      child = spawn('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-ExecutionPolicy', 'Bypass', '-WindowStyle', 'Hidden', '-File', scriptPath, '-PayloadPath', payloadPath], { windowsHide: true, detached: true, stdio: 'ignore' });
+      // The script is loaded as a script block rather than run as a .ps1 file: execution-policy
+      // settings (including Group Policy ones) only apply to script files, and no
+      // "-ExecutionPolicy Bypass -WindowStyle Hidden" switches are needed, which security software
+      // often treats as suspicious. Errors that stop it from starting are written to errorLog.
+      const wrapper = `try { $sb = [ScriptBlock]::Create([IO.File]::ReadAllText(${powershellLiteral(scriptPath)}, [Text.Encoding]::UTF8)); & $sb -PayloadPath ${powershellLiteral(payloadPath)} } catch { ($_ | Out-String) | Set-Content -LiteralPath ${powershellLiteral(errorLog)} -Encoding UTF8 }`;
+      child = spawn('powershell.exe', ['-NoLogo', '-NoProfile', '-NonInteractive', '-Command', wrapper], { windowsHide: true, detached: true, stdio: 'ignore' });
     } catch (error) { fail(`Could not launch the uninstaller: ${error.message}`); return; }
     child.once('error', (error) => fail(`Could not launch the uninstaller: ${error.message}`));
     // If the script exits without confirming that it started, it was blocked or failed to parse.
@@ -2972,6 +3043,21 @@ handleIpc('history:group-action', async (_event, payload = {}) => {
   const operationId = payload.operationId || null;
   const group = store.historyGroups.find((entry) => entry.id === payload.groupId);
   if (!action || !group) return { ok: false, message: 'The requested group or action was not found.', results: [] };
+  if (IS_LINUX) {
+    const backend = linuxBackend();
+    let ids = [...new Set((group.items || []).filter((item) => item.status === 'installed' && item.packageId).map((item) => item.packageId))];
+    if (action === 'update') { const scan = await backend.scanUpdates(); const pending = new Set(scan.items.map((x) => x.id)); ids = ids.filter((id) => pending.has(id)); if (!ids.length) return { ok: true, results: [], message: 'No pending updates were found for this installation group.' }; }
+    const results = [];
+    for (const packageId of ids) {
+      if (operationId && cancelledOperations.has(operationId)) break;
+      const result = await backend.packageAction(action, packageId, {}, operationId);
+      results.push({ packageId, ok: result.ok, cancelled: result.cancelled, message: result.message, output: result.output });
+      if (action === 'uninstall' && result.ok) for (const item of group.items || []) if (item.packageId === packageId) { item.status = 'uninstalled'; item.uninstalledAt = new Date().toISOString(); }
+    }
+    saveStore();
+    const okCount = results.filter((r) => r.ok).length;
+    return { ok: okCount === results.length, results, message: `${okCount} of ${results.length} package action(s) finished.` };
+  }
   let packageIds = [...new Set((group.items || []).filter((item) => item.status === 'installed' && item.packageId).map((item) => item.packageId))];
   if (action === 'update') {
     const updateScan = await scanWingetShared('updates');
@@ -3402,7 +3488,7 @@ function sanitizeAutoUpdateGroup(value) {
   if (!id || !name) return null;
   const seen = new Set();
   const packages = (Array.isArray(value.packages) ? value.packages : [])
-    .filter((p) => isPlainObject(p) && typeof p.id === 'string' && /^[A-Za-z0-9][A-Za-z0-9._+\-]{1,159}$/.test(p.id))
+    .filter((p) => isPlainObject(p) && typeof p.id === 'string' && /^[A-Za-z0-9][A-Za-z0-9._+:\-]{1,159}$/.test(p.id))
     .filter((p) => { const k = p.id.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; })
     .slice(0, 150)
     .map((p) => ({ id: p.id, name: String(p.name || p.id).replace(/[\u0000-\u001f]/g, ' ').slice(0, 120), catalogId: typeof p.catalogId === 'string' ? p.catalogId.slice(0, 80) : null }));
@@ -3423,9 +3509,9 @@ function sendAutoUpdateStatus(patch) {
   if (mainWindow && !mainWindow.isDestroyed()) mainWindow.webContents.send('auto-update:status', { running: autoUpdateRun !== null, groups: store.autoUpdateGroups, ...patch });
 }
 async function runAutoUpdateGroups(groups) {
-  if (process.platform !== 'win32' || !groups.length) return { ok: false, message: 'Nothing to update.' };
+  if (!['win32', 'linux'].includes(process.platform) || !groups.length) return { ok: false, message: 'Nothing to update.' };
   if (activeProcesses.size || activeDownloads.size) return { ok: false, busy: true, message: 'Another install or update is running. Auto-update will try again shortly.' };
-  const scan = await scanWingetShared('updates');
+  const scan = IS_LINUX ? await linuxBackend().scanUpdates() : await scanWingetShared('updates');
   if (!scan?.ok) return { ok: false, message: scan?.message || 'WinGet could not check for updates.' };
   const available = new Map((scan.items || []).filter((item) => item.id).map((item) => [String(item.id).toLowerCase(), item]));
   const summary = [];
@@ -3434,10 +3520,12 @@ async function runAutoUpdateGroups(groups) {
     for (const pkg of group.packages) {
       const candidate = available.get(pkg.id.toLowerCase());
       if (!candidate) { upToDate++; continue; }
+      // Linux: background updates are Flatpak-only, because distribution packages would need a password prompt.
+      if (IS_LINUX && !String(candidate.id).startsWith('flatpak:')) { failed++; continue; }
       if (activeProcesses.size) { failed++; continue; }
       sendAutoUpdateStatus({ current: { group: group.name, app: pkg.name } });
       let result;
-      try { result = await runWingetPackageAction('update', candidate.id, { catalogId: pkg.catalogId }, null); } catch (error) { result = { ok: false, message: error.message }; }
+      try { result = IS_LINUX ? await linuxBackend().packageAction('update', candidate.id, {}, null) : await runWingetPackageAction('update', candidate.id, { catalogId: pkg.catalogId }, null); } catch (error) { result = { ok: false, message: error.message }; }
       if (result?.ok) { updated++; names.push(pkg.name); available.delete(pkg.id.toLowerCase()); } else failed++;
     }
     group.lastRunAt = new Date().toISOString();
@@ -3464,7 +3552,7 @@ async function runDueAutoUpdateGroups({ force = false, groupId = null } = {}) {
   try { return await autoUpdateRun; } finally { autoUpdateRun = null; refreshTrayMenu(); sendAutoUpdateStatus({ current: null }); }
 }
 function startAutoUpdateScheduler() {
-  if (autoUpdateTimer || process.platform !== 'win32') return;
+  if (autoUpdateTimer || !['win32', 'linux'].includes(process.platform)) return;
   setTimeout(() => runDueAutoUpdateGroups().catch(() => {}), 3 * 60 * 1000).unref?.();
   autoUpdateTimer = setInterval(() => runDueAutoUpdateGroups().catch(() => {}), 20 * 60 * 1000);
   autoUpdateTimer.unref?.();
@@ -3491,7 +3579,7 @@ handleIpc('autoupdate:delete', (_event, payload = {}) => {
   return { ok: true, groups: store.autoUpdateGroups };
 });
 handleIpc('autoupdate:run', async (_event, payload = {}) => {
-  ensureWindows();
+  if (!IS_LINUX) ensureWindows();
   const id = isPlainObject(payload) && typeof payload.id === 'string' ? payload.id : null;
   const result = await runDueAutoUpdateGroups({ force: true, groupId: id });
   return { ...result, groups: store.autoUpdateGroups };
@@ -3549,7 +3637,42 @@ function fetchChocolateyEntry(chocoId, latestOnly) {
     request.on('error', () => resolve(null));
   });
 }
+// Linux: Flathub publishes install totals per app. Only the first bytes of the reply are read,
+// because "installs_total" comes first and the rest is large per-day data.
+function fetchFlathubInstalls(appId) {
+  return new Promise((resolve) => {
+    if (!/^[A-Za-z][A-Za-z0-9_.-]{2,150}$/.test(appId)) { resolve(null); return; }
+    const request = https.get(`https://flathub.org/api/v2/stats/${encodeURIComponent(appId)}`, { headers: { 'User-Agent': `OpenCrate/${app.getVersion()}`, Accept: 'application/json' }, timeout: 15000 }, (response) => {
+      if (response.statusCode !== 200) { response.resume(); resolve(null); return; }
+      let body = ''; response.setEncoding('utf8');
+      response.on('data', (chunk) => {
+        body += chunk;
+        const match = /"installs_total"\s*:\s*(\d+)/.exec(body);
+        if (match) { resolve({ count: Number(match[1]) }); response.destroy(); }
+        else if (body.length > 8192) { resolve(null); response.destroy(); }
+      });
+      response.on('end', () => resolve(null)); response.on('error', () => resolve(null));
+    });
+    request.on('timeout', () => request.destroy()); request.on('error', () => resolve(null));
+  });
+}
+async function refreshFlathubStats() {
+  const apps = catalog.apps.filter((item) => typeof item.installId === 'string' && item.source === 'flatpak');
+  const counts = {}; let index = 0;
+  const worker = async () => {
+    while (index < apps.length) {
+      const item = apps[index++];
+      const found = await fetchFlathubInstalls(item.installId);
+      if (found && found.count > 0) counts[item.id] = { count: found.count, source: 'flathub', packageId: item.installId };
+      await new Promise((r) => setTimeout(r, 120));
+    }
+  };
+  await Promise.all([worker(), worker(), worker(), worker()]);
+  if (Object.keys(counts).length) { store.downloadStats = { fetchedAt: new Date().toISOString(), counts, platform: 'linux' }; saveStore(); }
+  return store.downloadStats;
+}
 async function refreshDownloadStats() {
+  if (IS_LINUX) return refreshFlathubStats();
   const apps = catalog.apps.filter((item) => typeof item.chocoId === 'string' && /^[a-z0-9][a-z0-9.+_-]{0,99}$/i.test(item.chocoId));
   const counts = {}; let index = 0;
   const worker = async () => {
@@ -3566,7 +3689,8 @@ async function refreshDownloadStats() {
 }
 handleIpc('stats:downloads', async (_event, payload = {}) => {
   if (store.preferences.showDownloadCounts === false) return { ok: true, enabled: false, counts: {} };
-  const cached = store.downloadStats || { fetchedAt: null, counts: {} };
+  let cached = store.downloadStats || { fetchedAt: null, counts: {} };
+  if (IS_LINUX !== (cached.platform === 'linux')) cached = { fetchedAt: null, counts: {} };
   const stale = !cached.fetchedAt || Date.now() - Date.parse(cached.fetchedAt) > DOWNLOAD_STATS_TTL;
   if (isPlainObject(payload) && payload.refresh && stale) {
     if (!downloadStatsRefresh) downloadStatsRefresh = refreshDownloadStats().finally(() => { downloadStatsRefresh = null; });
@@ -3648,16 +3772,18 @@ const UPDATE_MODES = ['auto', 'notify', 'off'];
 let appUpdateState = { phase: 'idle', release: null, received: 0, total: 0, message: '' };
 let appUpdateDownload = null;
 function updatesDirectory() { return path.join(app.getPath('userData'), 'updates'); }
+const SELF_UPDATE_KINDS = new Set(['nsis', 'msi', 'appimage', 'deb', 'rpm']);
 function appInstallKind() {
   if (!app.isPackaged) return 'source';
+  if (IS_LINUX) { const kind = linuxBackend().installKind(); return ['appimage', 'deb', 'rpm'].includes(kind) ? kind : 'unsupported'; }
   if (process.platform !== 'win32') return 'unsupported';
   const dir = path.dirname(process.execPath);
   if (fs.existsSync(path.join(dir, `Uninstall ${app.getName()}.exe`)) || fs.existsSync(path.join(dir, 'Uninstall OpenCrate.exe'))) return 'nsis';
   return 'msi';
 }
 function pickUpdateAsset(release, kind) {
-  const ext = kind === 'msi' ? 'msi' : 'exe';
-  const pattern = new RegExp(`^OpenCrate-[0-9][0-9A-Za-z.+-]*-x64\\.${ext}$`, 'i');
+  const suffix = { msi: 'x64\\.msi', nsis: 'x64\\.exe', appimage: 'x86_64\\.AppImage', deb: 'amd64\\.deb', rpm: 'x86_64\\.rpm' }[kind] || 'x64\\.exe';
+  const pattern = new RegExp(`^OpenCrate-[0-9][0-9A-Za-z.+-]*-${suffix}$`, 'i');
   return (release.assets || []).find((asset) => pattern.test(asset.name)) || null;
 }
 function includePrereleaseUpdates() {
@@ -3710,13 +3836,14 @@ function fetchSmallText(url, limit = 65536) {
 async function expectedUpdateDigest(release, asset) {
   const fromApi = /^sha256:([0-9a-f]{64})$/i.exec(asset.digest || '');
   if (fromApi) return { sha256: fromApi[1].toLowerCase(), source: 'GitHub asset digest' };
-  const sums = (release.assets || []).find((a) => /^SHA256SUMS(\.txt)?$/i.test(a.name));
-  if (!sums) return null;
-  const text = await fetchSmallText(sums.url);
-  if (!text) return null;
-  for (const line of text.split(/\r?\n/)) {
-    const match = /^([0-9a-f]{64})\s+\*?(.+)$/i.exec(line.trim());
-    if (match && match[2].trim() === asset.name) return { sha256: match[1].toLowerCase(), source: 'SHA256SUMS.txt' };
+  // Windows installers are listed in SHA256SUMS.txt, Linux packages in SHA256SUMS-linux.txt.
+  for (const sums of (release.assets || []).filter((a) => /^SHA256SUMS(-linux)?(\.txt)?$/i.test(a.name))) {
+    const text = await fetchSmallText(sums.url);
+    if (!text) continue;
+    for (const line of text.split(/\r?\n/)) {
+      const match = /^([0-9a-f]{64})\s+\*?(.+)$/i.exec(line.trim());
+      if (match && match[2].trim() === asset.name) return { sha256: match[1].toLowerCase(), source: sums.name };
+    }
   }
   return null;
 }
@@ -3731,7 +3858,7 @@ async function checkAppUpdate() {
   const asset = updateAvailable ? pickUpdateAsset(latest, kind) : null;
   appUpdateState.release = updateAvailable ? latest : null;
   const channel = latest.prerelease ? 'beta prerelease' : 'stable release';
-  const canSelfUpdate = Boolean(asset) && (kind === 'nsis' || kind === 'msi');
+  const canSelfUpdate = Boolean(asset) && SELF_UPDATE_KINDS.has(kind);
   const pending = store.pendingAppUpdate;
   sendUpdateState({ phase: updateAvailable ? (pending?.version === latest.version && pending.verified ? 'ready' : 'available') : 'current', message: '' });
   return {
@@ -3750,7 +3877,7 @@ handleIpc('app:update-download', async () => {
   if (appUpdateDownload) return appUpdateDownload;
   appUpdateDownload = (async () => {
     const kind = appInstallKind();
-    if (kind !== 'nsis' && kind !== 'msi') return { ok: false, message: kind === 'source' ? 'OpenCrate is running from source. Update it with git or install the release instead.' : 'Automatic updates are only available for the installed Windows app.' };
+    if (!SELF_UPDATE_KINDS.has(kind)) return { ok: false, message: kind === 'source' ? 'OpenCrate is running from source. Update it with git or install the release instead.' : 'Automatic updates are only available for the installed Windows app.' };
     let release = appUpdateState.release;
     if (!release) { const check = await checkAppUpdate(); if (!check.ok || !check.updateAvailable) return { ok: false, message: check.message }; release = appUpdateState.release; }
     const pending = store.pendingAppUpdate;
@@ -3784,7 +3911,8 @@ handleIpc('app:update-download', async () => {
     sendUpdateState({ phase: 'verifying', received });
     const digest = hash.digest('hex');
     const head = Buffer.alloc(8); try { const fd = fs.openSync(partPath, 'r'); fs.readSync(fd, head, 0, 8, 0); fs.closeSync(fd); } catch { /* checked below */ }
-    const magicOk = kind === 'msi' ? head.subarray(0, 4).equals(Buffer.from([0xd0, 0xcf, 0x11, 0xe0])) : head[0] === 0x4d && head[1] === 0x5a;
+    const MAGIC = { msi: [0xd0, 0xcf, 0x11, 0xe0], appimage: [0x7f, 0x45, 0x4c, 0x46], deb: [0x21, 0x3c, 0x61, 0x72], rpm: [0xed, 0xab, 0xee, 0xdb], nsis: [0x4d, 0x5a] };
+    const magicOk = head.subarray(0, (MAGIC[kind] || MAGIC.nsis).length).equals(Buffer.from(MAGIC[kind] || MAGIC.nsis));
     if (received !== asset.size || digest !== expected.sha256 || !magicOk) {
       try { fs.rmSync(partPath, { force: true }); } catch { /* ignore */ }
       const message = 'The downloaded installer did not match the fingerprint published on GitHub, so it was deleted and nothing was installed.';
@@ -3914,10 +4042,44 @@ function startPendingInstallerNow() {
 }
 app.on('quit', () => { startPendingInstallerNow(); });
 let installingUpdateOnQuit = false;
+// Linux: AppImages are replaced in place; .deb/.rpm installs go through the package manager
+// (one password prompt). OpenCrate then restarts itself.
+async function installLinuxUpdate({ relaunch }) {
+  const pending = store.pendingAppUpdate;
+  if (!pending || !pending.verified || !fs.existsSync(pending.file || '')) return { ok: false, message: 'No verified update is ready to install.' };
+  if (path.dirname(path.resolve(pending.file)) !== path.resolve(updatesDirectory())) return { ok: false, message: 'The downloaded update is not in OpenCrate’s update folder.' };
+  if (sha256FileSync(pending.file) !== pending.sha256) { try { fs.rmSync(pending.file, { force: true }); } catch { /* ignore */ } store.pendingAppUpdate = null; saveStore(); return { ok: false, message: 'The downloaded update changed after it was verified, so it was deleted. Download it again.' }; }
+  const kind = appInstallKind();
+  if (kind === 'appimage') {
+    const target = process.env.APPIMAGE; const temp = `${target}.opencrate-new`;
+    try { fs.copyFileSync(pending.file, temp); fs.chmodSync(temp, 0o755); fs.renameSync(temp, target); }
+    catch (error) { try { fs.rmSync(temp, { force: true }); } catch { /* ignore */ } return { ok: false, message: `The AppImage could not be replaced: ${error.message}. Check that you can write to ${path.dirname(target)}.` }; }
+    appendUpdateLog(`Replaced ${target} with ${path.basename(pending.file)} (${pending.version}).`);
+    if (relaunch) app.relaunch({ execPath: target, args: [] });
+  } else {
+    const backend = linuxBackend(); const family = backend.detect().family; const file = pending.file;
+    const q = require('./linux-backend').sq;
+    const script = kind === 'deb' ? `apt-get install -y ${q(file)}` : family === 'suse' ? `zypper --non-interactive install --allow-unsigned-rpm ${q(file)}` : `if command -v dnf >/dev/null; then dnf install -y ${q(file)}; else rpm -U ${q(file)}; fi`;
+    const result = await runProcess('pkexec', ['/bin/sh', '-c', `export DEBIAN_FRONTEND=noninteractive PATH=/usr/sbin:/usr/bin:/sbin:/bin\n${script}`], { timeout: 20 * 60 * 1000, maxOutput: 100000 });
+    if (!result.ok) { appendUpdateLog(`Package update failed: ${String(result.output || '').slice(-400)}`); return { ok: false, message: result.code === 126 ? 'The password prompt was cancelled, so OpenCrate was not updated.' : `The package manager could not install the update. ${String(result.output || '').trim().split('\n').slice(-1)[0] || ''}` }; }
+    appendUpdateLog(`Installed ${path.basename(file)} with the package manager.`);
+    if (relaunch) app.relaunch();
+  }
+  store.pendingAppUpdate = { ...pending, launchedAt: new Date().toISOString() }; store.lastUpdateIssue = null; saveStore();
+  return { ok: true };
+}
 handleIpc('app:update-install', async () => {
   const kind = appInstallKind();
-  if (kind !== 'nsis' && kind !== 'msi') return { ok: false, message: 'Automatic updates are only available for the installed Windows app.' };
+  if (!SELF_UPDATE_KINDS.has(kind)) return { ok: false, message: 'Automatic updates are only available for the installed app.' };
   if (activeProcesses.size || activeDownloads.size) return { ok: false, message: 'Wait for the current installs or updates to finish, then restart to update.' };
+  if (IS_LINUX) {
+    sendUpdateState({ phase: 'installing' });
+    const done = await installLinuxUpdate({ relaunch: true });
+    if (!done.ok) { sendUpdateState({ phase: 'ready', message: done.message }); return done; }
+    installingUpdateOnQuit = true;
+    setTimeout(() => app.quit(), 600);
+    return { ok: true, message: 'OpenCrate updated and will reopen.' };
+  }
   const started = launchPendingInstaller({ relaunch: true });
   if (!started.ok) return started;
   installingUpdateOnQuit = true;
@@ -3940,7 +4102,9 @@ app.on('will-quit', () => {
   if (store.preferences.appUpdates !== 'auto') return;
   const pending = store.pendingAppUpdate;
   if (!pending || !pending.verified || pending.launchedAt || compareVersions(pending.version, app.getVersion()) <= 0) return;
-  if (appInstallKind() !== 'nsis' && appInstallKind() !== 'msi') return;
+  if (!SELF_UPDATE_KINDS.has(appInstallKind())) return;
+  // Linux: only AppImages can be swapped silently on quit; packages need a password prompt.
+  if (IS_LINUX) { if (appInstallKind() === 'appimage') { installingUpdateOnQuit = true; installLinuxUpdate({ relaunch: false }).catch(() => {}); } return; }
   installingUpdateOnQuit = true;
   try { launchPendingInstaller({ relaunch: false }); } catch { /* best effort */ }
 });
@@ -3964,6 +4128,11 @@ handleIpc('settings:set-startup', (_event, enabled) => {
   const value = Boolean(enabled);
   store.preferences.startupUpdateCheckEnabled = value;
   saveStore();
+  if (IS_LINUX) {
+    const result = linuxBackend().setStartup(value);
+    if (!result.ok) { store.preferences.startupUpdateCheckEnabled = !value; saveStore(); return { ok: false, enabled: !value, message: `The autostart entry could not be written; the preference was not changed: ${result.message}` }; }
+    return { ok: true, enabled: value, message: value ? 'OpenCrate will start when you sign in and ask before applying available updates.' : 'OpenCrate will not start automatically when you sign in.' };
+  }
   if (process.platform === 'win32') {
     try {
       const args = app.isPackaged ? ['--opencrate-startup-check'] : [app.getAppPath(), '--opencrate-startup-check'];

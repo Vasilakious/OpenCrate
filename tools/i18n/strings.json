@@ -860,11 +860,6 @@
   "text": "Keep my user settings for a future redownload"
  },
  {
-  "id": 184,
-  "origin": "index.html",
-  "text": "Preserves your interface, language, consent and saved link preferences only. Windows auto-start is disabled because the old program path is being removed; history, installation groups, cached sessions and logs are deleted."
- },
- {
   "id": 185,
   "origin": "index.html",
   "text": "Remove OpenCrate program files too"
@@ -2435,11 +2430,6 @@
   "text": "OpenCrate will {0}{1}. Third-party applications installed through OpenCrate will remain installed. This action cannot be undone."
  },
  {
-  "id": 526,
-  "origin": "renderer.js",
-  "text": "preserve only your user preferences"
- },
- {
   "id": 527,
   "origin": "renderer.js",
   "text": "remove all local settings and history"
@@ -3470,16 +3460,6 @@
   "text": "WinGet is unavailable. Install or repair Microsoft App Installer from Microsoft Store."
  },
  {
-  "id": 743,
-  "origin": "main.js",
-  "text": "Windows support"
- },
- {
-  "id": 744,
-  "origin": "main.js",
-  "text": "OpenCrate installation features require Windows; detected {0}."
- },
- {
   "id": 745,
   "origin": "main.js",
   "text": "Source launcher & assets"
@@ -3553,11 +3533,6 @@
   "id": 759,
   "origin": "main.js",
   "text": "Could not prepare the uninstaller: {0}"
- },
- {
-  "id": 760,
-  "origin": "main.js",
-  "text": "Windows did not start OpenCrate's cleanup script. PowerShell may be blocked by policy or security software. Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps."
  },
  {
   "id": 761,
@@ -12945,11 +12920,6 @@
   "text": "Scan failed: {0}"
  },
  {
-  "id": 2664,
-  "origin": "renderer.js",
-  "text": "{0} location(s) selected{1}.\n\n{2}\n\n{3}Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files."
- },
- {
   "id": 2665,
   "origin": "renderer.js",
   "text": ", about {0} reclaimable"
@@ -12968,11 +12938,6 @@
   "id": 2668,
   "origin": "renderer.js",
   "text": "Clean (approve admin prompt)"
- },
- {
-  "id": 2669,
-  "origin": "renderer.js",
-  "text": "Freed {0} across {1} item(s){2}."
  },
  {
   "id": 2670,
@@ -13633,11 +13598,6 @@
   "id": 2807,
   "origin": "renderer.js",
   "text": "Could not read the current Windows settings."
- },
- {
-  "id": 2808,
-  "origin": "renderer.js",
-  "text": "Could not read the current Windows settings: {0}"
  },
  {
   "id": 2809,
@@ -17155,24 +17115,9 @@
   "text": "Start menu"
  },
  {
-  "id": 3542,
-  "origin": "index.html",
-  "text": "OpenCrate 1.5.9"
- },
- {
   "id": 3543,
   "origin": "renderer.js",
   "text": "Show details for {1}"
- },
- {
-  "id": 3544,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.9 (verified qBittorrent package download)"
- },
- {
-  "id": 3545,
-  "origin": "main.js",
-  "text": "OpenCrate/1.5.9 (qBittorrent signing-key verification)"
  },
  {
   "id": 3546,
@@ -19963,5 +19908,4690 @@
   "id": 4103,
   "origin": "renderer.js",
   "text": "· {0} filters on"
+ },
+ {
+  "id": 4104,
+  "origin": "index.html",
+  "text": "Keeps your preferences (interface, language, consent and saved links) for a future reinstall. Windows auto-start is turned off because the program is being removed."
+ },
+ {
+  "id": 4105,
+  "origin": "renderer.js",
+  "text": "keep your user preferences"
+ },
+ {
+  "id": 4106,
+  "origin": "main.js",
+  "text": "Windows did not start OpenCrate's uninstaller ({0}). Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; it will ask whether to remove your settings too."
+ },
+ {
+  "id": 4111,
+  "origin": "main.js",
+  "text": "Windows did not start OpenCrate's cleanup script. PowerShell may be blocked by policy or security software. Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; for the .exe version it asks whether to remove your settings too."
+ },
+ {
+  "id": 4112,
+  "origin": "main.js",
+  "text": "Uninstall script did not start: {0}"
+ },
+ {
+  "id": 4113,
+  "origin": "main.js",
+  "text": "{0}\n\nWindows reported: {1}"
+ },
+ {
+  "id": 4114,
+  "origin": "main.js",
+  "text": "OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings will be kept."
+ },
+ {
+  "id": 4115,
+  "origin": "main.js",
+  "text": "OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish. Your data folder was moved to {0}; delete that folder yourself afterwards."
+ },
+ {
+  "id": 4116,
+  "origin": "main.js",
+  "text": "OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings, history and logs will be removed too."
+ },
+ {
+  "id": 4117,
+  "origin": "index.html",
+  "text": "Linux tune-up"
+ },
+ {
+  "id": 4118,
+  "origin": "index.html",
+  "text": "Search Linux tune-up options…"
+ },
+ {
+  "id": 4119,
+  "origin": "index.html",
+  "text": "Power profile"
+ },
+ {
+  "id": 4120,
+  "origin": "index.html",
+  "text": "OpenCrate 1.6.0"
+ },
+ {
+  "id": 4121,
+  "origin": "index.html",
+  "text": "Choose between saving battery, a balanced setup and maximum performance. Uses power-profiles-daemon or tuned, the same switch as your desktop's quick settings."
+ },
+ {
+  "id": 4122,
+  "origin": "index.html",
+  "text": "Power saver"
+ },
+ {
+  "id": 4123,
+  "origin": "index.html",
+  "text": "Balanced"
+ },
+ {
+  "id": 4124,
+  "origin": "index.html",
+  "text": "Performance"
+ },
+ {
+  "id": 4125,
+  "origin": "index.html",
+  "text": "Browse a curated catalog of Linux apps."
+ },
+ {
+  "id": 4126,
+  "origin": "index.html",
+  "text": "History is stored locally in your home folder. It records OpenCrate installation attempts, not a complete log of all software on the PC."
+ },
+ {
+  "id": 4127,
+  "origin": "index.html",
+  "text": "Clean up disk space, apply optional settings tailored to your distribution and switch everyday desktop preferences. Nothing in the settings list changes until you select items and press Apply selected."
+ },
+ {
+  "id": 4128,
+  "origin": "index.html",
+  "text": "Linux tune-up sections"
+ },
+ {
+  "id": 4129,
+  "origin": "index.html",
+  "text": "Clears the thumbnail cache and old app caches on a schedule — never locations that need your password."
+ },
+ {
+  "id": 4130,
+  "origin": "index.html",
+  "text": "Files changed recently are skipped. Nothing outside these locations is touched, symbolic links are never followed, and package caches and logs are cleaned by your own package manager and systemd."
+ },
+ {
+  "id": 4131,
+  "origin": "index.html",
+  "text": "Only options that apply to your distribution and desktop are shown. Reversible settings can be undone, and items marked admin ask for your password once per batch. OpenCrate never turns off updates or the firewall — add “Create a system snapshot” for extra safety."
+ },
+ {
+  "id": 4132,
+  "origin": "index.html",
+  "text": "Each switch shows how your desktop is set right now and changes it immediately for your account. No password is needed."
+ },
+ {
+  "id": 4133,
+  "origin": "index.html",
+  "text": "Reading your current desktop settings…"
+ },
+ {
+  "id": 4134,
+  "origin": "index.html",
+  "text": "Short, practical guides for setting up Linux, gaming, privacy, legal file sharing and software maintenance."
+ },
+ {
+  "id": 4135,
+  "origin": "index.html",
+  "text": "Show how many times each app has been installed from Flathub — a popularity signal for Flatpak apps (distribution packages do not publish install numbers). Counts are refreshed weekly from flathub.org. Default: on."
+ },
+ {
+  "id": 4136,
+  "origin": "index.html",
+  "text": "Check for updates when I sign in"
+ },
+ {
+  "id": 4137,
+  "origin": "index.html",
+  "text": "OpenCrate starts when you sign in, checks Flatpak and your system for updates and asks whether to begin."
+ },
+ {
+  "id": 4138,
+  "origin": "index.html",
+  "text": "Choose what the window’s × button does. <b>Keep running in the background</b> hides OpenCrate in the hidden tray (system status) area, so auto-update groups keep working; right-click its icon there to open or quit it. Turn on “Check for updates when I sign in” as well if OpenCrate should also start after you sign in. Default: quit."
+ },
+ {
+  "id": 4139,
+  "origin": "index.html",
+  "text": "Start hidden when I sign in"
+ },
+ {
+  "id": 4140,
+  "origin": "index.html",
+  "text": "Show detailed live output while apps install, update, repair or uninstall and while Linux tune-up changes run. When off, a compact progress bar appears instead. The console can be minimized, and dragged anywhere on screen by its title bar."
+ },
+ {
+  "id": 4141,
+  "origin": "index.html",
+  "text": "Show a desktop notification"
+ },
+ {
+  "id": 4142,
+  "origin": "index.html",
+  "text": "When a queue of installs or updates finishes, your desktop shows a notification with the results, even if OpenCrate is in the background. Click it to return to OpenCrate."
+ },
+ {
+  "id": 4143,
+  "origin": "index.html",
+  "text": "Verify the app's bundled files, JavaScript syntax, catalog integrity, local data access, runtime, your distribution, Flatpak and password prompts. Corrupted local data is backed up before defaults are restored."
+ },
+ {
+  "id": 4144,
+  "origin": "index.html",
+  "text": "Desktop apps come from Flathub and tools from your distribution's own repositories, using exact IDs from the local catalog."
+ },
+ {
+  "id": 4145,
+  "origin": "index.html",
+  "text": "See Flatpak, Snap and distribution apps, check for updates and review OpenCrate installation history."
+ },
+ {
+  "id": 4146,
+  "origin": "index.html",
+  "text": "Linux tune-up choices are user-selected and limited to what your distribution supports. Reversible changes keep a backup so they can be undone."
+ },
+ {
+  "id": 4147,
+  "origin": "index.html",
+  "text": "Linux"
+ },
+ {
+  "id": 4148,
+  "origin": "index.html",
+  "text": "Flatpak + your package manager"
+ },
+ {
+  "id": 4149,
+  "origin": "index.html",
+  "text": "Only the broken launchers in your own applications folder are moved to the Trash. System packages are not touched."
+ },
+ {
+  "id": 4150,
+  "origin": "index.html",
+  "text": "Folders are moved to the Trash, so you can restore them if something was still needed."
+ },
+ {
+  "id": 4151,
+  "origin": "index.html",
+  "text": "INSTALLATION GROUP"
+ },
+ {
+  "id": 4152,
+  "origin": "index.html",
+  "text": "Ready to install"
+ },
+ {
+  "id": 4153,
+  "origin": "index.html",
+  "text": "Name this installation group so you can find it in your history. Flatpak apps install for your account; distribution packages ask for your password once."
+ },
+ {
+  "id": 4154,
+  "origin": "index.html",
+  "text": "Preparing installation"
+ },
+ {
+  "id": 4155,
+  "origin": "index.html",
+  "text": "This will close OpenCrate and remove its app data. Apps installed through OpenCrate are not removed. Linux tune-up changes you applied are not reverted automatically; use their Undo controls first if you want to restore them."
+ },
+ {
+  "id": 4156,
+  "origin": "index.html",
+  "text": "Removes the OpenCrate package (.deb/.rpm, asks for your password) or moves the AppImage to the Trash."
+ },
+ {
+  "id": 4157,
+  "origin": "index.html",
+  "text": "Safe, well-understood cache and temporary locations. Scan to see what can be reclaimed, then clean only what you tick. Locations marked"
+ },
+ {
+  "id": 4158,
+  "origin": "index.html",
+  "text": "ask for your password once."
+ },
+ {
+  "id": 4159,
+  "origin": "index.html",
+  "text": "On a schedule, OpenCrate quietly clears the safe locations that do not need your password — the thumbnail cache and app caches older than a day — when you open the app and the interval has passed. Package caches and logs are never cleaned automatically; run those yourself from Linux tune-up."
+ },
+ {
+  "id": 4160,
+  "origin": "index.html",
+  "text": "cleans quietly."
+ },
+ {
+  "id": 4161,
+  "origin": "renderer.js",
+  "text": "LINUX TUNE-UP"
+ },
+ {
+  "id": 4162,
+  "origin": "renderer.js",
+  "text": "Flathub installs"
+ },
+ {
+  "id": 4163,
+  "origin": "renderer.js",
+  "text": "Flathub installs (turn on in Settings)"
+ },
+ {
+  "id": 4164,
+  "origin": "renderer.js",
+  "text": "A launcher you or an app added (often an AppImage). Remove moves it to the Trash."
+ },
+ {
+  "id": 4165,
+  "origin": "renderer.js",
+  "text": "Your own launcher"
+ },
+ {
+  "id": 4166,
+  "origin": "renderer.js",
+  "text": "Not managed by a package manager"
+ },
+ {
+  "id": 4167,
+  "origin": "renderer.js",
+  "text": "Open website ↗"
+ },
+ {
+  "id": 4168,
+  "origin": "renderer.js",
+  "text": "GUIDE WEBSITE"
+ },
+ {
+  "id": 4169,
+  "origin": "renderer.js",
+  "text": "OFFICIAL WEBSITE"
+ },
+ {
+  "id": 4170,
+  "origin": "renderer.js",
+  "text": "FLATPAK · FLATHUB"
+ },
+ {
+  "id": 4171,
+  "origin": "renderer.js",
+  "text": "DISTRIBUTION PACKAGE"
+ },
+ {
+  "id": 4172,
+  "origin": "renderer.js",
+  "text": "Not supported yet"
+ },
+ {
+  "id": 4173,
+  "origin": "renderer.js",
+  "text": "One-click installs are not available on this system. Publisher pages were opened and the plan was cleared."
+ },
+ {
+  "id": 4174,
+  "origin": "renderer.js",
+  "text": "Desktop apps install from Flathub for your account without a password. Tools from your distribution install with its package manager and ask for your password. You can cancel the queue between apps."
+ },
+ {
+  "id": 4175,
+  "origin": "renderer.js",
+  "text": "{0} cannot be installed here"
+ },
+ {
+  "id": 4176,
+  "origin": "renderer.js",
+  "text": "{0} update(s) currently available."
+ },
+ {
+  "id": 4177,
+  "origin": "renderer.js",
+  "text": "Everything is up to date."
+ },
+ {
+  "id": 4178,
+  "origin": "renderer.js",
+  "text": "Checking Flatpak and your system for newer versions…"
+ },
+ {
+  "id": 4179,
+  "origin": "renderer.js",
+  "text": "No updates available. Your apps and system are up to date."
+ },
+ {
+  "id": 4180,
+  "origin": "renderer.js",
+  "text": "OpenCrate will refresh package lists and install every available system update with your package manager. Your password is needed once. Restart afterwards if the kernel or graphics driver was updated."
+ },
+ {
+  "id": 4181,
+  "origin": "renderer.js",
+  "text": "OpenCrate will reinstall {0}{1}. Your settings are kept."
+ },
+ {
+  "id": 4182,
+  "origin": "renderer.js",
+  "text": "from Flathub"
+ },
+ {
+  "id": 4183,
+  "origin": "renderer.js",
+  "text": "with your package manager (asks for your password)"
+ },
+ {
+  "id": 4184,
+  "origin": "renderer.js",
+  "text": "OpenCrate will remove {0}{1}. Your personal settings stay; OpenCrate can look for leftovers afterwards."
+ },
+ {
+  "id": 4185,
+  "origin": "renderer.js",
+  "text": "with Flatpak"
+ },
+ {
+  "id": 4186,
+  "origin": "renderer.js",
+  "text": "with your package manager (asks for your password). If other packages depend on it, OpenCrate stops instead of removing them too"
+ },
+ {
+  "id": 4187,
+  "origin": "renderer.js",
+  "text": "OpenCrate will update {0}{1}."
+ },
+ {
+  "id": 4188,
+  "origin": "renderer.js",
+  "text": "This app is not managed by a package manager OpenCrate knows."
+ },
+ {
+  "id": 4189,
+  "origin": "renderer.js",
+  "text": "Go to Linux tune-up"
+ },
+ {
+  "id": 4190,
+  "origin": "renderer.js",
+  "text": "This system is not supported for scanning installed apps yet."
+ },
+ {
+  "id": 4191,
+  "origin": "renderer.js",
+  "text": "{0} location(s) selected{1}.\n\n{2}\n\n{3}{4}"
+ },
+ {
+  "id": 4192,
+  "origin": "renderer.js",
+  "text": "Your password is needed once for the locations marked admin."
+ },
+ {
+  "id": 4193,
+  "origin": "renderer.js",
+  "text": "Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files."
+ },
+ {
+  "id": 4194,
+  "origin": "renderer.js",
+  "text": "Recently changed files are skipped. This permanently deletes the listed cache files; package caches and logs are cleaned by your package manager and systemd."
+ },
+ {
+  "id": 4195,
+  "origin": "renderer.js",
+  "text": "across {0} item(s)"
+ },
+ {
+  "id": 4196,
+  "origin": "renderer.js",
+  "text": "· {0} item(s) could not be cleaned"
+ },
+ {
+  "id": 4197,
+  "origin": "renderer.js",
+  "text": "Could not read your desktop settings."
+ },
+ {
+  "id": 4198,
+  "origin": "renderer.js",
+  "text": "Could not read the current Windows settings"
+ },
+ {
+  "id": 4199,
+  "origin": "renderer.js",
+  "text": "Could not read your desktop settings"
+ },
+ {
+  "id": 4200,
+  "origin": "renderer.js",
+  "text": "No switches are available for this desktop."
+ },
+ {
+  "id": 4201,
+  "origin": "renderer.js",
+  "text": "Your desktop did not accept the change."
+ },
+ {
+  "id": 4202,
+  "origin": "renderer.js",
+  "text": "Active profile: {0}. Performance uses more power and makes laptops warmer; Power saver lowers speed to save battery."
+ },
+ {
+  "id": 4203,
+  "origin": "renderer.js",
+  "text": "Power profiles are not available on this system."
+ },
+ {
+  "id": 4204,
+  "origin": "renderer.js",
+  "text": "Image-based system · Flatpak apps only"
+ },
+ {
+  "id": 4205,
+  "origin": "renderer.js",
+  "text": "Not in the supported list yet"
+ },
+ {
+  "id": 4206,
+  "origin": "renderer.js",
+  "text": "distro-banner linux-only {0}"
+ },
+ {
+  "id": 4207,
+  "origin": "renderer.js",
+  "text": "OpenCrate leaves image-based systems to their own updater; cleanup and Flatpak tools still work."
+ },
+ {
+  "id": 4208,
+  "origin": "renderer.js",
+  "text": "Sorry — OpenCrate's system options are tailored to {0} and their relatives. Cleanup of your own files and Flatpak apps still work."
+ },
+ {
+  "id": 4209,
+  "origin": "renderer.js",
+  "text": "The change was not accepted."
+ },
+ {
+  "id": 4210,
+  "origin": "renderer.js",
+  "text": "{0} options for your system · {1} reversible · {2} ask for your password"
+ },
+ {
+  "id": 4211,
+  "origin": "renderer.js",
+  "text": "These change deeper system behaviour or need your password. Some cannot be undone with one click. Only apply what you understand, and create a system snapshot first."
+ },
+ {
+  "id": 4212,
+  "origin": "renderer.js",
+  "text": "They change deeper system behaviour and are meant for experienced users."
+ },
+ {
+  "id": 4213,
+  "origin": "renderer.js",
+  "text": "Your password is needed once for the system-level changes."
+ },
+ {
+  "id": 4214,
+  "origin": "renderer.js",
+  "text": "Apply selected changes?"
+ },
+ {
+  "id": 4215,
+  "origin": "renderer.js",
+  "text": "Apply (enter password)"
+ },
+ {
+  "id": 4216,
+  "origin": "renderer.js",
+  "text": "Applying {0} Linux tune-up change(s)"
+ },
+ {
+  "id": 4217,
+  "origin": "renderer.js",
+  "text": "Applying {0} selected change(s)…"
+ },
+ {
+  "id": 4218,
+  "origin": "renderer.js",
+  "text": "Restart to finish some changes."
+ },
+ {
+  "id": 4219,
+  "origin": "renderer.js",
+  "text": "Linux tune-up finished"
+ },
+ {
+  "id": 4220,
+  "origin": "renderer.js",
+  "text": "OpenCrate will restore the previous setting. Your password is needed once."
+ },
+ {
+  "id": 4221,
+  "origin": "renderer.js",
+  "text": "OpenCrate will restore the previous setting for your account."
+ },
+ {
+  "id": 4222,
+  "origin": "renderer.js",
+  "text": "Linux tune-up change undone"
+ },
+ {
+  "id": 4223,
+  "origin": "renderer.js",
+  "text": "(or your distribution's package)"
+ },
+ {
+  "id": 4224,
+  "origin": "renderer.js",
+  "text": "Your distribution · {0}"
+ },
+ {
+  "id": 4225,
+  "origin": "renderer.js",
+  "text": "{0} installs from Flathub"
+ },
+ {
+  "id": 4226,
+  "origin": "renderer.js",
+  "text": "Removed apps often leave settings and data folders in your home folder (~/.config, ~/.local/share, ~/.cache and Flatpak's ~/.var/app). OpenCrate can look for them. You choose what to remove, and folders go to the Trash."
+ },
+ {
+  "id": 4227,
+  "origin": "renderer.js",
+  "text": "No apps found yet. Scan installed apps first."
+ },
+ {
+  "id": 4228,
+  "origin": "renderer.js",
+  "text": "{0} installs of {1} from Flathub. Not counting distribution packages."
+ },
+ {
+  "id": 4229,
+  "origin": "renderer.js",
+  "text": "Startup check complete: everything is up to date."
+ },
+ {
+  "id": 4230,
+  "origin": "renderer.js",
+  "text": "Clean up & free space, Optional settings for your distribution, and Customize preferences each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone."
+ },
+ {
+  "id": 4231,
+  "origin": "main.js",
+  "text": "OpenCrate/1.6.0 (verified qBittorrent package download)"
+ },
+ {
+  "id": 4232,
+  "origin": "main.js",
+  "text": "OpenCrate/1.6.0 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 4233,
+  "origin": "main.js",
+  "text": "Linux distribution"
+ },
+ {
+  "id": 4234,
+  "origin": "main.js",
+  "text": "Flatpak is installed, so apps can be installed from Flathub."
+ },
+ {
+  "id": 4235,
+  "origin": "main.js",
+  "text": "Administrator prompts (polkit)"
+ },
+ {
+  "id": 4236,
+  "origin": "main.js",
+  "text": "pkexec is available for password prompts."
+ },
+ {
+  "id": 4237,
+  "origin": "main.js",
+  "text": "pkexec (polkit) was not found, so system packages and tweaks cannot ask for your password."
+ },
+ {
+  "id": 4238,
+  "origin": "main.js",
+  "text": "Supported system"
+ },
+ {
+  "id": 4239,
+  "origin": "main.js",
+  "text": "OpenCrate installation features require Windows or Linux; detected {0}."
+ },
+ {
+  "id": 4240,
+  "origin": "main.js",
+  "text": "Electron runtime is missing. Run ./start-opencrate.sh (it installs dependencies) or npm install."
+ },
+ {
+  "id": 4241,
+  "origin": "main.js",
+  "text": "{0} of {1} package action(s) finished."
+ },
+ {
+  "id": 4242,
+  "origin": "main.js",
+  "text": "The downloaded update is not in OpenCrate’s update folder."
+ },
+ {
+  "id": 4243,
+  "origin": "main.js",
+  "text": "The downloaded update changed after it was verified, so it was deleted. Download it again."
+ },
+ {
+  "id": 4244,
+  "origin": "main.js",
+  "text": "The AppImage could not be replaced: {0}. Check that you can write to {1}."
+ },
+ {
+  "id": 4245,
+  "origin": "main.js",
+  "text": "Replaced {0} with {1} ({2})."
+ },
+ {
+  "id": 4246,
+  "origin": "main.js",
+  "text": "apt-get install -y {0}"
+ },
+ {
+  "id": 4247,
+  "origin": "main.js",
+  "text": "zypper --non-interactive install --allow-unsigned-rpm {0}"
+ },
+ {
+  "id": 4248,
+  "origin": "main.js",
+  "text": "if command -v dnf >/dev/null; then dnf install -y {0}; else rpm -U {1}; fi"
+ },
+ {
+  "id": 4249,
+  "origin": "main.js",
+  "text": "Package update failed: {0}"
+ },
+ {
+  "id": 4250,
+  "origin": "main.js",
+  "text": "The password prompt was cancelled, so OpenCrate was not updated."
+ },
+ {
+  "id": 4251,
+  "origin": "main.js",
+  "text": "The package manager could not install the update. {0}"
+ },
+ {
+  "id": 4252,
+  "origin": "main.js",
+  "text": "Installed {0} with the package manager."
+ },
+ {
+  "id": 4253,
+  "origin": "main.js",
+  "text": "Automatic updates are only available for the installed app."
+ },
+ {
+  "id": 4254,
+  "origin": "main.js",
+  "text": "OpenCrate updated and will reopen."
+ },
+ {
+  "id": 4255,
+  "origin": "main.js",
+  "text": "The autostart entry could not be written; the preference was not changed: {0}"
+ },
+ {
+  "id": 4256,
+  "origin": "main.js",
+  "text": "OpenCrate will start when you sign in and ask before applying available updates."
+ },
+ {
+  "id": 4257,
+  "origin": "main.js",
+  "text": "OpenCrate will not start automatically when you sign in."
+ },
+ {
+  "id": 4258,
+  "origin": "linux-backend.js",
+  "text": "Debian/Ubuntu family (apt)"
+ },
+ {
+  "id": 4259,
+  "origin": "linux-backend.js",
+  "text": "Fedora family (dnf)"
+ },
+ {
+  "id": 4260,
+  "origin": "linux-backend.js",
+  "text": "Arch family (pacman)"
+ },
+ {
+  "id": 4261,
+  "origin": "linux-backend.js",
+  "text": "openSUSE family (zypper)"
+ },
+ {
+  "id": 4262,
+  "origin": "linux-backend.js",
+  "text": "Linux Mint"
+ },
+ {
+  "id": 4263,
+  "origin": "linux-backend.js",
+  "text": "Zorin OS"
+ },
+ {
+  "id": 4264,
+  "origin": "linux-backend.js",
+  "text": "elementary OS"
+ },
+ {
+  "id": 4265,
+  "origin": "linux-backend.js",
+  "text": "Arch Linux"
+ },
+ {
+  "id": 4266,
+  "origin": "linux-backend.js",
+  "text": "openSUSE Tumbleweed"
+ },
+ {
+  "id": 4267,
+  "origin": "linux-backend.js",
+  "text": "openSUSE Leap"
+ },
+ {
+  "id": 4268,
+  "origin": "linux-backend.js",
+  "text": "KDE Plasma"
+ },
+ {
+  "id": 4269,
+  "origin": "linux-backend.js",
+  "text": "another desktop"
+ },
+ {
+  "id": 4270,
+  "origin": "linux-backend.js",
+  "text": "an unknown desktop"
+ },
+ {
+  "id": 4271,
+  "origin": "linux-backend.js",
+  "text": "{0} · {1}. Apps install from Flathub{2} and from your distribution ({3})."
+ },
+ {
+  "id": 4272,
+  "origin": "linux-backend.js",
+  "text": "(Flatpak needs to be added first)"
+ },
+ {
+  "id": 4273,
+  "origin": "linux-backend.js",
+  "text": "{0} is an image-based system, so OpenCrate installs apps as Flatpaks only and leaves the system image to its own updater. System tweaks for it are not available."
+ },
+ {
+  "id": 4274,
+  "origin": "linux-backend.js",
+  "text": "Sorry — {0} is not in OpenCrate's supported list yet, so system tweaks and distribution packages are not available. Flatpak apps from Flathub still work."
+ },
+ {
+  "id": 4275,
+  "origin": "linux-backend.js",
+  "text": "Sorry — {0} is not in OpenCrate's supported list yet, and Flatpak is not installed, so OpenCrate cannot install apps here."
+ },
+ {
+  "id": 4276,
+  "origin": "linux-backend.js",
+  "text": "This needs administrator rights, but polkit (pkexec) is not installed. Install the polkit package for your distribution, or run the command yourself with sudo."
+ },
+ {
+  "id": 4277,
+  "origin": "linux-backend.js",
+  "text": "The password prompt was cancelled, so nothing was changed."
+ },
+ {
+  "id": 4278,
+  "origin": "linux-backend.js",
+  "text": "Administrator approval was not granted (polkit refused or no authentication agent is running), so nothing was changed."
+ },
+ {
+  "id": 4279,
+  "origin": "linux-backend.js",
+  "text": "dnf install -y {0}"
+ },
+ {
+  "id": 4280,
+  "origin": "linux-backend.js",
+  "text": "pacman -S --needed --noconfirm {0}"
+ },
+ {
+  "id": 4281,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive install --auto-agree-with-licenses {0}"
+ },
+ {
+  "id": 4282,
+  "origin": "linux-backend.js",
+  "text": "pacman -Rs --noconfirm {0}"
+ },
+ {
+  "id": 4283,
+  "origin": "linux-backend.js",
+  "text": "apt-get install --reinstall -y {0}"
+ },
+ {
+  "id": 4284,
+  "origin": "linux-backend.js",
+  "text": "dnf reinstall -y {0}"
+ },
+ {
+  "id": 4285,
+  "origin": "linux-backend.js",
+  "text": "pacman -S --noconfirm {0}"
+ },
+ {
+  "id": 4286,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive install --force {0}"
+ },
+ {
+  "id": 4287,
+  "origin": "linux-backend.js",
+  "text": "dnf upgrade -y --refresh"
+ },
+ {
+  "id": 4288,
+  "origin": "linux-backend.js",
+  "text": "pacman -Syu --noconfirm"
+ },
+ {
+  "id": 4289,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive refresh && zypper --non-interactive dist-upgrade --auto-agree-with-licenses"
+ },
+ {
+  "id": 4290,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive refresh && zypper --non-interactive update --auto-agree-with-licenses"
+ },
+ {
+  "id": 4291,
+  "origin": "linux-backend.js",
+  "text": "Flatpak (system)"
+ },
+ {
+  "id": 4292,
+  "origin": "linux-backend.js",
+  "text": "Your launcher"
+ },
+ {
+  "id": 4293,
+  "origin": "linux-backend.js",
+  "text": "The program it starts ({0}) no longer exists."
+ },
+ {
+  "id": 4294,
+  "origin": "linux-backend.js",
+  "text": "{0} installed application(s) found (Flatpak{1}{2} and your own launchers)."
+ },
+ {
+  "id": 4295,
+  "origin": "linux-backend.js",
+  "text": "newer build"
+ },
+ {
+  "id": 4296,
+  "origin": "linux-backend.js",
+  "text": "System packages ({0})"
+ },
+ {
+  "id": 4297,
+  "origin": "linux-backend.js",
+  "text": "{0} update(s) available.{1}"
+ },
+ {
+  "id": 4298,
+  "origin": "linux-backend.js",
+  "text": "Unknown package reference. Scan installed apps again."
+ },
+ {
+  "id": 4299,
+  "origin": "linux-backend.js",
+  "text": "Flatpak could not {0} {1}. {2}"
+ },
+ {
+  "id": 4300,
+  "origin": "linux-backend.js",
+  "text": "snap refresh {0}"
+ },
+ {
+  "id": 4301,
+  "origin": "linux-backend.js",
+  "text": "snap remove {0}"
+ },
+ {
+  "id": 4302,
+  "origin": "linux-backend.js",
+  "text": "Snap could not {0} {1}. {2}"
+ },
+ {
+  "id": 4303,
+  "origin": "linux-backend.js",
+  "text": "System packages updated. Restart if the kernel or graphics driver was updated."
+ },
+ {
+  "id": 4304,
+  "origin": "linux-backend.js",
+  "text": "The system update did not finish. {0}"
+ },
+ {
+  "id": 4305,
+  "origin": "linux-backend.js",
+  "text": "Use Settings → Maintenance to update or remove OpenCrate itself."
+ },
+ {
+  "id": 4306,
+  "origin": "linux-backend.js",
+  "text": "apt-get install --only-upgrade -y {0}"
+ },
+ {
+  "id": 4307,
+  "origin": "linux-backend.js",
+  "text": "dnf upgrade -y {0}"
+ },
+ {
+  "id": 4308,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive update {0}"
+ },
+ {
+  "id": 4309,
+  "origin": "linux-backend.js",
+  "text": "Removing {0} would also remove other packages that depend on it (for example parts of your desktop). OpenCrate stopped to keep your system working; use your package manager if you are sure."
+ },
+ {
+  "id": 4310,
+  "origin": "linux-backend.js",
+  "text": "{0} could not {1} {2}. {3}"
+ },
+ {
+  "id": 4311,
+  "origin": "linux-backend.js",
+  "text": "Unknown catalogue entry."
+ },
+ {
+  "id": 4312,
+  "origin": "linux-backend.js",
+  "text": "{0} is not packaged for {1}."
+ },
+ {
+  "id": 4313,
+  "origin": "linux-backend.js",
+  "text": "This item is a publisher download. Open its website instead."
+ },
+ {
+  "id": 4314,
+  "origin": "linux-backend.js",
+  "text": "Installing {0} from Flathub for your user account (no password needed)…"
+ },
+ {
+  "id": 4315,
+  "origin": "linux-backend.js",
+  "text": "{0}: Flathub could not be added. {1}"
+ },
+ {
+  "id": 4316,
+  "origin": "linux-backend.js",
+  "text": "{0}: the package{1} {2} {3} not in your distribution's repositories.{4}"
+ },
+ {
+  "id": 4317,
+  "origin": "linux-backend.js",
+  "text": "If you just installed the system, refresh package lists with a system update first."
+ },
+ {
+  "id": 4318,
+  "origin": "linux-backend.js",
+  "text": "Skipping {0} (not in your repositories)."
+ },
+ {
+  "id": 4319,
+  "origin": "linux-backend.js",
+  "text": "Installing {0} with {1}. Your password is needed once."
+ },
+ {
+  "id": 4320,
+  "origin": "linux-backend.js",
+  "text": "installation failed. {0}"
+ },
+ {
+  "id": 4321,
+  "origin": "linux-backend.js",
+  "text": "This launcher is no longer there. Scan installed apps again."
+ },
+ {
+  "id": 4322,
+  "origin": "linux-backend.js",
+  "text": "Could not move the launcher to the Trash: {0}"
+ },
+ {
+  "id": 4323,
+  "origin": "linux-backend.js",
+  "text": "{0} was moved to the Trash{1}. Restore it from the Trash if you change your mind."
+ },
+ {
+  "id": 4324,
+  "origin": "linux-backend.js",
+  "text": "The app"
+ },
+ {
+  "id": 4325,
+  "origin": "linux-backend.js",
+  "text": "(launcher and AppImage)"
+ },
+ {
+  "id": 4326,
+  "origin": "linux-backend.js",
+  "text": "Neither gtk-launch nor gio is available to start apps."
+ },
+ {
+  "id": 4327,
+  "origin": "linux-backend.js",
+  "text": "Settings (~/.config)"
+ },
+ {
+  "id": 4328,
+  "origin": "linux-backend.js",
+  "text": "App data (~/.local/share)"
+ },
+ {
+  "id": 4329,
+  "origin": "linux-backend.js",
+  "text": "Cache (~/.cache)"
+ },
+ {
+  "id": 4330,
+  "origin": "linux-backend.js",
+  "text": "State (~/.local/state)"
+ },
+ {
+  "id": 4331,
+  "origin": "linux-backend.js",
+  "text": "{0} is still installed, so OpenCrate will not look for leftovers. Uninstall it first."
+ },
+ {
+  "id": 4332,
+  "origin": "linux-backend.js",
+  "text": "Flatpak app data (~/.var/app)"
+ },
+ {
+  "id": 4333,
+  "origin": "linux-backend.js",
+  "text": "Outside your home folder; refused."
+ },
+ {
+  "id": 4334,
+  "origin": "linux-backend.js",
+  "text": "Moved {0} leftover folder(s) to the Trash. Restore them from the Trash if something was still needed."
+ },
+ {
+  "id": 4335,
+  "origin": "linux-backend.js",
+  "text": "Thumbnail cache"
+ },
+ {
+  "id": 4336,
+  "origin": "linux-backend.js",
+  "text": "Preview images your file manager saved for photos and videos (~/.cache/thumbnails). They are recreated when needed."
+ },
+ {
+  "id": 4337,
+  "origin": "linux-backend.js",
+  "text": "Frees space, rebuilt on demand"
+ },
+ {
+  "id": 4338,
+  "origin": "linux-backend.js",
+  "text": "Application caches (~/.cache)"
+ },
+ {
+  "id": 4339,
+  "origin": "linux-backend.js",
+  "text": "Caches apps keep in your home folder: browser caches, package downloads, compiled shaders and more. Apps rebuild them, so the first start afterwards can be a little slower. Files changed in the last hour are skipped."
+ },
+ {
+  "id": 4340,
+  "origin": "linux-backend.js",
+  "text": "Often frees several GB"
+ },
+ {
+  "id": 4341,
+  "origin": "linux-backend.js",
+  "text": "Permanently delete everything currently in your Trash."
+ },
+ {
+  "id": 4342,
+  "origin": "linux-backend.js",
+  "text": "Unused Flatpak runtimes"
+ },
+ {
+  "id": 4343,
+  "origin": "linux-backend.js",
+  "text": "Runtimes and extensions that no installed Flatpak app uses any more. Removing them is safe; they are downloaded again if an app needs them. System-wide runtimes may ask for your password."
+ },
+ {
+  "id": 4344,
+  "origin": "linux-backend.js",
+  "text": "Often frees 1–5 GB"
+ },
+ {
+  "id": 4345,
+  "origin": "linux-backend.js",
+  "text": "Package download cache ({0})"
+ },
+ {
+  "id": 4346,
+  "origin": "linux-backend.js",
+  "text": "Installer packages {0} downloaded for past installs and updates ({1}).{2} Needs your password."
+ },
+ {
+  "id": 4347,
+  "origin": "linux-backend.js",
+  "text": "Keeps the most recent version of each installed package so you can still downgrade."
+ },
+ {
+  "id": 4348,
+  "origin": "linux-backend.js",
+  "text": "Frees space used by old downloads"
+ },
+ {
+  "id": 4349,
+  "origin": "linux-backend.js",
+  "text": "Unneeded packages"
+ },
+ {
+  "id": 4350,
+  "origin": "linux-backend.js",
+  "text": "Packages that were installed only as dependencies of software you have since removed. Your package manager decides what is unneeded. Needs your password."
+ },
+ {
+  "id": 4351,
+  "origin": "linux-backend.js",
+  "text": "Removes leftover libraries"
+ },
+ {
+  "id": 4352,
+  "origin": "linux-backend.js",
+  "text": "System logs older than 2 weeks"
+ },
+ {
+  "id": 4353,
+  "origin": "linux-backend.js",
+  "text": "Old systemd journal logs (/var/log/journal). The last two weeks are kept for troubleshooting. Needs your password."
+ },
+ {
+  "id": 4354,
+  "origin": "linux-backend.js",
+  "text": "Logs can grow to several GB"
+ },
+ {
+  "id": 4355,
+  "origin": "linux-backend.js",
+  "text": "Crash dumps"
+ },
+ {
+  "id": 4356,
+  "origin": "linux-backend.js",
+  "text": "Memory dumps saved when programs crashed (/var/lib/systemd/coredump). Only useful for developers debugging a crash. Needs your password."
+ },
+ {
+  "id": 4357,
+  "origin": "linux-backend.js",
+  "text": "Each dump can be large"
+ },
+ {
+  "id": 4358,
+  "origin": "linux-backend.js",
+  "text": "Old Snap versions"
+ },
+ {
+  "id": 4359,
+  "origin": "linux-backend.js",
+  "text": "Disabled older revisions Snap keeps after updates (Ubuntu). Current versions are untouched. Needs your password."
+ },
+ {
+  "id": 4360,
+  "origin": "linux-backend.js",
+  "text": "Each old revision is a full copy"
+ },
+ {
+  "id": 4361,
+  "origin": "linux-backend.js",
+  "text": "dnf decides when it runs"
+ },
+ {
+  "id": 4362,
+  "origin": "linux-backend.js",
+  "text": "apt-get clean"
+ },
+ {
+  "id": 4363,
+  "origin": "linux-backend.js",
+  "text": "dnf clean packages"
+ },
+ {
+  "id": 4364,
+  "origin": "linux-backend.js",
+  "text": "paccache -rk1 && paccache -ruk0"
+ },
+ {
+  "id": 4365,
+  "origin": "linux-backend.js",
+  "text": "pacman -Sc --noconfirm"
+ },
+ {
+  "id": 4366,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive clean --all"
+ },
+ {
+  "id": 4367,
+  "origin": "linux-backend.js",
+  "text": "apt-get autoremove -y"
+ },
+ {
+  "id": 4368,
+  "origin": "linux-backend.js",
+  "text": "dnf autoremove -y"
+ },
+ {
+  "id": 4369,
+  "origin": "linux-backend.js",
+  "text": "find /var/lib/systemd/coredump -xdev -type f -delete"
+ },
+ {
+  "id": 4370,
+  "origin": "linux-backend.js",
+  "text": "The password prompt was cancelled, so the locations that need administrator rights were not cleaned."
+ },
+ {
+  "id": 4371,
+  "origin": "linux-backend.js",
+  "text": "command -v ufw >/dev/null || {0}"
+ },
+ {
+  "id": 4372,
+  "origin": "linux-backend.js",
+  "text": "{0}\nufw default deny incoming && ufw default allow outgoing && ufw --force enable && (systemctl enable ufw >/dev/null 2>&1 || true)"
+ },
+ {
+  "id": 4373,
+  "origin": "linux-backend.js",
+  "text": "command -v firewall-cmd >/dev/null || {0}\nsystemctl enable --now firewalld"
+ },
+ {
+  "id": 4374,
+  "origin": "linux-backend.js",
+  "text": "systemctl disable --now dnf5-automatic.timer"
+ },
+ {
+  "id": 4375,
+  "origin": "linux-backend.js",
+  "text": "systemctl disable --now dnf-automatic-install.timer"
+ },
+ {
+  "id": 4376,
+  "origin": "linux-backend.js",
+  "text": "dnf install -y dnf-automatic && systemctl enable --now dnf-automatic-install.timer"
+ },
+ {
+  "id": 4377,
+  "origin": "linux-backend.js",
+  "text": "systemctl disable --now fstrim.timer"
+ },
+ {
+  "id": 4378,
+  "origin": "linux-backend.js",
+  "text": "systemctl enable --now fstrim.timer"
+ },
+ {
+  "id": 4379,
+  "origin": "linux-backend.js",
+  "text": "echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | debconf-set-selections\napt-get update\n{0}"
+ },
+ {
+  "id": 4380,
+  "origin": "linux-backend.js",
+  "text": "apt-get update\n{0}"
+ },
+ {
+  "id": 4381,
+  "origin": "linux-backend.js",
+  "text": "{0}\ndnf swap -y ffmpeg-free ffmpeg --allowerasing || true\ndnf install -y {1} gstreamer1-plugins-bad-freeworld gstreamer1-plugins-ugly gstreamer1-plugin-libav gstreamer1-libav lame"
+ },
+ {
+  "id": 4382,
+  "origin": "linux-backend.js",
+  "text": "systemctl disable --now paccache.timer"
+ },
+ {
+  "id": 4383,
+  "origin": "linux-backend.js",
+  "text": "{0}\nsystemctl enable --now paccache.timer"
+ },
+ {
+  "id": 4384,
+  "origin": "linux-backend.js",
+  "text": "rm -f /etc/systemd/journald.conf.d/50-opencrate.conf && systemctl restart systemd-journald"
+ },
+ {
+  "id": 4385,
+  "origin": "linux-backend.js",
+  "text": "GNOME did not accept {0}: {1}"
+ },
+ {
+  "id": 4386,
+  "origin": "linux-backend.js",
+  "text": "Apps from Flathub are still installed for your account, so Flathub was kept. Remove them first."
+ },
+ {
+  "id": 4387,
+  "origin": "linux-backend.js",
+  "text": "Flatpak could not be installed. {0}"
+ },
+ {
+  "id": 4388,
+  "origin": "linux-backend.js",
+  "text": "Flathub is ready. You may need to sign out and in once before new apps appear in your menu."
+ },
+ {
+  "id": 4389,
+  "origin": "linux-backend.js",
+  "text": "These options are not available on this system."
+ },
+ {
+  "id": 4390,
+  "origin": "linux-backend.js",
+  "text": "Did not finish (exit {0}). See the activity console for details."
+ },
+ {
+  "id": 4391,
+  "origin": "linux-backend.js",
+  "text": "did not finish."
+ },
+ {
+  "id": 4392,
+  "origin": "linux-backend.js",
+  "text": "{0} of {1} change(s) applied.{2}"
+ },
+ {
+  "id": 4393,
+  "origin": "linux-backend.js",
+  "text": "Some did not finish; details are in the activity console."
+ },
+ {
+  "id": 4394,
+  "origin": "linux-backend.js",
+  "text": "This change cannot be undone automatically."
+ },
+ {
+  "id": 4395,
+  "origin": "linux-backend.js",
+  "text": "Could not undo this change."
+ },
+ {
+  "id": 4396,
+  "origin": "linux-backend.js",
+  "text": "Dark style"
+ },
+ {
+  "id": 4397,
+  "origin": "linux-backend.js",
+  "text": "Use the dark style for GNOME and apps that follow it."
+ },
+ {
+  "id": 4398,
+  "origin": "linux-backend.js",
+  "text": "Show battery percentage"
+ },
+ {
+  "id": 4399,
+  "origin": "linux-backend.js",
+  "text": "Show the exact charge next to the battery icon in the top bar."
+ },
+ {
+  "id": 4400,
+  "origin": "linux-backend.js",
+  "text": "Show seconds in the clock"
+ },
+ {
+  "id": 4401,
+  "origin": "linux-backend.js",
+  "text": "Add seconds to the clock in the top bar."
+ },
+ {
+  "id": 4402,
+  "origin": "linux-backend.js",
+  "text": "Show the weekday in the clock"
+ },
+ {
+  "id": 4403,
+  "origin": "linux-backend.js",
+  "text": "Show the day of the week next to the time."
+ },
+ {
+  "id": 4404,
+  "origin": "linux-backend.js",
+  "text": "Minimize and maximize buttons"
+ },
+ {
+  "id": 4405,
+  "origin": "linux-backend.js",
+  "text": "Show minimize and maximize buttons on windows, not only close."
+ },
+ {
+  "id": 4406,
+  "origin": "linux-backend.js",
+  "text": "Activities hot corner"
+ },
+ {
+  "id": 4407,
+  "origin": "linux-backend.js",
+  "text": "Open the Activities overview when the mouse touches the top-left corner."
+ },
+ {
+  "id": 4408,
+  "origin": "linux-backend.js",
+  "text": "Window and menu animations. Turn off for a snappier feel on slower PCs."
+ },
+ {
+  "id": 4409,
+  "origin": "linux-backend.js",
+  "text": "Night Light"
+ },
+ {
+  "id": 4410,
+  "origin": "linux-backend.js",
+  "text": "Warmer screen colours after sunset to reduce eye strain."
+ },
+ {
+  "id": 4411,
+  "origin": "linux-backend.js",
+  "text": "Tap to click"
+ },
+ {
+  "id": 4412,
+  "origin": "linux-backend.js",
+  "text": "Tap the touchpad to click instead of pressing it."
+ },
+ {
+  "id": 4413,
+  "origin": "linux-backend.js",
+  "text": "Natural scrolling (touchpad)"
+ },
+ {
+  "id": 4414,
+  "origin": "linux-backend.js",
+  "text": "Content moves the way your fingers move, like on a phone."
+ },
+ {
+  "id": 4415,
+  "origin": "linux-backend.js",
+  "text": "Faster mouse movements move the pointer further. Gamers often prefer it off (flat)."
+ },
+ {
+  "id": 4416,
+  "origin": "linux-backend.js",
+  "text": "Open new windows centred"
+ },
+ {
+  "id": 4417,
+  "origin": "linux-backend.js",
+  "text": "Place new windows in the middle of the screen."
+ },
+ {
+  "id": 4418,
+  "origin": "linux-backend.js",
+  "text": "Show files and folders whose names start with a dot in Files and file dialogs."
+ },
+ {
+  "id": 4419,
+  "origin": "linux-backend.js",
+  "text": "Dark colours (Breeze Dark)"
+ },
+ {
+  "id": 4420,
+  "origin": "linux-backend.js",
+  "text": "Switch Plasma to the Breeze Dark colour scheme."
+ },
+ {
+  "id": 4421,
+  "origin": "linux-backend.js",
+  "text": "Open files with a single click"
+ },
+ {
+  "id": 4422,
+  "origin": "linux-backend.js",
+  "text": "Single-click opens files and folders; double-click selects."
+ },
+ {
+  "id": 4423,
+  "origin": "linux-backend.js",
+  "text": "Window and desktop animations. Off makes Plasma feel snappier on slower PCs."
+ },
+ {
+  "id": 4424,
+  "origin": "linux-backend.js",
+  "text": "Warmer screen colours at night to reduce eye strain."
+ },
+ {
+  "id": 4425,
+  "origin": "linux-backend.js",
+  "text": "Live preference switches are available for GNOME and KDE Plasma. Your desktop is {0}{1}; use its own Settings app instead."
+ },
+ {
+  "id": 4426,
+  "origin": "linux-backend.js",
+  "text": ", which is not supported yet"
+ },
+ {
+  "id": 4427,
+  "origin": "linux-backend.js",
+  "text": "GNOME did not accept the change: {0}"
+ },
+ {
+  "id": 4428,
+  "origin": "linux-backend.js",
+  "text": "Plasma did not accept the change: {0}"
+ },
+ {
+  "id": 4429,
+  "origin": "linux-backend.js",
+  "text": "NetworkManager (nmcli) was not found, so OpenCrate cannot change DNS on this system."
+ },
+ {
+  "id": 4430,
+  "origin": "linux-backend.js",
+  "text": "Could not read your network connections."
+ },
+ {
+  "id": 4431,
+  "origin": "linux-backend.js",
+  "text": "NetworkManager (nmcli) was not found."
+ },
+ {
+  "id": 4432,
+  "origin": "linux-backend.js",
+  "text": "No active network connection was found."
+ },
+ {
+  "id": 4433,
+  "origin": "linux-backend.js",
+  "text": "nmcli {0} && nmcli device reapply {1}"
+ },
+ {
+  "id": 4434,
+  "origin": "linux-backend.js",
+  "text": "Some connections were not changed: {0}"
+ },
+ {
+  "id": 4435,
+  "origin": "linux-backend.js",
+  "text": "DNS set to {0} on {1}."
+ },
+ {
+  "id": 4436,
+  "origin": "linux-backend.js",
+  "text": "DNS is automatic again on {0}."
+ },
+ {
+  "id": 4437,
+  "origin": "linux-backend.js",
+  "text": "Power profiles need power-profiles-daemon or tuned-ppd, which this system does not have."
+ },
+ {
+  "id": 4438,
+  "origin": "linux-backend.js",
+  "text": "Unknown power profile."
+ },
+ {
+  "id": 4439,
+  "origin": "linux-backend.js",
+  "text": "Power profile set to {0}."
+ },
+ {
+  "id": 4440,
+  "origin": "linux-backend.js",
+  "text": "The power profile could not be changed: {0}"
+ },
+ {
+  "id": 4441,
+  "origin": "linux-backend.js",
+  "text": "Invalid address."
+ },
+ {
+  "id": 4442,
+  "origin": "linux-backend.js",
+  "text": "That browser was not found, so the page opened in your default browser."
+ },
+ {
+  "id": 4443,
+  "origin": "linux-backend.js",
+  "text": "while kill -0 {0} 2>/dev/null; do sleep 0.3; done; rm -rf -- {1}"
+ },
+ {
+  "id": 4444,
+  "origin": "linux-backend.js",
+  "text": "The AppImage could not be moved to the Trash: {0}"
+ },
+ {
+  "id": 4445,
+  "origin": "linux-backend.js",
+  "text": "apt-get remove -y opencrate"
+ },
+ {
+  "id": 4446,
+  "origin": "linux-backend.js",
+  "text": "zypper --non-interactive remove opencrate"
+ },
+ {
+  "id": 4447,
+  "origin": "linux-backend.js",
+  "text": "dnf remove -y opencrate"
+ },
+ {
+  "id": 4448,
+  "origin": "linux-backend.js",
+  "text": "rpm -e opencrate"
+ },
+ {
+  "id": 4449,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate's package could not be removed. {0}"
+ },
+ {
+  "id": 4450,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate is running from source, so only its data was removed."
+ },
+ {
+  "id": 4451,
+  "origin": "linux-backend.js",
+  "text": "OpenCrate is closing.{0}{1}{2}"
+ },
+ {
+  "id": 4452,
+  "origin": "linux-backend.js",
+  "text": "The program was removed."
+ },
+ {
+  "id": 4453,
+  "origin": "linux-backend.js",
+  "text": "Your settings were kept."
+ },
+ {
+  "id": 4454,
+  "origin": "linux-backend.js",
+  "text": "Your settings, history and logs will be deleted."
+ },
+ {
+  "id": 4455,
+  "origin": "linux-backend.js",
+  "text": "{0} --opencrate-startup-check"
+ },
+ {
+  "id": 4456,
+  "origin": "linux-backend.js",
+  "text": "Flatpak ready"
+ },
+ {
+  "id": 4457,
+  "origin": "linux-backend.js",
+  "text": "Flatpak not installed"
+ },
+ {
+  "id": 4458,
+  "origin": "linux-backend.js",
+  "text": "Unknown package."
+ },
+ {
+  "id": 4459,
+  "origin": "linux-backend.js",
+  "text": "On Linux, apps come back only if a package or your distribution reinstalls them; check your package manager history."
+ },
+ {
+  "id": 4460,
+  "origin": "linux-backend.js",
+  "text": "This tool is part of Windows."
+ },
+ {
+  "id": 4461,
+  "origin": "linux-backend.js",
+  "text": "Multiplane overlay is a Windows setting."
+ },
+ {
+  "id": 4462,
+  "origin": "linux-backend.js",
+  "text": "No software centre was found. Use your package manager instead."
+ },
+ {
+  "id": 4463,
+  "origin": "linux-backend.js",
+  "text": "On Linux, add plugins from each browser's store page."
+ },
+ {
+  "id": 4464,
+  "origin": "linux-backend.js",
+  "text": "On Linux, remove plugins in the browser's extension settings."
+ },
+ {
+  "id": 4465,
+  "origin": "linux-backend.js",
+  "text": "Install destinations are chosen by Flatpak and your package manager on Linux."
+ },
+ {
+  "id": 4466,
+  "origin": "linux-backend.js",
+  "text": "Moving OpenCrate's data folder is available on Windows only. On Linux it lives in ~/.config/OpenCrate."
+ },
+ {
+  "id": 4467,
+  "origin": "catalog",
+  "text": "Linux distributions"
+ },
+ {
+  "id": 4468,
+  "origin": "catalog",
+  "text": "A practical baseline for a fresh Linux install."
+ },
+ {
+  "id": 4469,
+  "origin": "catalog",
+  "text": "Coming from Windows"
+ },
+ {
+  "id": 4470,
+  "origin": "catalog",
+  "text": "Familiar tools and ways to keep using the Windows apps you still need."
+ },
+ {
+  "id": 4471,
+  "origin": "catalog",
+  "text": "Linux gaming"
+ },
+ {
+  "id": 4472,
+  "origin": "catalog",
+  "text": "Steam with Proton plus launchers, tools and overlays for everything else."
+ },
+ {
+  "id": 4473,
+  "origin": "catalog",
+  "text": "Playback, conversion, library and audio tools."
+ },
+ {
+  "id": 4474,
+  "origin": "catalog",
+  "text": "Private browsing, passwords, encryption and app permissions."
+ },
+ {
+  "id": 4475,
+  "origin": "catalog",
+  "text": "Images, vector art, video and audio."
+ },
+ {
+  "id": 4476,
+  "origin": "catalog",
+  "text": "Developer"
+ },
+ {
+  "id": 4477,
+  "origin": "catalog",
+  "text": "Editor, version control, containers and runtimes."
+ },
+ {
+  "id": 4478,
+  "origin": "catalog",
+  "text": "Download managers and BitTorrent clients for content you have the right to obtain."
+ },
+ {
+  "id": 4479,
+  "origin": "catalog",
+  "text": "Music studio"
+ },
+ {
+  "id": 4480,
+  "origin": "catalog",
+  "text": "Production, notation, routing and effects."
+ },
+ {
+  "id": 4481,
+  "origin": "catalog",
+  "text": "Open-source document and e-book reader designed for e-ink devices, also usable on the desktop for EPUB, PDF and DjVu."
+ },
+ {
+  "id": 4482,
+  "origin": "catalog",
+  "text": "Discord desktop client with Vencord built in: plugins, themes and better screen sharing with audio on Linux."
+ },
+ {
+  "id": 4483,
+  "origin": "catalog",
+  "text": "Manual download from Blackmagic Design (registration form). The Linux version officially targets Rocky Linux; on other distros most people use a helper such as DaVinci Resolve Checker or distrobox. The free version on Linux does not decode H.264/H.265 or AAC, so convert footage first."
+ },
+ {
+  "id": 4484,
+  "origin": "catalog",
+  "text": "Figma has no official Linux app; it runs fully in the browser. Requires a Figma account."
+ },
+ {
+  "id": 4485,
+  "origin": "catalog",
+  "text": "The Flatpak runs in a sandbox: terminals and compilers on your system are reached through flatpak-spawn. If that gets in the way, install Microsoft's .deb/.rpm from the website instead."
+ },
+ {
+  "id": 4486,
+  "origin": "catalog",
+  "text": "Python is preinstalled on most distributions; this adds pip so you can install Python packages. Use virtual environments (python3 -m venv) for project packages."
+ },
+ {
+  "id": 4487,
+  "origin": "catalog",
+  "text": "Distribution repositories can lag behind the latest LTS. For a newer version, use nvm or the NodeSource packages."
+ },
+ {
+  "id": 4488,
+  "origin": "catalog",
+  "text": "The Docker container engine and Compose from your distribution. Docker Desktop is optional on Linux; the engine is what does the work."
+ },
+ {
+  "id": 4489,
+  "origin": "catalog",
+  "text": "After installing, start it with \"sudo systemctl enable --now docker\" and add yourself to the docker group (sudo usermod -aG docker $USER), then sign out and in. Members of that group effectively have root access."
+ },
+ {
+  "id": 4490,
+  "origin": "catalog",
+  "text": "Linux already includes the ssh command in every terminal; PuTTY is useful mainly for serial connections and saved sessions."
+ },
+ {
+  "id": 4491,
+  "origin": "catalog",
+  "text": "Download the AppImage or .deb/.rpm from cursor.com. Requires an account; AI usage beyond the free allowance is paid."
+ },
+ {
+  "id": 4492,
+  "origin": "catalog",
+  "text": "GitHub does not publish a Linux build; this is the community-maintained fork by shiftey that tracks the official app."
+ },
+ {
+  "id": 4493,
+  "origin": "catalog",
+  "text": "Install with the official one-line script from ollama.com, or from your distribution (Arch: ollama). For a graphical chat app, pair it with Alpaca."
+ },
+ {
+  "id": 4494,
+  "origin": "catalog",
+  "text": "The OpenJDK 21 development kit from your distribution: compiler, tools and runtime for Java development."
+ },
+ {
+  "id": 4495,
+  "origin": "catalog",
+  "text": "After installing, run \"rustup default stable\" once to download the compiler."
+ },
+ {
+  "id": 4496,
+  "origin": "catalog",
+  "text": "Fedora's ffmpeg-free leaves out some patented codecs; the full version comes from RPM Fusion (Linux tune-up → Multimedia codecs). On openSUSE, FFmpeg with all codecs comes from the Packman repository."
+ },
+ {
+  "id": 4497,
+  "origin": "catalog",
+  "text": "The OpenJDK 21 runtime from your distribution, for running Java programs such as some tools and Minecraft mod installers."
+ },
+ {
+  "id": 4498,
+  "origin": "catalog",
+  "text": "Open-source PlayStation 2 emulator with upscaling, widescreen patches and save states."
+ },
+ {
+  "id": 4499,
+  "origin": "catalog",
+  "text": "Open-source PlayStation 3 emulator. Linux is one of its best-supported platforms."
+ },
+ {
+  "id": 4500,
+  "origin": "catalog",
+  "text": "Hundreds of classic adventures on a modern PC."
+ },
+ {
+  "id": 4501,
+  "origin": "catalog",
+  "text": "Open-source Wii U emulator with a native Linux version."
+ },
+ {
+  "id": 4502,
+  "origin": "catalog",
+  "text": "Fast, accuracy-focused PlayStation emulator with upscaling and texture filtering."
+ },
+ {
+  "id": 4503,
+  "origin": "catalog",
+  "text": "Excellent PS1 compatibility and enhancements."
+ },
+ {
+  "id": 4504,
+  "origin": "catalog",
+  "text": "Free, open-source Nintendo 3DS emulator, continuing community development from Citra and Lime3DS."
+ },
+ {
+  "id": 4505,
+  "origin": "catalog",
+  "text": "Current community-maintained project."
+ },
+ {
+  "id": 4506,
+  "origin": "catalog",
+  "text": "Open-source Nintendo DS emulator with local wireless and DSi support."
+ },
+ {
+  "id": 4507,
+  "origin": "catalog",
+  "text": "Lightweight and accurate DS emulation."
+ },
+ {
+  "id": 4508,
+  "origin": "catalog",
+  "text": "Community-maintained, open-source Nintendo Switch 1 emulator."
+ },
+ {
+  "id": 4509,
+  "origin": "catalog",
+  "text": "Adds Nintendo Switch 1 to the console coverage."
+ },
+ {
+  "id": 4510,
+  "origin": "catalog",
+  "text": "Experimental and rapidly evolving. Use only your own legally obtained game dumps and console keys."
+ },
+ {
+  "id": 4511,
+  "origin": "catalog",
+  "text": "Download the AppImage from es-de.org. Frontend only: install the emulators you want separately."
+ },
+ {
+  "id": 4512,
+  "origin": "catalog",
+  "text": "Free, open-source emulator for the original Microsoft Xbox."
+ },
+ {
+  "id": 4513,
+  "origin": "catalog",
+  "text": "Covers the original Xbox generation with good compatibility."
+ },
+ {
+  "id": 4514,
+  "origin": "catalog",
+  "text": "Experimental, open-source PlayStation Vita emulator with a Linux AppImage."
+ },
+ {
+  "id": 4515,
+  "origin": "catalog",
+  "text": "Chromium browser with Microsoft account sync, vertical tabs, collections and a built-in sidebar."
+ },
+ {
+  "id": 4516,
+  "origin": "catalog",
+  "text": "Handy if you use Microsoft 365 and sync with Edge elsewhere."
+ },
+ {
+  "id": 4517,
+  "origin": "catalog",
+  "text": "The 7-Zip archiver as the 7z command. Your file manager already opens most archives; pair it with PeaZip or Ark for a window."
+ },
+ {
+  "id": 4518,
+  "origin": "catalog",
+  "text": "Most distributions already include Firefox. Ubuntu ships it as a Snap; the Flatpak is an alternative if you prefer one format."
+ },
+ {
+  "id": 4519,
+  "origin": "catalog",
+  "text": "Most distributions already include LibreOffice; the Flatpak gets new versions sooner."
+ },
+ {
+  "id": 4520,
+  "origin": "catalog",
+  "text": "Valve's game store and launcher. With Proton, most Windows games in your library run on Linux too."
+ },
+ {
+  "id": 4521,
+  "origin": "catalog",
+  "text": "Steam's Proton runs most Windows games. Turn it on in Steam → Settings → Compatibility. Many distributions also offer a native steam package."
+ },
+ {
+  "id": 4522,
+  "origin": "catalog",
+  "text": "Community Flatpak of the official launcher. The game must be bought with a Microsoft account."
+ },
+ {
+  "id": 4523,
+  "origin": "catalog",
+  "text": "Open-source launcher for Epic Games, GOG and Amazon Prime Gaming libraries, with Wine/Proton built in. The usual way to play those stores on Linux."
+ },
+ {
+  "id": 4524,
+  "origin": "catalog",
+  "text": "Controlling some devices needs udev rules; follow OpenRGB's Linux setup notes if devices are missing."
+ },
+ {
+  "id": 4525,
+  "origin": "catalog",
+  "text": "Distribution packages can lag behind; sites change often, so keep it updated. Pair it with FFmpeg, or use Parabolic for a window."
+ },
+ {
+  "id": 4526,
+  "origin": "catalog",
+  "text": "Downloads, verifies and updates the official Tor Browser, then starts it. Browses through the Tor network to hide your location and resist tracking."
+ },
+ {
+  "id": 4527,
+  "origin": "catalog",
+  "text": "Download the .deb/.rpm for your distribution from veracrypt.fr. Encrypted containers are only as safe as your password; keep backups."
+ },
+ {
+  "id": 4528,
+  "origin": "catalog",
+  "text": "The wg and wg-quick tools for WireGuard VPN tunnels. NetworkManager can also import WireGuard configs directly in your network settings."
+ },
+ {
+  "id": 4529,
+  "origin": "catalog",
+  "text": "Install from Mullvad's own repository (.deb/.rpm instructions on its site). A paid Mullvad account number is required."
+ },
+ {
+  "id": 4530,
+  "origin": "catalog",
+  "text": "Open-source tool for building scripts that harden privacy settings, with every change explained. Has Linux scripts too."
+ },
+ {
+  "id": 4531,
+  "origin": "catalog",
+  "text": "Choose Linux on privacy.sexy to generate scripts for your system. Read each script before running it."
+ },
+ {
+  "id": 4532,
+  "origin": "catalog",
+  "text": "Download the .deb/.rpm for your distribution, or follow Plex's repository instructions. Requires a Plex account to set up."
+ },
+ {
+  "id": 4533,
+  "origin": "catalog",
+  "text": "Install from Jellyfin's repository with its one-line script, or with Docker. The server starts as a system service."
+ },
+ {
+  "id": 4534,
+  "origin": "catalog",
+  "text": "To capture without root, add yourself to the wireshark group (sudo usermod -aG wireshark $USER) and sign out and in."
+ },
+ {
+  "id": 4535,
+  "origin": "catalog",
+  "text": "Start it for your account with \"systemctl --user enable --now syncthing\", then open http://127.0.0.1:8384. SyncThingy adds a tray icon."
+ },
+ {
+  "id": 4536,
+  "origin": "catalog",
+  "text": "Free, open-source cleaner that frees disk space by clearing caches, logs, thumbnails and temporary files of hundreds of apps."
+ },
+ {
+  "id": 4537,
+  "origin": "catalog",
+  "text": "Open-source (GPL) alternative to CCleaner with per-app cleaners."
+ },
+ {
+  "id": 4538,
+  "origin": "catalog",
+  "text": "Linux tune-up → Clean up covers the safe locations. In BleachBit, avoid the \"Free disk space\" and deep-scan options unless you know what they do."
+ },
+ {
+  "id": 4539,
+  "origin": "catalog",
+  "text": "On GNOME, the GSConnect extension provides the same features with better desktop integration."
+ },
+ {
+  "id": 4540,
+  "origin": "catalog",
+  "text": "On Wayland, screenshots go through the desktop's screenshot portal, so you may be asked for permission. GNOME and KDE also have good built-in screenshot tools."
+ },
+ {
+  "id": 4541,
+  "origin": "catalog",
+  "text": "The base of PC VR on Steam; installation and updates are handled through Steam."
+ },
+ {
+  "id": 4542,
+  "origin": "catalog",
+  "text": "Install SteamVR from Steam. Linux support is experimental; for standalone headsets such as Quest, ALVR or WiVRn usually work better."
+ },
+ {
+  "id": 4543,
+  "origin": "catalog",
+  "text": "Open-source PC-to-headset VR streaming over Wi-Fi for Quest, Pico and other standalone headsets."
+ },
+ {
+  "id": 4544,
+  "origin": "catalog",
+  "text": "Download the AppImage launcher from ALVR's releases. Needs a capable GPU and a fast 5 GHz Wi-Fi network or a USB cable."
+ },
+ {
+  "id": 4545,
+  "origin": "catalog",
+  "text": "GNOME's modern document viewer for PDF and comic books, with annotations, search and smooth zooming."
+ },
+ {
+  "id": 4546,
+  "origin": "catalog",
+  "text": "Fast, clean and touch friendly."
+ },
+ {
+  "id": 4547,
+  "origin": "catalog",
+  "text": "gnome"
+ },
+ {
+  "id": 4548,
+  "origin": "catalog",
+  "text": "E-book reader"
+ },
+ {
+  "id": 4549,
+  "origin": "catalog",
+  "text": "Beautiful e-book reader for EPUB, MOBI, AZW3 and FB2, with themes, dictionary lookup and reading progress."
+ },
+ {
+  "id": 4550,
+  "origin": "catalog",
+  "text": "The nicest way to read e-books on Linux."
+ },
+ {
+  "id": 4551,
+  "origin": "catalog",
+  "text": "Kindle books bought on Amazon are DRM-protected and cannot be opened; Kindle has no Linux app, but the Kindle Cloud Reader works in the browser."
+ },
+ {
+  "id": 4552,
+  "origin": "catalog",
+  "text": "Unofficial desktop app for WhatsApp Web with notifications, tray icon and multiple accounts."
+ },
+ {
+  "id": 4553,
+  "origin": "catalog",
+  "text": "Feels like a native WhatsApp app on Linux."
+ },
+ {
+  "id": 4554,
+  "origin": "catalog",
+  "text": "WhatsApp has no official Linux app; ZapZap wraps WhatsApp Web. Link it with your phone like WhatsApp Web."
+ },
+ {
+  "id": 4555,
+  "origin": "catalog",
+  "text": "whatsapp"
+ },
+ {
+  "id": 4556,
+  "origin": "catalog",
+  "text": "Email, calendar, contacts and tasks with Microsoft Exchange (EWS), Microsoft 365, Google and IMAP support."
+ },
+ {
+  "id": 4557,
+  "origin": "catalog",
+  "text": "The most complete Outlook-style app on Linux."
+ },
+ {
+  "id": 4558,
+  "origin": "catalog",
+  "text": "exchange"
+ },
+ {
+  "id": 4559,
+  "origin": "catalog",
+  "text": "Simple image editor modelled on Paint.NET: layers, effects, adjustments and unlimited undo."
+ },
+ {
+  "id": 4560,
+  "origin": "catalog",
+  "text": "The closest thing to Paint.NET on Linux."
+ },
+ {
+  "id": 4561,
+  "origin": "catalog",
+  "text": "paint"
+ },
+ {
+  "id": 4562,
+  "origin": "catalog",
+  "text": "Screen recorder"
+ },
+ {
+  "id": 4563,
+  "origin": "catalog",
+  "text": "Elegant screen recorder that saves to GIF, MP4, WebM or Matroska, with Wayland support."
+ },
+ {
+  "id": 4564,
+  "origin": "catalog",
+  "text": "Record a quick GIF or clip in two clicks."
+ },
+ {
+  "id": 4565,
+  "origin": "catalog",
+  "text": "screen recorder"
+ },
+ {
+  "id": 4566,
+  "origin": "catalog",
+  "text": "wayland"
+ },
+ {
+  "id": 4567,
+  "origin": "catalog",
+  "text": "Powerful text editor with tabs, split views, syntax highlighting for hundreds of languages, LSP support and a built-in terminal."
+ },
+ {
+  "id": 4568,
+  "origin": "catalog",
+  "text": "A Notepad++-style editor that grows into a light IDE."
+ },
+ {
+  "id": 4569,
+  "origin": "catalog",
+  "text": "text editor"
+ },
+ {
+  "id": 4570,
+  "origin": "catalog",
+  "text": "kde"
+ },
+ {
+  "id": 4571,
+  "origin": "catalog",
+  "text": "Run any other Linux distribution inside your terminal, tightly integrated with your home folder, apps and hardware. Uses Podman or Docker."
+ },
+ {
+  "id": 4572,
+  "origin": "catalog",
+  "text": "Use Arch, Fedora or Ubuntu packages on any distro."
+ },
+ {
+  "id": 4573,
+  "origin": "catalog",
+  "text": "Needs Podman (recommended) or Docker installed."
+ },
+ {
+  "id": 4574,
+  "origin": "catalog",
+  "text": "distros"
+ },
+ {
+  "id": 4575,
+  "origin": "catalog",
+  "text": "Fast GPU-accelerated terminal with tabs, splits, ligatures and image display."
+ },
+ {
+  "id": 4576,
+  "origin": "catalog",
+  "text": "Modern terminal with great performance."
+ },
+ {
+  "id": 4577,
+  "origin": "catalog",
+  "text": "Friendly SQL editor and database manager for PostgreSQL, MySQL, SQLite, SQL Server and more."
+ },
+ {
+  "id": 4578,
+  "origin": "catalog",
+  "text": "A simpler HeidiSQL-style client for daily work."
+ },
+ {
+  "id": 4579,
+  "origin": "catalog",
+  "text": "The Community edition is free; some features are in the paid edition."
+ },
+ {
+  "id": 4580,
+  "origin": "catalog",
+  "text": "Local AI"
+ },
+ {
+  "id": 4581,
+  "origin": "catalog",
+  "text": "Chat with local AI models through Ollama in a clean desktop app. It can manage Ollama for you."
+ },
+ {
+  "id": 4582,
+  "origin": "catalog",
+  "text": "The easiest way to try local AI on Linux."
+ },
+ {
+  "id": 4583,
+  "origin": "catalog",
+  "text": "ollama"
+ },
+ {
+  "id": 4584,
+  "origin": "catalog",
+  "text": "Windows app runner"
+ },
+ {
+  "id": 4585,
+  "origin": "catalog",
+  "text": "Run Windows programs on Linux in separate, easy-to-manage Wine environments (\"bottles\") with presets for apps and games."
+ },
+ {
+  "id": 4586,
+  "origin": "catalog",
+  "text": "The friendliest way to run a Windows program you still need."
+ },
+ {
+  "id": 4587,
+  "origin": "catalog",
+  "text": "Not every Windows program works. Check before relying on one for work."
+ },
+ {
+  "id": 4588,
+  "origin": "catalog",
+  "text": "wine"
+ },
+ {
+  "id": 4589,
+  "origin": "catalog",
+  "text": "windows apps"
+ },
+ {
+  "id": 4590,
+  "origin": "catalog",
+  "text": "compatibility"
+ },
+ {
+  "id": 4591,
+  "origin": "catalog",
+  "text": "Compatibility layer"
+ },
+ {
+  "id": 4592,
+  "origin": "catalog",
+  "text": "The compatibility layer that lets Linux run many Windows programs directly. Bottles, Lutris and Steam's Proton are built on it."
+ },
+ {
+  "id": 4593,
+  "origin": "catalog",
+  "text": "Double-click a Windows .exe and often it just runs."
+ },
+ {
+  "id": 4594,
+  "origin": "catalog",
+  "text": "On Debian/Ubuntu you may also want wine32 (sudo dpkg --add-architecture i386 first). Run only programs you trust."
+ },
+ {
+  "id": 4595,
+  "origin": "catalog",
+  "text": "Archiver"
+ },
+ {
+  "id": 4596,
+  "origin": "catalog",
+  "text": "Archive manager for ZIP, 7z, TAR and many more formats; extracts RAR too. Integrates with any file manager."
+ },
+ {
+  "id": 4597,
+  "origin": "catalog",
+  "text": "A WinRAR-style window for archives."
+ },
+ {
+  "id": 4598,
+  "origin": "catalog",
+  "text": "Open-source Notion alternative: documents, databases, boards and AI features, with local-first storage."
+ },
+ {
+  "id": 4599,
+  "origin": "catalog",
+  "text": "Notion-style workspace that runs natively on Linux."
+ },
+ {
+  "id": 4600,
+  "origin": "catalog",
+  "text": "Notion itself has no Linux app but works in the browser."
+ },
+ {
+  "id": 4601,
+  "origin": "catalog",
+  "text": "notion"
+ },
+ {
+  "id": 4602,
+  "origin": "catalog",
+  "text": "workspace"
+ },
+ {
+  "id": 4603,
+  "origin": "catalog",
+  "text": "kanban"
+ },
+ {
+  "id": 4604,
+  "origin": "catalog",
+  "text": "Game manager with community install scripts for Battle.net, EA app, Ubisoft Connect, emulators and much more, using Wine/Proton."
+ },
+ {
+  "id": 4605,
+  "origin": "catalog",
+  "text": "One place for every launcher that has no Linux version."
+ },
+ {
+  "id": 4606,
+  "origin": "catalog",
+  "text": "Some anti-cheat games do not run on Linux at all; check areweanticheatyet.com."
+ },
+ {
+  "id": 4607,
+  "origin": "catalog",
+  "text": "battle.net"
+ },
+ {
+  "id": 4608,
+  "origin": "catalog",
+  "text": "Compatibility tools"
+ },
+ {
+  "id": 4609,
+  "origin": "catalog",
+  "text": "Install and update Proton-GE, Wine-GE and other compatibility tools for Steam, Lutris and Heroic."
+ },
+ {
+  "id": 4610,
+  "origin": "catalog",
+  "text": "One click to get Proton-GE when a game needs it."
+ },
+ {
+  "id": 4611,
+  "origin": "catalog",
+  "text": "proton"
+ },
+ {
+  "id": 4612,
+  "origin": "catalog",
+  "text": "proton-ge"
+ },
+ {
+  "id": 4613,
+  "origin": "catalog",
+  "text": "Game fixes"
+ },
+ {
+  "id": 4614,
+  "origin": "catalog",
+  "text": "Run Winetricks for Steam games running under Proton to install missing runtimes and fixes."
+ },
+ {
+  "id": 4615,
+  "origin": "catalog",
+  "text": "Fixes for games that need extra Windows components."
+ },
+ {
+  "id": 4616,
+  "origin": "catalog",
+  "text": "winetricks"
+ },
+ {
+  "id": 4617,
+  "origin": "catalog",
+  "text": "Performance overlay"
+ },
+ {
+  "id": 4618,
+  "origin": "catalog",
+  "text": "In-game overlay for FPS, frame times, CPU/GPU load and temperatures, with logging for benchmarks. Add \"mangohud %command%\" to a Steam game's launch options."
+ },
+ {
+  "id": 4619,
+  "origin": "catalog",
+  "text": "The Linux answer to RivaTuner's overlay."
+ },
+ {
+  "id": 4620,
+  "origin": "catalog",
+  "text": "Flatpak Steam needs the MangoHud Flatpak extension instead (org.freedesktop.Platform.VulkanLayer.MangoHud)."
+ },
+ {
+  "id": 4621,
+  "origin": "catalog",
+  "text": "Temporarily switches your PC to performance settings while a game runs. Add \"gamemoderun %command%\" to a Steam game's launch options."
+ },
+ {
+  "id": 4622,
+  "origin": "catalog",
+  "text": "Small, automatic speed boost for games."
+ },
+ {
+  "id": 4623,
+  "origin": "catalog",
+  "text": "cpu governor"
+ },
+ {
+  "id": 4624,
+  "origin": "catalog",
+  "text": "GPU control"
+ },
+ {
+  "id": 4625,
+  "origin": "catalog",
+  "text": "Monitor and tune AMD, NVIDIA and Intel GPUs: clocks, power limits, voltages and fan curves."
+ },
+ {
+  "id": 4626,
+  "origin": "catalog",
+  "text": "An MSI Afterburner-style tool for Linux."
+ },
+ {
+  "id": 4627,
+  "origin": "catalog",
+  "text": "Needs its system service: after installing, follow LACT's setup note to enable lactd. Overclocking can cause instability."
+ },
+ {
+  "id": 4628,
+  "origin": "catalog",
+  "text": "overclock"
+ },
+ {
+  "id": 4629,
+  "origin": "catalog",
+  "text": "fan curve"
+ },
+ {
+  "id": 4630,
+  "origin": "catalog",
+  "text": "Fan control"
+ },
+ {
+  "id": 4631,
+  "origin": "catalog",
+  "text": "Monitor and control fans, pumps and lighting with custom curves based on any temperature sensor."
+ },
+ {
+  "id": 4632,
+  "origin": "catalog",
+  "text": "Fan Control-style curves for Linux."
+ },
+ {
+  "id": 4633,
+  "origin": "catalog",
+  "text": "Install from CoolerControl's repository for your distribution (instructions on its site)."
+ },
+ {
+  "id": 4634,
+  "origin": "catalog",
+  "text": "pump"
+ },
+ {
+  "id": 4635,
+  "origin": "catalog",
+  "text": "curves"
+ },
+ {
+  "id": 4636,
+  "origin": "catalog",
+  "text": "General-purpose mod manager for Linux with Nexus Mods and LOOT integration, built for Bethesda games and more."
+ },
+ {
+  "id": 4637,
+  "origin": "catalog",
+  "text": "A Mod Organizer-style manager that runs natively."
+ },
+ {
+  "id": 4638,
+  "origin": "catalog",
+  "text": "nexus"
+ },
+ {
+  "id": 4639,
+  "origin": "catalog",
+  "text": "loot"
+ },
+ {
+  "id": 4640,
+  "origin": "catalog",
+  "text": "Post-processing"
+ },
+ {
+  "id": 4641,
+  "origin": "catalog",
+  "text": "Vulkan post-processing layer that adds sharpening (CAS), SMAA and ReShade shaders to games."
+ },
+ {
+  "id": 4642,
+  "origin": "catalog",
+  "text": "ReShade-style effects for Linux games."
+ },
+ {
+  "id": 4643,
+  "origin": "catalog",
+  "text": "Configure it in ~/.config/vkBasalt/vkBasalt.conf and launch games with ENABLE_VKBASALT=1."
+ },
+ {
+  "id": 4644,
+  "origin": "catalog",
+  "text": "reshade"
+ },
+ {
+  "id": 4645,
+  "origin": "catalog",
+  "text": "sharpening"
+ },
+ {
+  "id": 4646,
+  "origin": "catalog",
+  "text": "filters"
+ },
+ {
+  "id": 4647,
+  "origin": "catalog",
+  "text": "Save backups"
+ },
+ {
+  "id": 4648,
+  "origin": "catalog",
+  "text": "Back up and restore PC game saves, including Proton and Wine prefixes, using a database of thousands of games."
+ },
+ {
+  "id": 4649,
+  "origin": "catalog",
+  "text": "Never lose a save when reinstalling."
+ },
+ {
+  "id": 4650,
+  "origin": "catalog",
+  "text": "saves"
+ },
+ {
+  "id": 4651,
+  "origin": "catalog",
+  "text": "Simple GTK front end for mpv: plays nearly every format with mpv's quality."
+ },
+ {
+  "id": 4652,
+  "origin": "catalog",
+  "text": "mpv power with a friendly window."
+ },
+ {
+  "id": 4653,
+  "origin": "catalog",
+  "text": "Video player built on mpv with playlists, YouTube playback through yt-dlp and many shortcuts."
+ },
+ {
+  "id": 4654,
+  "origin": "catalog",
+  "text": "MPC-HC-style controls on top of mpv."
+ },
+ {
+  "id": 4655,
+  "origin": "catalog",
+  "text": "Image viewer and browser with basic editing, batch renaming and conversion, and RAW support."
+ },
+ {
+  "id": 4656,
+  "origin": "catalog",
+  "text": "An IrfanView-style all-rounder."
+ },
+ {
+  "id": 4657,
+  "origin": "catalog",
+  "text": "organizer"
+ },
+ {
+  "id": 4658,
+  "origin": "catalog",
+  "text": "GNOME's fast, sandboxed image viewer with touchpad gestures and smooth zoom."
+ },
+ {
+  "id": 4659,
+  "origin": "catalog",
+  "text": "Opens photos instantly."
+ },
+ {
+  "id": 4660,
+  "origin": "catalog",
+  "text": "Customizable music player inspired by foobar2000, with layout editing, scripting and a fast library."
+ },
+ {
+  "id": 4661,
+  "origin": "catalog",
+  "text": "The closest thing to foobar2000 on Linux."
+ },
+ {
+  "id": 4662,
+  "origin": "catalog",
+  "text": "foobar2000"
+ },
+ {
+  "id": 4663,
+  "origin": "catalog",
+  "text": "Advanced subtitle editor for timing, typesetting and styling ASS/SSA subtitles against video and audio."
+ },
+ {
+  "id": 4664,
+  "origin": "catalog",
+  "text": "The standard tool for subtitle work."
+ },
+ {
+  "id": 4665,
+  "origin": "catalog",
+  "text": "ass"
+ },
+ {
+  "id": 4666,
+  "origin": "catalog",
+  "text": "timing"
+ },
+ {
+  "id": 4667,
+  "origin": "catalog",
+  "text": "Audio effects"
+ },
+ {
+  "id": 4668,
+  "origin": "catalog",
+  "text": "System-wide equalizer, compressor, bass enhancer and AI noise suppression for speakers and microphones (PipeWire)."
+ },
+ {
+  "id": 4669,
+  "origin": "catalog",
+  "text": "Replaces Equalizer APO, Peace and NVIDIA Broadcast's noise removal."
+ },
+ {
+  "id": 4670,
+  "origin": "catalog",
+  "text": "noise suppression"
+ },
+ {
+  "id": 4671,
+  "origin": "catalog",
+  "text": "pipewire"
+ },
+ {
+  "id": 4672,
+  "origin": "catalog",
+  "text": "Audio routing"
+ },
+ {
+  "id": 4673,
+  "origin": "catalog",
+  "text": "Visual patchbay for PipeWire: connect any app's audio to any device or app, and save the layout."
+ },
+ {
+  "id": 4674,
+  "origin": "catalog",
+  "text": "Voicemeeter-style routing for streamers."
+ },
+ {
+  "id": 4675,
+  "origin": "catalog",
+  "text": "routing"
+ },
+ {
+  "id": 4676,
+  "origin": "catalog",
+  "text": "patchbay"
+ },
+ {
+  "id": 4677,
+  "origin": "catalog",
+  "text": "Per-app volume and output device control, microphone levels and device profiles. Works with PipeWire."
+ },
+ {
+  "id": 4678,
+  "origin": "catalog",
+  "text": "Move any app to another speaker or headset."
+ },
+ {
+  "id": 4679,
+  "origin": "catalog",
+  "text": "devices"
+ },
+ {
+  "id": 4680,
+  "origin": "catalog",
+  "text": "Small, elegant music player: drop in songs or folders and play."
+ },
+ {
+  "id": 4681,
+  "origin": "catalog",
+  "text": "No library to manage; just music."
+ },
+ {
+  "id": 4682,
+  "origin": "catalog",
+  "text": "Tag editor"
+ },
+ {
+  "id": 4683,
+  "origin": "catalog",
+  "text": "Audio tag editor for MP3, FLAC, Ogg, MP4 and more, with batch editing and online lookups."
+ },
+ {
+  "id": 4684,
+  "origin": "catalog",
+  "text": "Mp3tag-style batch tagging."
+ },
+ {
+  "id": 4685,
+  "origin": "catalog",
+  "text": "tags"
+ },
+ {
+  "id": 4686,
+  "origin": "catalog",
+  "text": "mp3"
+ },
+ {
+  "id": 4687,
+  "origin": "catalog",
+  "text": "Unofficial TIDAL client for Linux with playback, playlists and lyrics."
+ },
+ {
+  "id": 4688,
+  "origin": "catalog",
+  "text": "TIDAL in a native window."
+ },
+ {
+  "id": 4689,
+  "origin": "catalog",
+  "text": "TIDAL has no official Linux app; this uses your TIDAL subscription."
+ },
+ {
+  "id": 4690,
+  "origin": "catalog",
+  "text": "tidal"
+ },
+ {
+  "id": 4691,
+  "origin": "catalog",
+  "text": "CD ripper & converter"
+ },
+ {
+  "id": 4692,
+  "origin": "catalog",
+  "text": "Audio converter and CD ripper with AccurateRip-style verification, FLAC, MP3, Opus and more."
+ },
+ {
+  "id": 4693,
+  "origin": "catalog",
+  "text": "Rip CDs and convert audio in one tool."
+ },
+ {
+  "id": 4694,
+  "origin": "catalog",
+  "text": "cd ripping"
+ },
+ {
+  "id": 4695,
+  "origin": "catalog",
+  "text": "converter"
+ },
+ {
+  "id": 4696,
+  "origin": "catalog",
+  "text": "Video downloader"
+ },
+ {
+  "id": 4697,
+  "origin": "catalog",
+  "text": "Friendly window for yt-dlp: download video and audio from supported sites in the format you choose."
+ },
+ {
+  "id": 4698,
+  "origin": "catalog",
+  "text": "yt-dlp without the terminal."
+ },
+ {
+  "id": 4699,
+  "origin": "catalog",
+  "text": "Download only what you have the right to keep."
+ },
+ {
+  "id": 4700,
+  "origin": "catalog",
+  "text": "yt-dlp"
+ },
+ {
+  "id": 4701,
+  "origin": "catalog",
+  "text": "download"
+ },
+ {
+  "id": 4702,
+  "origin": "catalog",
+  "text": "Torrent client"
+ },
+ {
+  "id": 4703,
+  "origin": "catalog",
+  "text": "Simple BitTorrent client for GNOME, built on Transmission."
+ },
+ {
+  "id": 4704,
+  "origin": "catalog",
+  "text": "A clean, minimal torrent app."
+ },
+ {
+  "id": 4705,
+  "origin": "catalog",
+  "text": "transmission"
+ },
+ {
+  "id": 4706,
+  "origin": "catalog",
+  "text": "Virus scanner"
+ },
+ {
+  "id": 4707,
+  "origin": "catalog",
+  "text": "Graphical virus scanner using the ClamAV engine, for checking downloads, USB drives and files shared with Windows PCs."
+ },
+ {
+  "id": 4708,
+  "origin": "catalog",
+  "text": "On-demand second opinion for files."
+ },
+ {
+  "id": 4709,
+  "origin": "catalog",
+  "text": "Linux desktops rarely need real-time antivirus; keep your system updated and install software from trusted sources."
+ },
+ {
+  "id": 4710,
+  "origin": "catalog",
+  "text": "clamav"
+ },
+ {
+  "id": 4711,
+  "origin": "catalog",
+  "text": "Certificate manager and front end for GnuPG: encrypt, sign and verify files and manage OpenPGP keys."
+ },
+ {
+  "id": 4712,
+  "origin": "catalog",
+  "text": "The Gpg4win experience on Linux."
+ },
+ {
+  "id": 4713,
+  "origin": "catalog",
+  "text": "gpg"
+ },
+ {
+  "id": 4714,
+  "origin": "catalog",
+  "text": "Sandbox programs with ready-made profiles that restrict files, network and system access. Run \"firejail firefox\"."
+ },
+ {
+  "id": 4715,
+  "origin": "catalog",
+  "text": "Sandboxie-style isolation for apps."
+ },
+ {
+  "id": 4716,
+  "origin": "catalog",
+  "text": "Flatpak apps are already sandboxed; Firejail is for apps installed from your distribution."
+ },
+ {
+  "id": 4717,
+  "origin": "catalog",
+  "text": "Permissions"
+ },
+ {
+  "id": 4718,
+  "origin": "catalog",
+  "text": "Review and change the permissions of every Flatpak app: files, devices, network and more."
+ },
+ {
+  "id": 4719,
+  "origin": "catalog",
+  "text": "See exactly what each Flatpak can reach."
+ },
+ {
+  "id": 4720,
+  "origin": "catalog",
+  "text": "flatpak"
+ },
+ {
+  "id": 4721,
+  "origin": "catalog",
+  "text": "permissions"
+ },
+ {
+  "id": 4722,
+  "origin": "catalog",
+  "text": "Application firewall"
+ },
+ {
+  "id": 4723,
+  "origin": "catalog",
+  "text": "Application firewall that asks before each program connects to the internet, like Little Snitch."
+ },
+ {
+  "id": 4724,
+  "origin": "catalog",
+  "text": "Know and control which app talks to whom."
+ },
+ {
+  "id": 4725,
+  "origin": "catalog",
+  "text": "Enable its service after installing (sudo systemctl enable --now opensnitch). New apps are blocked until you allow them."
+ },
+ {
+  "id": 4726,
+  "origin": "catalog",
+  "text": "connections"
+ },
+ {
+  "id": 4727,
+  "origin": "catalog",
+  "text": "Simple window for UFW, the uncomplicated firewall: turn it on and allow or block apps and ports."
+ },
+ {
+  "id": 4728,
+  "origin": "catalog",
+  "text": "Firewall control without the terminal."
+ },
+ {
+  "id": 4729,
+  "origin": "catalog",
+  "text": "Fedora and openSUSE use firewalld instead; use their \"Firewall\" settings app."
+ },
+ {
+  "id": 4730,
+  "origin": "catalog",
+  "text": "ufw"
+ },
+ {
+  "id": 4731,
+  "origin": "catalog",
+  "text": "Scanner"
+ },
+ {
+  "id": 4732,
+  "origin": "catalog",
+  "text": "Scan documents and photos from almost any scanner straight to PDF or images. Most scanners work without installing drivers."
+ },
+ {
+  "id": 4733,
+  "origin": "catalog",
+  "text": "Plug in and scan."
+ },
+ {
+  "id": 4734,
+  "origin": "catalog",
+  "text": "USB writer"
+ },
+ {
+  "id": 4735,
+  "origin": "catalog",
+  "text": "Create bootable USB drives from ISO images in a few clicks, and download popular distributions."
+ },
+ {
+  "id": 4736,
+  "origin": "catalog",
+  "text": "The simple Rufus replacement."
+ },
+ {
+  "id": 4737,
+  "origin": "catalog",
+  "text": "Writing an image erases everything on the USB drive."
+ },
+ {
+  "id": 4738,
+  "origin": "catalog",
+  "text": "Writes any ISO to a USB stick and can download Fedora editions directly."
+ },
+ {
+  "id": 4739,
+  "origin": "catalog",
+  "text": "Reliable USB creator from Fedora."
+ },
+ {
+  "id": 4740,
+  "origin": "catalog",
+  "text": "Instant file search across your drives with an index, inspired by Everything."
+ },
+ {
+  "id": 4741,
+  "origin": "catalog",
+  "text": "Find any file the moment you type."
+ },
+ {
+  "id": 4742,
+  "origin": "catalog",
+  "text": "everything"
+ },
+ {
+  "id": 4743,
+  "origin": "catalog",
+  "text": "Reads SMART health data from SSDs and hard drives and runs self-tests."
+ },
+ {
+  "id": 4744,
+  "origin": "catalog",
+  "text": "CrystalDiskInfo-style drive health."
+ },
+ {
+  "id": 4745,
+  "origin": "catalog",
+  "text": "drive health"
+ },
+ {
+  "id": 4746,
+  "origin": "catalog",
+  "text": "FTP, FTPS and SFTP client with a two-pane view for uploading and syncing files with servers."
+ },
+ {
+  "id": 4747,
+  "origin": "catalog",
+  "text": "The WinSCP/FileZilla workflow on Linux."
+ },
+ {
+  "id": 4748,
+  "origin": "catalog",
+  "text": "Install it from your distribution; avoid bundled installers from third-party sites."
+ },
+ {
+  "id": 4749,
+  "origin": "catalog",
+  "text": "transfer"
+ },
+ {
+  "id": 4750,
+  "origin": "catalog",
+  "text": "System monitor"
+ },
+ {
+  "id": 4751,
+  "origin": "catalog",
+  "text": "Task Manager-style monitor for CPU, memory, disks, network, GPU and processes."
+ },
+ {
+  "id": 4752,
+  "origin": "catalog",
+  "text": "Feels like Windows Task Manager."
+ },
+ {
+  "id": 4753,
+  "origin": "catalog",
+  "text": "Monitor CPU, GPU, memory, drives, network and temperatures, and manage processes."
+ },
+ {
+  "id": 4754,
+  "origin": "catalog",
+  "text": "Clean HWMonitor-style overview."
+ },
+ {
+  "id": 4755,
+  "origin": "catalog",
+  "text": "Hardware info"
+ },
+ {
+  "id": 4756,
+  "origin": "catalog",
+  "text": "Detailed CPU, motherboard, memory and GPU information, styled after CPU-Z."
+ },
+ {
+  "id": 4757,
+  "origin": "catalog",
+  "text": "CPU-Z and GPU-Z details in one app."
+ },
+ {
+  "id": 4758,
+  "origin": "catalog",
+  "text": "Disk speed benchmark with the same layout and tests as CrystalDiskMark."
+ },
+ {
+  "id": 4759,
+  "origin": "catalog",
+  "text": "Check whether a drive is as fast as promised."
+ },
+ {
+  "id": 4760,
+  "origin": "catalog",
+  "text": "speed"
+ },
+ {
+  "id": 4761,
+  "origin": "catalog",
+  "text": "Data recovery"
+ },
+ {
+  "id": 4762,
+  "origin": "catalog",
+  "text": "Recover deleted files (PhotoRec) and lost partitions (TestDisk) from drives and memory cards. Runs in the terminal."
+ },
+ {
+  "id": 4763,
+  "origin": "catalog",
+  "text": "Powerful, proven recovery tools."
+ },
+ {
+  "id": 4764,
+  "origin": "catalog",
+  "text": "Recover to a different drive than the one you are recovering from."
+ },
+ {
+  "id": 4765,
+  "origin": "catalog",
+  "text": "partitions"
+ },
+ {
+  "id": 4766,
+  "origin": "catalog",
+  "text": "Disk usage"
+ },
+ {
+  "id": 4767,
+  "origin": "catalog",
+  "text": "Shows what takes up space on your drives as a ring chart and tree."
+ },
+ {
+  "id": 4768,
+  "origin": "catalog",
+  "text": "WinDirStat-style overview."
+ },
+ {
+  "id": 4769,
+  "origin": "catalog",
+  "text": "Disk usage browser with a treemap, cleanup actions and package statistics, by the original KDirStat author."
+ },
+ {
+  "id": 4770,
+  "origin": "catalog",
+  "text": "The WinDirStat/WizTree experience."
+ },
+ {
+  "id": 4771,
+  "origin": "catalog",
+  "text": "treemap"
+ },
+ {
+  "id": 4772,
+  "origin": "catalog",
+  "text": "PDF tool"
+ },
+ {
+  "id": 4773,
+  "origin": "catalog",
+  "text": "Merge, split, rotate, crop and rearrange PDF pages with drag and drop."
+ },
+ {
+  "id": 4774,
+  "origin": "catalog",
+  "text": "Everyday PDF page work in one window."
+ },
+ {
+  "id": 4775,
+  "origin": "catalog",
+  "text": "merge"
+ },
+ {
+  "id": 4776,
+  "origin": "catalog",
+  "text": "split"
+ },
+ {
+  "id": 4777,
+  "origin": "catalog",
+  "text": "Flatpak manager"
+ },
+ {
+  "id": 4778,
+  "origin": "catalog",
+  "text": "Manage installed Flatpaks: versions, user data, leftover data and remotes."
+ },
+ {
+  "id": 4779,
+  "origin": "catalog",
+  "text": "See and clean what every Flatpak stores."
+ },
+ {
+  "id": 4780,
+  "origin": "catalog",
+  "text": "manager"
+ },
+ {
+  "id": 4781,
+  "origin": "catalog",
+  "text": "Video wallpaper"
+ },
+ {
+  "id": 4782,
+  "origin": "catalog",
+  "text": "Use videos and web pages as your desktop wallpaper."
+ },
+ {
+  "id": 4783,
+  "origin": "catalog",
+  "text": "Lively-style animated wallpapers."
+ },
+ {
+  "id": 4784,
+  "origin": "catalog",
+  "text": "Works best on GNOME. Uses some CPU/GPU while visible."
+ },
+ {
+  "id": 4785,
+  "origin": "catalog",
+  "text": "live"
+ },
+ {
+  "id": 4786,
+  "origin": "catalog",
+  "text": "Clipboard manager with searchable history, tabs, images and scripting."
+ },
+ {
+  "id": 4787,
+  "origin": "catalog",
+  "text": "Never lose something you copied."
+ },
+ {
+  "id": 4788,
+  "origin": "catalog",
+  "text": "On Wayland some desktops limit clipboard access for background apps."
+ },
+ {
+  "id": 4789,
+  "origin": "catalog",
+  "text": "Key remapping"
+ },
+ {
+  "id": 4790,
+  "origin": "catalog",
+  "text": "Remap keys and mouse buttons per device, and create simple macros."
+ },
+ {
+  "id": 4791,
+  "origin": "catalog",
+  "text": "AutoHotkey-style remaps for any keyboard or mouse."
+ },
+ {
+  "id": 4792,
+  "origin": "catalog",
+  "text": "mouse"
+ },
+ {
+  "id": 4793,
+  "origin": "catalog",
+  "text": "macros"
+ },
+ {
+  "id": 4794,
+  "origin": "catalog",
+  "text": "Syncthing tray"
+ },
+ {
+  "id": 4795,
+  "origin": "catalog",
+  "text": "Runs Syncthing in the background with a tray icon, no setup needed."
+ },
+ {
+  "id": 4796,
+  "origin": "catalog",
+  "text": "Syncthing for people who don't want the terminal."
+ },
+ {
+  "id": 4797,
+  "origin": "catalog",
+  "text": "syncthing"
+ },
+ {
+  "id": 4798,
+  "origin": "catalog",
+  "text": "System snapshots"
+ },
+ {
+  "id": 4799,
+  "origin": "catalog",
+  "text": "System Restore for Linux: scheduled snapshots of the system (rsync or Btrfs) that you can roll back to after a bad update."
+ },
+ {
+  "id": 4800,
+  "origin": "catalog",
+  "text": "Undo a broken system in minutes."
+ },
+ {
+  "id": 4801,
+  "origin": "catalog",
+  "text": "Snapshots protect system files, not your personal files; back those up with Déjà Dup. openSUSE uses Snapper by default instead."
+ },
+ {
+  "id": 4802,
+  "origin": "catalog",
+  "text": "snapshots"
+ },
+ {
+  "id": 4803,
+  "origin": "catalog",
+  "text": "restore"
+ },
+ {
+  "id": 4804,
+  "origin": "catalog",
+  "text": "Backup"
+ },
+ {
+  "id": 4805,
+  "origin": "catalog",
+  "text": "Simple, encrypted, scheduled backups of your files to a drive, network share or cloud storage."
+ },
+ {
+  "id": 4806,
+  "origin": "catalog",
+  "text": "Set-and-forget personal backups."
+ },
+ {
+  "id": 4807,
+  "origin": "catalog",
+  "text": "Desktop settings"
+ },
+ {
+  "id": 4808,
+  "origin": "catalog",
+  "text": "Extra GNOME settings: fonts, window buttons, startup apps, themes and more."
+ },
+ {
+  "id": 4809,
+  "origin": "catalog",
+  "text": "Settings GNOME keeps hidden."
+ },
+ {
+  "id": 4810,
+  "origin": "catalog",
+  "text": "For the GNOME desktop only."
+ },
+ {
+  "id": 4811,
+  "origin": "catalog",
+  "text": "fonts"
+ },
+ {
+  "id": 4812,
+  "origin": "catalog",
+  "text": "GNOME extensions"
+ },
+ {
+  "id": 4813,
+  "origin": "catalog",
+  "text": "Browse, install and manage GNOME Shell extensions such as Dash to Dock, AppIndicator and Blur my Shell."
+ },
+ {
+  "id": 4814,
+  "origin": "catalog",
+  "text": "Customize GNOME like Windhawk customizes Windows."
+ },
+ {
+  "id": 4815,
+  "origin": "catalog",
+  "text": "For the GNOME desktop only. Extensions can break after GNOME updates."
+ },
+ {
+  "id": 4816,
+  "origin": "catalog",
+  "text": "dock"
+ },
+ {
+  "id": 4817,
+  "origin": "catalog",
+  "text": "Firmware updates"
+ },
+ {
+  "id": 4818,
+  "origin": "catalog",
+  "text": "Update BIOS/UEFI, SSD, dock and peripheral firmware from the Linux Vendor Firmware Service (fwupd)."
+ },
+ {
+  "id": 4819,
+  "origin": "catalog",
+  "text": "Vendor firmware updates without Windows."
+ },
+ {
+  "id": 4820,
+  "origin": "catalog",
+  "text": "Keep laptops plugged in during firmware updates. GNOME Software and KDE Discover can also install them."
+ },
+ {
+  "id": 4821,
+  "origin": "catalog",
+  "text": "firmware"
+ },
+ {
+  "id": 4822,
+  "origin": "catalog",
+  "text": "bios"
+ },
+ {
+  "id": 4823,
+  "origin": "catalog",
+  "text": "fwupd"
+ },
+ {
+  "id": 4824,
+  "origin": "catalog",
+  "text": "Graphics driver"
+ },
+ {
+  "id": 4825,
+  "origin": "catalog",
+  "text": "The proprietary NVIDIA driver, installed the way your distribution recommends: Ubuntu \"Additional Drivers\", Linux Mint Driver Manager, Fedora via RPM Fusion, Arch nvidia-open, openSUSE NVIDIA repository."
+ },
+ {
+  "id": 4826,
+  "origin": "catalog",
+  "text": "Best gaming performance on NVIDIA cards."
+ },
+ {
+  "id": 4827,
+  "origin": "catalog",
+  "text": "Follow your distribution's own guide; drivers from nvidia.com's .run installer can break after kernel updates. Pop!_OS and some others include it already."
+ },
+ {
+  "id": 4828,
+  "origin": "catalog",
+  "text": "driver"
+ },
+ {
+  "id": 4829,
+  "origin": "catalog",
+  "text": "Open-source Vulkan drivers for AMD and Intel graphics, needed by Proton, DXVK and many games. Usually installed already."
+ },
+ {
+  "id": 4830,
+  "origin": "catalog",
+  "text": "Makes sure games can use Vulkan."
+ },
+ {
+  "id": 4831,
+  "origin": "catalog",
+  "text": "NVIDIA users need the NVIDIA driver instead."
+ },
+ {
+  "id": 4832,
+  "origin": "catalog",
+  "text": "vulkan"
+ },
+ {
+  "id": 4833,
+  "origin": "catalog",
+  "text": "Android"
+ },
+ {
+  "id": 4834,
+  "origin": "catalog",
+  "text": "Runs a full Android system in a container on Linux, with near-native speed, for Android apps and games."
+ },
+ {
+  "id": 4835,
+  "origin": "catalog",
+  "text": "The Linux answer to BlueStacks."
+ },
+ {
+  "id": 4836,
+  "origin": "catalog",
+  "text": "Needs a Wayland session. On Ubuntu/Debian add Waydroid's repository first (instructions on waydro.id); on Arch use the AUR. Google Play is optional and needs extra setup."
+ },
+ {
+  "id": 4837,
+  "origin": "catalog",
+  "text": "apps"
+ },
+ {
+  "id": 4838,
+  "origin": "catalog",
+  "text": "container"
+ },
+ {
+  "id": 4839,
+  "origin": "catalog",
+  "text": "VR streaming"
+ },
+ {
+  "id": 4840,
+  "origin": "catalog",
+  "text": "Stream PC VR to standalone headsets such as Meta Quest and Pico over Wi-Fi, using OpenXR."
+ },
+ {
+  "id": 4841,
+  "origin": "catalog",
+  "text": "The easiest Quest-to-Linux VR setup."
+ },
+ {
+  "id": 4842,
+  "origin": "catalog",
+  "text": "Install the WiVRn app on the headset too. Needs a 5 GHz Wi-Fi network and a capable GPU."
+ },
+ {
+  "id": 4843,
+  "origin": "catalog",
+  "text": "openxr"
+ },
+ {
+  "id": 4844,
+  "origin": "catalog",
+  "text": "VR setup"
+ },
+ {
+  "id": 4845,
+  "origin": "catalog",
+  "text": "Sets up and runs Monado/OpenXR VR stacks for headsets on Linux. The Linux VR Adventures wiki explains which option fits your headset."
+ },
+ {
+  "id": 4846,
+  "origin": "catalog",
+  "text": "Open-source VR stacks without the guesswork."
+ },
+ {
+  "id": 4847,
+  "origin": "catalog",
+  "text": "Follow the Linux VR Adventures guide for your headset."
+ },
+ {
+  "id": 4848,
+  "origin": "catalog",
+  "text": "monado"
+ },
+ {
+  "id": 4849,
+  "origin": "catalog",
+  "text": "Answer a short questionnaire about your experience, hardware and preferences, and get a ranked list of distributions that fit."
+ },
+ {
+  "id": 4850,
+  "origin": "catalog",
+  "text": "The best place to start if you are unsure."
+ },
+ {
+  "id": 4851,
+  "origin": "catalog",
+  "text": "quiz"
+ },
+ {
+  "id": 4852,
+  "origin": "catalog",
+  "text": "help me choose"
+ },
+ {
+  "id": 4853,
+  "origin": "catalog",
+  "text": "distribution"
+ },
+ {
+  "id": 4854,
+  "origin": "catalog",
+  "text": "Try hundreds of distributions and desktops live in your web browser before downloading anything."
+ },
+ {
+  "id": 4855,
+  "origin": "catalog",
+  "text": "Test-drive a desktop in seconds."
+ },
+ {
+  "id": 4856,
+  "origin": "catalog",
+  "text": "try"
+ },
+ {
+  "id": 4857,
+  "origin": "catalog",
+  "text": "News, release notes and detailed pages for nearly every distribution, with a search by package, desktop and base."
+ },
+ {
+  "id": 4858,
+  "origin": "catalog",
+  "text": "The encyclopedia of Linux distributions."
+ },
+ {
+  "id": 4859,
+  "origin": "catalog",
+  "text": "news"
+ },
+ {
+  "id": 4860,
+  "origin": "catalog",
+  "text": "reviews"
+ },
+ {
+  "id": 4861,
+  "origin": "catalog",
+  "text": "comparisons"
+ },
+ {
+  "id": 4862,
+  "origin": "catalog",
+  "text": "Distribution"
+ },
+ {
+  "id": 4863,
+  "origin": "catalog",
+  "text": "Familiar Windows-like Cinnamon desktop, stable Ubuntu LTS base and friendly tools for updates and drivers."
+ },
+ {
+  "id": 4864,
+  "origin": "catalog",
+  "text": "Often the easiest switch from Windows."
+ },
+ {
+  "id": 4865,
+  "origin": "catalog",
+  "text": "beginner"
+ },
+ {
+  "id": 4866,
+  "origin": "catalog",
+  "text": "cinnamon"
+ },
+ {
+  "id": 4867,
+  "origin": "catalog",
+  "text": "ubuntu based"
+ },
+ {
+  "id": 4868,
+  "origin": "catalog",
+  "text": "The most widely used desktop distribution: polished GNOME desktop, long-term support releases and huge community help."
+ },
+ {
+  "id": 4869,
+  "origin": "catalog",
+  "text": "Most guides and apps target it first."
+ },
+ {
+  "id": 4870,
+  "origin": "catalog",
+  "text": "lts"
+ },
+ {
+  "id": 4871,
+  "origin": "catalog",
+  "text": "Up-to-date, clean GNOME desktop with new kernels and features every six months, sponsored by Red Hat."
+ },
+ {
+  "id": 4872,
+  "origin": "catalog",
+  "text": "Modern and reliable without being bleeding-edge."
+ },
+ {
+  "id": 4873,
+  "origin": "catalog",
+  "text": "modern"
+ },
+ {
+  "id": 4874,
+  "origin": "catalog",
+  "text": "upstream"
+ },
+ {
+  "id": 4875,
+  "origin": "catalog",
+  "text": "Fedora with the KDE Plasma desktop: a customizable, Windows-like layout on a modern base."
+ },
+ {
+  "id": 4876,
+  "origin": "catalog",
+  "text": "Modern Plasma with Fedora's reliability."
+ },
+ {
+  "id": 4877,
+  "origin": "catalog",
+  "text": "Ubuntu-based distribution with an NVIDIA edition and System76's COSMIC desktop with tiling built in."
+ },
+ {
+  "id": 4878,
+  "origin": "catalog",
+  "text": "Great out of the box on NVIDIA laptops."
+ },
+ {
+  "id": 4879,
+  "origin": "catalog",
+  "text": "cosmic"
+ },
+ {
+  "id": 4880,
+  "origin": "catalog",
+  "text": "Polished Ubuntu-based system designed for people coming from Windows, with layouts that mimic Windows and macOS."
+ },
+ {
+  "id": 4881,
+  "origin": "catalog",
+  "text": "Looks and feels familiar from day one."
+ },
+ {
+  "id": 4882,
+  "origin": "catalog",
+  "text": "windows-like"
+ },
+ {
+  "id": 4883,
+  "origin": "catalog",
+  "text": "Ubuntu with the KDE Plasma desktop: Windows-like taskbar and deep customization."
+ },
+ {
+  "id": 4884,
+  "origin": "catalog",
+  "text": "Ubuntu's base with Plasma's flexibility."
+ },
+ {
+  "id": 4885,
+  "origin": "catalog",
+  "text": "The rock-solid, community-run foundation of Ubuntu, Mint and many others. Choose your desktop during install."
+ },
+ {
+  "id": 4886,
+  "origin": "catalog",
+  "text": "Extremely stable and free of corporate control."
+ },
+ {
+  "id": 4887,
+  "origin": "catalog",
+  "text": "stable"
+ },
+ {
+  "id": 4888,
+  "origin": "catalog",
+  "text": "universal"
+ },
+ {
+  "id": 4889,
+  "origin": "catalog",
+  "text": "Gaming-focused image-based Fedora with Steam, HDR, handheld support and drivers ready; updates roll back if something breaks."
+ },
+ {
+  "id": 4890,
+  "origin": "catalog",
+  "text": "A console-like gaming PC that's hard to break."
+ },
+ {
+  "id": 4891,
+  "origin": "catalog",
+  "text": "steam deck"
+ },
+ {
+  "id": 4892,
+  "origin": "catalog",
+  "text": "immutable"
+ },
+ {
+  "id": 4893,
+  "origin": "catalog",
+  "text": "Arch-based distribution tuned for speed, with optimized packages, a friendly installer and gaming tools."
+ },
+ {
+  "id": 4894,
+  "origin": "catalog",
+  "text": "Arch performance without the manual install."
+ },
+ {
+  "id": 4895,
+  "origin": "catalog",
+  "text": "arch based"
+ },
+ {
+  "id": 4896,
+  "origin": "catalog",
+  "text": "Close-to-Arch rolling distribution with a graphical installer and a welcoming community."
+ },
+ {
+  "id": 4897,
+  "origin": "catalog",
+  "text": "Arch for people who want a quick start."
+ },
+ {
+  "id": 4898,
+  "origin": "catalog",
+  "text": "rolling"
+ },
+ {
+  "id": 4899,
+  "origin": "catalog",
+  "text": "User-friendly Arch-based distribution with delayed, tested updates and graphical driver tools."
+ },
+ {
+  "id": 4900,
+  "origin": "catalog",
+  "text": "Arch's software with friendlier defaults."
+ },
+ {
+  "id": 4901,
+  "origin": "catalog",
+  "text": "Minimal rolling distribution you build up yourself, with the famous Arch Wiki and the AUR."
+ },
+ {
+  "id": 4902,
+  "origin": "catalog",
+  "text": "Total control and the newest software."
+ },
+ {
+  "id": 4903,
+  "origin": "catalog",
+  "text": "diy"
+ },
+ {
+  "id": 4904,
+  "origin": "catalog",
+  "text": "Tested rolling release with automatic Btrfs snapshots you can boot back into, and the YaST control center."
+ },
+ {
+  "id": 4905,
+  "origin": "catalog",
+  "text": "Rolling updates with a safety net."
+ },
+ {
+  "id": 4906,
+  "origin": "catalog",
+  "text": "Elegant, macOS-inspired desktop with a curated app center and pay-what-you-want apps."
+ },
+ {
+  "id": 4907,
+  "origin": "catalog",
+  "text": "Calm and consistent design."
+ },
+ {
+  "id": 4908,
+  "origin": "catalog",
+  "text": "macos-like"
+ },
+ {
+  "id": 4909,
+  "origin": "catalog",
+  "text": "Lightweight Debian-based system with the Xfce desktop and many handy MX tools; great on older hardware."
+ },
+ {
+  "id": 4910,
+  "origin": "catalog",
+  "text": "Fast on modest PCs."
+ },
+ {
+  "id": 4911,
+  "origin": "catalog",
+  "text": "older pcs"
+ },
+ {
+  "id": 4912,
+  "origin": "catalog",
+  "text": "debian based"
+ },
+ {
+  "id": 4913,
+  "origin": "catalog",
+  "text": "Fedora-based gaming distribution from the creator of Proton-GE, with codecs, NVIDIA drivers and gaming fixes included."
+ },
+ {
+  "id": 4914,
+  "origin": "catalog",
+  "text": "Fedora with gaming extras ready."
+ },
+ {
+  "id": 4915,
+  "origin": "catalog",
+  "text": "fedora based"
+ },
+ {
+  "id": 4916,
+  "origin": "catalog",
+  "text": "The whole system is described in one configuration file, so it can be rebuilt or rolled back exactly."
+ },
+ {
+  "id": 4917,
+  "origin": "catalog",
+  "text": "Reproducible systems for tinkerers."
+ },
+ {
+  "id": 4918,
+  "origin": "catalog",
+  "text": "declarative"
+ },
+ {
+  "id": 4919,
+  "origin": "catalog",
+  "text": "reproducible"
+ },
+ {
+  "id": 4920,
+  "origin": "catalog",
+  "text": "Linux help"
+ },
+ {
+  "id": 4921,
+  "origin": "catalog",
+  "text": "The most detailed Linux documentation on the web. Much of it applies to every distribution, not only Arch."
+ },
+ {
+  "id": 4922,
+  "origin": "catalog",
+  "text": "ArchWiki"
+ },
+ {
+  "id": 4923,
+  "origin": "catalog",
+  "text": "Linux apps"
+ },
+ {
+  "id": 4924,
+  "origin": "catalog",
+  "text": "The main app store for Flatpak apps, which work on almost every distribution. OpenCrate installs Flatpaks from here."
+ },
+ {
+  "id": 4925,
+  "origin": "catalog",
+  "text": "App store"
+ },
+ {
+  "id": 4926,
+  "origin": "catalog",
+  "text": "Flathub"
+ },
+ {
+  "id": 4927,
+  "origin": "catalog",
+  "text": "Community reports on how well each Steam game runs with Proton, with tweaks that fix problems."
+ },
+ {
+  "id": 4928,
+  "origin": "catalog",
+  "text": "Compatibility reports"
+ },
+ {
+  "id": 4929,
+  "origin": "catalog",
+  "text": "ProtonDB"
+ },
+ {
+  "id": 4930,
+  "origin": "catalog",
+  "text": "Which multiplayer games with anti-cheat run on Linux, and which deliberately block it."
+ },
+ {
+  "id": 4931,
+  "origin": "catalog",
+  "text": "Compatibility list"
+ },
+ {
+  "id": 4932,
+  "origin": "catalog",
+  "text": "Are We Anti-Cheat Yet?"
+ },
+ {
+  "id": 4933,
+  "origin": "catalog",
+  "text": "Free, friendly lessons on the command line, files, permissions and how Linux works."
+ },
+ {
+  "id": 4934,
+  "origin": "catalog",
+  "text": "Free course"
+ },
+ {
+  "id": 4935,
+  "origin": "catalog",
+  "text": "Learn"
+ },
+ {
+  "id": 4936,
+  "origin": "catalog",
+  "text": "Linux Journey"
+ },
+ {
+  "id": 4937,
+  "origin": "catalog",
+  "text": "Up-to-date guides for running VR headsets on Linux: ALVR, WiVRn, Monado and SteamVR."
+ },
+ {
+  "id": 4938,
+  "origin": "catalog",
+  "text": "Wiki"
+ },
+ {
+  "id": 4939,
+  "origin": "catalog",
+  "text": "Linux VR Adventures"
+ },
+ {
+  "id": 4940,
+  "origin": "catalog",
+  "text": "Find Linux alternatives for any Windows app, with community ratings."
+ },
+ {
+  "id": 4941,
+  "origin": "catalog",
+  "text": "Directory"
+ },
+ {
+  "id": 4942,
+  "origin": "catalog",
+  "text": "AlternativeTo (Linux)"
+ },
+ {
+  "id": 4943,
+  "origin": "catalog",
+  "text": "A safer first setup on Linux"
+ },
+ {
+  "id": 4944,
+  "origin": "catalog",
+  "text": "Get a fresh Linux install up to date, backed up and ready, without hunting for installers on random websites."
+ },
+ {
+  "id": 4945,
+  "origin": "catalog",
+  "text": "Install all updates first (your distribution's Software or Update Manager app, or Linux tune-up → System updates in OpenCrate), then restart."
+ },
+ {
+  "id": 4946,
+  "origin": "catalog",
+  "text": "Turn on snapshots before you change much: Timeshift (most distributions) or Snapper (openSUSE) lets you roll the system back after a bad update."
+ },
+ {
+  "id": 4947,
+  "origin": "catalog",
+  "text": "Install apps from OpenCrate, your distribution's app store or Flathub. Avoid random .deb/.rpm files and curl | sh scripts unless the project is well known."
+ },
+ {
+  "id": 4948,
+  "origin": "catalog",
+  "text": "Check Linux tune-up → Optional settings for your distribution: enabling Flathub, the firewall and multimedia codecs are good first steps."
+ },
+ {
+  "id": 4949,
+  "origin": "catalog",
+  "text": "Back up your personal files separately with Déjà Dup or another backup tool; snapshots do not replace backups."
+ },
+ {
+  "id": 4950,
+  "origin": "catalog",
+  "text": "Choose a Linux distribution"
+ },
+ {
+  "id": 4951,
+  "origin": "catalog",
+  "text": "Most distributions run the same apps. What differs is the desktop, how new the software is and how much you want to tinker."
+ },
+ {
+  "id": 4952,
+  "origin": "catalog",
+  "text": "Not sure where to begin? Take the Distrochooser quiz, then try your favourites in the browser with DistroSea (both are in Explore → Linux distributions)."
+ },
+ {
+  "id": 4953,
+  "origin": "catalog",
+  "text": "Coming from Windows: Linux Mint, Zorin OS and Kubuntu feel the most familiar. Ubuntu and Fedora are polished and well documented."
+ },
+ {
+  "id": 4954,
+  "origin": "catalog",
+  "text": "Gaming: Bazzite, CachyOS, Nobara or Pop!_OS (NVIDIA edition) include drivers and gaming tweaks; any modern distribution works with Steam."
+ },
+ {
+  "id": 4955,
+  "origin": "catalog",
+  "text": "Stability vs. freshness: Debian, Linux Mint and Ubuntu LTS change slowly; Fedora updates every six months; Arch, EndeavourOS and openSUSE Tumbleweed roll continuously."
+ },
+ {
+  "id": 4956,
+  "origin": "catalog",
+  "text": "Try it live from a USB stick first (Impression or Fedora Media Writer can make one), and back up your Windows files before installing alongside or instead of Windows."
+ },
+ {
+  "id": 4957,
+  "origin": "catalog",
+  "text": "Flatpak or your distribution's packages?"
+ },
+ {
+  "id": 4958,
+  "origin": "catalog",
+  "text": "OpenCrate installs desktop apps as Flatpaks from Flathub and tools from your distribution. Here is why."
+ },
+ {
+  "id": 4959,
+  "origin": "catalog",
+  "text": "Flatpaks are the same on every distribution, come straight from Flathub, update independently of the system and run in a sandbox."
+ },
+ {
+  "id": 4960,
+  "origin": "catalog",
+  "text": "Distribution packages (apt, dnf, pacman, zypper) are integrated with the system and best for command-line tools, drivers and system services."
+ },
+ {
+  "id": 4961,
+  "origin": "catalog",
+  "text": "Use Flatseal to see or change what a Flatpak may access, for example extra folders or devices."
+ },
+ {
+  "id": 4962,
+  "origin": "catalog",
+  "text": "If a sandboxed app cannot reach something it needs (such as a compiler for VS Code), install the distribution or vendor package instead."
+ },
+ {
+  "id": 4963,
+  "origin": "catalog",
+  "text": "Flatpaks use shared runtimes; Linux tune-up → Clean up can remove runtimes nothing uses any more."
+ },
+ {
+  "id": 4964,
+  "origin": "catalog",
+  "text": "Play your games on Linux"
+ },
+ {
+  "id": 4965,
+  "origin": "catalog",
+  "text": "Most Windows games run on Linux through Proton. A few launchers and tools cover the rest."
+ },
+ {
+  "id": 4966,
+  "origin": "catalog",
+  "text": "Steam: turn on Steam Play (Settings → Compatibility) and check each game on ProtonDB. If a game fails, try Proton-GE from ProtonUp-Qt."
+ },
+ {
+  "id": 4967,
+  "origin": "catalog",
+  "text": "Epic, GOG and Amazon games: use Heroic. Battle.net, EA app and Ubisoft Connect: use Lutris, which has install scripts for them."
+ },
+ {
+  "id": 4968,
+  "origin": "catalog",
+  "text": "Some multiplayer games block Linux with their anti-cheat. Check Are We Anti-Cheat Yet? before buying."
+ },
+ {
+  "id": 4969,
+  "origin": "catalog",
+  "text": "NVIDIA cards need the proprietary driver; AMD and Intel work out of the box with Mesa."
+ },
+ {
+  "id": 4970,
+  "origin": "catalog",
+  "text": "Add MangoHud for an FPS overlay and GameMode for a small performance boost (\"gamemoderun mangohud %command%\" in a Steam game's launch options)."
+ },
+ {
+  "id": 4971,
+  "origin": "catalog",
+  "text": "Keep using a Windows app"
+ },
+ {
+  "id": 4972,
+  "origin": "catalog",
+  "text": "Many Windows programs run on Linux through Wine. Bottles makes it manageable."
+ },
+ {
+  "id": 4973,
+  "origin": "catalog",
+  "text": "First look for a native Linux version or an alternative: Explore lists Linux alternatives for most Windows-only apps."
+ },
+ {
+  "id": 4974,
+  "origin": "catalog",
+  "text": "Install Bottles, create an \"Application\" bottle and run the program's Windows installer inside it."
+ },
+ {
+  "id": 4975,
+  "origin": "catalog",
+  "text": "Check WineHQ's application database for tips about the specific program."
+ },
+ {
+  "id": 4976,
+  "origin": "catalog",
+  "text": "Programs that need deep system access (some anti-cheat, drivers, Adobe Creative Cloud) generally do not work; keep a Windows install or a virtual machine for those."
+ },
+ {
+  "id": 4977,
+  "origin": "catalog",
+  "text": "Run only Windows programs you trust; Wine is not a security sandbox."
+ },
+ {
+  "id": 4978,
+  "origin": "catalog",
+  "text": "Drivers on Linux"
+ },
+ {
+  "id": 4979,
+  "origin": "catalog",
+  "text": "Most drivers are part of the Linux kernel and update with your system. Graphics and firmware are the exceptions."
+ },
+ {
+  "id": 4980,
+  "origin": "catalog",
+  "text": "AMD and Intel graphics: nothing to install; Mesa comes with your distribution and updates with it."
+ },
+ {
+  "id": 4981,
+  "origin": "catalog",
+  "text": "NVIDIA: install the proprietary driver the way your distribution recommends (Ubuntu \"Additional Drivers\", Mint Driver Manager, Fedora via RPM Fusion, Arch nvidia-open). Avoid the .run installer from nvidia.com."
+ },
+ {
+  "id": 4982,
+  "origin": "catalog",
+  "text": "Firmware (BIOS, SSDs, docks): use GNOME Firmware, GNOME Software or KDE Discover, which get updates from the Linux Vendor Firmware Service."
+ },
+ {
+  "id": 4983,
+  "origin": "catalog",
+  "text": "Printers and scanners usually work without drivers; for older devices, check OpenPrinting.org or the vendor's Linux page."
+ },
+ {
+  "id": 4984,
+  "origin": "catalog",
+  "text": "Take a Timeshift snapshot before changing graphics drivers."
+ },
+ {
+  "id": 4985,
+  "origin": "catalog",
+  "text": "Keep your system and apps healthy"
+ },
+ {
+  "id": 4986,
+  "origin": "catalog",
+  "text": "On Linux, one update covers the whole system and all its apps."
+ },
+ {
+  "id": 4987,
+  "origin": "catalog",
+  "text": "Install updates regularly from Installed → Updates or your distribution's updater. Flatpak apps update separately."
+ },
+ {
+  "id": 4988,
+  "origin": "catalog",
+  "text": "On rolling distributions (Arch, EndeavourOS, CachyOS, Tumbleweed), update the whole system at once and read the news before big updates."
+ },
+ {
+  "id": 4989,
+  "origin": "catalog",
+  "text": "Restart after kernel or graphics driver updates."
+ },
+ {
+  "id": 4990,
+  "origin": "catalog",
+  "text": "Keep snapshots (Timeshift/Snapper) so a bad update can be rolled back."
+ },
+ {
+  "id": 4991,
+  "origin": "catalog",
+  "text": "Use Linux tune-up → Clean up to clear package caches and unused Flatpak runtimes once in a while."
+ },
+ {
+  "id": 4992,
+  "origin": "catalog",
+  "text": "Mod games safely on Linux"
+ },
+ {
+  "id": 4993,
+  "origin": "catalog",
+  "text": "Most mod managers work on Linux, natively or through Proton."
+ },
+ {
+  "id": 4994,
+  "origin": "catalog",
+  "text": "Use Limo for Bethesda and Nexus Mods games, r2modman for Thunderstore games, and Prism Launcher or Modrinth for Minecraft."
+ },
+ {
+  "id": 4995,
+  "origin": "catalog",
+  "text": "Back up saves with Ludusavi before installing large mod lists."
+ },
+ {
+  "id": 4996,
+  "origin": "catalog",
+  "text": "Download mods only from the official mod sites linked in each manager."
+ },
+ {
+  "id": 4997,
+  "origin": "catalog",
+  "text": "Run Windows-only mod tools inside the game's Proton prefix with Protontricks."
+ },
+ {
+  "id": 4998,
+  "origin": "catalog",
+  "text": "If a game breaks after an update, disable mods first before reinstalling."
+ },
+ {
+  "id": 4999,
+  "origin": "catalog",
+  "text": "Choose a client based on the trade-offs listed in OpenCrate: qBittorrent is a balanced full-featured default; Transmission is simpler; Deluge is plugin/daemon-oriented; BiglyBT is for advanced controls; Fragments is the simplest."
+ },
+ {
+  "id": 5000,
+  "origin": "catalog",
+  "text": "Do not run unknown executables bundled in archives. Linux does not run downloaded files unless you make them executable; keep it that way for anything you do not trust."
+ },
+ {
+  "id": 5001,
+  "origin": "catalog",
+  "text": "Create a system snapshot now"
+ },
+ {
+  "id": 5002,
+  "origin": "catalog",
+  "text": "Takes a Timeshift snapshot (or a Snapper snapshot on openSUSE) so you can roll the system back if something goes wrong. Needs Timeshift already set up, or Snapper."
+ },
+ {
+  "id": 5003,
+  "origin": "catalog",
+  "text": "Safety"
+ },
+ {
+  "id": 5004,
+  "origin": "catalog",
+  "text": "Add the Flathub app store"
+ },
+ {
+  "id": 5005,
+  "origin": "catalog",
+  "text": "Adds Flathub for your user account so Flatpak apps (most of OpenCrate's catalogue) can be installed without a password. Remove it again with Undo."
+ },
+ {
+  "id": 5006,
+  "origin": "catalog",
+  "text": "Turn on the firewall"
+ },
+ {
+  "id": 5007,
+  "origin": "catalog",
+  "text": "Ubuntu, Debian and Mint ship UFW turned off; this installs it if needed and turns it on with \"deny incoming, allow outgoing\". On Fedora and openSUSE it makes sure firewalld is running. Your apps can still reach the internet."
+ },
+ {
+  "id": 5008,
+  "origin": "catalog",
+  "text": "Security"
+ },
+ {
+  "id": 5009,
+  "origin": "catalog",
+  "text": "Install security updates automatically"
+ },
+ {
+  "id": 5010,
+  "origin": "catalog",
+  "text": "Debian/Ubuntu: turns on unattended-upgrades for security updates. Fedora: installs and enables dnf automatic updates. Updates are downloaded and installed in the background; a restart may still be needed for the kernel."
+ },
+ {
+  "id": 5011,
+  "origin": "catalog",
+  "text": "Trim SSDs weekly"
+ },
+ {
+  "id": 5012,
+  "origin": "catalog",
+  "text": "Enables the weekly fstrim timer that tells SSDs which blocks are free, keeping them fast. Many distributions enable it already."
+ },
+ {
+  "id": 5013,
+  "origin": "catalog",
+  "text": "Install multimedia codecs"
+ },
+ {
+  "id": 5014,
+  "origin": "catalog",
+  "text": "Adds codecs so every video and audio file plays and video sites work in all browsers. Ubuntu: ubuntu-restricted-extras (also installs Microsoft fonts). Debian/Mint: GStreamer plugins. Fedora: enables RPM Fusion and swaps in the full FFmpeg. Arch: GStreamer plugins and FFmpeg."
+ },
+ {
+  "id": 5015,
+  "origin": "catalog",
+  "text": "Multimedia"
+ },
+ {
+  "id": 5016,
+  "origin": "catalog",
+  "text": "Enable RPM Fusion repositories"
+ },
+ {
+  "id": 5017,
+  "origin": "catalog",
+  "text": "Adds RPM Fusion Free and Nonfree, the standard extra repositories for Fedora: NVIDIA drivers, full codecs, Steam and more."
+ },
+ {
+  "id": 5018,
+  "origin": "catalog",
+  "text": "Turn off location services"
+ },
+ {
+  "id": 5019,
+  "origin": "catalog",
+  "text": "Stops apps from asking GNOME for your location. Weather and maps apps then need a city entered manually."
+ },
+ {
+  "id": 5020,
+  "origin": "catalog",
+  "text": "Privacy"
+ },
+ {
+  "id": 5021,
+  "origin": "catalog",
+  "text": "Don't send technical problem reports"
+ },
+ {
+  "id": 5022,
+  "origin": "catalog",
+  "text": "Turns off automatic problem reporting and software usage statistics in GNOME."
+ },
+ {
+  "id": 5023,
+  "origin": "catalog",
+  "text": "Don't remember recently used files"
+ },
+ {
+  "id": 5024,
+  "origin": "catalog",
+  "text": "Stops GNOME from keeping a list of recently opened files and clears the current list."
+ },
+ {
+  "id": 5025,
+  "origin": "catalog",
+  "text": "Hide Ubuntu Pro ads in the terminal"
+ },
+ {
+  "id": 5026,
+  "origin": "catalog",
+  "text": "Stops apt from showing Ubuntu Pro and ESM advertisements when you update in a terminal."
+ },
+ {
+  "id": 5027,
+  "origin": "catalog",
+  "text": "Clutter"
+ },
+ {
+  "id": 5028,
+  "origin": "catalog",
+  "text": "Turn off Ubuntu crash reports and reporting"
+ },
+ {
+  "id": 5029,
+  "origin": "catalog",
+  "text": "Disables Apport crash-report pop-ups and opts out of Ubuntu's hardware report and popularity contest."
+ },
+ {
+  "id": 5030,
+  "origin": "catalog",
+  "text": "Faster dnf downloads"
+ },
+ {
+  "id": 5031,
+  "origin": "catalog",
+  "text": "Lets dnf download 10 packages in parallel and choose the fastest mirror. Speeds up updates and installs on Fedora."
+ },
+ {
+  "id": 5032,
+  "origin": "catalog",
+  "text": "Faster pacman downloads"
+ },
+ {
+  "id": 5033,
+  "origin": "catalog",
+  "text": "Turns on parallel downloads (5) and colored output in pacman.conf."
+ },
+ {
+  "id": 5034,
+  "origin": "catalog",
+  "text": "Clean the pacman cache weekly"
+ },
+ {
+  "id": 5035,
+  "origin": "catalog",
+  "text": "Installs pacman-contrib and enables paccache.timer, which keeps only the last three versions of each package in the cache."
+ },
+ {
+  "id": 5036,
+  "origin": "catalog",
+  "text": "Storage"
+ },
+ {
+  "id": 5037,
+  "origin": "catalog",
+  "text": "Limit system logs to 500 MB"
+ },
+ {
+  "id": 5038,
+  "origin": "catalog",
+  "text": "Caps the systemd journal at 500 MB so logs cannot slowly fill your disk. Older logs are removed first."
+ },
+ {
+  "id": 5039,
+  "origin": "catalog",
+  "text": "Prefer RAM over swap"
+ },
+ {
+  "id": 5040,
+  "origin": "catalog",
+  "text": "Sets vm.swappiness to 10 so Linux uses swap later. Can make desktops with 16 GB or more RAM feel snappier; leave it alone on low-memory PCs."
+ },
+ {
+  "id": 5041,
+  "origin": "catalog",
+  "text": "Remove unused Flatpak runtimes"
+ },
+ {
+  "id": 5042,
+  "origin": "catalog",
+  "text": "Removes runtimes and extensions no installed Flatpak uses any more. Safe; they are downloaded again if an app needs them."
+ },
+ {
+  "id": 5043,
+  "origin": "renderer.js",
+  "text": "Hide details: {0}"
+ },
+ {
+  "id": 5044,
+  "origin": "renderer.js",
+  "text": "More details: {0}"
  }
 ]

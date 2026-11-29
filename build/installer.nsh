@@ -29,3 +29,54 @@
   Pop $R8
   Pop $R9
 !macroend
+
+; Settings on uninstall.
+; electron-builder keeps %APPDATA%\OpenCrate by default, so uninstalling from Windows Settings
+; left every preference behind. Now, when OpenCrate is really being removed (not replaced by an
+; update or reinstall), the uninstaller asks whether to remove the settings, history and logs too.
+;   --delete-app-data  remove them without asking (OpenCrate's own Uninstall button, "don't keep")
+;   --keep-app-data    keep them without asking (OpenCrate's own Uninstall button, "keep")
+;   /KEEP_APP_DATA, /S keep them (electron-builder's upgrade path and silent uninstalls)
+!macro customUnInstall
+  ${ifNot} ${isUpdated}
+    Push $R9
+    Push $R8
+    Push $R7
+    ${GetParameters} $R9
+    StrCpy $R7 "ask"
+    ClearErrors
+    ${GetOptions} $R9 "--keep-app-data" $R8
+    ${ifNot} ${Errors}
+      StrCpy $R7 "keep"
+    ${endIf}
+    ClearErrors
+    ${GetOptions} $R9 "/KEEP_APP_DATA" $R8
+    ${ifNot} ${Errors}
+      StrCpy $R7 "keep"
+    ${endIf}
+    ClearErrors
+    ${GetOptions} $R9 "--delete-app-data" $R8
+    ${ifNot} ${Errors}
+      StrCpy $R7 "remove"
+    ${endIf}
+    ${if} $R7 == "ask"
+      ${if} ${Silent}
+        StrCpy $R7 "keep"
+      ${else}
+        MessageBox MB_YESNO|MB_ICONQUESTION "Also remove your OpenCrate settings, history and logs?$\r$\n$\r$\nChoose No to keep them for a future reinstall." /SD IDNO IDNO +2
+        StrCpy $R7 "remove"
+      ${endIf}
+    ${endIf}
+    ${if} $R7 == "remove"
+      ; Always the signed-in user's own %APPDATA%, even for an all-users install.
+      ReadEnvStr $R8 APPDATA
+      ${if} $R8 != ""
+        RMDir /r "$R8\OpenCrate"
+        Delete "$R8\OpenCrate-data-location.json"
+      ${endIf}
+    ${endIf}
+    Pop $R7
+    Pop $R8
+    Pop $R9
+  ${endIf}
+!macroend

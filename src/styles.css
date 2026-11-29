@@ -1475,3 +1475,21 @@ html[data-experience="basic"] #help-button { display:none !important; }
 html[data-experience="basic"] .topbar:not(:has(.scan-pill:not(.hidden), .plan-reopen:not(.hidden), .update-pill:not(.hidden))) { display:none !important; }
 /* With the header gone, the page uses the whole height instead of squeezing into the header's row. */
 html[data-experience="basic"] .main-area:not(:has(> .topbar :is(.scan-pill, .plan-reopen, .update-pill):not(.hidden))) { grid-template-rows:minmax(0,1fr); padding-top:26px; }
+/* ---- Linux (1.6.0) ---- */
+html[data-platform="linux"] .win-only { display:none !important; }
+html:not([data-platform="linux"]) .linux-only { display:none !important; }
+.distro-banner { display:flex; gap:14px; align-items:flex-start; margin:0 0 16px; padding:14px 16px; border:1px solid var(--line2); border-radius:12px; background:var(--panel); }
+.distro-banner:empty { display:none; }
+.distro-banner .distro-mark { font-size:24px; line-height:1; }
+.distro-banner strong { display:block; font-size:13px; margin-bottom:3px; }
+.distro-banner span { font:11px 'DM Mono',Consolas,monospace; letter-spacing:.5px; color:var(--muted); }
+.distro-banner p { margin:6px 0 0; font-size:12px; color:var(--muted); line-height:1.5; }
+.distro-banner.is-supported { border-color:#3f5a34; }
+.distro-banner.is-supported span { color:var(--green); }
+.distro-banner.is-limited { border-color:#6a5326; }
+.distro-banner.is-limited span { color:var(--orange); }
+html[data-theme="light"] .distro-banner { background:#fff; border-color:#d3dce5; }
+html[data-theme="light"] .distro-banner.is-supported { border-color:#b8d49f; }
+html[data-theme="light"] .distro-banner.is-supported span { color:#3e711f; }
+html[data-theme="light"] .distro-banner.is-limited { border-color:#e6c98f; }
+html[data-theme="light"] .distro-banner.is-limited span { color:#94600f; }

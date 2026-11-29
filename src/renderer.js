@@ -1,5 +1,18 @@
 'use strict';
 const api = window.opencrate;
+// OpenCrate for Linux (1.6.0): the same interface, with Linux wording and controls.
+const IS_LINUX = api && api.platform === 'linux';
+function L(windowsText, linuxText) { return IS_LINUX ? linuxText : windowsText; }
+function applyPlatformTexts(root = document) {
+  if (!IS_LINUX) return;
+  document.documentElement.dataset.platform = 'linux';
+  for (const el of root.querySelectorAll('[data-linux]')) el.textContent = el.getAttribute('data-linux');
+  for (const el of root.querySelectorAll('[data-linux-html]')) el.innerHTML = el.getAttribute('data-linux-html');
+  for (const el of root.querySelectorAll('[data-linux-title]')) el.setAttribute('title', el.getAttribute('data-linux-title'));
+  for (const el of root.querySelectorAll('[data-linux-aria]')) el.setAttribute('aria-label', el.getAttribute('data-linux-aria'));
+  for (const el of root.querySelectorAll('[data-linux-placeholder]')) el.setAttribute('placeholder', el.getAttribute('data-linux-placeholder'));
+}
+applyPlatformTexts();
 const state = {
   catalog: null, view: 'apps', category: 'all', search: '', resourceSearch: '', companionSearch: '', debloatSearch: '', guideSearch: '', settingsSearch: '', plan: [], installing: false, companionSelections: {},
   activeGuide: null, tuneupTab: 'tweaks', tweakDetails: new Set(), cleanupDetails: new Set(), cardDetails: new Set(), autoGroups: [], autoGroupsRunning: false, autoGroupsOpen: false, groupEditor: null, showAdvancedTweaks: false, downloadCounts: {}, showAllCategories: false, appUpdate: null, appUpdateState: null, systemStatus: null, installed: [], installedScanned: false, updates: [], history: [], installedTab: 'apps', updateSelection: new Set(),
@@ -180,7 +193,7 @@ function updateAppearanceSaveState() {
 function updateNavState() {
   const key = state.view;
   $$('.nav-item').forEach((el) => el.classList.toggle('active', el.dataset.view === key));
-  const labels = { apps: state.category === 'installed' ? 'EXPLORE TOOLS · INSTALLED' : 'EXPLORE TOOLS', debloat: 'WINDOWS TUNE-UP', resources: 'FREE & OPEN LIBRARY', guides: 'GUIDES & LEARN', settings: 'SETTINGS', about: 'ABOUT OPENCRATE' };
+  const labels = { apps: state.category === 'installed' ? 'EXPLORE TOOLS · INSTALLED' : 'EXPLORE TOOLS', debloat: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), resources: 'FREE & OPEN LIBRARY', guides: 'GUIDES & LEARN', settings: 'SETTINGS', about: 'ABOUT OPENCRATE' };
   $('#crumb-label').textContent = labels[key] || 'WORKSPACE';
   updatePlanVisibility();
 }
@@ -326,7 +339,7 @@ function saveListPrefs() {
   try { window.localStorage.setItem('opencrate.listPrefs', JSON.stringify({ sort: state.sort.key, dir: state.sort.dir, filters: Object.fromEntries(FILTER_GROUPS.map((g) => [g, [...state.filters[g]]])) })); } catch { /* storage unavailable: keep the choice for this session */ }
 }
 function activeFilterCount() { return FILTER_GROUPS.reduce((n, g) => n + (state.filters?.[g]?.size || 0), 0); }
-function installMethod(item) { return item.isBrowserExtension ? 'browser' : (item.installId ? 'auto' : 'manual'); }
+function installMethod(item) { return item.isBrowserExtension ? 'browser' : (item.installId || (IS_LINUX && item.packages && !item.manual) ? 'auto' : 'manual'); }
 function passesListFilters(item) {
   const f = state.filters; if (!f) return true;
   if (f.license.size && !f.license.has(item.license || 'free')) return false;
@@ -370,7 +383,7 @@ function renderListControls() {
   const select = $('#sort-select'); if (!select) return;
   select.value = state.sort.key;
   const dl = select.querySelector('option[value="downloads"]');
-  if (dl) { dl.disabled = !downloadsSortAvailable(); dl.textContent = downloadsSortAvailable() ? 'Chocolatey downloads' : 'Chocolatey downloads (turn on in Settings)'; }
+  if (dl) { dl.disabled = !downloadsSortAvailable(); dl.textContent = downloadsSortAvailable() ? L('Chocolatey downloads', 'Flathub installs') : L('Chocolatey downloads (turn on in Settings)', 'Flathub installs (turn on in Settings)'); }
   $('#sort-direction-label').textContent = sortDirectionLabel();
   $('#sort-direction').dataset.dir = state.sort.dir;
   const n = activeFilterCount(); const badge = $('#filters-count');
@@ -485,9 +498,9 @@ function renderInstalledCardFoot(item, entry) {
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
-    actions = `<span class="card-hint" title="This copy is not managed by WinGet, so Repair and Update are not available.">Not managed by WinGet</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
+    actions = `<span class="card-hint" title="${escapeHtml(L('This copy is not managed by WinGet, so Repair and Update are not available.', 'A launcher you or an app added (often an AppImage). Remove moves it to the Trash.'))}">${escapeHtml(L('Not managed by WinGet', 'Your own launcher'))}</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
   } else {
-    actions = `<span class="card-hint">Not managed by WinGet</span>${runAction(entry)}<button class="mini-action" data-card-action="settings">Windows Settings</button>`;
+    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Not managed by a package manager'))}</span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-card-action="settings">Windows Settings</button>'}`;
   }
   return `${brokenNotice(entry)}<div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${revertAction(entry)}</span><div class="card-actions">${actions}</div></div>`;
 }
@@ -526,7 +539,9 @@ function renderAppCard(item, focus = false) {
     const label = installed ? `${escapeHtml(item.name)} is installed` : (added ? `Remove ${escapeHtml(item.name)} from the installation plan` : `Add ${escapeHtml(item.name)} to the installation plan`);
     const foot = installed
       ? renderInstalledCardFoot(item, installed)
-      : `<div class="card-foot"><span class="source-label"><i></i>${item.installId && !item.manual ? 'WINGET PACKAGE' : 'PUBLISHER LINK'}</span><span class="plan-state">${added ? '✓ In your plan' : 'Click to add'}</span></div>`;
+      : item.category === 'distributions'
+        ? `<div class="card-foot"><span class="source-label"><i></i>${item.kind === 'Website' ? 'GUIDE WEBSITE' : 'OFFICIAL WEBSITE'}</span><span class="plan-state">Open website ↗</span></div>`
+        : `<div class="card-foot"><span class="source-label"><i></i>${IS_LINUX ? (item.installId && !item.manual ? 'FLATPAK · FLATHUB' : item.packages && !item.manual ? 'DISTRIBUTION PACKAGE' : 'PUBLISHER LINK') : (item.installId && !item.manual ? 'WINGET PACKAGE' : 'PUBLISHER LINK')}</span><span class="plan-state">${added ? '✓ In your plan' : 'Click to add'}</span></div>`;
     const detailsOpen = focus === true;
     return `<article class="app-card${added ? ' in-plan' : ''}${installed ? ' is-installed' : ''}${detailsOpen ? ' details-open' : ''}" tabindex="0" data-card-app="${escapeHtml(item.id)}"${installed ? ' data-card-installed="1"' : ''} aria-label="${label}"${installed ? '' : ` aria-pressed="${added}"`}><div class="card-head">${appIconMarkup(item)}<span class="app-kind">${escapeHtml(item.kind)}</span><button class="eye-button card-eye" data-card-details="${escapeHtml(item.id)}" aria-expanded="${detailsOpen}" title="${detailsOpen ? 'Hide details' : 'More details'}" aria-label="${detailsOpen ? 'Hide details' : 'More details'}">${EYE_ICON}</button><button class="more-button" data-open-site="${escapeHtml(item.id)}" title="Publisher website">↗</button></div><h3>${escapeHtml(item.name)}</h3><div class="publisher">BY ${escapeHtml((item.publisher || '').toUpperCase())}${downloadBadge(item)}</div><p class="app-description">${escapeHtml(item.description)}</p>${item.strength ? `<div class="strength-note"><strong>Strength:</strong> ${escapeHtml(item.strength)}</div>` : ''}<div class="tag-row">${tags}</div>${item.notice ? `<div class="card-notice">ⓘ ${escapeHtml(item.notice)}</div>` : ''}${detailsOpen ? cardDetailsBlock(item) : ''}<div class="card-spacer"></div>${renderCompanionPanel(item)}${foot}</article>`;
 }
@@ -634,7 +649,7 @@ function refreshOpenInstallConfig() {
   renderIndividualPaths();
   renderInstallFolderGroups();
 }
-function addToPlan(id) { if (isPlanLocked()) { notify('Finish the current package operation before changing the installation plan.', 'warning'); return; } if (installedEntryFor(id)) { notify(`${appById(id)?.name || 'This app'} is already installed. Use Repair, Update or Remove on its card.`, 'info'); return; } if (!state.plan.includes(id)) state.plan.push(id); renderPlan(); renderApps(); refreshOpenInstallConfig(); const item = appById(id); if (item) notify(`${item.name} added to your plan.`); }
+function addToPlan(id) { if (appById(id)?.category === 'distributions') { openLink(appById(id).website); return; } if (isPlanLocked()) { notify('Finish the current package operation before changing the installation plan.', 'warning'); return; } if (installedEntryFor(id)) { notify(`${appById(id)?.name || 'This app'} is already installed. Use Repair, Update or Remove on its card.`, 'info'); return; } if (!state.plan.includes(id)) state.plan.push(id); renderPlan(); renderApps(); refreshOpenInstallConfig(); const item = appById(id); if (item) notify(`${item.name} added to your plan.`); }
 // "Remove all" empties the installation plan in one click; for a few seconds afterwards the
 // same button offers Undo, in case it was pressed by mistake.
 let planUndo = null;
@@ -764,6 +779,12 @@ async function finishCurrentOperation() {
 
 function setSystemStatus(status) {
   const pill = $('#system-pill'); const label = $('#system-label'); pill.classList.remove('good', 'warn', 'bad');
+  if (IS_LINUX) {
+    const d = status.distro || {};
+    pill.classList.add(status.supported ? (d.supportLevel === 'full' && status.flatpak ? 'good' : 'warn') : 'bad');
+    label.textContent = status.supported ? `${d.name || 'Linux'}${status.flatpak ? ' · Flatpak' : ''}` : L('Windows required', 'Not supported yet');
+    pill.title = status.message; renderDistroBanner(); return;
+  }
   if (status.winget) { pill.classList.add('good'); label.textContent = `WinGet ${status.wingetVersion}`; }
   else if (status.supported) { pill.classList.add('warn'); label.textContent = 'WinGet not detected'; }
   else { pill.classList.add('bad'); label.textContent = 'Windows required'; }
@@ -874,7 +895,7 @@ async function startInstallQueue() {
     try {
       for (const item of items) await openCatalogSite(item.id);
       state.plan = []; renderPlan(); renderApps();
-      notify('WinGet is unavailable. Publisher pages were opened and the plan was cleared; install App Installer to enable one-click installs.', 'error');
+      notify(L('WinGet is unavailable. Publisher pages were opened and the plan was cleared; install App Installer to enable one-click installs.', 'One-click installs are not available on this system. Publisher pages were opened and the plan was cleared.'), 'error');
     } finally {
       state.installConfigSubmitting = false; $('#install-config-start').disabled = false;
     }
@@ -930,7 +951,7 @@ async function startInstallQueue() {
   $('#install-config-backdrop').classList.add('hidden');
   const proceed = await askModal({
     title: `Install ${items.length} selected tool(s)?`,
-    body: 'OpenCrate will launch each publisher installer through WinGet in interactive mode. You can cancel the queue at any time; stopping an installer may leave partial changes. A vendor installer can still have its own restart behavior.',
+    body: L('OpenCrate will launch each publisher installer through WinGet in interactive mode. You can cancel the queue at any time; stopping an installer may leave partial changes. A vendor installer can still have its own restart behavior.', 'Desktop apps install from Flathub for your account without a password. Tools from your distribution install with its package manager and ask for your password. You can cancel the queue between apps.'),
     confirmText: 'Start installation', icon: '↓'
   });
   if (!proceed) {
@@ -963,7 +984,7 @@ async function startInstallQueue() {
       else {
         failures++; notify(result.message || `Could not install ${item.name}.`, 'error');
         if (!result.cancelled && result.publisherUrl) {
-          const title = result.unavailable ? `${item.name} is unavailable in WinGet` : `${item.name} installation failed`;
+          const title = result.unavailable ? (IS_LINUX ? `${item.name} cannot be installed here` : `${item.name} is unavailable in WinGet`) : `${item.name} installation failed`;
           const openPublisher = await askModal({ title, body: `${result.message || 'The package installation did not complete.'}\n\nCheck the publisher's page for a current download, service notice or migration instructions.`, confirmText: 'Open publisher page', icon: '⚠' });
           if (openPublisher) openLink(result.publisherUrl);
         }
@@ -1148,8 +1169,8 @@ async function scanUpdates(options = {}) {
   try {
     const result = await api.scanUpdates();
     if (!result.ok) { $('#inventory-summary').textContent = result.message; if (!quiet) notify(result.message, 'error'); return; }
-    state.updates = result.items || []; state.updatesChecked = true; if (state.view === 'apps') renderApps(); else renderInstalled(); $('#inventory-summary').textContent = `${state.updates.length} update(s) currently available according to WinGet.`;
-    if (!quiet) notify(state.updates.length ? `${state.updates.length} update(s) found.` : 'No WinGet updates found.', state.updates.length ? 'success' : 'info');
+    state.updates = result.items || []; state.updatesChecked = true; if (state.view === 'apps') renderApps(); else renderInstalled(); $('#inventory-summary').textContent = (IS_LINUX ? `${state.updates.length} update(s) currently available.` : `${state.updates.length} update(s) currently available according to WinGet.`);
+    if (!quiet) notify(state.updates.length ? `${state.updates.length} update(s) found.` : L('No WinGet updates found.', 'Everything is up to date.'), state.updates.length ? 'success' : 'info');
   } catch (e) { if (!quiet) notify(e.message, 'error'); }
   finally { $('#scan-updates').disabled = false; state.updateScanning = false; updateScanIndicators(); if (state.category === 'installed' && state.installedTab === 'updates') renderUpdates(); }
 }
@@ -1177,9 +1198,9 @@ function renderInventoryCard(entry) {
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
   } else if (entry.registryPath && (entry.canUninstall || entry.broken)) {
-    actions = `<span class="card-hint">Not managed by WinGet</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', `data-uninstall-registry="${escapeHtml(entry.registryPath)}"`, 'mini-action-danger')}`;
+    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Your own launcher'))}</span>${runAction(entry)}${iconAction('remove', entry.broken ? 'Remove broken entry' : 'Remove', `data-uninstall-registry="${escapeHtml(entry.registryPath)}"`, 'mini-action-danger')}`;
   } else {
-    actions = `<span class="card-hint">Not managed by WinGet</span>${runAction(entry)}<button class="mini-action" data-open-app-settings>Windows Settings</button>`;
+    actions = `<span class="card-hint">${escapeHtml(L('Not managed by WinGet', 'Not managed by a package manager'))}</span>${runAction(entry)}${IS_LINUX ? '' : '<button class="mini-action" data-open-app-settings>Windows Settings</button>'}`;
   }
   const mark = escapeHtml(String(entry.name || '?').trim().charAt(0).toUpperCase() || '?');
   const notices = `${brokenNotice(entry)}${entry.installationPathMissing && !entry.broken ? '<div class="card-notice">Recorded install folder missing · try Repair</div>' : ''}${entry.usesQuietUninstaller ? '<div class="card-notice">Quiet uninstaller: the app may be removed without its usual wizard.</div>' : ''}`;
@@ -1275,9 +1296,9 @@ function renderUpdates() {
   const shown = visibleUpdates();
   const selectedCount = state.updateSelection.size;
   const busy = Boolean(state.operationId);
-  $('#updates-summary').textContent = state.updateScanning ? 'Checking WinGet for newer versions…'
+  $('#updates-summary').textContent = state.updateScanning ? L('Checking WinGet for newer versions…', 'Checking Flatpak and your system for newer versions…')
     : !state.updatesChecked && !state.updates.length ? 'Check for updates to see which apps have a newer version.'
-    : state.updates.length ? `${state.updates.length} app(s) have an update available. Choose which ones to update.` : 'All WinGet-managed apps are up to date.';
+    : state.updates.length ? `${state.updates.length} app(s) have an update available. Choose which ones to update.` : L('All WinGet-managed apps are up to date.', 'Everything is up to date.');
   const updateSelected = $('#update-selected');
   updateSelected.disabled = !selectedCount || busy;
   updateSelected.textContent = selectedCount ? `Update selected (${selectedCount})` : 'Update selected';
@@ -1285,7 +1306,7 @@ function renderUpdates() {
   $('#updates-select-none').disabled = !selectedCount;
   $('#updates-check').disabled = Boolean(state.updateScanning);
   if (!state.updates.length) {
-    host.innerHTML = `<div class="empty-panel">${state.updateScanning ? 'Checking for updates…' : (state.updatesChecked ? 'No updates available. Everything WinGet manages is up to date.' : 'No update check yet. Use Check for updates.')}</div>`;
+    host.innerHTML = `<div class="empty-panel">${state.updateScanning ? 'Checking for updates…' : (state.updatesChecked ? L('No updates available. Everything WinGet manages is up to date.', 'No updates available. Your apps and system are up to date.') : 'No update check yet. Use Check for updates.')}</div>`;
     return;
   }
   if (!shown.length) { host.innerHTML = '<div class="empty-panel">No updates match your search.</div>'; return; }
@@ -1405,7 +1426,14 @@ async function doPackageAction(action, packageId, catalogId = null) {
   }
 
   let body;
-  if (verb === 'repair') {
+  if (IS_LINUX) {
+    const name = packageRow?.name || packageId;
+    const isFlatpak = String(packageId).startsWith('flatpak:'); const isSystem = packageId === 'system:upgrade';
+    body = isSystem ? 'OpenCrate will refresh package lists and install every available system update with your package manager. Your password is needed once. Restart afterwards if the kernel or graphics driver was updated.'
+      : verb === 'repair' ? `OpenCrate will reinstall ${name}${isFlatpak ? ' from Flathub' : ' with your package manager (asks for your password)'}. Your settings are kept.`
+        : verb === 'uninstall' ? `OpenCrate will remove ${name}${isFlatpak ? ' with Flatpak' : ' with your package manager (asks for your password). If other packages depend on it, OpenCrate stops instead of removing them too'}. Your personal settings stay; OpenCrate can look for leftovers afterwards.`
+          : `OpenCrate will update ${name}${isFlatpak ? ' from Flathub' : ' with your package manager (asks for your password)'}.`;
+  } else if (verb === 'repair') {
     body = `OpenCrate will first ask WinGet to run the publisher's repair operation${chosenVersion ? ` for version ${chosenVersion}` : ''}. If that fails, OpenCrate will verify that the exact same version is still available, then attempt a forced reinstall that re-downloads the installer and can restore missing program files and the registered uninstaller. It will not silently switch to the latest version. Some packages do not support repair or may not publish the selected version anymore.${packageRow?.installationPathMissing ? '\n\nThe recorded installation folder is missing. Repair may restore it; if the publisher installer uses a different default location, it may not restore the original custom folder.' : ''}${folderMappingAmbiguous ? '\n\nSeveral installed versions are present, so OpenCrate will not guess which saved folder belongs to the selected version. If recovery is needed, the publisher installer will choose its own destination.' : ''}`;
   } else if (verb === 'uninstall') {
     body = allVersions
@@ -1414,7 +1442,7 @@ async function doPackageAction(action, packageId, catalogId = null) {
   } else {
     body = `WinGet will start the publisher's update in interactive mode.\n\n${RESTART_NOTICE}`;
   }
-  const accepted = verb === 'update' && state.settings.acceptUpdateRestartRisk
+  const accepted = verb === 'update' && (state.settings.acceptUpdateRestartRisk || (IS_LINUX && String(packageId).startsWith('flatpak:')))
     ? true
     : await askModal({ title: `${verb[0].toUpperCase()}${verb.slice(1)} ${packageRow?.name || packageId}?`, body, confirmText: allVersions ? 'Uninstall all versions' : `${verb[0].toUpperCase()}${verb.slice(1)} app`, confirmDanger: allVersions, icon: verb === 'uninstall' ? '−' : '↻' });
   if (!accepted) return;
@@ -1464,7 +1492,7 @@ function runInstalledCardAction(appId, action) {
   if (action === 'remove' && entry.broken && entry.registryPath) { doRegistryUninstall(entry.registryPath); return; }
   if (entry.id && ['update', 'repair', 'remove'].includes(action)) { doPackageAction(action === 'remove' ? 'uninstall' : action, entry.id, appId); return; }
   if (action === 'remove' && entry.registryPath && entry.canUninstall) { doRegistryUninstall(entry.registryPath); return; }
-  notify('This copy is not managed by WinGet. Use Windows Settings to change it.', 'info');
+  notify(L('This copy is not managed by WinGet. Use Windows Settings to change it.', 'This app is not managed by a package manager OpenCrate knows.'), 'info');
 }
 // Buttons on installed-program cards (and Revert on catalog cards).
 function handleInventoryButton(e) {
@@ -1798,7 +1826,7 @@ const SHORTCUT_DEFS = [
   { id: 'search', label: 'Search', defaultCombo: 'Ctrl+F' },
   { id: 'rescan', label: 'Rescan installed apps and updates', defaultCombo: 'Ctrl+R' },
   { id: 'explore', label: 'Go to Explore tools', defaultCombo: 'Ctrl+1' },
-  { id: 'tuneup', label: 'Go to Windows tune-up', defaultCombo: 'Ctrl+2' },
+  { id: 'tuneup', label: L('Go to Windows tune-up', 'Go to Linux tune-up'), defaultCombo: 'Ctrl+2' },
   { id: 'library', label: 'Go to Free & open library', defaultCombo: 'Ctrl+3' },
   { id: 'guides', label: 'Go to Guides & learn', defaultCombo: 'Ctrl+4' },
   { id: 'settings', label: 'Open Settings', defaultCombo: 'Ctrl+Comma' },
@@ -1860,7 +1888,7 @@ function runShortcut(id) {
   switch (id) {
     case 'search': { const moved = setView('apps'); if (moved !== false) { const input = $('#search-input'); input.focus(); input.select(); } break; }
     case 'rescan': {
-      if (!state.systemStatus?.winget) { notify('WinGet is needed to scan installed apps.', 'warning'); break; }
+      if (!state.systemStatus?.winget) { notify(L('WinGet is needed to scan installed apps.', 'This system is not supported for scanning installed apps yet.'), 'warning'); break; }
       if (setView('apps') === false) break;
       if (state.category !== 'installed') selectCategory('installed');
       notify('Rescanning installed apps and updates…', 'info');
@@ -1941,7 +1969,7 @@ function cleanupRow(t, focus = false) {
       : size ? `<span class="cleanup-size${(size.bytes > 0 || size.freed > 0) ? ' has' : ''}">${size.emptied ? 'emptied' : size.unknown ? 'ready' : formatBytes(size.bytes)}${size.freed > 0 ? ` · freed ${formatBytes(size.freed)}` : ''}</span>`
       : '<span class="cleanup-size">—</span>';
     const open = focus === true;
-    return `<div class="cleanup-item tweak-row${checked ? ' selected' : ''}${open ? ' open' : ''}"><input type="checkbox" class="tweak-check" data-cleanup-check="${escapeHtml(t.id)}" ${checked ? 'checked' : ''} aria-label="${escapeHtml(t.label)}"><div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(t.label)}</strong>${t.elevated ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}</div><p class="tweak-desc">${escapeHtml(eli5Text('cleanup', t.id, t.description))}</p>${open ? `<div class="tweak-more"><span>${escapeHtml(t.benefit)}</span>${t.elevated ? '<span>Needs administrator approval</span>' : ''}</div>` : ''}</div><div class="tweak-actions">${sizeText}<button type="button" class="eye-button" data-cleanup-details="${escapeHtml(t.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(`${open ? 'Hide details' : 'More details'}: ${t.label}`)}">${EYE_ICON}</button></div></div>`;
+    return `<div class="cleanup-item tweak-row${checked ? ' selected' : ''}${open ? ' open' : ''}"><input type="checkbox" class="tweak-check" data-cleanup-check="${escapeHtml(t.id)}" ${checked ? 'checked' : ''} aria-label="${escapeHtml(t.label)}"><div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(t.label)}</strong>${t.elevated ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}</div><p class="tweak-desc">${escapeHtml(eli5Text('cleanup', t.id, t.description))}</p>${open ? `<div class="tweak-more"><span>${escapeHtml(t.benefit)}</span>${t.elevated ? '<span>Needs administrator approval</span>' : ''}</div>` : ''}</div><div class="tweak-actions">${sizeText}<button type="button" class="eye-button" data-cleanup-details="${escapeHtml(t.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(open ? `Hide details: ${t.label}` : `More details: ${t.label}`)}">${EYE_ICON}</button></div></div>`;
 }
 async function scanCleanup() {
   if (state.cleanupScanning || state.cleanupRunning) return;
@@ -1962,7 +1990,7 @@ async function runCleanup() {
 
 ${items.map((t) => `• ${t.label}`).join('\n')}
 
-${needsAdmin ? 'Windows will ask once for administrator approval to clean the admin-level locations. ' : ''}Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files.`;
+${needsAdmin ? L('Windows will ask once for administrator approval to clean the admin-level locations. ', 'Your password is needed once for the locations marked admin. ') : ''}${L('Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files.', 'Recently changed files are skipped. This permanently deletes the listed cache files; package caches and logs are cleaned by your package manager and systemd.')}`;
   const ok = await askModal({ title: 'Clean the selected locations?', body, confirmText: needsAdmin ? 'Clean (approve admin prompt)' : 'Clean selected', icon: '🧹' });
   if (!ok) return;
   state.cleanupRunning = true; renderCleanup();
@@ -1970,7 +1998,7 @@ ${needsAdmin ? 'Windows will ask once for administrator approval to clean the ad
     const result = await api.runCleanup({ ids });
     if (result.ok) {
       for (const [id, info] of Object.entries(result.targets || {})) { state.cleanupSizes[id] = { ...(state.cleanupSizes[id] || {}), bytes: 0, freed: info.freed > 0 ? info.freed : 0, emptied: info.deleted < 0, unknown: false }; }
-      notify(`Freed ${formatBytes(result.freed)} across ${result.deleted} item(s)${result.errors ? ` · ${result.errors} item(s) were in use and skipped` : ''}.`, result.errors ? 'warning' : 'success');
+      notify(`Freed ${formatBytes(result.freed)}${result.deleted > 0 ? ` across ${result.deleted} item(s)` : ''}${result.errors ? (IS_LINUX ? ` · ${result.errors} item(s) could not be cleaned` : ` · ${result.errors} item(s) were in use and skipped`) : ''}.`, result.errors ? 'warning' : 'success');
       state.cleanupSelection.clear();
     } else if (result.declined) notify(result.message, 'warning');
     else notify(result.message || 'The cleanup could not be completed.', 'error');
@@ -2008,26 +2036,27 @@ async function loadPreferences() {
   const grid = $('#prefs-grid'); if (!grid) return;
   try {
     const r = await api.getPreferences();
-    if (!r?.ok) { grid.innerHTML = `<div class="empty-panel">${escapeHtml(r?.message || 'Could not read the current Windows settings.')}</div>`; return; }
-    state.prefs = r.items || []; state.prefsLoaded = true;
+    if (!r?.ok) { grid.innerHTML = `<div class="empty-panel">${escapeHtml(r?.message || L('Could not read the current Windows settings.', 'Could not read your desktop settings.'))}</div>`; return; }
+    state.prefs = r.items || []; state.prefsLoaded = true; state.prefsNote = r.note || '';
     if (r.mpo) $('#mpo-select').value = r.mpo;
     $('#prefs-elevated-note')?.classList.toggle('hidden', !r.elevated);
     renderPreferences();
-  } catch (error) { grid.innerHTML = `<div class="empty-panel">${escapeHtml(`Could not read the current Windows settings: ${error.message}`)}</div>`; }
+  } catch (error) { grid.innerHTML = `<div class="empty-panel">${escapeHtml(`${L('Could not read the current Windows settings', 'Could not read your desktop settings')}: ${error.message}`)}</div>`; }
   loadDns(); loadPowerPlan();
 }
 function renderPreferences() {
   const grid = $('#prefs-grid'); if (!grid) return;
-  const items = state.prefs.filter((p) => PREF_TEXT[p.id]).sort((a, b) => PREF_TEXT[a.id][0].localeCompare(PREF_TEXT[b.id][0]));
-  grid.innerHTML = items.map((p) => { const [label, rawDesc] = PREF_TEXT[p.id]; const desc = eli5Text('pref', p.id, rawDesc); return `<div class="pref-row${state.prefsBusy.has(p.id) ? ' busy' : ''}"><label class="switch"><input type="checkbox" data-pref="${escapeHtml(p.id)}" ${p.on ? 'checked' : ''} aria-label="${escapeHtml(label)}"><span class="switch-slider"></span></label><span class="pref-copy"><strong>${escapeHtml(label)}${p.admin ? ' <span class="admin-badge" title="Needs administrator approval">🛡 admin</span>' : ''}</strong><small>${escapeHtml(desc)}</small></span></div>`; }).join('') || '<div class="empty-panel">No preferences are available.</div>';
+  const text = (p) => PREF_TEXT[p.id] || (p.label ? [p.label, p.description || ''] : null);
+  const items = state.prefs.filter((p) => text(p)).sort((a, b) => text(a)[0].localeCompare(text(b)[0]));
+  grid.innerHTML = (items.length ? '' : `<div class="empty-panel">${escapeHtml(state.prefsNote || 'No switches are available for this desktop.')}</div>`) + items.map((p) => { const [label, rawDesc] = text(p); const desc = eli5Text('pref', p.id, rawDesc); return `<div class="pref-row${state.prefsBusy.has(p.id) ? ' busy' : ''}"><label class="switch"><input type="checkbox" data-pref="${escapeHtml(p.id)}" ${p.on ? 'checked' : ''} aria-label="${escapeHtml(label)}"><span class="switch-slider"></span></label><span class="pref-copy"><strong>${escapeHtml(label)}${p.admin ? ' <span class="admin-badge" title="Needs administrator approval">🛡 admin</span>' : ''}</strong><small>${escapeHtml(desc)}</small></span></div>`; }).join('') || '<div class="empty-panel">No preferences are available.</div>';
 }
 async function togglePreference(id, on) {
   const pref = state.prefs.find((p) => p.id === id); if (!pref || state.prefsBusy.has(id)) return;
   state.prefsBusy.add(id); renderPreferences();
   try {
     const r = await api.setPreference({ id, on });
-    if (r.ok) { pref.on = Boolean(r.on); notify(`${PREF_TEXT[id]?.[0] || id}: ${pref.on ? 'on' : 'off'}.`, 'success'); }
-    else notify(r.message || 'Windows did not accept the change.', r.declined ? 'warning' : 'error');
+    if (r.ok) { pref.on = Boolean(r.on); notify(`${PREF_TEXT[id]?.[0] || pref.label || id}: ${pref.on ? 'on' : 'off'}.`, 'success'); }
+    else notify(r.message || L('Windows did not accept the change.', 'Your desktop did not accept the change.'), r.declined ? 'warning' : 'error');
   } catch (error) { notify(`Could not change this setting: ${error.message}`, 'error'); }
   finally { state.prefsBusy.delete(id); renderPreferences(); }
 }
@@ -2041,19 +2070,37 @@ async function loadDns() {
   } catch { /* leave defaults */ }
 }
 async function loadPowerPlan() {
+  if (IS_LINUX) return loadPowerProfile();
   try {
     const r = await api.getPowerPlan(); if (!r?.ok) return;
     $('#power-plan-status').textContent = r.installed ? `Ultimate Performance is installed${r.active ? ' and active' : ` (active plan: ${r.activeName})`}. Not for laptops: it shortens battery life and adds heat.` : `Not installed (active plan: ${r.activeName || 'unknown'}). Not for laptops: it shortens battery life and adds heat.`;
     $('#power-plan-add').disabled = Boolean(r.installed && r.active); $('#power-plan-remove').disabled = !r.installed;
   } catch { /* leave defaults */ }
 }
+async function loadPowerProfile() {
+  try {
+    const r = await api.getPowerPlan(); const select = $('#power-profile-select'); if (!r?.ok || !select) return;
+    select.disabled = !r.available; $('#power-profile-apply').disabled = !r.available;
+    for (const option of select.options) option.disabled = r.available && !r.profiles.includes(option.value);
+    if (r.active) select.value = r.active;
+    $('#power-profile-status').textContent = r.available ? `Active profile: ${r.active || 'unknown'}. Performance uses more power and makes laptops warmer; Power saver lowers speed to save battery.` : (r.message || 'Power profiles are not available on this system.');
+  } catch { /* leave defaults */ }
+}
+// Linux tune-up: what OpenCrate detected and what it supports here.
+function renderDistroBanner() {
+  const host = $('#distro-banner'); const d = state.systemStatus?.distro; if (!host || !IS_LINUX || !d) return;
+  const full = d.supportLevel === 'full';
+  const level = full ? `Supported · ${d.familyLabel}` : d.immutable ? 'Image-based system · Flatpak apps only' : 'Not in the supported list yet';
+  host.className = `distro-banner linux-only ${full ? 'is-supported' : 'is-limited'}`;
+  host.innerHTML = `<span class="distro-mark" aria-hidden="true">🐧</span><div><strong>${escapeHtml(d.prettyName || d.name || 'Linux')} · ${escapeHtml(d.desktopLabel || '')}</strong><span>${escapeHtml(level)}</span>${full ? '' : `<p>${escapeHtml(d.immutable ? 'OpenCrate leaves image-based systems to their own updater; cleanup and Flatpak tools still work.' : `Sorry — OpenCrate's system options are tailored to ${(d.supportedDistros || []).slice(0, 8).join(', ')} and their relatives. Cleanup of your own files and Flatpak apps still work.`)}</p>`}</div>`;
+}
 async function runSystemControl(button, call, after) {
   button.disabled = true;
-  try { const r = await call(); notify(r.message || (r.ok ? 'Done.' : 'Windows did not accept the change.'), r.ok ? 'success' : r.declined ? 'warning' : 'error'); if (after) await after(r); }
+  try { const r = await call(); notify(r.message || (r.ok ? 'Done.' : L('Windows did not accept the change.', 'The change was not accepted.')), r.ok ? 'success' : r.declined ? 'warning' : 'error'); if (after) await after(r); }
   catch (error) { notify(`Could not apply this change: ${error.message}`, 'error'); }
   finally { button.disabled = false; }
 }
-async function loadDebloat() { const result = await api.getDebloat(); state.debloat = result.items || []; renderDebloat(); }
+async function loadDebloat() { const result = await api.getDebloat(); state.debloat = result.items || []; state.debloatNote = result.distro?.note || ''; renderDebloat(); }
 // Compact tweak row (1.5.8): title, small risk pill, 🛡 for admin, one-line description; the 👁
 // button expands the full description and details (kind, category, restart).
 function debloatCard(item, focus = false) {
@@ -2069,12 +2116,12 @@ function debloatCard(item, focus = false) {
     <div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(item.title)}</strong>${item.admin ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}<span class="risk-pill ${riskClass}">${escapeHtml(item.risk)}</span>${status ? `<span class="tweak-status">${done ? '✓ ' : ''}${escapeHtml(status)}</span>` : ''}</div>
     <p class="tweak-desc">${escapeHtml(eli5Text('tweak', item.id, item.description))}</p>
     ${open ? `<div class="tweak-more"><span>${escapeHtml(kind)}</span><span>${escapeHtml(item.category)}</span>${item.restart ? '<span>Restart needed</span>' : ''}${item.admin ? '<span>Needs administrator approval</span>' : ''}</div>` : ''}</div>
-    <div class="tweak-actions">${undo}<button type="button" class="eye-button" data-tweak-details="${escapeHtml(item.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(`${open ? 'Hide details' : 'More details'}: ${item.title}`)}">${EYE_ICON}</button></div></div>`;
+    <div class="tweak-actions">${undo}<button type="button" class="eye-button" data-tweak-details="${escapeHtml(item.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(open ? `Hide details: ${item.title}` : `More details: ${item.title}`)}">${EYE_ICON}</button></div></div>`;
 }
 function renderDebloat() {
   updateTuneupCounts();
   const reversible = state.debloat.filter((x) => x.reversible && !x.action).length;
-  $('#debloat-meta').textContent = `${state.debloat.length} options · ${reversible} reversible · ${state.debloat.filter((x) => x.kind === 'appx').length} app removals · ${state.debloat.filter((x) => x.admin).length} need administrator approval`;
+  $('#debloat-meta').textContent = IS_LINUX ? `${state.debloat.length} options for your system · ${reversible} reversible · ${state.debloat.filter((x) => x.admin).length} ask for your password` : `${state.debloat.length} options · ${reversible} reversible · ${state.debloat.filter((x) => x.kind === 'appx').length} app removals · ${state.debloat.filter((x) => x.admin).length} need administrator approval`;
   $('#debloat-apply').disabled = !state.debloatSelection.size;
   $('#debloat-apply').textContent = state.debloatSelection.size ? `Apply selected changes (${state.debloatSelection.size})` : 'Apply selected changes';
   const q = state.debloatSearch.trim().toLowerCase();
@@ -2084,16 +2131,16 @@ function renderDebloat() {
   const simple = isSimpleMode();
   // Advanced tweaks always sit under a distinct warning. In Simple mode they stay collapsed into a
   // slim bar until opened, and the Essential box then uses the full width (no empty half page).
-  const advancedWarning = `<div class="advanced-warning" role="note"><div class="advanced-warning-icon" aria-hidden="true">⚠</div><div><strong>Advanced tweaks — for experienced users</strong><p>These change deeper Windows behaviour, remove built-in apps or need administrator rights. Some cannot be undone with one click. Only apply what you understand, and create a restore point first.</p></div></div>`;
+  const advancedWarning = `<div class="advanced-warning" role="note"><div class="advanced-warning-icon" aria-hidden="true">⚠</div><div><strong>Advanced tweaks — for experienced users</strong><p>${escapeHtml(L('These change deeper Windows behaviour, remove built-in apps or need administrator rights. Some cannot be undone with one click. Only apply what you understand, and create a restore point first.', 'These change deeper system behaviour or need your password. Some cannot be undone with one click. Only apply what you understand, and create a system snapshot first.'))}</p></div></div>`;
   const collapsed = simple && !state.showAdvancedTweaks;
   const essentialBox = essential.length ? box('Essential tweaks', 'Safe for most PCs', essential, 'tier-essential') : '';
   let advancedBox = '';
-  if (advanced.length && collapsed) advancedBox = `<div class="advanced-collapsed-bar"><span class="advanced-warning-icon" aria-hidden="true">⚠</span><div><strong>${escapeHtml(`${advanced.length} advanced tweaks are hidden in Simple mode`)}</strong><span>They change deeper Windows behaviour and are meant for experienced users.</span></div><button class="button button-quiet" type="button" id="advanced-reveal">Show advanced tweaks</button></div>`;
+  if (advanced.length && collapsed) advancedBox = `<div class="advanced-collapsed-bar"><span class="advanced-warning-icon" aria-hidden="true">⚠</span><div><strong>${escapeHtml(`${advanced.length} advanced tweaks are hidden in Simple mode`)}</strong><span>${escapeHtml(L('They change deeper Windows behaviour and are meant for experienced users.', 'They change deeper system behaviour and are meant for experienced users.'))}</span></div><button class="button button-quiet" type="button" id="advanced-reveal">Show advanced tweaks</button></div>`;
   else if (advanced.length) advancedBox = box('Advanced tweaks — caution', 'Read each description before applying', advanced, 'tier-advanced', advancedWarning + (simple ? '<button class="button button-quiet advanced-reveal" type="button" id="advanced-hide">Hide advanced tweaks</button>' : ''));
   const grid = $('#debloat-grid');
   grid.classList.toggle('tweaks-split', Boolean(essentialBox && advanced.length && !collapsed));
   grid.classList.toggle('tweaks-full', !(essentialBox && advanced.length && !collapsed));
-  grid.innerHTML = (essentialBox + advancedBox) || '<div class="empty-panel">No tune-up options match your search.</div>';
+  grid.innerHTML = (state.debloatNote && IS_LINUX ? `<div class="empty-panel distro-note">${escapeHtml(state.debloatNote)}</div>` : '') + ((essentialBox + advancedBox) || '<div class="empty-panel">No tune-up options match your search.</div>');
   $('#advanced-reveal')?.addEventListener('click', () => { state.showAdvancedTweaks = true; renderDebloat(); });
   $('#advanced-hide')?.addEventListener('click', () => { state.showAdvancedTweaks = false; renderDebloat(); });
   if (state.focus?.kind === 'tweak') renderFocus();
@@ -2111,13 +2158,13 @@ async function applyDebloatSelection() {
   const removals = items.filter((x) => x.kind === 'appx').length;
   const needsAdmin = items.some((x) => x.admin);
   const hasRestorePoint = ids.includes('restore-point-create');
-  const body = `${ids.length} changes are selected.${removals ? ` ${removals} remove optional apps and cannot be automatically restored.` : ''} Settings are backed up so you can undo them.${needsAdmin ? ' Windows will ask once for administrator approval for the system-level changes.' : ''}${hasRestorePoint ? ' A restore point is created first.' : ' Tip: include “Create a restore point” for an extra safety net.'}`;
-  showModal({ title: 'Apply selected Windows changes?', body, confirmText: needsAdmin ? 'Apply (approve admin prompt)' : 'Apply selected', icon: '🛠' }, async () => {
+  const body = `${ids.length} changes are selected.${removals ? ` ${removals} remove optional apps and cannot be automatically restored.` : ''} Settings are backed up so you can undo them.${needsAdmin ? L(' Windows will ask once for administrator approval for the system-level changes.', ' Your password is needed once for the system-level changes.') : ''}${hasRestorePoint ? ' A restore point is created first.' : ' Tip: include “Create a restore point” for an extra safety net.'}`;
+  showModal({ title: L('Apply selected Windows changes?', 'Apply selected changes?'), body, confirmText: needsAdmin ? L('Apply (approve admin prompt)', 'Apply (enter password)') : 'Apply selected', icon: '🛠' }, async () => {
     if (state.operationId) { notify('Another operation is already running. Wait for it to finish first.', 'warning'); return; }
     state.operationId = newOperationId(); state.cancelRequested = false; state.installing = true; renderPlan();
-    openInstallDrawer(`Applying ${ids.length} Windows tune-up change(s)`, { kicker: 'WINDOWS TUNE-UP', unit: 'changes processed', pausable: false, status: 'Applying selected changes…' });
+    openInstallDrawer(IS_LINUX ? `Applying ${ids.length} Linux tune-up change(s)` : `Applying ${ids.length} Windows tune-up change(s)`, { kicker: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), unit: 'changes processed', pausable: false, status: 'Applying selected changes…' });
     setBusy(true, '', { cancellable: false }); updateQueueProgress(0, ids.length);
-    appendOutput(`Applying ${ids.length} selected change(s) for the current Windows user…\n`);
+    appendOutput(IS_LINUX ? `Applying ${ids.length} selected change(s)…\n` : `Applying ${ids.length} selected change(s) for the current Windows user…\n`);
     let completed = 0; let manual = 0; let failed = 0; let processed = 0; let restartRecommended = false;
     const systemIds = ids.filter((id) => state.debloat.find((x) => x.id === id)?.system);
     const legacyIds = ids.filter((id) => !systemIds.includes(id));
@@ -2156,8 +2203,8 @@ async function applyDebloatSelection() {
       try { await loadDebloat(); } catch { /* the list refreshes next time the page opens */ }
       await finishCurrentOperation(); state.installing = false; renderPlan();
     }
-    const summary = `${completed} of ${ids.length} changes applied${manual ? ` · ${manual} requires a manual Windows Settings change` : ''}${failed ? ` · ${failed} could not be applied` : ''}.${restartRecommended ? ' Restart Windows to finish some changes.' : ''}`;
-    $('#drawer-title').textContent = 'Windows tune-up finished';
+    const summary = `${completed} of ${ids.length} changes applied${manual ? ` · ${manual} requires a manual Windows Settings change` : ''}${failed ? ` · ${failed} could not be applied` : ''}.${restartRecommended ? L(' Restart Windows to finish some changes.', ' Restart to finish some changes.') : ''}`;
+    $('#drawer-title').textContent = L('Windows tune-up finished', 'Linux tune-up finished');
     $('#drawer-status').textContent = summary;
     appendOutput(`\n${summary}\n`, { scroll: true });
     notify(summary, failed ? 'error' : manual ? 'warning' : 'success');
@@ -2166,11 +2213,11 @@ async function applyDebloatSelection() {
 async function undoDebloat(id) {
   const item = state.debloat.find((x) => x.id === id);
   if (state.operationId) { notify('Another operation is already running. Wait for it to finish first.', 'warning'); return; }
-  showModal({ title: `Undo ${item?.title || 'this setting'}?`, body: item?.admin ? 'OpenCrate will restore the saved previous values, including system settings and service start types. Windows will ask for administrator approval.' : 'OpenCrate will restore the saved previous registry values for the current Windows user.', confirmText: 'Undo change', icon: '↶' }, async () => {
+  showModal({ title: `Undo ${item?.title || 'this setting'}?`, body: IS_LINUX ? (item?.admin ? 'OpenCrate will restore the previous setting. Your password is needed once.' : 'OpenCrate will restore the previous setting for your account.') : item?.admin ? 'OpenCrate will restore the saved previous values, including system settings and service start types. Windows will ask for administrator approval.' : 'OpenCrate will restore the saved previous registry values for the current Windows user.', confirmText: 'Undo change', icon: '↶' }, async () => {
     if (state.operationId) { notify('Another operation is already running. Wait for it to finish first.', 'warning'); return; }
     const title = item?.title || 'this setting';
     state.operationId = newOperationId(); state.cancelRequested = false; state.installing = true; renderPlan();
-    openInstallDrawer(`Undoing ${title}`, { kicker: 'WINDOWS TUNE-UP', unit: 'changes processed', pausable: false, status: 'Restoring saved values…' });
+    openInstallDrawer(`Undoing ${title}`, { kicker: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), unit: 'changes processed', pausable: false, status: 'Restoring saved values…' });
     setBusy(true, '', { cancellable: false }); updateQueueProgress(0, 1);
     let r;
     try {
@@ -2178,7 +2225,7 @@ async function undoDebloat(id) {
       catch (error) { r = { ok: false, message: `Request failed: ${error.message || 'Unknown error.'}` }; }
       appendOutput(`${r.message || ''}\n${r.output ? `${r.output}\n` : ''}`, { scroll: true });
       updateQueueProgress(1, 1);
-      $('#drawer-title').textContent = r.ok ? 'Windows tune-up change undone' : 'Undo did not complete';
+      $('#drawer-title').textContent = r.ok ? L('Windows tune-up change undone', 'Linux tune-up change undone') : 'Undo did not complete';
       $('#drawer-status').textContent = r.message || (r.ok ? 'Undo complete.' : 'Undo failed.');
       try { await loadDebloat(); } catch { /* refreshed next visit */ }
     } finally { await finishCurrentOperation(); state.installing = false; renderPlan(); }
@@ -2464,9 +2511,9 @@ function cardDetailsBlock(item) {
   const host = (() => { try { return new URL(item.website).hostname.replace(/^www\./, ''); } catch { return ''; } })();
   const dl = state.downloadCounts?.[item.id];
   const rows = [
-    ['Install', item.installId ? `WinGet · ${item.installId}` : (item.manual ? 'Manual download from the publisher' : 'Publisher download')],
+    ['Install', IS_LINUX ? (item.installId ? `Flathub · ${item.installId}${item.packages ? ' (or your distribution\'s package)' : ''}` : item.packages ? `Your distribution · ${Object.entries(item.packages).map(([f, p]) => `${f}: ${p}`).join(' · ')}` : (item.manual ? 'Manual download from the publisher' : 'Publisher download')) : (item.installId ? `WinGet · ${item.installId}` : (item.manual ? 'Manual download from the publisher' : 'Publisher download'))],
     host ? ['Website', host] : null,
-    dl?.count ? ['Downloads', `${Number(dl.count).toLocaleString(state.settings?.appearance?.language || 'en')} (Chocolatey package “${dl.packageId}”)`] : null
+    dl?.count ? ['Downloads', IS_LINUX ? `${Number(dl.count).toLocaleString(state.settings?.appearance?.language || 'en')} installs from Flathub` : `${Number(dl.count).toLocaleString(state.settings?.appearance?.language || 'en')} (Chocolatey package “${dl.packageId}”)`] : null
   ].filter(Boolean);
   return `<dl class="card-details">${rows.map(([k, v]) => `<div><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`).join('')}</dl>`;
 }
@@ -2684,7 +2731,7 @@ function closeFocus() {
 
 // ---- Leftovers from removed apps (1.5.8) ----
 async function offerLeftovers(info) {
-  const ok = await askModal({ title: `Look for leftovers of ${info.name}?`, body: 'Uninstallers often leave settings folders and registry keys behind. OpenCrate can look for them in AppData, ProgramData, Program Files and the registry. You choose what to remove; folders go to the Recycle Bin and registry keys are backed up first.', confirmText: 'Look for leftovers', icon: '🧽' });
+  const ok = await askModal({ title: `Look for leftovers of ${info.name}?`, body: L('Uninstallers often leave settings folders and registry keys behind. OpenCrate can look for them in AppData, ProgramData, Program Files and the registry. You choose what to remove; folders go to the Recycle Bin and registry keys are backed up first.', 'Removed apps often leave settings and data folders in your home folder (~/.config, ~/.local/share, ~/.cache and Flatpak\'s ~/.var/app). OpenCrate can look for them. You choose what to remove, and folders go to the Trash.'), confirmText: 'Look for leftovers', icon: '🧽' });
   if (ok) scanLeftovers(info);
 }
 async function openRecentLeftovers() {
@@ -2725,7 +2772,7 @@ function renderLeftovers() {
 async function removeSelectedLeftovers() {
   const lo = state.leftovers; if (!lo || !lo.selected.size) return;
   const admin = lo.items.some((x) => lo.selected.has(x.id) && x.admin);
-  lo.busy = true; renderLeftovers(); $('#leftovers-lead').textContent = admin ? 'Removing… Windows will ask once for administrator approval for the machine-wide items.' : 'Removing…';
+  lo.busy = true; renderLeftovers(); $('#leftovers-lead').textContent = admin ? L('Removing… Windows will ask once for administrator approval for the machine-wide items.', 'Removing…') : 'Removing…';
   try {
     const r = await api.removeLeftovers({ token: lo.token, ids: [...lo.selected] });
     const failed = (r?.results || []).filter((x) => !x.ok);
@@ -2879,7 +2926,7 @@ function renderGroupEditorApps() {
   const q = $('#group-search').value.trim().toLowerCase();
   const items = groupEditorCandidates().filter((c) => !q || `${c.name} ${c.id}`.toLowerCase().includes(q));
   const host = $('#group-app-list');
-  if (!items.length) { host.innerHTML = `<div class="empty-panel">${state.scanning ? 'Scanning this PC for installed apps…' : (q ? 'No installed apps match your search.' : 'No WinGet-managed apps found yet. Scan your installed apps first.')}</div>`; return; }
+  if (!items.length) { host.innerHTML = `<div class="empty-panel">${state.scanning ? 'Scanning this PC for installed apps…' : (q ? 'No installed apps match your search.' : IS_LINUX ? 'No apps found yet. Scan installed apps first.' : 'No WinGet-managed apps found yet. Scan your installed apps first.')}</div>`; return; }
   host.innerHTML = items.map((c) => { const app = c.catalogId ? appById(c.catalogId) : null; const checked = state.groupEditor.picked.has(c.id.toLowerCase());
     return `<label class="group-app${checked ? ' checked' : ''}"><input type="checkbox" data-group-pkg="${escapeHtml(c.id)}" data-name="${escapeHtml(c.name)}" data-catalog="${escapeHtml(c.catalogId || '')}" ${checked ? 'checked' : ''}>${app ? appIconMarkup(app, true) : `<span class="app-mark app-mark-compact"><span class="app-mark-fallback">${escapeHtml(c.name.charAt(0).toUpperCase())}</span></span>`}<span><strong>${escapeHtml(c.name)}</strong><small>${escapeHtml(c.id)}</small></span></label>`; }).join('');
   wireAppIcons(host);
@@ -2928,7 +2975,7 @@ function downloadBadge(item) {
   if (state.settings?.showDownloadCounts === false) return '';
   const entry = state.downloadCounts?.[item.id]; if (!entry || !entry.count) return '';
   const full = Number(entry.count).toLocaleString(state.settings?.appearance?.language || 'en');
-  return `<span class="download-count" title="${escapeHtml(`${full} downloads of the “${entry.packageId}” package on the Chocolatey community repository (all versions). Not the app’s total downloads.`)}">⬇ ${escapeHtml(formatCount(entry.count))}</span>`;
+  return `<span class="download-count" title="${escapeHtml(IS_LINUX ? `${full} installs of ${entry.packageId} from Flathub. Not counting distribution packages.` : `${full} downloads of the “${entry.packageId}” package on the Chocolatey community repository (all versions). Not the app’s total downloads.`)}">⬇ ${escapeHtml(formatCount(entry.count))}</span>`;
 }
 async function loadDownloadCounts() {
   if (state.settings?.showDownloadCounts === false) return;
@@ -3014,7 +3061,7 @@ async function uninstallOpenCrate() {
 async function confirmUninstallOpenCrate() {
   const keepSettings = $('#uninstall-keep-settings').checked;
   const removeProgramFiles = $('#uninstall-remove-program').checked;
-  const accepted = await askModal({ title: 'Final confirmation', body: `OpenCrate will ${keepSettings ? 'preserve only your user preferences' : 'remove all local settings and history'}${removeProgramFiles ? ' and delete its program folder' : ' while leaving the program folder in place'}. Third-party applications installed through OpenCrate will remain installed. This action cannot be undone.`, confirmText: 'Proceed with uninstall', icon: '!' });
+  const accepted = await askModal({ title: 'Final confirmation', body: `OpenCrate will ${keepSettings ? 'keep your user preferences' : 'remove all local settings and history'}${removeProgramFiles ? ' and delete its program folder' : ' while leaving the program folder in place'}. Third-party applications installed through OpenCrate will remain installed. This action cannot be undone.`, confirmText: 'Proceed with uninstall', icon: '!' });
   if (!accepted) return;
   $('#uninstall-backdrop').classList.add('hidden');
   const confirmButton = $('#uninstall-confirm'); confirmButton.disabled = true;
@@ -3049,7 +3096,7 @@ async function startupCheckIfNeeded() {
   state.updates = r.ok ? r.items || [] : [];
   if (!r.ok) { notify(`Startup update check failed: ${r.message}`, 'error'); return; }
   renderInstalled();
-  if (!state.updates.length) { notify('Startup check complete: no WinGet updates found.'); return; }
+  if (!state.updates.length) { notify(L('Startup check complete: no WinGet updates found.', 'Startup check complete: everything is up to date.')); return; }
   const targets = [...state.updates];
   const consented = Boolean(settings.acceptUpdateRestartRisk);
   const accepted = await askModal({
@@ -3068,7 +3115,7 @@ const ALL_WELCOME_TOUR_STEPS = [
   { advanced: true, view: 'apps', category: 'all', selector: '#apps-grid .companion-panel', icon: '✦', kicker: 'PERSONALIZE YOUR SETUP', title: 'Explore companion picks', body: 'Open this highlighted section on an app card to discover related tools, add-ons, browser extensions and integrations. Tick only the options you want.' },
   { view: 'apps', category: 'all', openPlan: true, selector: '#plan-panel', icon: '＋', kicker: 'YOUR SETUP', title: 'Your installation plan', body: 'Apps you add are collected here. Remove one with its ×, clear the whole list with Remove all, then choose install options when you are ready.' },
   { view: 'apps', category: 'installed', selector: '#category-filters .chip-installed', icon: '▣', kicker: 'YOUR SOFTWARE', title: 'Installed apps', body: 'The highlighted Installed category shows the software detected on this PC. Its tabs show your apps, available updates (pick which ones to install), companion picks for your apps and your installation history.' },
-  { view: 'debloat', tuneupTab: 'tweaks', selector: '#tuneup-tabs', icon: '🛠', kicker: 'WINDOWS TUNE-UP', title: 'Three tune-up sections', body: 'Clean up & free space, Optional settings & apps, and Customize preferences each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone.' },
+  { view: 'debloat', tuneupTab: 'tweaks', selector: '#tuneup-tabs', icon: '🛠', kicker: L('WINDOWS TUNE-UP', 'LINUX TUNE-UP'), title: 'Three tune-up sections', body: L('Clean up & free space, Optional settings & apps, and Customize preferences each have their own tab. Changes that need admin rights ask Windows for approval once per batch, and reversible tweaks can be undone.', 'Clean up & free space, Optional settings for your distribution, and Customize preferences each have their own tab. Changes that need admin rights ask for your password once per batch, and reversible settings can be undone.') },
   { view: 'settings', selector: '#view-settings .appearance-settings', icon: '⚙', kicker: 'MAKE IT YOURS', title: 'Appearance', body: 'Set your theme, layout, scale, text size, spacing and language. Appearance changes stay pending until you save them.' },
   { view: 'settings', selector: '#experience-card', simple: true, icon: '☺', kicker: 'INTERFACE', title: 'Simple or Advanced', body: 'OpenCrate is in Simple mode. Switch to Advanced here whenever you want every detail, tweak and setting.' },
   { advanced: true, view: 'settings', selector: '#shortcuts-card', icon: '⌨', kicker: 'INTERFACE', title: 'Shortcuts and pop-ups', body: 'Change any keyboard shortcut here, and turn the small pop-up messages in the corner on or off.' },
@@ -3289,6 +3336,9 @@ function attachEvents() {
     }
     const appId = card.dataset.cardApp;
     if (card.dataset.cardInstalled) return; // installed apps use their Repair / Update / Remove buttons
+    // Linux distributions (and distro-chooser sites) are websites to explore, not things to install.
+    const linkOnly = appId && appById(appId)?.category === 'distributions';
+    if (linkOnly) { openLink(appById(appId).website); return; }
     if (appId) state.plan.includes(appId) ? removeFromPlan(appId) : addToPlan(appId);
   });
   $('#apps-grid').addEventListener('keydown', (e) => {
@@ -3592,6 +3642,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   $('#prefs-grid').addEventListener('change', (e) => { const cb = e.target.closest('[data-pref]'); if (cb) togglePreference(cb.dataset.pref, cb.checked); });
   $('#prefs-refresh').addEventListener('click', () => { state.prefsLoaded = false; loadPreferences(); });
   $('#dns-apply').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setDns({ provider: $('#dns-select').value }), loadDns));
+  $('#power-profile-apply')?.addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setPowerPlan({ profile: $('#power-profile-select').value }), loadPowerProfile));
   $('#mpo-apply').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setMultiplaneOverlay({ mode: $('#mpo-select').value }), (r) => { if (r.mode) $('#mpo-select').value = r.mode; }));
   $('#power-plan-add').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setPowerPlan({ action: 'add' }), loadPowerPlan));
   $('#power-plan-remove').addEventListener('click', (e) => runSystemControl(e.currentTarget, () => api.setPowerPlan({ action: 'remove' }), loadPowerPlan));
@@ -3673,7 +3724,10 @@ async function init() {
     attachEvents(); renderProfiles(); renderCategories(); renderApps(); renderPlan(); renderResources(); renderGuides();
     // Load saved appearance before the potentially slow WinGet availability check.
     await loadSettings();
-    state.systemStatus = await api.getSystemStatus(); setSystemStatus(state.systemStatus);
+    state.systemStatus = await api.getSystemStatus();
+    // On Linux the install engine is Flatpak/the package manager; "winget" means "ready to install" here.
+    if (IS_LINUX) state.systemStatus.winget = Boolean(state.systemStatus.supported);
+    setSystemStatus(state.systemStatus);
     if (!state.systemStatus.winget) notify(state.systemStatus.message, 'error');
     const startup = await api.isStartupLaunch();
     if (startup && state.settings.startupUpdateCheckEnabled) await startupCheckIfNeeded();

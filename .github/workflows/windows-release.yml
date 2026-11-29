@@ -1,4 +1,4 @@
-name: Build OpenCrate Windows installers
+name: Build OpenCrate installers (Windows and Linux)
 
 on:
   push:
@@ -13,6 +13,8 @@ jobs:
   build-windows:
     runs-on: windows-latest
     env:
+      # Code signing (optional). Add these as repository secrets to sign releases; see docs/WINDOWS-TRUST.md.
+      # Azure Artifact Signing:
       AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
       AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
       AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
@@ -20,6 +22,7 @@ jobs:
       AZURE_SIGNING_ACCOUNT: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
       AZURE_SIGNING_PROFILE: ${{ secrets.AZURE_SIGNING_PROFILE }}
       AZURE_SIGNING_PUBLISHER: ${{ secrets.AZURE_SIGNING_PUBLISHER }}
+      # Or an exportable certificate file (base64 .pfx):
       WIN_CSC_LINK: ${{ secrets.WIN_CSC_LINK }}
       WIN_CSC_KEY_PASSWORD: ${{ secrets.WIN_CSC_KEY_PASSWORD }}
     steps:
@@ -88,3 +91,48 @@ jobs:
         with:
           name: OpenCrate-WinGet-Manifests
           path: dist/winget
+
+  build-linux:
+    # Runs after the Windows job so the GitHub release already exists when Linux assets are added.
+    needs: build-windows
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install packaging tools
+        run: sudo apt-get update && sudo apt-get install -y rpm
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Build AppImage, .deb and .rpm
+        run: npx electron-builder --linux AppImage deb rpm --x64 --publish never
+      - name: Write SHA256SUMS-linux.txt
+        run: |
+          # OpenCrate's built-in updater checks Linux downloads against these fingerprints too.
+          cd dist
+          ls OpenCrate-*.AppImage OpenCrate-*.deb OpenCrate-*.rpm >/dev/null
+          sha256sum OpenCrate-*.AppImage OpenCrate-*.deb OpenCrate-*.rpm > SHA256SUMS-linux.txt
+          cat SHA256SUMS-linux.txt
+      - name: Add Linux packages to the GitHub release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          prerelease: ${{ contains(github.ref_name, '-') }}
+          files: |
+            dist/OpenCrate-*.AppImage
+            dist/OpenCrate-*.deb
+            dist/OpenCrate-*.rpm
+            dist/SHA256SUMS-linux.txt
+      - name: Retain Linux packages for manual workflow runs
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenCrate-Linux-Packages
+          path: |
+            dist/OpenCrate-*.AppImage
+            dist/OpenCrate-*.deb
+            dist/OpenCrate-*.rpm
+            dist/SHA256SUMS-linux.txt
