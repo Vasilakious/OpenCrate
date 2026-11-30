@@ -1,3 +1,25 @@
+## 1.6.4 — Boot times on every Windows, tidier Rail layout
+
+### Boot & startup impact (Windows)
+
+- **Fixed: on a Windows that isn't in English, the boot history never appeared.** OpenCrate recognised “access denied” by Windows' English error text, so on other languages it showed “Windows has not recorded a boot measurement yet” instead of the **Read boot history** button. The log is now read in a way that doesn't depend on the language.
+- **No more approval prompt every time:** the last reading made with administrator approval is kept and shown again. When you have restarted since, the card says your latest start hasn't been measured yet and offers **Read again**.
+- **When Windows isn't recording boots at all** — the Diagnostic Policy Service or the boot log switched off, which some tune-up and “debloat” tools do — the card says so and offers **Turn boot recording on** (administrator approval).
+- Explains that Windows writes the measurement 2–10 minutes after sign-in, once the PC is mostly idle, with a **Check again** button; and that a Fast Startup (Shut down, then power on) may not be measured.
+- The boot bar now also shows the **firmware (BIOS/UEFI)** time.
+
+### Interface
+
+- **Rail layout:** installed apps show the action buttons on one line and the version, badges, **Versions…** and **Revert** neatly below them, so nothing overlaps the eye and ↗ buttons. With **Select several…**, the tick box has its own space at the left of each row.
+- **Installation plan:** **Save as collection** and **Remove all** share their own line in the Rail, Classic and Gallery layouts, so neither runs past the panel.
+- **Tune-up → Customize preferences and Startup & services:** click anywhere on a card to flip its switch, with the same hover highlight as the Settings cards. Buttons inside a card (such as Remove) keep their own action.
+- **Background services in Simple mode:** they are no longer hidden completely. Like the advanced tweaks, they stay tucked away behind a bar; **Show background services** opens the list with a short warning, and **Hide background services** closes it again. Advanced mode shows them as before.
+- **Migrating → Make a Linux USB stick:** the Ventoy and Rufus buttons sit centred on the right of the card.
+
+### Build
+
+- Linux ARM64 packages get their correct file names (`OpenCrate-<version>-aarch64.AppImage`, `-arm64.deb`, `-aarch64.rpm`).
+
 ## 1.6.3 — Migrating gets its own place, gaming mode, collections and a command line
 
 ### Migrating to Linux / Migrating from Windows — a main section

@@ -171,13 +171,22 @@ function stopMonitor() {
 // ---------------------------------------------------------------- Linux: startup apps and services
 async function loadStartupAndServices() {
   if (!api.getStartupApps) return;
-  // Simple mode keeps to startup apps; the services list is for Advanced users.
-  const wantServices = !isSimpleMode();
+  // Simple mode keeps to startup apps; the services list stays tucked away behind a warning
+  // until it is opened (like the advanced tweaks).
+  const simple = isSimpleMode();
+  const wantServices = !simple || Boolean(state.showServices);
   $('#tuneup-panel-startup .startup-columns')?.classList.toggle('simple-startup', !wantServices);
+  $('#services-collapsed')?.classList.toggle('hidden', !simple || wantServices);
+  $('#services-warning')?.classList.toggle('hidden', !simple || !wantServices);
   if (!insights.boot) loadBootImpact();
   const [st, sv] = await Promise.all([api.getStartupApps().catch(() => null), wantServices ? api.getServices().catch(() => null) : null]);
   state.startupData = st; state.servicesData = sv;
   renderStartup(st); if (wantServices) renderServices(sv);
+}
+function setServicesShown(on) {
+  state.showServices = Boolean(on);
+  loadStartupAndServices();
+  if (on) window.requestAnimationFrame(() => $('#services-warning')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
 }
 function renderStartup(r) {
   const items = r?.items || [];

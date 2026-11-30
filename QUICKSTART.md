@@ -1,4 +1,4 @@
-# OpenCrate 1.6.3 — Quick Start
+# OpenCrate 1.6.4 — Quick Start
 
 Welcome to OpenCrate!
 
@@ -28,16 +28,16 @@ Choose one of the Windows installers:
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.6.3, the expected filenames are:
+For version 1.6.4, the expected filenames are:
 
-- `OpenCrate-1.6.3-x64.exe` and `OpenCrate-1.6.3-x64.msi` (most PCs)
-- `OpenCrate-1.6.3-arm64.exe` (Windows on ARM, such as Snapdragon laptops)
+- `OpenCrate-1.6.4-x64.exe` and `OpenCrate-1.6.4-x64.msi` (most PCs)
+- `OpenCrate-1.6.4-arm64.exe` (Windows on ARM, such as Snapdragon laptops)
 
 On Linux, choose one of these instead (for ARM computers such as a Raspberry Pi 4/5, use the `aarch64` / `arm64` files):
 
-- `OpenCrate-1.6.3-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.3-x86_64.AppImage`, then open it.
-- `OpenCrate-1.6.3-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.3-amd64.deb`.
-- `OpenCrate-1.6.3-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.3-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
+- `OpenCrate-1.6.4-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.4-x86_64.AppImage`, then open it.
+- `OpenCrate-1.6.4-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.4-amd64.deb`.
+- `OpenCrate-1.6.4-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.4-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
 - Or add the **apt or dnf repository**, or install **opencrate-bin** from the AUR, so system updates also update OpenCrate: see [docs/LINUX-REPOSITORIES.md](docs/LINUX-REPOSITORIES.md).
 
 Compare `sha256sum` of the file with `SHA256SUMS-linux.txt` on the release page.

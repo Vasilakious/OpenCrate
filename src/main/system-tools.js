@@ -22,10 +22,10 @@ function windowsTools() {
 let windowsInsightsInstance = null;
 function windowsInsights() {
   if (process.platform !== 'win32') return null;
-  if (!windowsInsightsInstance) windowsInsightsInstance = require('./platform/windows-insights').createWindowsInsights({ runPowerShell, runOpenCrateScript, powershellLiteral, extractPowerShellJson, shell });
+  if (!windowsInsightsInstance) windowsInsightsInstance = require('./platform/windows-insights').createWindowsInsights({ runPowerShell, runOpenCrateScript, powershellLiteral, extractPowerShellJson, shell, getStore: () => ctx.store, saveStore });
   return windowsInsightsInstance;
 }
-for (const channel of ['sysmon:specs', 'sysmon:sample', 'sysmon:processes', 'sysmon:end-process', 'sysmon:stop', 'startup:list', 'startup:set', 'startup:remove', 'services:list', 'services:set', 'repairs:list', 'repairs:run', 'boot:impact', 'privacy:get', 'privacy:revoke', 'privacy:open-settings']) {
+for (const channel of ['sysmon:specs', 'sysmon:sample', 'sysmon:processes', 'sysmon:end-process', 'sysmon:stop', 'startup:list', 'startup:set', 'startup:remove', 'services:list', 'services:set', 'repairs:list', 'repairs:run', 'boot:impact', 'boot:enable-recording', 'privacy:get', 'privacy:revoke', 'privacy:open-settings']) {
   handleIpc(channel, async (event, payload) => {
     const tools = windowsTools();
     if (tools?.handlers[channel]) return tools.handlers[channel](event, payload);

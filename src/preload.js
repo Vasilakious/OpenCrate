@@ -94,6 +94,7 @@ contextBridge.exposeInMainWorld('opencrate', {
   runRepair: (id) => ipcRenderer.invoke('repairs:run', { id: String(id) }),
   // 1.6.2: boot & startup impact, privacy dashboard, signed catalogue updates and the migration assistant.
   getBootImpact: (options = {}) => ipcRenderer.invoke('boot:impact', { elevated: options.elevated === true }),
+  enableBootRecording: () => ipcRenderer.invoke('boot:enable-recording'),
   getPrivacy: () => ipcRenderer.invoke('privacy:get'),
   revokePrivacy: (appId, kind) => ipcRenderer.invoke('privacy:revoke', { appId: String(appId), kind: String(kind) }),
   openPrivacySettings: (capability) => ipcRenderer.invoke('privacy:open-settings', { capability: String(capability || '') }),

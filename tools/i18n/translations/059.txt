@@ -1,0 +1,22 @@
+6236¦¦
+6237¦το αρχείο καταγραφής επιδόσεων εκκίνησης είναι απενεργοποιημένο¦su registro de rendimiento del arranque está desactivado
+6238¦η Υπηρεσία πολιτικής διαγνωστικών είναι απενεργοποιημένη¦el Servicio de directivas de diagnóstico está desactivado
+6239¦Ενεργοποίηση καταγραφής εκκίνησης¦Activar el registro del arranque
+6240¦Τα Windows δεν καταγράφουν τους χρόνους εκκίνησης σε αυτόν τον υπολογιστή: {0}.¦Windows no está registrando los tiempos de arranque en este PC: {0}.
+6241¦Κάποια εργαλεία βελτιστοποίησης και «debloat» το απενεργοποιούν. Η επανενεργοποίηση είναι ασφαλής και δεν καταναλώνει σχεδόν καθόλου πόρους. {0}¦Algunas herramientas de optimización y «debloat» lo desactivan. Volver a activarlo es seguro y apenas consume recursos. {0}
+6242¦Τα Windows δεν έχουν καταγράψει ακόμη μέτρηση εκκίνησης.¦Windows aún no ha registrado ninguna medición del arranque.
+6243¦Τα Windows τη γράφουν όταν ο υπολογιστής ολοκληρώσει την εκκίνηση και μείνει σχεδόν αδρανής για λίγο — συνήθως 2 έως 10 λεπτά μετά τη σύνδεση, περισσότερο αν οι εφαρμογές τον απασχολούν. Η Γρήγορη εκκίνηση (Τερματισμός και μετά άναμμα) μπορεί να μη μετρηθεί· χρησιμοποίησε την Επανεκκίνηση. {0}{1}¦Windows la escribe cuando el PC ha terminado de arrancar y ha estado casi inactivo un rato: normalmente de 2 a 10 minutos después de iniciar sesión, más si las aplicaciones lo mantienen ocupado. Un Inicio rápido (Apagar y volver a encender) puede no medirse; usa Reiniciar. {0}{1}
+6244¦Η τελευταία σου εκκίνηση δεν έχει μετρηθεί ακόμη — τα Windows την καταγράφουν λίγα λεπτά μετά τη σύνδεση. Τα παρακάτω στοιχεία είναι από {0}.¦Tu último arranque aún no se ha medido: Windows lo registra unos minutos después de iniciar sesión. Los datos de abajo son del {0}.
+6245¦Νέα ανάγνωση¦Leer de nuevo
+6246¦Αποθηκευμένη ανάγνωση από {0}.¦Lectura guardada del {0}.
+6247¦¦
+6248¦¦
+6249¦Η τελευταία σου εκκίνηση ήταν Γρήγορη εκκίνηση (Τερματισμός και μετά άναμμα). Χρησιμοποίησε την Επανεκκίνηση για πλήρη, μετρημένη εκκίνηση.¦Tu último arranque fue un Inicio rápido (Apagar y volver a encender). Usa Reiniciar para un arranque completo y medido.
+6250¦Η καταγραφή εκκίνησης ενεργοποιήθηκε. Κάνε επανεκκίνηση, περίμενε λίγα λεπτά μετά τη σύνδεση και έλεγξε ξανά.¦El registro del arranque está activado. Reinicia el PC, espera unos minutos después de iniciar sesión y vuelve a comprobarlo.
+6251¦Τα Windows δεν δέχτηκαν την αλλαγή. {0}¦Windows no aceptó el cambio. {0}
+6255¦Προσοχή¦Cuidado
+6256¦Απενεργοποίησε μια υπηρεσία μόνο αν είσαι σίγουρος ότι δεν χρησιμοποιείς αυτό που κάνει — για παράδειγμα εκτύπωση, Bluetooth ή απομακρυσμένη πρόσβαση. Η επανενεργοποίηση επαναφέρει τον τρόπο που ξεκινούσε πριν.¦Desactiva un servicio solo si estás seguro de que no usas lo que hace, por ejemplo imprimir, Bluetooth o el acceso remoto. Volver a activarlo restaura cómo se iniciaba antes.
+6257¦Απόκρυψη υπηρεσιών παρασκηνίου¦Ocultar servicios en segundo plano
+6258¦Οι υπηρεσίες παρασκηνίου είναι κρυμμένες στην Απλή λειτουργία¦Los servicios en segundo plano están ocultos en el modo Simple
+6259¦Προαιρετικές υπηρεσίες όπως Bluetooth, εκτύπωση ή απομακρυσμένη πρόσβαση. Αν απενεργοποιήσεις τη λάθος, μπορεί να σταματήσει να λειτουργεί μια συσκευή ή δυνατότητα.¦Servicios opcionales como Bluetooth, la impresión o el acceso remoto. Desactivar el equivocado puede hacer que un dispositivo o una función dejen de funcionar.
+6260¦Εμφάνιση υπηρεσιών παρασκηνίου¦Mostrar servicios en segundo plano

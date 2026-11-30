@@ -1893,3 +1893,55 @@ html[data-theme="light"] .source-row.has-problem { background:#fff8f0; }
 .update-whats-new.hidden { display:none; }
 .update-whats-new > summary { cursor:pointer; font-size:12px; font-weight:600; }
 .update-whats-new-body { white-space:pre-wrap; max-height:180px; overflow:auto; font-size:11.5px; line-height:1.55; color:var(--muted); margin-top:6px; }
+.boot-admin > .button { flex-shrink:0; }
+.boot-pending { display:flex; align-items:center; justify-content:space-between; gap:14px; margin:0 0 10px; padding:8px 12px; border:1px solid rgba(255,183,121,.35); border-radius:10px; background:rgba(255,183,121,.05); font-size:11.5px; color:var(--text); }
+.boot-pending > .button { flex-shrink:0; height:28px; }
+.boot-cached { margin:0 0 8px; }
+
+/* ===== 1.6.3 patch: plan buttons and rail rows ===== */
+/* Installation plan: "Save as collection" and "Remove all" share a line of their own when the
+   panel is narrow (Rail, Classic, Gallery), instead of running past its edge. */
+html:not([data-layout="dock"]) .plan-total-row { flex-wrap:wrap; row-gap:8px; }
+html:not([data-layout="dock"]) .plan-total-row .plan-total { flex:1 0 100%; }
+html:not([data-layout="dock"]) .plan-total-row .plan-clear { flex:1 1 auto; min-width:0; margin-left:0; padding:5px 6px; text-align:center; white-space:normal; line-height:1.25; }
+html:not([data-layout="dock"]) .plan-total-row #plan-save-collection + #plan-clear-all { margin-left:0; }
+
+/* Rail: installed rows stack the actions above the version line, so the version, its badges,
+   "Versions…" and "Revert" each get their own space and never run into the eye or ↗ buttons. */
+html[data-layout="rail"] .apps-grid .app-card > .card-foot:has(.installed-meta) { display:grid; grid-template-columns:minmax(0,1fr); justify-items:end; align-content:center; row-gap:5px; min-width:0; max-width:100%; overflow:hidden; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot:has(.installed-meta) .card-actions { grid-row:1; justify-content:flex-end; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot .installed-meta { grid-row:2; display:flex; flex-wrap:wrap; justify-content:flex-end; align-items:center; gap:4px 6px; min-width:0; max-width:100%; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot .installed-badge { font-size:9.5px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot .pin-badge, html[data-layout="rail"] .apps-grid .app-card > .card-foot .unused-badge { margin-left:0; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot .mini-action.revert-action, html[data-layout="rail"] .apps-grid .app-card > .card-foot .mini-action.version-action { margin:0; height:20px; padding:0 7px; font-size:9.5px; }
+html[data-layout="rail"] .apps-grid .app-card > .card-foot .card-notice { display:none; }
+/* Rail + "Select several…": the tick box gets its own space at the left of the row. */
+html[data-layout="rail"] .apps-grid.bulk-mode .app-card:has(.bulk-pick) { padding-left:44px; }
+html[data-layout="rail"] .apps-grid .app-card .bulk-pick { top:50%; right:auto; left:12px; transform:translateY(-50%); }
+
+/* Customize preferences, startup apps and services: the whole card is the switch, like the
+   Settings cards, with the same hover highlight. */
+.pref-row, .startup-row { cursor:pointer; border:1px solid transparent; transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease, background-color .18s ease; }
+.startup-row { border-color:var(--line); }
+.pref-row:hover, .startup-row:hover { transform:translateY(-2px); border-color:rgba(183,231,125,.48); box-shadow:0 10px 28px rgba(0,0,0,.18); background:rgba(255,255,255,.03); }
+.pref-row:focus-within, .startup-row:focus-within { border-color:rgba(183,231,125,.48); }
+.pref-row.busy, .startup-row.busy { cursor:progress; }
+.prefs-grid { gap:6px 14px; }
+html[data-theme="light"] .pref-row:hover, html[data-theme="light"] .startup-row:hover { box-shadow:0 8px 22px rgba(35,55,75,.10); border-color:#8aab72; background:#ffffff; }
+@media (prefers-reduced-motion: reduce) { .pref-row:hover, .startup-row:hover { transform:none; } }
+
+/* Migrating: the USB stick buttons sit centred on the right of their card. */
+.migrate-usb .migrate-card-head { align-items:center; }
+.migrate-usb .migrate-actions { align-self:center; flex-wrap:nowrap; }
+.migrate-usb .migrate-step { align-self:flex-start; }
+
+/* Simple mode: background services tucked away behind a warning (like the advanced tweaks). */
+.services-collapsed { margin-top:14px; }
+.services-collapsed.hidden, .services-warning.hidden { display:none; }
+.services-warning { display:flex; align-items:center; gap:12px; margin:0 0 10px; padding:10px 14px; border:1px solid rgba(255,122,92,.45); border-radius:12px; background:rgba(255,122,92,.07); }
+.services-warning > div { flex:1; display:grid; gap:2px; font-size:11.5px; color:var(--muted); line-height:1.5; }
+.services-warning strong { color:#ff9b80; font-size:12.5px; }
+.services-warning .advanced-warning-icon { width:28px; height:28px; font-size:15px; flex-shrink:0; }
+.services-warning > .button, .services-collapsed > .button { flex-shrink:0; }
+html[data-theme="light"] .services-warning { background:#fff4f0; border-color:#f2a58f; }
+html[data-theme="light"] .services-warning strong { color:#b4401f; }

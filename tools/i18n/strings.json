@@ -26690,11 +26690,6 @@
   "text": "Catalogue updates"
  },
  {
-  "id": 5504,
-  "origin": "index.html",
-  "text": "OpenCrate 1.6.2"
- },
- {
   "id": 5505,
   "origin": "index.html",
   "text": "Coming from Windows?"
@@ -26943,11 +26938,6 @@
   "id": 5556,
   "origin": "insights.js",
   "text": "Windows keeps its boot measurements in a log that only administrators can read."
- },
- {
-  "id": 5557,
-  "origin": "insights.js",
-  "text": "Windows has not recorded a boot measurement yet. It does so after a restart once the PC has been idle for a moment."
  },
  {
   "id": 5558,
@@ -27633,16 +27623,6 @@
   "id": 5696,
   "origin": "catalog-validate.js",
   "text": "migration: must be an object"
- },
- {
-  "id": 5697,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.2 (verified qBittorrent package download)"
- },
- {
-  "id": 5698,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.2 (qBittorrent signing-key verification)"
  },
  {
   "id": 5699,
@@ -30323,5 +30303,115 @@
   "id": 6235,
   "origin": "catalog",
   "text": "vm"
+ },
+ {
+  "id": 6237,
+  "origin": "insights.js",
+  "text": "its boot-performance log is switched off"
+ },
+ {
+  "id": 6238,
+  "origin": "insights.js",
+  "text": "the Diagnostic Policy Service is turned off"
+ },
+ {
+  "id": 6239,
+  "origin": "insights.js",
+  "text": "Turn boot recording on"
+ },
+ {
+  "id": 6240,
+  "origin": "insights.js",
+  "text": "Windows is not recording boot times on this PC: {0}."
+ },
+ {
+  "id": 6241,
+  "origin": "insights.js",
+  "text": "Some tune-up and “debloat” tools switch this off. Turning it back on is safe and uses almost no resources. {0}"
+ },
+ {
+  "id": 6242,
+  "origin": "insights.js",
+  "text": "Windows has not recorded a boot measurement yet."
+ },
+ {
+  "id": 6243,
+  "origin": "insights.js",
+  "text": "Windows writes it once the PC has finished starting and has been mostly idle for a while — usually 2 to 10 minutes after you sign in, longer if apps keep it busy. A Fast Startup (Shut down, then power on) may not be measured; use Restart. {0}{1}"
+ },
+ {
+  "id": 6244,
+  "origin": "insights.js",
+  "text": "Your latest start has not been measured yet — Windows records it a few minutes after sign-in. The figures below are from {0}."
+ },
+ {
+  "id": 6245,
+  "origin": "insights.js",
+  "text": "Read again"
+ },
+ {
+  "id": 6246,
+  "origin": "insights.js",
+  "text": "Saved reading from {0}."
+ },
+ {
+  "id": 6249,
+  "origin": "windows-insights.js",
+  "text": "Your last start was a Fast Startup (Shut down, then power on). Use Restart for a full, measured boot."
+ },
+ {
+  "id": 6250,
+  "origin": "windows-insights.js",
+  "text": "Boot recording is on. Restart the PC, wait a few minutes after signing in, then check again."
+ },
+ {
+  "id": 6251,
+  "origin": "windows-insights.js",
+  "text": "Windows did not accept the change. {0}"
+ },
+ {
+  "id": 6252,
+  "origin": "index.html",
+  "text": "OpenCrate 1.6.4"
+ },
+ {
+  "id": 6253,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.4 (verified qBittorrent package download)"
+ },
+ {
+  "id": 6254,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.4 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 6255,
+  "origin": "index.html",
+  "text": "Careful"
+ },
+ {
+  "id": 6256,
+  "origin": "index.html",
+  "text": "Turn a service off only if you are sure you don't use what it does — for example printing, Bluetooth or remote access. Turning it back on restores how it started before."
+ },
+ {
+  "id": 6257,
+  "origin": "index.html",
+  "text": "Hide background services"
+ },
+ {
+  "id": 6258,
+  "origin": "index.html",
+  "text": "Background services are hidden in Simple mode"
+ },
+ {
+  "id": 6259,
+  "origin": "index.html",
+  "text": "Optional services such as Bluetooth, printing or remote access. Turning the wrong one off can stop a device or feature from working."
+ },
+ {
+  "id": 6260,
+  "origin": "index.html",
+  "text": "Show background services"
  }
 ]

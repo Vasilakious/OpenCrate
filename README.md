@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
     &nbsp;
@@ -38,7 +38,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.6.3-16a34a" alt="Version 1.6.3">
+    <img src="https://img.shields.io/badge/version-1.6.4-16a34a" alt="Version 1.6.4">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%7C%20Linux-0078D4" alt="Windows 10 / 11 and Linux">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/Linux_catalogue-273_apps_%2B_21_distributions-E95420" alt="Linux catalogue: 273 apps and 21 distribution entries">
@@ -60,7 +60,14 @@ Browse software and build installation plans. Manage and update installed apps, 
 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
-### What's new in 1.6.3
+### What's new in 1.6.4
+
+- **Boot & startup impact on Windows** now works on every Windows language, remembers the last reading so it doesn't ask for administrator approval each time, and explains when Windows isn't recording boot times (with a one-click fix).
+- **Rail layout:** installed apps show their version, “Versions…” and “Revert” neatly under the action buttons, and the installation-plan buttons fit the panel.
+- **Tune-up:** click anywhere on a preference, startup-app or service card to flip its switch, like the Settings cards.
+- **Simple mode** can now open the background services list too, behind a short warning.
+
+### 1.6.3
 
 - **Migrating to Linux / from Windows** is now a main section of its own, between Explore and Tune-up: take your apps with you as a Crate file, try distributions first, and make a USB installer.
 - **Try in a VM (Linux):** every distribution can be tried in a virtual machine with Quickemu, downloaded and started with one click.
@@ -266,21 +273,21 @@ The installer includes everything OpenCrate needs to run. You don't need Node.js
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.6.3 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x64.exe)
+[Download OpenCrate 1.6.4 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.exe)
 
 The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.6.3 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x64.msi)
+[Download OpenCrate 1.6.4 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
 
 ### Option 3 — Linux (AppImage, .deb or .rpm)
 
-- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.3-x86_64.AppImage`), then open it. It updates itself.
-- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-amd64.deb): `sudo apt install ./OpenCrate-1.6.3-amd64.deb`
-- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.3/OpenCrate-1.6.3-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.3-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.3-x86_64.rpm` (openSUSE)
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.4-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-amd64.deb): `sudo apt install ./OpenCrate-1.6.4-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.4-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.4-x86_64.rpm` (openSUSE)
 
 After installing, find OpenCrate in your app menu (press the Super key and type **OpenCrate**). Downloaded `.deb` and `.rpm` files don't appear in Ubuntu's App Center, which only lists store apps. The first time OpenCrate runs, it adds a desktop shortcut; you can change this, or pin it to the dock, in **Settings → Shortcuts**.
 
@@ -308,7 +315,7 @@ To continue:
 
 To check that your download is the official file:
 
-- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.3-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.4-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 - **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
 - **Only download from this repository's Releases page.** Copies on other websites are not official.
 

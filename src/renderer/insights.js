@@ -56,9 +56,22 @@ function renderBootImpact() {
   if (!b) { box.innerHTML = '<div class="empty-panel">Reading boot times…</div>'; return; }
   if (!b.ok) { box.innerHTML = `<div class="empty-panel">${escapeHtml(b.message || 'Boot times are not available on this system.')}</div>`; return; }
   if (b.finished === false) { box.innerHTML = `<div class="empty-panel">${escapeHtml(b.message)}</div>`; return; }
-  if (b.needsAdmin || (!IS_LINUX && !b.boots?.length && b.access !== 'denied' && !b.totalMs)) {
-    const lead = b.needsAdmin ? 'Windows keeps its boot measurements in a log that only administrators can read.' : 'Windows has not recorded a boot measurement yet. It does so after a restart once the PC has been idle for a moment.';
-    box.innerHTML = `<div class="boot-admin"><div><strong>${escapeHtml(lead)}</strong><p>${escapeHtml(b.lastBoot ? `Last start: ${new Date(b.lastBoot).toLocaleString(state.settings?.appearance?.language || 'en')}.` : '')}</p></div>${b.needsAdmin ? '<button class="button button-primary" id="boot-elevate">Read boot history <span class="admin-badge">🛡 admin</span></button>' : ''}</div>`;
+  const lang0 = state.settings?.appearance?.language || 'en';
+  const lastStart = b.lastBoot ? `Last start: ${new Date(b.lastBoot).toLocaleString(lang0)}.` : '';
+  const adminButton = (label) => `<button class="button button-primary" id="boot-elevate">${escapeHtml(label)} <span class="admin-badge">🛡 admin</span></button>`;
+  // Windows: boot recording switched off (some tune-up tools disable the Diagnostic Policy Service).
+  if (!IS_LINUX && b.recordingOff && !b.boots?.length) {
+    const why = b.logEnabled === false ? 'its boot-performance log is switched off' : 'the Diagnostic Policy Service is turned off';
+    box.innerHTML = `<div class="boot-admin"><div><strong>${escapeHtml(`Windows is not recording boot times on this PC: ${why}.`)}</strong><p>${escapeHtml(`Some tune-up and “debloat” tools switch this off. Turning it back on is safe and uses almost no resources. ${lastStart}`)}</p></div><button class="button button-primary" id="boot-enable">Turn boot recording on <span class="admin-badge">🛡 admin</span></button></div>`;
+    return;
+  }
+  if (b.needsAdmin) {
+    box.innerHTML = `<div class="boot-admin"><div><strong>${escapeHtml('Windows keeps its boot measurements in a log that only administrators can read.')}</strong><p>${escapeHtml(lastStart)}</p></div>${adminButton('Read boot history')}</div>`;
+    return;
+  }
+  if (!IS_LINUX && !b.boots?.length && !b.totalMs) {
+    const detail = b.access === 'error' && b.message ? ` (${b.message})` : '';
+    box.innerHTML = `<div class="boot-admin"><div><strong>${escapeHtml('Windows has not recorded a boot measurement yet.')}</strong><p>${escapeHtml(`Windows writes it once the PC has finished starting and has been mostly idle for a while — usually 2 to 10 minutes after you sign in, longer if apps keep it busy. A Fast Startup (Shut down, then power on) may not be measured; use Restart. ${lastStart}${detail}`)}</p></div><button class="button button-quiet" id="boot-check-again">Check again ↻</button></div>`;
     return;
   }
   const simple = isSimpleMode();
@@ -70,7 +83,11 @@ function renderBootImpact() {
   const kindLabel = { app: 'app', driver: 'driver', service: 'service', device: 'device', background: 'background task', core: 'Windows', cache: 'Windows', other: 'other' };
   const rows = slowest.slice(0, simple ? 3 : 6).map((x) => `<li><span class="boot-item-name" title="${escapeHtml(x.unit || x.name)}">${escapeHtml(x.name)}</span><span class="boot-item-kind">${escapeHtml(IS_LINUX ? (x.critical ? 'on the critical path' : 'service') : kindLabel[x.kind] || x.kind)}</span><span class="boot-item-ms">${escapeHtml(`+${formatSeconds(x.ms)}`)}</span>${x.note && !simple ? `<small>${escapeHtml(x.note)}</small>` : ''}</li>`).join('');
   const history = !IS_LINUX && b.boots?.length > 1 && !simple ? `<div class="boot-history" aria-label="Recent boots">${b.boots.slice(0, 10).reverse().map((x) => `<i data-h="${Math.max(8, Math.round((x.totalMs / Math.max(...b.boots.map((y) => y.totalMs))) * 100))}" title="${escapeHtml(`${new Date(x.at).toLocaleDateString(lang)} · ${formatSeconds(x.totalMs)}`)}"></i>`).join('')}</div>` : '';
-  box.innerHTML = `<div class="boot-summary">
+  const latestAt = b.boots?.[0]?.at ? new Date(b.boots[0].at).toLocaleString(lang) : '';
+  const pendingNote = !IS_LINUX && b.pendingSinceBoot
+    ? `<div class="boot-pending" role="status"><span>${escapeHtml(`Your latest start has not been measured yet — Windows records it a few minutes after sign-in. The figures below are from ${latestAt}.`)}</span>${b.fromCache ? adminButton('Read again') : '<button class="button button-quiet" id="boot-check-again">Check again ↻</button>'}</div>`
+    : (b.fromCache ? `<p class="fine-print boot-cached">${escapeHtml(`Saved reading from ${new Date(b.cachedAt).toLocaleString(lang)}.`)} <button type="button" class="link-button" id="boot-elevate">Read again</button></p>` : '');
+  box.innerHTML = `${pendingNote}<div class="boot-summary">
     <div class="boot-total"><span class="boot-total-value">${escapeHtml(formatSeconds(b.totalMs))}</span><span class="boot-verdict boot-${escapeHtml(verdict.toLowerCase())}">${escapeHtml(verdict)}</span><small>${escapeHtml(joinPlain([b.lastBoot ? `Last start ${new Date(b.lastBoot).toLocaleString(lang)}` : '', Number.isFinite(b.averageMs) && b.boots?.length > 1 ? `average ${formatSeconds(b.averageMs)} over ${b.boots.length} boots` : '']))}</small>${history}</div>
     <div class="boot-phases">${phases.length ? `<div class="boot-bar" role="img" aria-label="${escapeHtml(phases.map((p) => `${p.label} ${formatSeconds(p.ms)}`).join(', '))}">${phases.map((p, i) => `<span class="boot-seg seg-${i % 5}" data-w="${((p.ms / total) * 100).toFixed(2)}"></span>`).join('')}</div><ul class="boot-legend">${phases.map((p, i) => `<li><i class="seg-${i % 5}"></i><span>${escapeHtml(p.label)}</span><b>${escapeHtml(formatSeconds(p.ms))}</b></li>`).join('')}</ul>` : ''}${(b.tips || []).length ? `<ul class="boot-tips">${b.tips.slice(0, simple ? 1 : 3).map((t) => `<li>${escapeHtml(t)}</li>`).join('')}</ul>` : ''}</div>
     <div class="boot-slowest"><strong>${escapeHtml(IS_LINUX ? 'Slowest to start' : 'Slowing your boot')}</strong>${rows ? `<ol>${rows}</ol>` : `<p class="boot-none">${escapeHtml(IS_LINUX ? 'No service took noticeably long.' : 'Windows has not recorded anything slowing your boots recently.')}</p>`}</div>
@@ -132,8 +149,20 @@ function renderPrivacyLinux(p, box) {
 
 function wireInsights() {
   $('#procs-simple-toggle')?.addEventListener('click', toggleSimpleProcs);
+  $('#services-reveal')?.addEventListener('click', () => setServicesShown(true));
+  $('#services-hide')?.addEventListener('click', () => setServicesShown(false));
   $('#boot-refresh')?.addEventListener('click', () => { insights.boot = null; loadBootImpact(); });
-  $('#boot-body')?.addEventListener('click', (e) => { if (e.target.closest('#boot-elevate')) loadBootImpact({ elevated: true }); });
+  $('#boot-body')?.addEventListener('click', async (e) => {
+    if (e.target.closest('#boot-elevate')) { loadBootImpact({ elevated: true }); return; }
+    if (e.target.closest('#boot-check-again')) { insights.boot = null; loadBootImpact(); return; }
+    const en = e.target.closest('#boot-enable');
+    if (en) {
+      en.disabled = true;
+      const r = await api.enableBootRecording().catch((error) => ({ ok: false, message: error.message }));
+      notify(r?.message || 'Done.', r?.ok ? 'success' : (r?.declined ? 'warning' : 'error'));
+      insights.boot = null; loadBootImpact();
+    }
+  });
   $('#privacy-refresh')?.addEventListener('click', () => loadPrivacy());
   $('#privacy-body')?.addEventListener('click', async (e) => {
     const settings = e.target.closest('[data-privacy-settings]');

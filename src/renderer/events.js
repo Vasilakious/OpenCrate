@@ -409,6 +409,16 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
     if (box && !box.disabled) box.click();
   });
   $('#cleanup-list').addEventListener('change', onCleanupChange = (e) => { const cb = e.target.closest('[data-cleanup-check]'); if (!cb) return; if (cb.checked) state.cleanupSelection.add(cb.dataset.cleanupCheck); else state.cleanupSelection.delete(cb.dataset.cleanupCheck); renderCleanup(); });
+  // Tune-up: clicking anywhere on a preference, startup-app or service card flips its switch,
+  // the same as the Settings cards.
+  for (const sel of ['#prefs-grid', '#startup-list', '#services-list']) {
+    $(sel)?.addEventListener('click', (e) => {
+      if (hasSelectedText() || e.target.closest('button, a, input, select, textarea, label.switch, summary, [contenteditable="true"]')) return;
+      const card = e.target.closest('.pref-row, .startup-row');
+      const checkbox = card?.querySelector('.switch input[type="checkbox"]');
+      if (checkbox && !checkbox.disabled && !card.classList.contains('busy')) checkbox.click();
+    });
+  }
   $('#view-settings').addEventListener('click', (e) => {
     if (hasSelectedText() || e.target.closest('button, a, input, select, textarea, label.switch, [contenteditable="true"]')) return;
     const card = e.target.closest('.settings-card');
