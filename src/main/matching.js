@@ -41,4 +41,32 @@ function catalogIdForInstalled(item, index) {
   return null;
 }
 
-module.exports = { packageIdAllowed, normalizeInstalledName, catalogMatchKey, catalogMatchKeys, buildCatalogNameIndex, catalogIdForInstalled };
+// Microsoft Store / MSIX apps: WinGet lists them as "MSIX\\Name_1.2.3.0_x64__hash" or by Store ID (9NCBCSZSJRSB), and the
+// Start menu as "Name_hash!App". The package Name part (SpotifyAB.SpotifyMusic) is stable across versions.
+function storePackageName(value) {
+  const v = String(value || '').trim().replace(/^MSIX\\/i, '').split('!')[0];
+  if (/^[0-9A-Z]{12}$/.test(v)) return v.toLowerCase();
+  const m = v.match(/^([A-Za-z0-9][A-Za-z0-9.-]{1,99})_/);
+  return m ? m[1].toLowerCase() : (/^[A-Za-z0-9][A-Za-z0-9.-]{2,99}$/.test(v) && v.includes('.') ? v.toLowerCase() : '');
+}
+// A Start-menu AppID that belongs to an installed Store package ("Publisher.App_13charhash!App").
+function isPackagedAppId(appId) { return /^[A-Za-z0-9][A-Za-z0-9.-]{1,99}_[a-z0-9]{13}![A-Za-z0-9._-]{1,100}$/i.test(String(appId || '')); }
+// storePackages entries ending in "." match any package whose name starts with them (PythonSoftwareFoundation.Python.).
+function buildStorePackageIndex(apps) {
+  const exact = new Map(); const prefixes = [];
+  for (const app of apps || []) for (const raw of Array.isArray(app.storePackages) ? app.storePackages : []) {
+    const key = String(raw || '').trim().toLowerCase();
+    if (!key) continue;
+    if (key.endsWith('.')) prefixes.push([key, app.id]); else exact.set(key, exact.has(key) && exact.get(key) !== app.id ? null : app.id);
+  }
+  return { exact, prefixes };
+}
+function catalogIdForPackage(value, storeIndex) {
+  const name = storePackageName(value);
+  if (!name || !storeIndex) return null;
+  if (storeIndex.exact.get(name)) return storeIndex.exact.get(name);
+  const hit = storeIndex.prefixes.find(([prefix]) => name.startsWith(prefix));
+  return hit ? hit[1] : null;
+}
+
+module.exports = { storePackageName, isPackagedAppId, buildStorePackageIndex, catalogIdForPackage, packageIdAllowed, normalizeInstalledName, catalogMatchKey, catalogMatchKeys, buildCatalogNameIndex, catalogIdForInstalled };

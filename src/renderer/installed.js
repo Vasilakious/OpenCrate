@@ -51,7 +51,9 @@ function renderInventoryCard(entry) {
   const update = id ? state.updates.find((u) => (u.id || '').toLowerCase() === id.toLowerCase()) : null;
   const version = entry.version && entry.version !== 'Unknown' ? ` · ${escapeHtml(entry.version)}` : '';
   let actions;
-  if (id && !entry.broken) {
+  if (isStoreEntry(entry)) {
+    actions = storeAppActions(entry, 'data-open-app-settings');
+  } else if (id && !entry.broken) {
     actions = `${runAction(entry)}${flatpakPermsAction(entry)}${pinAction(entry)}${update && !pinFor(id) ? iconAction('update', `Update to ${update.available || 'the latest version'}`, `data-update-package="${escapeHtml(id)}"`, 'has-update') : iconAction('update', pinFor(id) ? 'Pinned: updates paused' : 'Up to date', `data-update-package="${escapeHtml(id)}" disabled`)}${iconAction('repair', 'Repair', `data-repair-package="${escapeHtml(id)}"`)}${iconAction('remove', 'Remove', `data-uninstall-package="${escapeHtml(id)}"`, 'mini-action-danger')}`;
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;
@@ -62,7 +64,7 @@ function renderInventoryCard(entry) {
   }
   const mark = escapeHtml(String(entry.name || '?').trim().charAt(0).toUpperCase() || '?');
   const notices = `${brokenNotice(entry)}${entry.installationPathMissing && !entry.broken ? '<div class="card-notice">Recorded install folder missing · try Repair</div>' : ''}${entry.usesQuietUninstaller ? '<div class="card-notice">Quiet uninstaller: the app may be removed without its usual wizard.</div>' : ''}`;
-  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}${care.picked.has(bulkKey(entry)) ? ' bulk-picked' : ''}">${bulkPick(entry)}<div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : entry.startMenuOnly ? 'PORTABLE' : (IS_LINUX ? String(entry.source || 'Linux app').toUpperCase() : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM'))}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : L('Listed in Windows installed programs.', 'A launcher in your app menu.')}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${careBadges(entry)}${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
+  return `<article class="app-card is-installed inventory-card${entry.broken ? ' is-broken' : ''}${care.picked.has(bulkKey(entry)) ? ' bulk-picked' : ''}">${bulkPick(entry)}<div class="card-head"><span class="app-mark"><span class="app-mark-fallback">${mark}</span></span><span class="app-kind">${entry.broken ? 'BROKEN ENTRY' : isStoreEntry(entry) ? 'MICROSOFT STORE' : entry.startMenuOnly ? 'PORTABLE' : (IS_LINUX ? String(entry.source || 'Linux app').toUpperCase() : (id ? 'WINGET PACKAGE' : 'WINDOWS PROGRAM'))}</span></div><h3>${escapeHtml(entry.name)}</h3><div class="publisher">${entry.publisher ? `BY ${escapeHtml(String(entry.publisher).toUpperCase())}` : '&nbsp;'}</div><p class="app-description">${id ? escapeHtml(id) : L('Listed in Windows installed programs.', 'A launcher in your app menu.')}</p>${notices}<div class="card-spacer"></div><div class="card-foot"><span class="installed-meta"><span class="installed-badge">INSTALLED${version}</span>${careBadges(entry)}${revertAction(entry)}</span><div class="card-actions">${actions}</div></div></article>`;
 }
 function renderInstalled() {
   updateBrokenButton();
@@ -225,16 +227,23 @@ function updateScanIndicators() {
   $('#scan-banner-title').textContent = title;
   $('#scan-pill').classList.toggle('hidden', !scanning);
 }
+// Microsoft Store apps: found through their Start-menu package, or listed by WinGet as MSIX\\… — Windows Settings removes them.
+function isStoreEntry(entry) { return Boolean(entry && !IS_LINUX && (entry.storeApp || /^MSIX\\/i.test(String(entry.id || '')))); }
+function storeAppActions(entry, settingsAttr) {
+  return `<span class="card-hint" title="Installed from the Microsoft Store. The Store keeps it up to date; remove it from Windows Settings → Apps.">Microsoft Store</span>${runAction(entry)}<button class="mini-action" ${settingsAttr}>Windows Settings</button>`;
+}
 function findInstalledCatalogEntry(app) {
   const normalized = (value) => String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   const packageId = String(app.installId || '').toLowerCase();
   const appName = normalized(app.name);
+  const otherNames = (Array.isArray(app.matchNames) ? app.matchNames : []).map(normalized).filter(Boolean);
   return state.installed.find((entry) => {
     const installedName = normalized(entry.name);
     return Boolean(
       entry.catalogId === app.id
       || (packageId && String(entry.id || '').toLowerCase() === packageId)
       || installedName === appName
+      || otherNames.includes(installedName)
       // Registry display names for manual packages often append the version or architecture.
       || (app.manual && appName && installedName.startsWith(`${appName} `))
     );

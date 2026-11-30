@@ -15,6 +15,13 @@
 - **Tune-up → Customize preferences and Startup & services:** click anywhere on a card to flip its switch, with the same hover highlight as the Settings cards. Buttons inside a card (such as Remove) keep their own action.
 - **Background services in Simple mode:** they are no longer hidden completely. Like the advanced tweaks, they stay tucked away behind a bar; **Show background services** opens the list with a short warning, and **Hide background services** closes it again. Advanced mode shows them as before.
 - **Migrating → Make a Linux USB stick:** the Ventoy and Rufus buttons sit centred on the right of the card.
+- **Pop-up windows always fit the screen.** With the **Interface scale** above 100%, tall pop-ups — the focus view with **Explore companion picks** opened, **Where should these apps go?** with grouped folders, collections, confirmations and others — ran past the top and bottom of the window. They now stay inside it and scroll inside themselves, with the ✕ and the action buttons (Run, Remove, Start installation…) always in view. The ✕ of **Where should these apps go?** sits on the dialog again instead of the window's corner.
+
+### Installed-app detection (Windows)
+
+- **Microsoft Store apps are recognised.** Apps installed from the Store — such as **Spotify**, whose website now sends Windows users to the Store — have no entry in the classic list of installed programs and use a different name (“Spotify Music”). OpenCrate now recognises them by their Store package and Start-menu entry, shows them as installed with a **Microsoft Store** label, opens them with **Run**, and offers **Windows Settings** to remove them (the Store keeps them up to date).
+- Store packages are listed for Spotify, WhatsApp, Telegram, Windows Terminal, Firefox, Paint.NET, Python, VLC, WSL, Slack, EarTrumpet, TranslucentTB, QuickLook and TIDAL. Other Store apps are matched by the name in the Start menu.
+- Catalogue editors: two optional fields, `matchNames` (other names an app is listed under) and `storePackages` (Store package names such as `SpotifyAB.SpotifyMusic`, Store IDs such as `9NCBCSZSJRSB`, or a prefix ending in `.`).
 
 ### Build
 

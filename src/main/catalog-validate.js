@@ -117,6 +117,8 @@ function validateCatalogData(data, platform) {
     }
     if (app.source !== undefined && !(platform === 'linux' && ['flatpak', 'native'].includes(app.source))) problems.push(`${where}.source: unknown "${app.source}"`);
     if (app.chocoId !== undefined && !RE.chocoId.test(String(app.chocoId))) problems.push(`${where}.chocoId: invalid`);
+    if (app.matchNames !== undefined && (!Array.isArray(app.matchNames) || app.matchNames.some((n) => typeof n !== 'string' || !n.trim() || n.length > 80))) problems.push(`${where}.matchNames: must be a list of names`);
+    if (app.storePackages !== undefined && (platform !== 'windows' || !Array.isArray(app.storePackages) || app.storePackages.some((n) => !/^(?:[0-9A-Z]{12}|[A-Za-z0-9][A-Za-z0-9.-]{2,99})$/.test(String(n))))) problems.push(`${where}.storePackages: must be Microsoft Store package names (Publisher.App) or Store IDs`);
     if (app.iconUrl !== undefined && !isHttpsUrl(app.iconUrl)) problems.push(`${where}.iconUrl: must be an https:// link`);
     if (app.packages !== undefined) {
       if (platform !== 'linux' || !app.packages || typeof app.packages !== 'object' || Array.isArray(app.packages)) problems.push(`${where}.packages: not allowed here`);

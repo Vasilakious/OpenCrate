@@ -7,7 +7,7 @@ const { spawn } = require('node:child_process');
 const ctx = require('./context');
 const { catalog, handleIpc, lastKnownRegistryEntries, notifyRenderer, saveStore } = ctx;
 const { extractPowerShellJson, powershellLiteral, describeWinGetExitCode, cleanPowerShellDiagnostics, isPlainObject, ensureWindows } = require('./util');
-const { normalizeInstalledName, catalogMatchKey } = require('./matching');
+const { normalizeInstalledName, catalogMatchKey, isPackagedAppId, buildStorePackageIndex, catalogIdForPackage } = require('./matching');
 const { runPowerShell, normalizeOperationId, cancelledOperations, runProcess } = require('./processes');
 const { runOpenCrateScript } = require('./scripts');
 const { leftoverNameVariants, LEFTOVER_PROTECTED_NAMES } = require('./leftovers');
@@ -173,20 +173,26 @@ function matchStartApp(entry, startApps, installLocation = '') {
   return bestScore >= 50 ? best : null;
 }
 // Portable copies have no uninstall entry; a Start-menu shortcut whose program file exists still shows them.
-function startMenuOnlyEntries(found, index, exists = (p) => { try { return fs.existsSync(p); } catch { return false; } }, startApps = ctx.lastStartApps.items) {
+// Microsoft Store apps have neither an uninstall entry nor an .exe shortcut: their Start AppID names the package
+// ("SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify"), which is matched by its package name or the app's name.
+function startMenuOnlyEntries(found, index, exists = (p) => { try { return fs.existsSync(p); } catch { return false; } }, startApps = ctx.lastStartApps.items, storeIndex = buildStorePackageIndex(catalog.apps)) {
   const have = new Set(found.map((x) => x.catalogId).filter(Boolean));
   const out = [];
   for (const start of startApps || []) {
     if (NOT_THE_APP.test(start.name)) continue;
-    const id = index.get(catalogMatchKey(start.name));
+    const packaged = isPackagedAppId(start.appId);
+    const id = (packaged && catalogIdForPackage(start.appId, storeIndex)) || index.get(catalogMatchKey(start.name));
     if (!id || have.has(id)) continue;
-    const target = startAppTargetPath(start.appId);
-    if (!target || !/\.exe$/i.test(target) || !exists(target)) continue;
+    let target = null;
+    if (!packaged) {
+      target = startAppTargetPath(start.appId);
+      if (!target || !/\.exe$/i.test(target) || !exists(target)) continue;
+    }
     const app = catalog.apps.find((a) => a.id === id);
     if (!app) continue;
     have.add(id);
     const key = `L${lastLaunchTargets.size + 1}`; lastLaunchTargets.set(key, { appId: start.appId, name: start.name });
-    out.push({ name: start.name, version: 'Unknown', publisher: app.publisher || '', id: null, source: 'Start menu', startMenuOnly: true, installLocation: path.win32.dirname(target), catalogId: id, catalogName: app.name, launchKey: key, launchName: start.name });
+    out.push({ name: start.name, version: 'Unknown', publisher: app.publisher || '', id: null, source: packaged ? 'Microsoft Store' : 'Start menu', startMenuOnly: true, storeApp: packaged || undefined, packageFamily: packaged ? start.appId.split('!')[0] : undefined, installLocation: target ? path.win32.dirname(target) : null, catalogId: id, catalogName: app.name, launchKey: key, launchName: start.name });
   }
   return out;
 }

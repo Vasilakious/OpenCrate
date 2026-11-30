@@ -1,0 +1,5 @@
+6261¦MICROSOFT STORE¦MICROSOFT STORE
+6262¦Εγκαταστάθηκε από το Microsoft Store. Το Store την κρατά ενημερωμένη· για να την αφαιρέσεις, πήγαινε Ρυθμίσεις Windows → Εφαρμογές.¦Instalada desde Microsoft Store. La Store la mantiene actualizada; para quitarla, ve a Configuración de Windows → Aplicaciones.
+6263¦Microsoft Store¦Microsoft Store
+6264¦{0}.matchNames: πρέπει να είναι λίστα ονομάτων¦{0}.matchNames: debe ser una lista de nombres
+6265¦{0}.storePackages: πρέπει να είναι ονόματα πακέτων Microsoft Store (Publisher.App) ή αναγνωριστικά Store¦{0}.storePackages: deben ser nombres de paquetes de Microsoft Store (Publisher.App) o ID de la Store

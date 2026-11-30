@@ -337,7 +337,9 @@ function renderInstalledCardFoot(item, entry) {
   const id = entry.id || '';
   const update = id ? state.updates.find((u) => (u.id || '').toLowerCase() === id.toLowerCase()) : null;
   let actions;
-  if (id && !entry.broken) {
+  if (isStoreEntry(entry)) {
+    actions = storeAppActions(entry, 'data-card-action="settings"');
+  } else if (id && !entry.broken) {
     actions = `${runAction(entry)}${flatpakPermsAction(entry)}${pinAction(entry)}${update && !pinFor(id) ? iconAction('update', `Update to ${update.available || 'the latest version'}`, 'data-card-action="update"', 'has-update') : iconAction('update', pinFor(id) ? 'Pinned: updates paused' : 'Up to date', 'data-card-action="update" disabled')}${iconAction('repair', 'Repair', 'data-card-action="repair"')}${iconAction('remove', 'Remove', 'data-card-action="remove"', 'mini-action-danger')}`;
   } else if (entry.startMenuOnly) {
     actions = `<span class="card-hint" title="Found through its Start-menu shortcut. It has no uninstall entry, so it is probably a portable copy: delete its folder to remove it.">Portable · found in Start menu</span>${runAction(entry)}`;

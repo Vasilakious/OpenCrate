@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const ctx = require('./context');
 const { lastKnownRegistryEntries, catalog, lastKnownPackageIds, handleIpc, saveStore, notifyRenderer, IS_LINUX, linuxBackend } = ctx;
 const { compareVersions, ensureWindows, isWinGetInvalidArguments, describeWinGetExitCode, cleanPowerShellDiagnostics, safePackageVersion, normalizeWingetSource, safeRecoveryInstallLocation, isPlainObject } = require('./util');
-const { normalizeInstalledName, buildCatalogNameIndex, catalogIdForInstalled, packageIdAllowed } = require('./matching');
+const { normalizeInstalledName, buildCatalogNameIndex, catalogIdForInstalled, packageIdAllowed, buildStorePackageIndex, catalogIdForPackage } = require('./matching');
 const { runProcess, cancelledOperations, normalizeOperationId } = require('./processes');
 const { getRollbackVersion } = require('./history');
 const { isQbittorrentVerifiedManifest, runQbittorrentVerifiedUpdate, checkInstallerUrlReachability, QBITTORRENT_VERIFIED_SOURCEFORGE } = require('./downloads');
@@ -181,10 +181,12 @@ async function scanWinget(mode) {
   for (const item of items) if (item.id) lastKnownPackageIds.add(item.id.toLowerCase());
   if (mode === 'installed') lastLaunchTargets.clear();
   const catalogNameIndex = buildCatalogNameIndex(catalog.apps);
+  const storeIndex = buildStorePackageIndex(catalog.apps);
   const enriched = items.map((item) => {
     const byId = catalog.apps.find((appItem) => appItem.installId && item.id && appItem.installId.toLowerCase() === item.id.toLowerCase());
     // Older or differently named copies (no WinGet ID, version in the name, publisher prefix) match by name key.
-    const byNameId = !byId && !item.catalogId ? catalogIdForInstalled(item, catalogNameIndex) : null;
+    // Microsoft Store copies carry a package name (MSIX\\SpotifyAB.SpotifyMusic_…) or a Store ID instead.
+    const byNameId = !byId && !item.catalogId ? (catalogIdForPackage(item.id, storeIndex) || catalogIdForInstalled(item, catalogNameIndex)) : null;
     const match = byId || (byNameId ? catalog.apps.find((a) => a.id === byNameId) : null);
     const recordedPath = item.id ? getRecordedInstallPath(item.id) : null;
     const pathCandidates = [item.installLocation, recordedPath].filter((value) => typeof value === 'string' && value.trim());
@@ -200,7 +202,7 @@ async function scanWinget(mode) {
       ...(mode === 'installed' ? installedExtras(item, reportedPath) : {})
     };
   });
-  if (mode === 'installed') enriched.push(...startMenuOnlyEntries(enriched, catalogNameIndex));
+  if (mode === 'installed') enriched.push(...startMenuOnlyEntries(enriched, catalogNameIndex, undefined, undefined, storeIndex));
   const message = mode === 'installed'
     ? `${enriched.length} installed application(s) found (WinGet matches and Windows uninstall registry).${compatibilityFallback ? ' Used a compatibility command because this WinGet version rejected one of the optional list switches.' : ''}${!result.ok ? ' WinGet could not provide the full package list; some registry-only entries may not have WinGet update or repair actions.' : ''}${registryMessage ? ` Registry fallback: ${registryMessage}` : ''}`
     : `${enriched.length} update(s) available according to WinGet.`;

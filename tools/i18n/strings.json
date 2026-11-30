@@ -30413,5 +30413,30 @@
   "id": 6260,
   "origin": "index.html",
   "text": "Show background services"
+ },
+ {
+  "id": 6261,
+  "origin": "installed.js",
+  "text": "MICROSOFT STORE"
+ },
+ {
+  "id": 6262,
+  "origin": "installed.js",
+  "text": "Installed from the Microsoft Store. The Store keeps it up to date; remove it from Windows Settings → Apps."
+ },
+ {
+  "id": 6263,
+  "origin": "installed.js",
+  "text": "Microsoft Store"
+ },
+ {
+  "id": 6264,
+  "origin": "catalog-validate.js",
+  "text": "{0}.matchNames: must be a list of names"
+ },
+ {
+  "id": 6265,
+  "origin": "catalog-validate.js",
+  "text": "{0}.storePackages: must be Microsoft Store package names (Publisher.App) or Store IDs"
  }
 ]
