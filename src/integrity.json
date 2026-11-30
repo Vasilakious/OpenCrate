@@ -72,7 +72,7 @@
     "renderer/tour.js": "476672febd1c4f26afb8aeae5bea6aae3a6278f8f169a677784fe98c287d820f",
     "renderer/tuneup.js": "09a61f8e42c327bcce31788b2216fb306ba85ba222ae5fdea594dbfc984745f4",
     "styles.css": "8ce4eb6c883fc29eb7dfab6d42d9a16e64212dca8468cf876ffae118a6e8fa58",
-    "../package.json": "84fe774cbff7939e38fd01c5ca7c6a62588c39b2f32fd1548621b998820db799"
+    "../package.json": "6f0e9fa88d0bec5ce63e8bcdc9d58797d4ae6e4816da2c05d8ea33025ba33472"
   },
   "sourceFiles": {
     "../START-OPENCRATE.bat": "f1f40fa22f9a53162b4ccde28fdf68254f643a4ef270753b29bfd589ad8b1165",
