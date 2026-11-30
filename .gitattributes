@@ -1,0 +1,20 @@
+# Keep every text file with LF line endings, on every PC and on GitHub's build machines.
+# src/integrity.json stores a fingerprint of each file; if Windows turned LF into CRLF on one
+# machine but not another, the fingerprints would differ and the Checks workflow (and the app's
+# own health check) would report the file as changed.
+* text=auto eol=lf
+
+# Binary files: never touch them.
+*.png binary
+*.ico binary
+*.icns binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.zip binary
+*.exe binary
+*.msi binary
