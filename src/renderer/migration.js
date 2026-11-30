@@ -38,7 +38,13 @@ async function openCrateFile() {
   // Pre-select the first installable match of every app that is not installed yet.
   migration.selected = new Set();
   for (const row of r.rows) {
-    if (!['same', 'alternative'].includes(row.status)) continue;
+    if (!['same', 'alternative', 'none'].includes(row.status)) continue;
+    const preferred = row.preferred && [...row.candidates, ...(row.options || [])].find((c) => c.id === row.preferred);
+    if (preferred) {
+      if (!row.candidates.some((c) => c.id === preferred.id)) migration.chosen.set(r.rows.indexOf(row), preferred.id);
+      if (preferred.installable && appById(preferred.id) && !installedEntryFor(preferred.id)) migration.selected.add(preferred.id);
+      continue;
+    }
     const pick = row.candidates.find((c) => c.installable && appById(c.id) && !installedEntryFor(c.id));
     if (pick) migration.selected.add(pick.id);
   }
@@ -54,43 +60,55 @@ function migrationNameButton(c, rowIndex, row) {
 function migrationCandidate(c, rowIndex, row, pickAttr = 'data-mig-pick') {
   const known = appById(c.id); const installed = known && installedEntryFor(c.id);
   const name = migrationNameButton(c, rowIndex, row);
-  if (!IS_LINUX) return `<span class="mig-cand">${name}</span>`;
+  if (!IS_LINUX) return `<span class="mig-cand${row && migration.chosen.has(rowIndex) ? ' mig-replaced' : ''}">${name}</span>`;
   if (installed) return `<span class="mig-cand installed">${name} <small>${escapeHtml('installed')}</small></span>`;
   if (!c.installable || !known) return `<span class="mig-cand manual">${name} <button class="text-button" data-mig-site="${escapeHtml(c.id)}">${escapeHtml('Website ↗')}</button></span>`;
   return `<span class="mig-cand"><input type="checkbox" ${pickAttr}="${escapeHtml(c.id)}" data-mig-row="${rowIndex}" aria-label="${escapeHtml(`Install ${c.name}`)}" ${migration.selected.has(c.id) ? 'checked' : ''}> ${name} <small>${escapeHtml(c.source === 'native' ? 'package' : 'Flatpak')}</small></span>`;
 }
-// One entry in the expanded “Other options” list.
+// One entry in the expanded “Other options” list: the whole tile is a button that makes it the
+// row's choice (click again to go back to the suggestion). On Windows the choice is saved in the
+// Crate file; on Linux it replaces the suggestion in the install selection.
 function migrationOption(c, rowIndex) {
-  const known = appById(c.id); const installed = known && installedEntryFor(c.id);
-  const kind = c.kind ? `<small>${escapeHtml(c.kind)}</small>` : '';
-  if (!IS_LINUX) return `<li class="mig-option"><strong>${escapeHtml(c.name)}</strong>${kind}</li>`;
-  if (installed) return `<li class="mig-option installed"><strong>${escapeHtml(c.name)}</strong>${kind}<em>${escapeHtml('installed')}</em></li>`;
-  if (!c.installable || !known) return `<li class="mig-option manual"><strong>${escapeHtml(c.name)}</strong>${kind}<button class="text-button" data-mig-site="${escapeHtml(c.id)}">${escapeHtml('Website ↗')}</button></li>`;
-  return `<li class="mig-option"><label><input type="checkbox" data-mig-alt="${escapeHtml(c.id)}" data-mig-row="${rowIndex}" ${migration.selected.has(c.id) ? 'checked' : ''}> <strong>${escapeHtml(c.name)}</strong>${kind}<small class="mig-src">${escapeHtml(c.source === 'native' ? 'package' : 'Flatpak')}</small></label></li>`;
+  const known = appById(c.id); const installed = IS_LINUX && known && installedEntryFor(c.id);
+  const chosen = migration.chosen.get(rowIndex) === c.id;
+  const note = installed ? `<em>${escapeHtml('installed')}</em>` : IS_LINUX && (!c.installable || !known) ? `<em class="mig-manual">${escapeHtml('from its website')}</em>` : `<small class="mig-src">${escapeHtml(c.source === 'native' ? 'package' : 'Flatpak')}</small>`;
+  const site = IS_LINUX && !installed && (!c.installable || !known) ? `<button type="button" class="text-button" data-mig-site="${escapeHtml(c.id)}">${escapeHtml('Website ↗')}</button>` : '';
+  return `<li class="mig-option${chosen ? ' chosen' : ''}"><button type="button" class="mig-option-pick" data-mig-choose="${escapeHtml(c.id)}" data-mig-row="${rowIndex}" aria-pressed="${chosen}" title="${escapeHtml(chosen ? 'Go back to the suggestion' : 'Use this instead')}"><span class="mig-tick" aria-hidden="true">${chosen ? '✓' : ''}</span><strong>${escapeHtml(c.name)}</strong>${c.kind ? `<small>${escapeHtml(c.kind)}</small>` : ''}${note}</button>${site}</li>`;
 }
 function migrationOptionsPanel(row, rowIndex) {
   if (!row.options?.length || !migration.expanded.has(rowIndex)) return '';
-  const intro = !IS_LINUX ? 'Other Linux apps that do the same job. You can pick one instead when you open your Crate file on Linux.'
-    : row.candidates.length ? 'Not your thing? Pick another app that does the same job — it replaces the suggestion.' : 'Linux apps that do a similar job:';
+  const intro = !IS_LINUX ? 'Not your thing? Pick another Linux app that does the same job. Your choice is saved in the Crate file and picked for you on Linux.'
+    : row.candidates.length ? 'Not your thing? Pick another app that does the same job — it replaces the suggestion.' : 'Linux apps that do a similar job — pick one to install it:';
   return `<div class="mig-options"><p>${escapeHtml(intro)}</p><ul>${row.options.map((c) => migrationOption(c, rowIndex)).join('')}</ul></div>`;
 }
 // The row's own pick when someone chose one of the other options.
 function migrationChosenExtra(row, rowIndex) {
   const id = migration.chosen.get(rowIndex);
   const c = id && row.options?.find((o) => o.id === id);
-  return c && !row.candidates.some((x) => x.id === id) ? migrationCandidate({ ...c }, rowIndex, null, 'data-mig-alt') : '';
+  if (!c || row.candidates.some((x) => x.id === id)) return '';
+  if (!IS_LINUX) return `<span class="mig-cand mig-chosen">✓ ${escapeHtml(c.name)} <small>${escapeHtml('your choice')}</small></span>`;
+  return migrationCandidate({ ...c }, rowIndex, null, 'data-mig-alt').replace('class="mig-cand', 'class="mig-cand mig-chosen');
 }
 function migrationRowIds(row) { return [...row.candidates, ...(row.options || [])].map((c) => c.id); }
 // Ticking another option replaces the row's other picks; the original stays one tick away.
 function pickMigrationOption(rowIndex, id, on) {
   const row = migration.report?.rows?.[rowIndex]; if (!row) return;
+  if (!IS_LINUX) {
+    if (on && !row.candidates.some((c) => c.id === id)) migration.chosen.set(rowIndex, id); else migration.chosen.delete(rowIndex);
+    renderMigration(); return;
+  }
   if (on) {
     for (const other of migrationRowIds(row)) if (other !== id && !installedEntryFor(other)) migration.selected.delete(other);
     migration.selected.add(id);
     if (row.candidates.some((c) => c.id === id)) migration.chosen.delete(rowIndex); else migration.chosen.set(rowIndex, id);
   } else {
     migration.selected.delete(id);
-    if (migration.chosen.get(rowIndex) === id) migration.chosen.delete(rowIndex);
+    if (migration.chosen.get(rowIndex) === id) {
+      migration.chosen.delete(rowIndex);
+      // Back to the suggestion.
+      const pick = row.candidates.find((c) => c.installable && appById(c.id) && !installedEntryFor(c.id));
+      if (pick) migration.selected.add(pick.id);
+    }
   }
   renderMigration();
 }
@@ -126,6 +144,11 @@ function renderMigration(message = '') {
     const open = key !== 'not-needed';
     return `<details class="mig-group mig-${key}" ${open ? 'open' : ''}><summary><strong>${escapeHtml(label)}</strong> <b>${rows.length}</b><span>${escapeHtml(sub)}</span></summary><ul>${rows.map((row) => { const i = r.rows.indexOf(row); return `<li><div class="mig-from"><strong>${escapeHtml(row.name)}</strong><small>${escapeHtml(joinPlainParts([row.publisher, row.version]))}</small></div><div class="mig-to">${row.status === 'not-needed' ? `<span class="mig-reason">${escapeHtml(MIGRATION_REASONS[row.reason] || 'Not needed')}</span>` : ''}${row.candidates.map((c) => migrationCandidate(c, i, row)).join('')}${migrationChosenExtra(row, i)}${!row.candidates.length && row.options?.length ? `<button type="button" class="mig-name mig-similar" data-mig-more="${i}" aria-expanded="${migration.expanded.has(i)}">${escapeHtml(`Similar Linux apps (${row.options.length})`)} <span class="mig-chevron" aria-hidden="true">▾</span></button>` : ''}${row.status !== 'same' && row.suggestions.length ? `<span class="mig-tips">${row.suggestions.map(migrationSuggestion).join('')}</span>` : ''}</div>${migrationOptionsPanel(row, i)}</li>`; }).join('')}</ul></details>`;
   }).join('');
+}
+function migrationChoices() {
+  const out = {}; const rows = migration.report?.rows || [];
+  for (const [i, id] of migration.chosen) { const row = rows[i]; if (row) out[row.catalogId || String(row.name || '').toLowerCase()] = id; }
+  return out;
 }
 function joinPlainParts(parts) { return parts.filter(Boolean).join(' · '); }
 function updateMigrationInstallButton() {
@@ -205,17 +228,18 @@ function wireMigration() {
     if (e.target.closest('#migration-open-file, #migration-open-file-2')) { openCrateFile(); return; }
     if (e.target.closest('#migration-install')) { installMigrationSelection(); return; }
     if (e.target.closest('#migration-export')) {
-      const r = await api.migrationExport().catch((error) => ({ ok: false, message: error.message }));
+      const r = await api.migrationExport({ choices: migrationChoices() }).catch((error) => ({ ok: false, message: error.message }));
       if (r.ok) notify(`Crate file saved with ${r.count} app(s). Open it in OpenCrate on your Linux PC.`, 'success'); else if (!r.canceled) notify(r.message, 'error');
       return;
     }
     if (e.target.closest('#migration-report')) {
-      const r = await api.migrationSaveReport().catch((error) => ({ ok: false, message: error.message }));
+      const r = await api.migrationSaveReport({ choices: migrationChoices() }).catch((error) => ({ ok: false, message: error.message }));
       if (r.ok) notify('Report saved.', 'success'); else if (!r.canceled) notify(r.message, 'error');
       return;
     }
     if (e.target.closest('#vm-install-quickemu')) { if (!installedEntryFor('quickemu')) { addToPlan('quickemu'); openInstallConfig(); } return; }
     const url = e.target.closest('[data-mig-url]'); if (url) { openLink(url.dataset.migUrl); return; }
+    const choose = e.target.closest('[data-mig-choose]'); if (choose) { const i = Number(choose.dataset.migRow); pickMigrationOption(i, choose.dataset.migChoose, migration.chosen.get(i) !== choose.dataset.migChoose); return; }
     const more = e.target.closest('[data-mig-more]'); if (more) { const i = Number(more.dataset.migMore); if (migration.expanded.has(i)) migration.expanded.delete(i); else migration.expanded.add(i); renderMigration(); view.querySelector(`[data-mig-more="${i}"]`)?.focus(); return; }
     const site = e.target.closest('[data-mig-site]'); if (site) { openLink(appById(site.dataset.migSite)?.website); return; }
     const add = e.target.closest('[data-mig-add]'); if (add) { migration.selected.add(add.dataset.migAdd); renderMigration(); return; }

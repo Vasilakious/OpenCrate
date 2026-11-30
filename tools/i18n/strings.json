@@ -30445,19 +30445,9 @@
   "text": "Show other Linux apps that do the same job"
  },
  {
-  "id": 6267,
-  "origin": "migration.js",
-  "text": "Other Linux apps that do the same job. You can pick one instead when you open your Crate file on Linux."
- },
- {
   "id": 6268,
   "origin": "migration.js",
   "text": "Not your thing? Pick another app that does the same job — it replaces the suggestion."
- },
- {
-  "id": 6269,
-  "origin": "migration.js",
-  "text": "Linux apps that do a similar job:"
  },
  {
   "id": 6270,
@@ -30473,5 +30463,40 @@
   "id": 6272,
   "origin": "migration.js",
   "text": "— similar Linux apps"
+ },
+ {
+  "id": 6273,
+  "origin": "migration.js",
+  "text": "from its website"
+ },
+ {
+  "id": 6274,
+  "origin": "migration.js",
+  "text": "Go back to the suggestion"
+ },
+ {
+  "id": 6275,
+  "origin": "migration.js",
+  "text": "Use this instead"
+ },
+ {
+  "id": 6276,
+  "origin": "migration.js",
+  "text": "Not your thing? Pick another Linux app that does the same job. Your choice is saved in the Crate file and picked for you on Linux."
+ },
+ {
+  "id": 6277,
+  "origin": "migration.js",
+  "text": "Linux apps that do a similar job — pick one to install it:"
+ },
+ {
+  "id": 6278,
+  "origin": "migration.js",
+  "text": "your choice"
+ },
+ {
+  "id": 6279,
+  "origin": "migration.js",
+  "text": "— your choice: {0}"
  }
 ]

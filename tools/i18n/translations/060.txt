@@ -4,9 +4,14 @@
 6264¦{0}.matchNames: πρέπει να είναι λίστα ονομάτων¦{0}.matchNames: debe ser una lista de nombres
 6265¦{0}.storePackages: πρέπει να είναι ονόματα πακέτων Microsoft Store (Publisher.App) ή αναγνωριστικά Store¦{0}.storePackages: deben ser nombres de paquetes de Microsoft Store (Publisher.App) o ID de la Store
 6266¦Δες άλλες εφαρμογές Linux που κάνουν την ίδια δουλειά¦Ver otras apps de Linux que hacen lo mismo
-6267¦Άλλες εφαρμογές Linux που κάνουν την ίδια δουλειά. Μπορείς να διαλέξεις μία από αυτές όταν ανοίξεις το αρχείο Crate στο Linux.¦Otras apps de Linux que hacen lo mismo. Puedes elegir una de ellas cuando abras tu archivo Crate en Linux.
 6268¦Δεν σου ταιριάζει; Διάλεξε άλλη εφαρμογή που κάνει την ίδια δουλειά — θα μπει στη θέση της πρότασης.¦¿No te convence? Elige otra app que haga lo mismo; sustituye a la sugerencia.
-6269¦Εφαρμογές Linux που κάνουν παρόμοια δουλειά:¦Apps de Linux que hacen algo parecido:
 6270¦Παρόμοιες εφαρμογές Linux ({0})¦Apps de Linux parecidas ({0})
 6271¦— άλλες επιλογές¦— otras opciones
 6272¦— παρόμοιες εφαρμογές Linux¦— apps de Linux parecidas
+6273¦από την ιστοσελίδα του¦desde su web
+6274¦Επιστροφή στην πρόταση¦Volver a la sugerencia
+6275¦Χρησιμοποίησε αυτό¦Usar esta
+6276¦Δεν σου ταιριάζει; Διάλεξε άλλη εφαρμογή Linux που κάνει την ίδια δουλειά. Η επιλογή σου αποθηκεύεται στο αρχείο Crate και επιλέγεται αυτόματα στο Linux.¦¿No te convence? Elige otra app de Linux que haga lo mismo. Tu elección se guarda en el archivo Crate y se marca por ti en Linux.
+6277¦Εφαρμογές Linux που κάνουν παρόμοια δουλειά — διάλεξε μία για να την εγκαταστήσεις:¦Apps de Linux que hacen algo parecido; elige una para instalarla:
+6278¦η επιλογή σου¦tu elección
+6279¦— η επιλογή σου: {0}¦— tu elección: {0}

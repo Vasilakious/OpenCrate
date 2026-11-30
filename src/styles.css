@@ -1991,3 +1991,118 @@ html[data-theme="light"] .mig-options { background:rgba(0,0,0,.02); }
 .mig-options .mig-option strong { white-space:nowrap; }
 .mig-options .mig-option small:not(.mig-src) { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; }
 .mig-options .mig-option .mig-src { flex:0 0 auto; }
+
+/* 1.6.4 — the update crate hops with squash and stretch: it flattens and widens when it lands,
+   springs up stretched tall and thin, is its normal shape in mid-air, and turns a quarter while
+   airborne so it always lands on a flat side. The squash is on the outer element (anchored at the
+   ground, so the roll never turns it sideways); the roll is on the image inside. */
+.update-crate-hop { position:absolute; left:0; bottom:6px; width:30px; height:30px; transform-origin:50% 100%; }
+.update-crate-hop .update-crate { position:static; display:block; width:30px; height:30px; transform-origin:50% 50%; }
+.update-dialog-backdrop.is-busy .update-crate-hop { animation:crate-hop 1.6s linear infinite; }
+.update-dialog-backdrop.is-busy .update-crate-hop .update-crate { animation:crate-roll 1.6s linear infinite; }
+.update-dialog-backdrop.is-busy .update-crate-shadow { animation:crate-hop-shadow 1.6s ease-in-out infinite; }
+@keyframes crate-hop {
+  0% { transform:translate(-14px,0px) scale(1.2,.82); opacity:0; }
+  1.75% { transform:translate(-13.51px,0px) scale(1.26,0.76); }
+  3.75% { transform:translate(-12.95px,0px) scale(1.06,0.94); }
+  5.25% { transform:translate(-12.53px,-1.2px) scale(0.84,1.2); opacity:1; }
+  7.5% { transform:translate(-11.90px,-4.5px) scale(0.92,1.09); }
+  10.5% { transform:translate(-11.06px,-7.4px) scale(1,1); }
+  13.75% { transform:translate(-10.15px,-8px) scale(1,1); }
+  17% { transform:translate(-9.24px,-7.2px) scale(1,1); }
+  20.5% { transform:translate(-8.26px,-4.2px) scale(1,1); }
+  23% { transform:translate(-7.56px,-1.8px) scale(0.97,1.03); }
+  24.5% { transform:translate(-7.14px,-0.4px) scale(0.95,1.05); }
+  25% { transform:translate(-7.00px,0px) scale(1.2,0.82); }
+  26.75% { transform:translate(-6.51px,0px) scale(1.26,0.76); }
+  28.75% { transform:translate(-5.95px,0px) scale(1.06,0.94); }
+  30.25% { transform:translate(-5.53px,-1.2px) scale(0.84,1.2); }
+  32.5% { transform:translate(-4.90px,-4.5px) scale(0.92,1.09); }
+  35.5% { transform:translate(-4.06px,-7.4px) scale(1,1); }
+  38.75% { transform:translate(-3.15px,-8px) scale(1,1); }
+  42% { transform:translate(-2.24px,-7.2px) scale(1,1); }
+  45.5% { transform:translate(-1.26px,-4.2px) scale(1,1); }
+  48% { transform:translate(-0.56px,-1.8px) scale(0.97,1.03); }
+  49.5% { transform:translate(-0.14px,-0.4px) scale(0.95,1.05); }
+  50% { transform:translate(0.00px,0px) scale(1.2,0.82); }
+  51.75% { transform:translate(0.49px,0px) scale(1.26,0.76); }
+  53.75% { transform:translate(1.05px,0px) scale(1.06,0.94); }
+  55.25% { transform:translate(1.47px,-1.2px) scale(0.84,1.2); }
+  57.5% { transform:translate(2.10px,-4.5px) scale(0.92,1.09); }
+  60.5% { transform:translate(2.94px,-7.4px) scale(1,1); }
+  63.75% { transform:translate(3.85px,-8px) scale(1,1); }
+  67% { transform:translate(4.76px,-7.2px) scale(1,1); }
+  70.5% { transform:translate(5.74px,-4.2px) scale(1,1); }
+  73% { transform:translate(6.44px,-1.8px) scale(0.97,1.03); }
+  74.5% { transform:translate(6.86px,-0.4px) scale(0.95,1.05); }
+  75% { transform:translate(7.00px,0px) scale(1.2,0.82); }
+  76.75% { transform:translate(7.49px,0px) scale(1.26,0.76); }
+  78.75% { transform:translate(8.05px,0px) scale(1.06,0.94); }
+  80.25% { transform:translate(8.47px,-1.2px) scale(0.84,1.2); }
+  82.5% { transform:translate(9.10px,-4.5px) scale(0.92,1.09); }
+  85.5% { transform:translate(9.94px,-7.4px) scale(1,1); }
+  88.75% { transform:translate(10.85px,-8px) scale(1,1); }
+  92% { transform:translate(11.76px,-7.2px) scale(1,1); }
+  95.5% { transform:translate(12.74px,-4.2px) scale(1,1); }
+  98% { transform:translate(13.44px,-1.8px) scale(0.97,1.03); }
+  99.5% { transform:translate(13.86px,-0.4px) scale(0.95,1.05); opacity:.3; }
+  100% { transform:translate(14px,0px) scale(1.2,.82); opacity:0; }
+}
+@keyframes crate-roll {
+  0% { transform:rotate(0deg); }
+  5.25% { transform:rotate(0deg); animation-timing-function:cubic-bezier(.3,0,.3,1); }
+  24.5% { transform:rotate(90deg); }
+  30.25% { transform:rotate(90deg); animation-timing-function:cubic-bezier(.3,0,.3,1); }
+  49.5% { transform:rotate(180deg); }
+  55.25% { transform:rotate(180deg); animation-timing-function:cubic-bezier(.3,0,.3,1); }
+  74.5% { transform:rotate(270deg); }
+  80.25% { transform:rotate(270deg); animation-timing-function:cubic-bezier(.3,0,.3,1); }
+  99.5% { transform:rotate(360deg); }
+  100% { transform:rotate(360deg); }
+}
+@keyframes crate-hop-shadow {
+  0%, 3.75% { transform:scaleX(1.2); opacity:.95; }
+  13.75% { transform:scaleX(.55); opacity:.4; }
+  25%, 28.75% { transform:scaleX(1.2); opacity:.95; }
+  38.75% { transform:scaleX(.55); opacity:.4; }
+  50%, 53.75% { transform:scaleX(1.2); opacity:.95; }
+  63.75% { transform:scaleX(.55); opacity:.4; }
+  75%, 78.75% { transform:scaleX(1.2); opacity:.95; }
+  88.75% { transform:scaleX(.55); opacity:.4; }
+  100% { transform:scaleX(1.2); opacity:0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .update-dialog-backdrop.is-busy .update-crate-hop { animation:crate-bob 1.6s ease-in-out infinite; }
+  .update-dialog-backdrop.is-busy .update-crate-hop .update-crate, .update-dialog-backdrop.is-busy .update-crate-shadow { animation:none; }
+}
+/* 1.6.4 — Simple mode: the hidden advanced tweaks and background services are announced at the top of
+   the right-hand column, right where they open — no scrolling past every essential tweak or startup app. */
+.startup-columns.simple-startup { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.startup-columns.simple-startup .startup-col + .startup-col { display:block; }
+.startup-columns.simple-startup .services-col > :not(.services-collapsed) { display:none; }
+.services-col > .services-collapsed { margin:0 0 12px; flex-wrap:wrap; }
+.services-col > .services-collapsed > .button, #debloat-grid.advanced-collapsed .advanced-collapsed-bar > .button { margin-left:auto; }
+#debloat-grid.advanced-collapsed .advanced-collapsed-bar { flex-wrap:wrap; }
+@media (max-width:1180px) {
+  .startup-columns.simple-startup { grid-template-columns:minmax(0,1fr); }
+  .startup-columns.simple-startup .services-col { order:-1; }
+}
+@media (max-width:1100px) { #debloat-grid.advanced-collapsed .advanced-collapsed-bar { order:-1; } }
+/* 1.6.4 — the other options are whole clickable tiles: click to use one instead, click again to go back. */
+.mig-options .mig-option { padding:0; border:0; gap:4px; }
+.mig-option-pick { all:unset; box-sizing:border-box; cursor:pointer; flex:1; min-width:0; display:flex; align-items:center; gap:7px; padding:6px 9px; border:1px solid var(--line2); border-radius:8px; font-size:11px; transition:border-color .12s ease, background .12s ease; }
+.mig-option-pick:hover { border-color:rgba(183,243,107,.45); background:rgba(183,243,107,.05); }
+.mig-option-pick:focus-visible { outline:2px solid var(--green2); outline-offset:2px; }
+.mig-option-pick strong { white-space:nowrap; }
+.mig-option-pick small:not(.mig-src) { color:var(--muted2); font-size:10px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; }
+.mig-option-pick .mig-src { margin-left:auto; flex:0 0 auto; font:9px 'DM Mono',Consolas,monospace; color:var(--muted2); }
+.mig-option-pick em { margin-left:auto; flex:0 0 auto; font-style:normal; font-size:10px; color:var(--green); }
+.mig-option-pick em.mig-manual { color:var(--muted); }
+.mig-tick { flex:0 0 14px; width:14px; height:14px; border-radius:50%; border:1px solid var(--line2); display:grid; place-items:center; font-size:9px; line-height:1; color:#0b1118; }
+.mig-option.chosen .mig-option-pick { border-color:var(--green2); background:rgba(183,243,107,.08); }
+.mig-option.chosen .mig-tick { background:var(--green2); border-color:var(--green2); }
+.mig-cand.mig-chosen { border-color:var(--green2); }
+.mig-cand.mig-chosen small { color:var(--green); }
+.mig-cand.mig-replaced { opacity:.55; text-decoration:line-through; text-decoration-color:var(--muted2); }
+html[data-theme="light"] .mig-option-pick:hover, html[data-theme="light"] .mig-option.chosen .mig-option-pick { background:rgba(60,140,30,.07); }
+html[data-theme="light"] .mig-tick { color:#fff; }

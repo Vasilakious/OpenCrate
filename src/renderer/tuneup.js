@@ -186,7 +186,7 @@ async function loadStartupAndServices() {
 function setServicesShown(on) {
   state.showServices = Boolean(on);
   loadStartupAndServices();
-  if (on) window.requestAnimationFrame(() => $('#services-warning')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
+  window.requestAnimationFrame(() => $(on ? '#services-warning' : '#services-collapsed')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
 }
 function renderStartup(r) {
   const items = r?.items || [];
@@ -465,8 +465,10 @@ function renderDebloat() {
   if (advanced.length && collapsed) advancedBox = `<div class="advanced-collapsed-bar"><span class="advanced-warning-icon" aria-hidden="true">⚠</span><div><strong>${escapeHtml(`${advanced.length} advanced tweaks are hidden in Simple mode`)}</strong><span>${escapeHtml(L('They change deeper Windows behaviour and are meant for experienced users.', 'They change deeper system behaviour and are meant for experienced users.'))}</span></div><button class="button button-quiet" type="button" id="advanced-reveal">Show advanced tweaks</button></div>`;
   else if (advanced.length) advancedBox = box('Advanced tweaks — caution', 'Read each description before applying', advanced, 'tier-advanced', advancedWarning + (simple ? '<button class="button button-quiet advanced-reveal" type="button" id="advanced-hide">Hide advanced tweaks</button>' : ''));
   const grid = $('#debloat-grid');
-  grid.classList.toggle('tweaks-split', Boolean(essentialBox && advanced.length && !collapsed));
-  grid.classList.toggle('tweaks-full', !(essentialBox && advanced.length && !collapsed));
+  // 1.6.4: the collapsed bar sits at the top of the right-hand column, where the advanced tweaks open.
+  grid.classList.toggle('tweaks-split', Boolean(essentialBox && advanced.length));
+  grid.classList.toggle('tweaks-full', !(essentialBox && advanced.length));
+  grid.classList.toggle('advanced-collapsed', Boolean(advanced.length && collapsed));
   grid.innerHTML = (state.debloatNote && IS_LINUX ? `<div class="empty-panel distro-note">${escapeHtml(state.debloatNote)}</div>` : '') + ((essentialBox + advancedBox) || '<div class="empty-panel">No tune-up options match your search.</div>');
   $('#advanced-reveal')?.addEventListener('click', () => { state.showAdvancedTweaks = true; renderDebloat(); });
   $('#advanced-hide')?.addEventListener('click', () => { state.showAdvancedTweaks = false; renderDebloat(); });

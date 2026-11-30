@@ -59,9 +59,12 @@ function crateEntry(item) {
     publisher: clip(item.publisher, 200),
     version: clip(item.version && item.version !== 'Unknown' ? item.version : '', 60),
     catalogId: typeof item.catalogId === 'string' && ID.test(item.catalogId) ? item.catalogId : null,
-    packageId: clip(item.packageId || item.id || '', 160) || null
+    packageId: clip(item.packageId || item.id || '', 160) || null,
+    // 1.6.4: the Linux app picked on Windows instead of the suggestion (kept only when valid).
+    ...(typeof item.prefer === 'string' && ID.test(item.prefer) ? { prefer: item.prefer } : {})
   };
 }
+const rowKey = (entry) => entry.catalogId || String(entry.name || '').toLowerCase();
 
 function summarizeApp(item) {
   const installable = Boolean(item.installId) && !item.manual;
@@ -158,7 +161,7 @@ function buildReport(entries, source) {
   for (const raw of entries) {
     const entry = crateEntry(raw);
     if (!entry.name) continue;
-    const key = entry.catalogId || entry.name.toLowerCase();
+    const key = rowKey(entry);
     if (seen.has(key)) continue;
     seen.add(key);
     const row = classify(entry, lin, byId, nameIndex);
@@ -167,6 +170,11 @@ function buildReport(entries, source) {
       const refs = [...row.candidates.map((c) => byId.get(c.id)), row.status === 'same' ? null : winApp];
       row.options = otherOptions(refs, lin.apps, new Set(row.candidates.map((c) => c.id)));
     } else row.options = [];
+    // A choice made on Windows: pre-selected on Linux, and listed first among the options.
+    if (entry.prefer && byId.has(entry.prefer) && row.status !== 'not-needed') {
+      row.preferred = entry.prefer;
+      if (!row.candidates.some((c) => c.id === entry.prefer) && !row.options.some((c) => c.id === entry.prefer)) row.options.unshift(summarizeApp(byId.get(entry.prefer)));
+    }
     rows.push(row);
   }
   const order = { same: 0, alternative: 1, none: 2, 'not-needed': 3 };
@@ -203,6 +211,8 @@ function reportMarkdown(report) {
       if (r.status === 'not-needed') line += ` — ${reasons[r.reason] || 'not needed'}`;
       const tips = r.suggestions.map((s) => s.type === 'web' ? `web version: ${s.url}` : s.type === 'app' ? `try the Windows version with ${s.name}` : s.type === 'vm' ? `a Windows virtual machine (${s.url})` : `search Flathub: ${s.url}`);
       if (r.status === 'none' && tips.length) line += ` — ${tips.join('; ')}`;
+      const chosen = r.preferred && [...r.candidates, ...(r.options || [])].find((c) => c.id === r.preferred);
+      if (chosen) line += ` — your choice: ${chosen.name}`;
       if (r.options?.length) line += `${r.candidates.length ? ' — other options' : ' — similar Linux apps'}: ${r.options.map((c) => c.name).join(', ')}`;
       lines.push(line);
     }
@@ -220,9 +230,19 @@ handleIpc('migration:preview', async () => {
   return publicReport;
 });
 
-handleIpc('migration:export', async () => {
+// The Linux apps picked instead of the suggestions: { [catalogId or lower-case name]: linuxAppId }.
+function applyChoices(payload) {
+  if (!lastReport || !isPlainObject(payload) || !isPlainObject(payload.choices)) return;
+  const lin = linuxCatalog(); const known = new Set(lin.apps.map((a) => a.id));
+  const choices = new Map(Object.entries(payload.choices).slice(0, 2000).filter(([k, v]) => typeof k === 'string' && k.length <= 200 && typeof v === 'string' && ID.test(v) && known.has(v)));
+  for (const row of lastReport.rows) { const v = choices.get(rowKey(row)); if (v) row.preferred = v; else delete row.preferred; }
+  for (const entry of lastReport.inventory || []) { const v = choices.get(rowKey(entry)); if (v) entry.prefer = v; else delete entry.prefer; }
+}
+
+handleIpc('migration:export', async (_event, payload) => {
   if (IS_LINUX) return { ok: false, message: 'Crate files are made on Windows.' };
   if (!lastReport?.inventory) return { ok: false, message: 'Scan this PC first.' };
+  applyChoices(payload);
   const result = await dialog.showSaveDialog(ctx.mainWindow, {
     title: 'Save your Crate file',
     defaultPath: path.join(app.getPath('documents'), `My apps ${new Date().toISOString().slice(0, 10)}.crate`),
@@ -250,8 +270,9 @@ handleIpc('migration:import', async () => {
   return lastReport;
 });
 
-handleIpc('migration:save-report', async () => {
+handleIpc('migration:save-report', async (_event, payload) => {
   if (!lastReport) return { ok: false, message: 'There is no report yet.' };
+  applyChoices(payload);
   const result = await dialog.showSaveDialog(ctx.mainWindow, {
     title: 'Save the migration report',
     defaultPath: path.join(app.getPath('documents'), 'Migrating to Linux - OpenCrate report.md'),
