@@ -108,11 +108,51 @@ function classify(entry, lin, byId, nameIndex) {
   return row;
 }
 
+// 1.6.4 — “Other options”: when the suggested Linux app isn't to someone's taste, list other Linux
+// apps that do the same job. Ranked by what they do (kind), category and shared tags, then popularity.
+const KIND_STOP = new Set(['and', 'the', 'for', 'app', 'apps', 'client', 'tool', 'tools', 'manager', '&', 'with', 'of']);
+const NO_OPTIONS_CATEGORIES = new Set(['distributions', 'drivers']);
+const MAX_OPTIONS = 6;
+const kindWords = (app) => new Set(String(app?.kind || '').toLowerCase().split(/[^a-z0-9+]+/).filter((w) => w.length > 2 && !KIND_STOP.has(w)));
+const tagSet = (app) => new Set((Array.isArray(app?.tags) ? app.tags : []).map((t) => String(t).toLowerCase()));
+const overlap = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n; };
+/**
+ * @param {any[]} refs apps describing the job: the suggested Linux apps and/or the Windows catalogue entry
+ * @param {any[]} linuxApps
+ * @param {Set<string>} exclude
+ */
+function otherOptions(refs, linuxApps, exclude) {
+  refs = refs.filter(Boolean);
+  if (!refs.length) return [];
+  const kinds = new Set(refs.map((r) => String(r.kind || '').toLowerCase()).filter(Boolean));
+  const categories = new Set(refs.map((r) => r.category).filter(Boolean));
+  const words = new Set(refs.flatMap((r) => [...kindWords(r)]));
+  const tags = new Set(refs.flatMap((r) => [...tagSet(r)]));
+  const scored = [];
+  for (const app of linuxApps) {
+    if (exclude.has(app.id) || NO_OPTIONS_CATEGORIES.has(app.category) || app.id === 'bottles') continue;
+    const sameKind = kinds.has(String(app.kind || '').toLowerCase());
+    const sameCategory = categories.has(app.category);
+    const sharedWords = overlap(kindWords(app), words);
+    const sharedTags = overlap(tagSet(app), tags);
+    // The same kind counts anywhere; similar kind words or shared tags only inside the same category.
+    if (!(sameKind || (sameCategory && (sharedWords >= 1 || sharedTags >= 2)))) continue;
+    scored.push({ app, score: (sameKind ? 6 : 0) + sharedWords * 3 + (sameCategory ? 2 : 0) + sharedTags + (Number(app.popularity) || 0) / 100 });
+  }
+  scored.sort((a, b) => b.score - a.score || a.app.name.localeCompare(b.app.name));
+  return scored.slice(0, MAX_OPTIONS).map(({ app }) => summarizeApp(app));
+}
+function windowsCatalogApps() {
+  try { return IS_LINUX ? require('../catalog.json').apps : ctx.catalog.apps; } catch { return []; }
+}
+
 function buildReport(entries, source) {
   const lin = linuxCatalog();
   /** @type {Map<string, any>} */
   const byId = new Map(lin.apps.map((a) => /** @type {[string, any]} */ ([a.id, a])));
   const nameIndex = buildCatalogNameIndex(lin.apps);
+  /** @type {Map<string, any>} */
+  const winById = new Map(windowsCatalogApps().map((a) => /** @type {[string, any]} */ ([a.id, a])));
   const seen = new Set();
   const rows = [];
   for (const raw of entries) {
@@ -121,7 +161,13 @@ function buildReport(entries, source) {
     const key = entry.catalogId || entry.name.toLowerCase();
     if (seen.has(key)) continue;
     seen.add(key);
-    rows.push(classify(entry, lin, byId, nameIndex));
+    const row = classify(entry, lin, byId, nameIndex);
+    if (['same', 'alternative', 'none'].includes(row.status) && row.reason !== 'opencrate') {
+      const winApp = entry.catalogId ? winById.get(entry.catalogId) : null;
+      const refs = [...row.candidates.map((c) => byId.get(c.id)), row.status === 'same' ? null : winApp];
+      row.options = otherOptions(refs, lin.apps, new Set(row.candidates.map((c) => c.id)));
+    } else row.options = [];
+    rows.push(row);
   }
   const order = { same: 0, alternative: 1, none: 2, 'not-needed': 3 };
   rows.sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name));
@@ -157,6 +203,7 @@ function reportMarkdown(report) {
       if (r.status === 'not-needed') line += ` — ${reasons[r.reason] || 'not needed'}`;
       const tips = r.suggestions.map((s) => s.type === 'web' ? `web version: ${s.url}` : s.type === 'app' ? `try the Windows version with ${s.name}` : s.type === 'vm' ? `a Windows virtual machine (${s.url})` : `search Flathub: ${s.url}`);
       if (r.status === 'none' && tips.length) line += ` — ${tips.join('; ')}`;
+      if (r.options?.length) line += `${r.candidates.length ? ' — other options' : ' — similar Linux apps'}: ${r.options.map((c) => c.name).join(', ')}`;
       lines.push(line);
     }
     lines.push('');
