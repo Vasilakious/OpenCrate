@@ -20,7 +20,7 @@
     "catalog:verify": "node scripts/catalog.js verify",
     "catalog:check": "node scripts/check-catalog.js",
     "dist:win:arm64": "electron-builder --win nsis --arm64 --publish never",
-    "dist:linux:arm64": "electron-builder --linux AppImage deb rpm --arm64 --publish never -c.appImage.artifactName=OpenCrate-${version}-aarch64.${ext} -c.deb.artifactName=OpenCrate-${version}-arm64.${ext} -c.rpm.artifactName=OpenCrate-${version}-aarch64.${ext}"
+    "dist:linux:arm64": "node scripts/build-linux-arm64.js"
   },
   "devDependencies": {
     "electron": "^45.0.0",
