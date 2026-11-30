@@ -413,7 +413,7 @@ handleIpc('installed:force-remove', async (_event, payload = {}) => {
   ensureWindows();
   const input = isPlainObject(payload) ? payload : {};
   const wanted = [...new Set((Array.isArray(input.registryPaths) ? input.registryPaths : []).filter((x) => typeof x === 'string'))].slice(0, 60);
-  const items = []; const refused = [];
+  /** @type {any[]} */ const items = []; /** @type {Array<{ registryPath: any, name?: string, ok: boolean, message: string }>} */ const refused = [];
   for (const registryPath of wanted) {
     const entry = lastKnownRegistryEntries.get(registryPath);
     const key = entry ? nativeRegistryPath(entry.registryPath) : null;
@@ -427,6 +427,7 @@ handleIpc('installed:force-remove', async (_event, payload = {}) => {
   const dir = path.join(app.getPath('userData'), 'leftover-backups'); fs.mkdirSync(dir, { recursive: true });
   const stamp = new Date().toISOString().replace(/[:.]/g, '-');
   const label = items.length === 1 ? String(items[0].entry.name).replace(/[^A-Za-z0-9._-]+/g, '-').slice(0, 40) : `${items.length}-entries`;
+  /** @type {Array<{ registryPath: any, name?: string, ok: boolean, message: string }>} */
   const results = [...refused];
   for (const elevated of [false, true]) {
     const group = items.filter((x) => x.script.machine === elevated);

@@ -162,6 +162,7 @@ async function checkForCatalogUpdate({ manual = false } = {}) {
   checking = (async () => {
     const s = state();
     s.lastCheckAt = new Date().toISOString();
+    /** @type {{ ok: boolean, updated?: boolean, reason?: string, message?: string, [key: string]: any }} */
     let result;
     if (!publicKey()) result = { ok: false, reason: 'not-configured', message: 'Catalogue updates are not set up in this build.' };
     else {

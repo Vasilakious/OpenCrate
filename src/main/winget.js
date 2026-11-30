@@ -119,6 +119,7 @@ async function scanWinget(mode) {
   if (!result.ok && mode === 'updates') {
     return { ok: false, message: result.message || 'WinGet update inventory failed. Update App Installer and try again.', output: result.output, items: [] };
   }
+  /** @type {any[]} */
   let items = result.ok ? parseWingetTable(result.output) : [];
   let registryMessage = '';
   if (mode === 'installed') {
