@@ -31,6 +31,9 @@ function build({ sums, now = new Date() } = {}) {
   const exe = `OpenCrate-${version}-x64.exe`;
   const sha = String(sums.get(exe) || '').toUpperCase();
   if (!sha) throw new Error(`${exe} is not listed in SHA256SUMS.txt.`);
+  // Windows on ARM (1.6.3) is added when its installer was built.
+  const armExe = `OpenCrate-${version}-arm64.exe`;
+  const armSha = String(sums.get(armExe) || '').toUpperCase();
   const releaseUrl = `https://github.com/${repo}/releases/tag/v${version}`;
   const files = {};
   files[`${identifier}.yaml`] = `${header('version')}PackageIdentifier: ${identifier}
@@ -53,7 +56,10 @@ Installers:
 - Architecture: x64
   InstallerUrl: ${y(`https://github.com/${repo}/releases/download/v${version}/${exe}`)}
   InstallerSha256: ${sha}
-ManifestType: installer
+${armSha ? `- Architecture: arm64
+  InstallerUrl: ${y(`https://github.com/${repo}/releases/download/v${version}/${armExe}`)}
+  InstallerSha256: ${armSha}
+` : ''}ManifestType: installer
 ManifestVersion: ${manifestVersion}
 `;
   files[`${identifier}.locale.en-US.yaml`] = `${header('defaultLocale')}PackageIdentifier: ${identifier}

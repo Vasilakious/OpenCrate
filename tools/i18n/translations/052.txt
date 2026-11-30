@@ -53,11 +53,7 @@
 5119¦BIOS¦BIOS
 5120¦Υλικό¦Hardware
 5121¦Πυρήνες¦Núcleos
-5122¦{0} πυρήνες · {1} νήματα{2}¦{0} núcleos · {1} hilos{2}
-5123¦· έως {0} GHz¦· hasta {0} GHz
 5124¦Ρυθμιστής CPU¦Gobernador de CPU
-5125¦· χωρίς swap¦· sin swap
-5126¦Γραφικά{0}¦Gráficos{0}
 5127¦{0} VRAM¦{0} de VRAM
 5128¦Δίσκος {0}¦Unidad {0}
 5135¦PID¦PID
@@ -72,9 +68,6 @@
 5144¦Δεν ήταν δυνατή η ανάγνωση των υπηρεσιών.¦No se pudieron leer los servicios.
 5145¦τρέχει τώρα¦en ejecución
 5146¦δεν τρέχει¦detenido
-5147¦· ξεκινά με την εκκίνηση¦· se inicia al arrancar
-5148¦· απενεργοποιημένη¦· desactivado
-5149¦· δεν ξεκινά με την εκκίνηση¦· no se inicia al arrancar
 5150¦Καμία από τις προαιρετικές υπηρεσίες που γνωρίζει το OpenCrate δεν είναι εγκατεστημένη εδώ.¦Ninguno de los servicios opcionales que conoce OpenCrate está instalado aquí.
 5151¦Δεν υπάρχουν διαθέσιμες επισκευές για αυτό το σύστημα.¦No hay reparaciones disponibles para este sistema.
 5152¦Έξι ενότητες ρυθμίσεων¦Seis secciones de optimización
@@ -84,7 +77,6 @@
 5156¦Οι προδιαγραφές συστήματος αντιγράφηκαν. Επικόλλησέ τες σε ανάρτηση σε φόρουμ ή αναφορά σφάλματος.¦Especificaciones copiadas. Pégalas en un foro o en un informe de errores.
 5157¦Αναγκαστικός τερματισμός του {0}; Ό,τι δεν έχει αποθηκευτεί σε αυτό θα χαθεί.¦¿Forzar el cierre de {0}? Se perderá lo que no esté guardado.
 5158¦Εκτελείται…¦Ejecutando…
-5159¦Αυτή η ενότητα είναι μέρος της έκδοσης Linux του OpenCrate.¦Esta sección forma parte de la versión de Linux de OpenCrate.
 5166¦Οι εφαρμογές Flatpak θα ενημερώνονται μία φορά την ημέρα.¦Las aplicaciones Flatpak se actualizarán una vez al día.
 5167¦Φάκελοι πριν από τα αρχεία¦Carpetas antes que archivos
 5168¦Εμφάνιση των φακέλων πάνω από τα αρχεία στα Αρχεία και στα παράθυρα επιλογής αρχείων.¦Muestra las carpetas por encima de los archivos en Archivos y en los diálogos de archivos.

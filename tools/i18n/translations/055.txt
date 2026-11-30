@@ -1,0 +1,235 @@
+5503¦Ενημερώσεις καταλόγου¦Actualizaciones del catálogo
+5504¦¦
+5505¦Έρχεσαι από τα Windows;¦¿Vienes de Windows?
+5506¦Μετακομίζεις σε Linux; Εξάγαγε τις εφαρμογές σου…¦¿Te pasas a Linux? Exporta tus aplicaciones…
+5507¦Επίδραση στην εκκίνηση¦Impacto en el arranque
+5508¦Πόσο χρόνο χρειάζεται ο υπολογιστής σου για να ξεκινήσει και ποιες εφαρμογές, ποιοι οδηγοί και ποιες υπηρεσίες τον καθυστέρησαν — όπως το μετρούν τα ίδια τα Windows.¦Cuánto tarda tu PC en arrancar y qué aplicaciones, controladores y servicios lo ralentizaron, según lo mide el propio Windows.
+5509¦Ανάγνωση χρόνων εκκίνησης…¦Leyendo los tiempos de arranque…
+5510¦Η απλή λειτουργία δείχνει τις καθημερινές επιδιορθώσεις. Γύρνα σε «Για προχωρημένους» στις Ρυθμίσεις για έλεγχο αρχείων συστήματος, επιδιόρθωση δίσκου και τις άλλες βαθύτερες επιδιορθώσεις.¦El modo sencillo muestra las reparaciones del día a día. Cambia a Avanzado en Configuración para la comprobación de archivos del sistema, la reparación del disco y las demás reparaciones profundas.
+5511¦Πίνακας απορρήτου¦Panel de privacidad
+5512¦Ποιες εφαρμογές χρησιμοποίησαν την κάμερα, το μικρόφωνο και την τοποθεσία σου, και πότε — από το αρχείο που κρατούν τα Windows για τον λογαριασμό σου. Το OpenCrate μόνο το διαβάζει· την πρόσβαση την αλλάζεις στις Ρυθμίσεις των Windows.¦Qué aplicaciones usaron tu cámara, tu micrófono y tu ubicación, y cuándo, según el registro que Windows guarda para tu cuenta. OpenCrate solo lo lee; el acceso se cambia en la Configuración de Windows.
+5513¦Ανάγνωση αρχείων απορρήτου…¦Leyendo los registros de privacidad…
+5514¦Νέες και διορθωμένες εφαρμογές φτάνουν χωρίς νέα έκδοση του OpenCrate. Το OpenCrate δέχεται μόνο κατάλογο υπογεγραμμένο με το κλειδί του εκδότη και ελέγχει για νέο κάθε 12 ώρες. Μια ενημέρωση καταλόγου δεν εγκαθιστά ποτέ τίποτα — αλλάζει μόνο ό,τι μπορείς να εξερευνήσεις. Προεπιλογή: ενεργό.¦Las aplicaciones nuevas y corregidas llegan sin una nueva versión de OpenCrate. OpenCrate solo acepta un catálogo firmado con la clave del editor y busca uno nuevo cada 12 horas. Una actualización del catálogo nunca instala nada: solo cambia lo que puedes explorar. Predeterminado: activado.
+5515¦Έλεγχος καταλόγου…¦Comprobando el catálogo…
+5516¦Έλεγχος τώρα¦Comprobar ahora
+5517¦Χρήση του ενσωματωμένου καταλόγου¦Usar el catálogo integrado
+5518¦WINDOWS → LINUX¦WINDOWS → LINUX
+5519¦Πάρε τις εφαρμογές σου στο Linux¦Lleva tus aplicaciones a Linux
+5520¦Το OpenCrate καταγράφει τις εφαρμογές αυτού του υπολογιστή και αναζητά καθεμία για Linux. Αποθήκευσε ένα αρχείο Crate, αντίγραψέ το στον υπολογιστή σου με Linux (ένα USB stick ή ένας φάκελος στο cloud αρκεί) και άνοιξέ το εκεί στο OpenCrate για να εγκαταστήσεις όλες τις αντιστοιχίες μαζί.¦OpenCrate enumera las aplicaciones de este PC y busca cada una para Linux. Guarda un archivo Crate, cópialo a tu PC con Linux (vale una memoria USB o una carpeta en la nube) y ábrelo allí en OpenCrate para instalar todas las coincidencias de una vez.
+5521¦Ένα αρχείο Crate περιέχει μόνο ονόματα εφαρμογών, εκδότες, εκδόσεις και αναγνωριστικά — όχι αρχεία, ρυθμίσεις, ονόματα χρηστών ή διαδρομές φακέλων.¦Un archivo Crate solo contiene nombres de aplicaciones, editores, versiones e identificadores: ni archivos, ni ajustes, ni nombres de usuario, ni rutas de carpetas.
+5522¦Αποθήκευση αναφοράς…¦Guardar informe…
+5523¦Άνοιγμα αρχείου Crate…¦Abrir archivo Crate…
+5524¦Αποθήκευση αρχείου Crate…¦Guardar archivo Crate…
+5525¦Εγκατάσταση επιλεγμένων¦Instalar las seleccionadas
+5526¦Εισαγωγή εφαρμογών από τα Windows…¦Importar aplicaciones de Windows…
+5527¦Πόσο κράτησε η τελευταία εκκίνηση, φάση προς φάση, και ποιες υπηρεσίες και εφαρμογές εκκίνησης την καθυστέρησαν — όπως το μετρά το systemd.¦Cuánto duró el último arranque, fase por fase, y qué servicios y aplicaciones de inicio lo ralentizaron, según lo mide systemd.
+5528¦Ποιες εφαρμογές μπορούν να χρησιμοποιούν την κάμερα, το μικρόφωνο και την τοποθεσία σου, και τι τα χρησιμοποιεί αυτή τη στιγμή. Η επαναφορά μιας άδειας απλώς κάνει την εφαρμογή να ρωτήσει ξανά· τίποτα δεν διαγράφεται.¦Qué aplicaciones pueden usar tu cámara, tu micrófono y tu ubicación, y qué los está usando ahora mismo. Restablecer un permiso solo hace que la aplicación vuelva a preguntar; no se borra nada.
+5529¦Φέρε τις εφαρμογές σου από τα Windows¦Trae tus aplicaciones de Windows
+5530¦Άνοιξε το αρχείο Crate που αποθήκευσες στο OpenCrate στον υπολογιστή σου με Windows. Κάθε εφαρμογή αντιστοιχίζεται στην έκδοσή της για Linux ή σε μια καλή εναλλακτική· επίλεξε ό,τι θέλεις και εγκατάστησέ τα όλα μαζί.¦Abre el archivo Crate que guardaste en OpenCrate en tu PC con Windows. Cada aplicación se empareja con su versión para Linux o con una buena alternativa; marca lo que quieras e instálalo todo de una vez.
+5531¦κρύβει το OpenCrate στην περιοχή κρυφών εικονιδίων (κατάστασης συστήματος), ώστε οι ομάδες αυτόματης ενημέρωσης να συνεχίζουν να λειτουργούν· κάνε δεξί κλικ στο εικονίδιό του εκεί για να το ανοίξεις ή να το κλείσεις. Ενεργοποίησε επίσης το «Έλεγχος ενημερώσεων όταν συνδέομαι» αν το OpenCrate πρέπει να ξεκινά και μετά τη σύνδεσή σου. Προεπιλογή: έξοδος.¦oculta OpenCrate en la zona de iconos ocultos (estado del sistema), para que los grupos de actualización automática sigan funcionando; haz clic derecho en su icono allí para abrirlo o cerrarlo. Activa también «Buscar actualizaciones al iniciar sesión» si OpenCrate también debe abrirse después de iniciar sesión. Predeterminado: salir.
+5532¦Η κατάσταση του καταλόγου δεν είναι διαθέσιμη.¦El estado del catálogo no está disponible.
+5533¦Αυτή η έκδοση δεν έχει κλειδί υπογραφής καταλόγου, οπότε χρησιμοποιεί τον κατάλογο με τον οποίο ήρθε ({0} εφαρμογές).¦Esta versión no tiene clave de firma del catálogo, así que usa el catálogo con el que vino ({0} aplicaciones).
+5534¦Ενημερωμένος κατάλογος · {0} εφαρμογές · η υπογραφή επαληθεύτηκε¦Catálogo actualizado · {0} aplicaciones · firma verificada
+5535¦Ενσωματωμένος κατάλογος · {0} εφαρμογές¦Catálogo integrado · {0} aplicaciones
+5536¦γίνεται έλεγχος…¦comprobando ahora…
+5537¦τελευταίος έλεγχος {0}¦última comprobación {0}
+5538¦{0} εφαρμογές δεν υπάρχουν πια στον κατάλογο και αφαιρέθηκαν από το πλάνο σου.¦{0} aplicaciones ya no están en el catálogo y se quitaron de tu plan.
+5539¦Επιστροφή στον κατάλογο που ήρθε με το OpenCrate.¦De vuelta al catálogo que venía con OpenCrate.
+5540¦Ο κατάλογος ενημερώθηκε: {0} νέες εφαρμογές — {1}{2}.¦Catálogo actualizado: {0} aplicaciones nuevas — {1}{2}.
+5541¦Ο κατάλογος ενημερώθηκε με διορθώσεις.¦El catálogo se actualizó con correcciones.
+5542¦Η ρύθμιση δεν μπόρεσε να αποθηκευτεί.¦No se pudo guardar el ajuste.
+5543¦Ο κατάλογος είναι ενημερωμένος.¦El catálogo está al día.
+5544¦Χρήση του ενσωματωμένου καταλόγου;¦¿Usar el catálogo integrado?
+5545¦Το OpenCrate επιστρέφει στον κατάλογο που ήρθε με αυτή την έκδοση. Ένας νεότερος υπογεγραμμένος κατάλογος θα ληφθεί ξανά στον επόμενο έλεγχο, εκτός αν απενεργοποιήσεις τις ενημερώσεις καταλόγου.¦OpenCrate vuelve al catálogo que venía con esta versión. En la siguiente comprobación se volverá a recoger un catálogo firmado más reciente, salvo que desactives las actualizaciones del catálogo.
+5546¦Χρήση ενσωματωμένου¦Usar el integrado
+5547¦Δεν ήταν δυνατή η αλλαγή καταλόγου.¦No se pudo cambiar de catálogo.
+5548¦Τα Windows κατέγραψαν ότι αυτή η εφαρμογή καθυστέρησε τη σύνδεση έως και {0}{1}.¦Windows registró que esta aplicación ralentizó el inicio de sesión hasta {0}{1}.
+5549¦({0} φορές τους τελευταίους δύο μήνες)¦({0} veces en los dos últimos meses)
+5550¦Τα Windows κατέγραψαν ότι αυτή η υπηρεσία καθυστέρησε μια εκκίνηση έως και {0}.¦Windows registró que este servicio ralentizó un arranque hasta {0}.
+5551¦Χρειάστηκε τόσο για να ξεκινήσει, και η επιφάνεια εργασίας το περίμενε (στην κρίσιμη διαδρομή).¦Tardó esto en iniciarse y el escritorio lo esperó (en la ruta crítica).
+5552¦Χρειάστηκε τόσο για να ξεκινήσει στην τελευταία εκκίνηση. Οι υπηρεσίες ξεκινούν παράλληλα, οπότε ο χρόνος αυτός επικαλύπτεται με άλλους.¦Tardó esto en iniciarse durante el último arranque. Los servicios se inician en paralelo, así que este tiempo se solapa con otros.
+5553¦Αναμονή για έγκριση διαχειριστή…¦Esperando la aprobación de administrador…
+5554¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε το ιστορικό εκκίνησης μένει κρυφό.¦Se rechazó la aprobación de administrador, así que el historial de arranque sigue oculto.
+5555¦Οι χρόνοι εκκίνησης δεν είναι διαθέσιμοι σε αυτό το σύστημα.¦Los tiempos de arranque no están disponibles en este sistema.
+5556¦Τα Windows κρατούν τις μετρήσεις εκκίνησης σε ένα αρχείο καταγραφής που μπορούν να διαβάσουν μόνο οι διαχειριστές.¦Windows guarda sus mediciones de arranque en un registro que solo pueden leer los administradores.
+5557¦Τα Windows δεν έχουν καταγράψει ακόμη μέτρηση εκκίνησης. Το κάνουν μετά από επανεκκίνηση, όταν ο υπολογιστής μείνει λίγο αδρανής.¦Windows aún no ha registrado ninguna medición de arranque. Lo hace tras un reinicio, cuando el PC lleva un momento inactivo.
+5558¦Τελευταία εκκίνηση: {0}.¦Último inicio: {0}.
+5559¦Ανάγνωση ιστορικού εκκίνησης¦Leer el historial de arranque
+5560¦Γρήγορη¦Rápido
+5561¦Μέτρια¦Normal
+5562¦Αργή¦Lento
+5563¦εργασία παρασκηνίου¦tarea en segundo plano
+5564¦στην κρίσιμη διαδρομή¦en la ruta crítica
+5565¦Πρόσφατες εκκινήσεις¦Arranques recientes
+5566¦Τελευταία εκκίνηση {0}¦Último inicio {0}
+5567¦μέσος όρος {0} σε {1} εκκινήσεις¦media de {0} en {1} arranques
+5568¦Πιο αργά στην εκκίνηση¦Lo más lento en iniciarse
+5569¦Καθυστερούν την εκκίνηση¦Ralentizan el arranque
+5570¦Καμία υπηρεσία δεν άργησε αισθητά.¦Ningún servicio tardó de forma notable.
+5571¦Τα Windows δεν έχουν καταγράψει κάτι να καθυστερεί τις εκκινήσεις σου πρόσφατα.¦Windows no ha registrado recientemente nada que ralentice tus arranques.
+5572¦{0} εφαρμογές εκκίνησης ξεκινούν απευθείας από την επιφάνεια εργασίας σου, οπότε το systemd δεν έχει χρόνο γι’ αυτές.¦{0} aplicaciones de inicio las abre directamente tu escritorio, así que systemd no tiene tiempos para ellas.
+5573¦Κάμερα¦Cámara
+5574¦Μικρόφωνο¦Micrófono
+5575¦Τοποθεσία¦Ubicación
+5576¦δεν έχει καταγραφεί¦sin registro
+5577¦τελευταία χρήση χθες¦último uso ayer
+5578¦τελευταία χρήση πριν από {0} ημέρες¦último uso hace {0} días
+5579¦τελευταία χρήση {0}¦último uso {0}
+5580¦Τα αρχεία απορρήτου δεν είναι διαθέσιμα.¦Los registros de privacidad no están disponibles.
+5581¦Απενεργοποιημένο για αυτόν τον υπολογιστή¦Desactivado para este PC
+5582¦Απενεργοποιημένο για τις εφαρμογές σου¦Desactivado para tus aplicaciones
+5583¦Οι εφαρμογές μπορούν να ζητήσουν πρόσβαση¦Las aplicaciones pueden pedir usarlo
+5584¦Αλλαγή στις Ρυθμίσεις των Windows ↗¦Cambiar en Configuración de Windows ↗
+5585¦Σε χρήση τώρα: {0}¦En uso ahora: {0}
+5586¦σε χρήση τώρα¦en uso ahora
+5588¦Καμία εφαρμογή δεν το έχει χρησιμοποιήσει.¦Ninguna aplicación lo ha usado.
+5589¦και {0} ακόμη¦y {0} más
+5590¦Κάμερα σε χρήση τώρα: {0}¦Cámara en uso ahora: {0}
+5591¦Κάμερα: δεν χρησιμοποιείται¦Cámara: sin usar
+5592¦📷 Δεν βρέθηκε κάμερα¦📷 No se encontró ninguna cámara
+5593¦Μικρόφωνο σε χρήση τώρα: {0}¦Micrófono en uso ahora: {0}
+5594¦Μικρόφωνο: δεν ηχογραφεί¦Micrófono: sin grabar
+5595¦Κάμερα: ζητήθηκε και επιτράπηκε¦Cámara: preguntó y se permitió
+5596¦Κάμερα: ζητήθηκε και απορρίφθηκε¦Cámara: preguntó y se denegó
+5597¦Κάμερα: ενσωματωμένη πρόσβαση¦Cámara: acceso integrado
+5598¦Επαναφορά¦Restablecer
+5599¦Μικρόφωνο: ενσωματωμένη πρόσβαση ήχου¦Micrófono: acceso integrado al sonido
+5600¦Τοποθεσία: επιτρέπεται{0}¦Ubicación: permitida{0}
+5601¦Τοποθεσία: απορρίφθηκε¦Ubicación: denegada
+5602¦Φάκελος χρήστη¦Carpeta personal
+5603¦Εφαρμογές Flatpak με πρόσβαση σε συσκευές ή αρχεία¦Aplicaciones Flatpak con acceso a dispositivos o archivos
+5604¦Άνοιγμα Flatseal¦Abrir Flatseal
+5605¦Λήψη Flatseal¦Obtener Flatseal
+5606¦Καμία εφαρμογή Flatpak δεν έχει πρόσβαση σε κάμερα, μικρόφωνο, τοποθεσία ή φάκελο χρήστη.¦Ninguna aplicación Flatpak tiene acceso a la cámara, el micrófono, la ubicación o la carpeta personal.
+5607¦Δεν ήταν δυνατό να ανοίξει το Flatseal.¦No se pudo abrir Flatseal.
+5608¦Η ίδια εφαρμογή στο Linux¦La misma aplicación en Linux
+5609¦Εγκατάστησε την έκδοση για Linux — οι λογαριασμοί και τα δεδομένα σου στο cloud μεταφέρονται κανονικά.¦Instala la versión para Linux: tus cuentas y tus datos en la nube te acompañan como siempre.
+5610¦Εναλλακτικές για Linux¦Alternativas para Linux
+5611¦Αυτές οι εφαρμογές δεν έχουν έκδοση για Linux· αυτές κάνουν την ίδια δουλειά.¦Estas aplicaciones no tienen versión para Linux; estas hacen lo mismo.
+5612¦Δεν βρέθηκε έκδοση για Linux¦No hay versión para Linux
+5613¦Χρησιμοποίησε την έκδοση web, τρέξε την έκδοση για Windows με το Bottles ή κράτησε μια μικρή εικονική μηχανή Windows.¦Usa la versión web, ejecuta la versión para Windows con Bottles o conserva una pequeña máquina virtual de Windows.
+5614¦Δεν χρειάζονται στο Linux¦No hacen falta en Linux
+5615¦Βιβλιοθήκες χρόνου εκτέλεσης, οδηγοί και πρόσθετα των Windows που το Linux χειρίζεται μόνο του.¦Bibliotecas de ejecución, controladores y complementos de Windows que Linux resuelve por su cuenta.
+5616¦Βιβλιοθήκη χρόνου εκτέλεσης των Windows — οι εφαρμογές Linux φέρνουν ό,τι χρειάζονται¦Biblioteca de ejecución de Windows: las aplicaciones de Linux traen lo que necesitan
+5617¦Οι codecs έρχονται μαζί με τα προγράμματα αναπαραγωγής του Linux¦Los códecs vienen con los reproductores de Linux
+5618¦Οι οδηγοί είναι μέρος του Linux ή τους ρυθμίζει η διανομή σου¦Los controladores forman parte de Linux o los configura tu distribución
+5619¦Το Linux το έχει ενσωματωμένο¦Linux lo trae integrado
+5620¦Αλλάζει τα ίδια τα Windows¦Modifica el propio Windows
+5621¦Ο διαχειριστής πακέτων αφαιρεί τις εφαρμογές καθαρά¦Tu gestor de paquetes desinstala las aplicaciones limpiamente
+5622¦Το OpenCrate το καλύπτει στο Linux¦OpenCrate se encarga de esto en Linux
+5623¦Ολοκλήρωσε πρώτα την τρέχουσα λειτουργία πακέτων.¦Termina primero la operación de paquetes en curso.
+5624¦Καταγραφή των εφαρμογών αυτού του υπολογιστή… Διαρκεί περίπου όσο μια σάρωση στα Εγκατεστημένα.¦Enumerando las aplicaciones de este PC… Tarda más o menos lo mismo que un análisis de Instaladas.
+5625¦Δεν ήταν δυνατή η καταγραφή των εφαρμογών.¦No se pudieron enumerar las aplicaciones.
+5626¦Δεν ήταν δυνατό να ανοίξει το αρχείο Crate.¦No se pudo abrir el archivo Crate.
+5627¦¦
+5628¦Έκδοση web ↗¦Versión web ↗
+5629¦Δοκιμή με {0}¦Probar con {0}
+5630¦Το {0} είναι εγκατεστημένο — δοκίμασε το εκεί¦{0} está instalado: pruébalo ahí
+5631¦✓ Το {0} θα εγκατασταθεί¦✓ Se instalará {0}
+5632¦Windows σε εικονική μηχανή ↗¦Windows en una máquina virtual ↗
+5633¦Αναζήτηση στο Flathub ↗¦Buscar en Flathub ↗
+5634¦Άνοιξε το αρχείο Crate που αποθήκευσες στον υπολογιστή σου με Windows.¦Abre el archivo Crate que guardaste en tu PC con Windows.
+5635¦Σάρωσε αυτόν τον υπολογιστή για να ξεκινήσεις.¦Analiza este PC para empezar.
+5636¦Σάρωση αυτού του υπολογιστή¦Analizar este PC
+5637¦Δεν χρειάζεται¦No hace falta
+5638¦Εγκατάσταση επιλεγμένων ({0})¦Instalar las seleccionadas ({0})
+5639¦Ό,τι επέλεξες είναι ήδη εγκατεστημένο ή στο πλάνο σου.¦Todo lo que elegiste ya está instalado o en tu plan.
+5640¦{0} εφαρμογές από τον υπολογιστή σου με Windows προστέθηκαν στο πλάνο εγκατάστασης.¦Se añadieron al plan de instalación {0} aplicaciones de tu PC con Windows.
+5641¦Το αρχείο Crate αποθηκεύτηκε με {0} εφαρμογές. Άνοιξε το στο OpenCrate στον υπολογιστή σου με Linux.¦Archivo Crate guardado con {0} aplicaciones. Ábrelo en OpenCrate en tu PC con Linux.
+5642¦Η αναφορά αποθηκεύτηκε.¦Informe guardado.
+5643¦Ο επεξεργαστής σου ζεσταίνεται πολύ. Βεβαιώσου ότι οι αεραγωγοί δεν είναι φραγμένοι.¦Tu procesador está muy caliente. Comprueba que las rejillas de ventilación no estén tapadas.
+5644¦Η μνήμη έχει σχεδόν γεμίσει. Θα βοηθήσει να κλείσεις εφαρμογές που δεν χρησιμοποιείς.¦La memoria está casi llena. Cerrar las aplicaciones que no uses ayudará.
+5645¦Ο επεξεργαστής είναι πολύ απασχολημένος εδώ και λίγη ώρα.¦El procesador lleva un rato muy ocupado.
+5646¦¦
+5647¦Όλα δείχνουν φυσιολογικά.¦Todo parece normal.
+5648¦Οι ενημερώσεις καταλόγου δεν έχουν ρυθμιστεί σε αυτή την έκδοση (δεν υπάρχει κλειδί υπογραφής).¦Las actualizaciones del catálogo no están configuradas en esta versión (no hay clave de firma).
+5649¦Η υπογραφή του καταλόγου λείπει ή είναι κατεστραμμένη.¦Falta la firma del catálogo o está dañada.
+5650¦Η υπογραφή του καταλόγου δεν ταιριάζει με το κλειδί έκδοσης του OpenCrate. Αγνοήθηκε.¦La firma del catálogo no coincide con la clave de publicación de OpenCrate. Se ha ignorado.
+5651¦Ο υπογεγραμμένος κατάλογος δεν είναι έγκυρο JSON.¦El catálogo firmado no es un JSON válido.
+5652¦Ο κατάλογος χρησιμοποιεί μορφή που αυτή η έκδοση δεν καταλαβαίνει.¦El catálogo usa un formato que esta versión no entiende.
+5653¦Ο κατάλογος είναι για άλλη πλατφόρμα.¦El catálogo es para otra plataforma.
+5654¦Ο κατάλογος δεν έχει έγκυρο αύξοντα αριθμό.¦El catálogo no tiene un número de serie válido.
+5655¦Αυτός ο κατάλογος χρειάζεται OpenCrate {0} ή νεότερο.¦Este catálogo necesita OpenCrate {0} o posterior.
+5656¦Έχεις ήδη αυτόν τον κατάλογο ή νεότερο.¦Ya tienes este catálogo o uno más reciente.
+5657¦Ο κατάλογος δεν πέρασε τον έλεγχο: {0}¦El catálogo no superó la validación: {0}
+5658¦Μη έγκυρη διεύθυνση καταλόγου.¦Dirección del catálogo no válida.
+5659¦Άρνηση λήψης του καταλόγου από {0}.¦Se rechaza descargar el catálogo desde {0}.
+5660¦¦
+5661¦Πάρα πολλές ανακατευθύνσεις.¦Demasiadas redirecciones.
+5662¦Δεν έχει δημοσιευτεί ακόμη ενημέρωση καταλόγου.¦Aún no se ha publicado ninguna actualización del catálogo.
+5663¦Ο διακομιστής του καταλόγου απάντησε HTTP {0}.¦El servidor del catálogo respondió HTTP {0}.
+5664¦Το αρχείο του καταλόγου είναι απροσδόκητα μεγάλο.¦El archivo del catálogo es inesperadamente grande.
+5665¦Η λήψη του καταλόγου άργησε πολύ.¦La descarga del catálogo tardó demasiado.
+5666¦Οι ενημερώσεις καταλόγου δεν έχουν ρυθμιστεί σε αυτή την έκδοση.¦Las actualizaciones del catálogo no están configuradas en esta versión.
+5667¦Ο κατάλογος ενημερώθηκε: {0} νέες εφαρμογές.¦Catálogo actualizado: {0} aplicaciones nuevas.
+5668¦Ο κατάλογος ενημερώθηκε.¦Catálogo actualizado.
+5669¦Δεν ήταν δυνατός ο έλεγχος για ενημέρωση καταλόγου: {0}¦No se pudo buscar una actualización del catálogo: {0}
+5678¦Ο κατάλογος δεν είναι αντικείμενο.¦El catálogo no es un objeto.
+5697¦¦
+5698¦¦
+5699¦Αυτό το αρχείο δεν είναι αρχείο Crate (δεν είναι έγκυρο JSON).¦Este archivo no es un archivo Crate (no es un JSON válido).
+5700¦Αυτό το αρχείο δεν είναι αρχείο Crate του OpenCrate.¦Este archivo no es un archivo Crate de OpenCrate.
+5701¦Αυτό το αρχείο Crate φτιάχτηκε από νεότερο OpenCrate. Ενημέρωσε το OpenCrate και δοκίμασε ξανά.¦Este archivo Crate lo creó un OpenCrate más reciente. Actualiza OpenCrate y vuelve a intentarlo.
+5702¦Το αρχείο Crate δεν έχει λίστα εφαρμογών.¦El archivo Crate no tiene lista de aplicaciones.
+5703¦βιβλιοθήκη χρόνου εκτέλεσης των Windows· οι εφαρμογές Linux φέρνουν ό,τι χρειάζονται¦biblioteca de ejecución de Windows; las aplicaciones de Linux traen lo que necesitan
+5704¦οι codecs έρχονται με τα προγράμματα αναπαραγωγής σου¦los códecs vienen con tus reproductores
+5705¦οι οδηγοί είναι μέρος του Linux ή τους ρυθμίζει η διανομή σου¦los controladores forman parte de Linux o los configura tu distribución
+5706¦αλλάζει τα ίδια τα Windows¦modifica el propio Windows
+5707¦ο διαχειριστής πακέτων αφαιρεί τις εφαρμογές καθαρά¦tu gestor de paquetes desinstala las aplicaciones limpiamente
+5708¦το OpenCrate το καλύπτει (Βελτιστοποίηση → Εκκίνηση & υπηρεσίες)¦OpenCrate se encarga de esto (Ajustes de Windows → Inicio y servicios)
+5709¦Αναφορά μετακόμισης OpenCrate, {0}{1}.¦Informe de mudanza de OpenCrate, {0}{1}.
+5710¦· Crate από {0}¦· Crate creado el {0}
+5711¦δεν χρειάζεται¦no hace falta
+5712¦έκδοση web: {0}¦versión web: {0}
+5713¦δοκίμασε την έκδοση για Windows με {0}¦prueba la versión para Windows con {0}
+5714¦μια εικονική μηχανή Windows ({0})¦una máquina virtual de Windows ({0})
+5715¦αναζήτηση στο Flathub: {0}¦buscar en Flathub: {0}
+5716¦Φτιάξε το αρχείο Crate στον υπολογιστή σου με Windows και μετά ανοίξτε το εδώ.¦Crea el archivo Crate en tu PC con Windows y luego ábrelo aquí.
+5717¦Δεν ήταν δυνατή η καταγραφή των εγκατεστημένων εφαρμογών.¦No se pudieron enumerar las aplicaciones instaladas.
+5718¦Τα αρχεία Crate φτιάχνονται στα Windows.¦Los archivos Crate se crean en Windows.
+5719¦Σάρωσε πρώτα αυτόν τον υπολογιστή.¦Analiza primero este PC.
+5720¦Αποθήκευση του αρχείου Crate¦Guardar el archivo Crate
+5721¦Οι εφαρμογές μου {0}.crate¦Mis aplicaciones {0}.crate
+5722¦¦
+5723¦Άνοιγμα αρχείου Crate¦Abrir un archivo Crate
+5724¦Αυτό το αρχείο είναι πολύ μεγάλο για να είναι αρχείο Crate.¦Este archivo es demasiado grande para ser un archivo Crate.
+5725¦Δεν ήταν δυνατή η ανάγνωση του αρχείου: {0}¦No se pudo leer el archivo: {0}
+5726¦Δεν υπάρχει ακόμη αναφορά.¦Todavía no hay ningún informe.
+5727¦Αποθήκευση της αναφοράς μετακόμισης¦Guardar el informe de mudanza
+5728¦Μετακόμιση σε Linux - αναφορά OpenCrate.md¦Mudanza a Linux - informe de OpenCrate.md
+5729¦Περιμένει το δίκτυο πριν συνεχίσει η εκκίνηση. Οι επιτραπέζιοι σπάνια το χρειάζονται· μπορείς να το απενεργοποιήσεις στις Υπηρεσίες παρασκηνίου.¦Espera a la red antes de que continúe el arranque. En un equipo de escritorio rara vez hace falta; puedes desactivarlo en Servicios en segundo plano.
+5730¦Η οθόνη εκκίνησης που περιμένει την οθόνη σύνδεσης. Ο χρόνος της επικαλύπτεται με όλα τα άλλα, οπότε δεν είναι ξεχωριστή καθυστέρηση.¦La pantalla de arranque esperando a la de inicio de sesión. Su tiempo se solapa con todo lo demás, así que no es un retraso propio.
+5731¦Το σύστημα Snap του Ubuntu προετοιμάζει τις εφαρμογές Snap.¦El sistema Snap de Ubuntu preparando las aplicaciones Snap.
+5732¦Αναμονή να εμφανιστεί ένας δίσκος ή ένα διαμέρισμα — συνήθως θέμα firmware ή υλικού.¦Esperando a que aparezca un disco o una partición: normalmente es cosa del firmware o del hardware.
+5733¦Έλεγχος συστήματος αρχείων. Τρέχει πού και πού και κάνει εκείνη την εκκίνηση πιο αργή.¦Una comprobación del sistema de archivos. Se ejecuta de vez en cuando y hace más lento ese arranque.
+5734¦Έλεγχος για ενημερώσεις λογισμικού στο παρασκήνιο.¦Buscando actualizaciones de software en segundo plano.
+5735¦Υπηρεσία για προγραμματιστές. Αν τη χρησιμοποιείς σπάνια, μπορεί να ξεκινά όταν χρειάζεται.¦Un servicio para desarrolladores. Si lo usas poco, puede iniciarse solo cuando haga falta.
+5736¦Εκτύπωση. Απενεργοποίησέ την στις Υπηρεσίες παρασκηνίου αν δεν εκτυπώνεις ποτέ.¦Impresión. Desactívala en Servicios en segundo plano si nunca imprimes.
+5737¦Bluetooth. Απενεργοποίησε το στις Υπηρεσίες παρασκηνίου αν δεν έχεις συσκευές Bluetooth.¦Bluetooth. Desactívalo en Servicios en segundo plano si no tienes dispositivos Bluetooth.
+5738¦Προαιρετική υπηρεσία που μπορείς να απενεργοποιήσεις στις Υπηρεσίες παρασκηνίου.¦Un servicio opcional que puedes desactivar en Servicios en segundo plano.
+5739¦Αυτό το σύστημα δεν χρησιμοποιεί systemd, οπότε οι χρόνοι εκκίνησης δεν είναι διαθέσιμοι.¦Este sistema no usa systemd, así que los tiempos de arranque no están disponibles.
+5740¦Το σύστημα ακόμη ξεκινά. Οι χρόνοι εκκίνησης εμφανίζονται όταν τελειώσει η εκκίνηση.¦El sistema aún se está iniciando. Los tiempos de arranque aparecen cuando termina el inicio.
+5741¦Firmware (BIOS/UEFI)¦Firmware (BIOS/UEFI)
+5742¦Μενού εκκίνησης¦Menú de arranque
+5743¦Πρώιμη εκκίνηση¦Inicio temprano
+5744¦Υπηρεσίες συστήματος¦Servicios del sistema
+5745¦Το firmware χρειάζεται πάνω από 10 δευτερόλεπτα πριν καν ξεκινήσει το Linux. Ψάξε το «Fast Boot» στις ρυθμίσεις BIOS/UEFI.¦El firmware tarda más de 10 segundos antes de que Linux siquiera arranque. Busca «Fast Boot» en los ajustes de la BIOS/UEFI.
+5746¦Το μενού εκκίνησης περιμένει αρκετά δευτερόλεπτα. Μειώνοντας τον χρόνο αναμονής του (GRUB_TIMEOUT) επιταχύνεται κάθε εκκίνηση.¦El menú de arranque espera varios segundos. Reducir su tiempo de espera (GRUB_TIMEOUT) acelera cada arranque.
+5747¦Η εκκίνηση περιμένει το δίκτυο. Σε επιτραπέζιο ή φορητό μπορείς συνήθως να απενεργοποιήσεις παρακάτω το «Αναμονή για το δίκτυο στην εκκίνηση».¦El arranque espera a la red. En un equipo de escritorio o un portátil normalmente puedes desactivar abajo «Esperar a la red al arrancar».
+5748¦Μετρήθηκε από το systemd για την τρέχουσα εκκίνηση. Οι υπηρεσίες ξεκινούν παράλληλα, οπότε οι χρόνοι τους επικαλύπτονται: ό,τι πραγματικά περίμενε η επιφάνεια εργασίας σημειώνεται «στην κρίσιμη διαδρομή».¦Medido por systemd en el arranque actual. Los servicios se inician en paralelo, así que sus tiempos se solapan: lo que el escritorio esperó de verdad aparece marcado «en la ruta crítica».
+5749¦Το Flatpak δεν είναι εγκατεστημένο. Οι εφαρμογές από τα πακέτα της διανομής σου δεν είναι απομονωμένες: μπορούν να χρησιμοποιούν την κάμερα και το μικρόφωνο χωρίς να ρωτήσουν.¦Flatpak no está instalado. Las aplicaciones de los paquetes de tu distribución no están aisladas: pueden usar la cámara y el micrófono sin preguntar.
+5750¦Οι εφαρμογές Flatpak είναι απομονωμένες: το «ζητήθηκε και επιτράπηκε» προήλθε από ένα παράθυρο άδειας και μπορεί να επαναφερθεί· η «ενσωματωμένη πρόσβαση» δόθηκε κατά την εγκατάσταση και αλλάζει με το Flatseal. Οι εφαρμογές από τα πακέτα της διανομής σου δεν είναι απομονωμένες και μπορούν να χρησιμοποιούν αυτές τις συσκευές χωρίς να ρωτήσουν.¦Las aplicaciones Flatpak están aisladas: «preguntó y se permitió» vino de una ventana de permiso y se puede restablecer; el «acceso integrado» se concedió al instalar la aplicación y se cambia con Flatseal. Las aplicaciones de los paquetes de tu distribución no están aisladas y pueden usar estos dispositivos sin preguntar.
+5751¦Άγνωστη εφαρμογή.¦Aplicación desconocida.
+5752¦Εδώ μπορούν να επαναφερθούν μόνο άδειες που δόθηκαν από παράθυρο ερώτησης.¦Aquí solo se pueden restablecer los permisos concedidos desde una ventana de permiso.
+5753¦Έγινε επαναφορά. Η εφαρμογή θα ρωτήσει ξανά την επόμενη φορά που θα το χρειαστεί.¦Restablecido. La aplicación volverá a preguntar la próxima vez que lo necesite.
+5754¦Δεν ήταν δυνατή η επαναφορά της άδειας.¦No se pudo restablecer el permiso.
+5755¦Το Flatpak δεν είναι εγκατεστημένο.¦Flatpak no está instalado.
+5756¦Το Flatseal δεν είναι εγκατεστημένο.¦Flatseal no está instalado.
+5757¦Μέχρι την επιφάνεια εργασίας¦Hasta el escritorio
+5758¦Σταθεροποίηση επιφάνειας εργασίας¦Asentamiento del escritorio
+5759¦Η Γρήγορη εκκίνηση είναι ενεργή: ο «Τερματισμός» κρατά μέρος των Windows στη μνήμη, οπότε μόνο η Επανεκκίνηση μετρά μια πλήρη εκκίνηση.¦El Inicio rápido está activado: «Apagar» deja parte de Windows en memoria, así que solo Reiniciar mide un arranque completo.
+5760¦Τα Windows συνεχίζουν να δουλεύουν για λίγο αφού εμφανιστεί η επιφάνεια εργασίας. Λιγότερες εφαρμογές εκκίνησης συντομεύουν αυτό το κομμάτι περισσότερο από όλα.¦Windows sigue trabajando un rato después de que aparezca el escritorio. Tener menos aplicaciones de inicio es lo que más acorta esta parte.
+5761¦Μετρήθηκε από τα Windows: ο χρόνος από το άναμμα μέχρι ο υπολογιστής να ησυχάσει αφού συνδεθείς. Οι καθυστερήσεις είναι όσα κατέγραψαν τα Windows όταν κάτι έκανε μια εκκίνηση πιο αργή από το συνηθισμένο.¦Medido por Windows: el tiempo desde el encendido hasta que el PC queda en reposo tras iniciar sesión. Los retrasos son lo que Windows registró cuando algo hizo un arranque más lento de lo habitual.
+5762¦Τα Windows καταγράφουν πότε κάθε εφαρμογή ξεκίνησε και σταμάτησε να χρησιμοποιεί αυτές τις συσκευές για τελευταία φορά. Είναι αρχείο τελευταίας χρήσης, όχι πλήρες ιστορικό, και δεν εμφανίζονται εφαρμογές που δεν ρώτησαν ποτέ τα Windows (για παράδειγμα οδηγοί).¦Windows registra cuándo empezó y dejó de usar estos dispositivos cada aplicación la última vez. Es un registro del último uso, no un historial completo, y no aparecen las aplicaciones que nunca preguntaron a Windows (por ejemplo, los controladores).
+5763¦Άγνωστη ρύθμιση.¦Ajuste desconocido.
+5764¦Άλλαξε την πρόσβαση σε κάμερα, μικρόφωνο και τοποθεσία στις Ρυθμίσεις των Windows.¦Cambia el acceso a la cámara, el micrófono y la ubicación en la Configuración de Windows.

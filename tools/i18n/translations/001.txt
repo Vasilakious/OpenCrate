@@ -1,4 +1,3 @@
-1¦OpenCrate 1.3.1¦OpenCrate 1.3.1
 2¦¦
 3¦ΤΟ PC ΣΑΣ, ΣΩΣΤΑ ΡΥΘΜΙΣΜΕΝΟ¦TU PC, BIEN CONFIGURADO
 4¦ΧΩΡΟΣ ΕΡΓΑΣΙΑΣ¦ESPACIO DE TRABAJO
@@ -13,17 +12,14 @@
 13¦¦
 14¦ΕΞΕΡΕΥΝΗΣΗ ΕΡΓΑΛΕΙΩΝ¦EXPLORAR HERRAMIENTAS
 15¦Σάρωση εγκατεστημένων εφαρμογών…¦Analizando aplicaciones instaladas…
-16¦Σχέδιο εγκατάστασης¦Plan de instalación
 17¦Έλεγχος προγράμματος εγκατάστασης…¦Comprobando el instalador…
 18¦Εξερεύνηση¦Explorar
 19¦Περιηγηθείτε σε έναν επιμελημένο κατάλογο εργαλείων για Windows.¦Explora un catálogo seleccionado de herramientas para Windows.
 20¦Πώς λειτουργεί¦Cómo funciona
-21¦¦
 22¦Σάρωση αυτού του PC…¦Analizando este PC…
 23¦Η κατάσταση εγκατάστασης και οι εκδόσεις ενδέχεται να μην είναι ενημερωμένες μέχρι να ολοκληρωθεί η σάρωση.¦Es posible que el estado de instalación y las versiones no estén actualizados hasta que termine el análisis.
 24¦Νέα σάρωση ↻¦Analizar de nuevo ↻
 25¦Έλεγχος για ενημερώσεις¦Buscar actualizaciones
-26¦Ενημέρωση όλων των διαθέσιμων¦Actualizar todas las disponibles
 27¦Εκτελέστε μια σάρωση για να δημιουργηθεί η λίστα εγκατεστημένων εφαρμογών.¦Ejecuta un análisis para crear tu inventario de aplicaciones instaladas.
 28¦Δεν βρέθηκαν εργαλεία¦No se encontraron herramientas
 29¦Δοκιμάστε άλλον όρο αναζήτησης ή άλλη κατηγορία.¦Prueba con otro término de búsqueda u otra categoría.
@@ -32,9 +28,7 @@
 32¦Ανανέωση ↻¦Actualizar ↻
 33¦Δεν υπάρχουν ακόμη ομάδες εγκατάστασης του OpenCrate.¦Todavía no hay grupos de instalación de OpenCrate.
 34¦Το ιστορικό αποθηκεύεται τοπικά στο προφίλ χρήστη των Windows. Καταγράφει τις προσπάθειες εγκατάστασης του OpenCrate, όχι πλήρες αρχείο όλου του λογισμικού του PC.¦El historial se guarda localmente en tu perfil de usuario de Windows. Registra los intentos de instalación de OpenCrate, no un registro completo de todo el software del PC.
-35¦Επιλέξτε μεμονωμένες προτιμήσεις Windows σε επίπεδο χρήστη και προαιρετικές ενσωματωμένες εφαρμογές. Τίποτα δεν αλλάζει μέχρι να επιλέξετε ένα στοιχείο και να πατήσετε Εφαρμογή επιλεγμένων.¦Elige preferencias de Windows a nivel de usuario y aplicaciones integradas opcionales. No cambia nada hasta que selecciones un elemento y pulses Aplicar seleccionados.
 36¦Πριν από την εφαρμογή¦Antes de aplicar
-37¦Οι αναστρέψιμες προτιμήσεις αποθηκεύουν τις προηγούμενες τιμές μητρώου και εμφανίζουν ενέργεια Αναίρεσης. Οι αφαιρέσεις ενσωματωμένων εφαρμογών αφορούν μόνο τον τρέχοντα χρήστη των Windows και πρέπει να επανεγκατασταθούν ξεχωριστά. Το OpenCrate δεν απενεργοποιεί το Windows Update, το Microsoft Defender, το τείχος προστασίας ή βασικές υπηρεσίες των Windows. Δημιουργήστε σημείο επαναφοράς πριν εφαρμόσετε αλλαγές.¦Las preferencias reversibles guardan sus valores anteriores del registro y muestran la acción Deshacer. La eliminación de aplicaciones integradas afecta solo al usuario actual de Windows y deben reinstalarse por separado. OpenCrate no desactiva Windows Update, Microsoft Defender, el firewall ni servicios básicos de Windows. Crea un punto de restauración antes de aplicar cambios.
 38¦Επιλογή όλων¦Seleccionar todo
 39¦Απαλοιφή επιλογής¦Borrar selección
 40¦Εφαρμογή επιλεγμένων αλλαγών¦Aplicar cambios seleccionados
@@ -53,10 +47,7 @@
 53¦Απόρριψη¦Descartar
 54¦Αποθήκευση αλλαγών¦Guardar cambios
 55¦Καμία ρύθμιση δεν ταιριάζει με την αναζήτησή σας.¦Ningún ajuste coincide con tu búsqueda.
-56¦ΒΟΗΘΕΙΑ & ΚΑΘΟΔΗΓΗΣΗ¦AYUDA Y ORIENTACIÓN
 57¦Σύντομος οδηγός καλωσορίσματος¦Guía rápida de bienvenida
-58¦Δείτε ξανά τη σύντομη περιήγηση μία φορά. Δεν θα εκτελείται αυτόματα σε κάθε εκκίνηση. Μπορείτε να την παραλείψετε σε οποιοδήποτε βήμα.¦Vuelve a ver el recorrido breve una vez. No se ejecutará automáticamente en cada inicio. Puedes omitirlo en cualquier paso.
-59¦Προβολή οδηγού μία φορά ↗¦Ver la guía una vez ↗
 60¦ΕΜΦΑΝΙΣΗ & ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ¦APARIENCIA Y ACCESIBILIDAD
 61¦Θέμα¦Tema
 62¦Επιλέξτε την εμφάνιση που ταιριάζει στον χώρο εργασίας σας.¦Elige el aspecto que mejor se adapte a tu espacio de trabajo.
@@ -82,8 +73,6 @@
 82¦ΕΝΗΜΕΡΩΣΕΙΣ & ΑΥΤΟΜΑΤΙΣΜΟΣ¦ACTUALIZACIONES Y AUTOMATIZACIÓN
 83¦Αποδοχή κινδύνου επανεκκίνησης και παράλειψη επιβεβαίωσης ανά εφαρμογή¦Aceptar el riesgo de reinicio y omitir las confirmaciones por aplicación
 84¦Όταν είναι ενεργό, το OpenCrate παραλείπει τις επιβεβαιώσεις ενημέρωσης ανά εφαρμογή. Ρωτά ακόμη μία φορά πριν από μια ομάδα ενημερώσεων· η επιλογή Ενημέρωση για μία εφαρμογή ξεκινά αμέσως την ενημέρωση. Ένας εκδότης μπορεί και πάλι να ζητήσει ή να προκαλέσει επανεκκίνηση που το OpenCrate δεν μπορεί να αποτρέψει με βεβαιότητα. Αποθηκεύστε την εργασία σας πριν από την ενημέρωση.¦Si está activado, OpenCrate omite las confirmaciones de actualización por aplicación. Sigue preguntando una vez antes de un lote de actualizaciones; elegir Actualizar en una sola aplicación inicia esa actualización de inmediato. Un editor aún puede solicitar o provocar un reinicio del equipo que OpenCrate no puede interceptar de forma fiable. Guarda tu trabajo antes de actualizar.
-85¦Έλεγχος για ενημερώσεις του OpenCrate¦Buscar actualizaciones de OpenCrate
-86¦Ελέγχει το επίσημο αποθετήριο GitHub του OpenCrate για δημοσιευμένες εκδόσεις beta και σταθερές. Όταν υπάρχει ενημέρωση, το OpenCrate ανοίγει τη σελίδα της έκδοσης για να διαβάσετε τις σημειώσεις και να κατεβάσετε το πρόγραμμα εγκατάστασης.¦Comprueba el repositorio oficial de OpenCrate en GitHub en busca de versiones beta y estables publicadas. Si hay una actualización, OpenCrate abre la página de la versión para que revises las notas y descargues el instalador.
 87¦Έτοιμο για έλεγχο των επίσημων εκδόσεων του OpenCrate στο GitHub.¦Listo para comprobar las versiones oficiales de OpenCrate en GitHub.
 88¦Έλεγχος για ενημερώσεις¦Buscar actualizaciones
 89¦Έλεγχος για ενημερώσεις κατά την εκκίνηση των Windows¦Buscar actualizaciones al iniciar Windows

@@ -23,11 +23,6 @@
 433¦Οι ενημερώσεις ολοκληρώθηκαν · {0} ενημερώθηκαν · {1} παραλείφθηκαν · {2} απέτυχαν¦Actualizaciones terminadas · {0} actualizadas · {1} omitidas · {2} fallidas
 434¦Η ουρά ενημερώσεων ακυρώθηκε μετά από {0} επιτυχείς ενημερώσεις.¦Cola de actualizaciones cancelada tras {0} actualizaciones correctas.
 435¦{0} ενημερώθηκαν · {1} παραλείφθηκαν · {2} απέτυχαν.¦{0} actualizadas · {1} omitidas · {2} fallidas.
-436¦Έλεγχος {0} διαθέσιμων ενημερώσεων¦Revisar {0} actualizaciones disponibles
-437¦Η αποθηκευμένη αποδοχή κινδύνου επανεκκίνησης είναι ενεργή. Μετά από αυτήν την έγκριση, το OpenCrate θα ενημερώσει τις επιλεγμένες εφαρμογές χωρίς να ρωτά Ναι ή Όχι για καθεμία.\n\n{0}¦Tu consentimiento guardado del riesgo de reinicio está activo. Tras esta aprobación, OpenCrate actualizará las aplicaciones seleccionadas sin preguntar Sí o No por cada una.\n\n{0}
-438¦Το OpenCrate θα σας ρωτήσει χωριστά πριν από κάθε ενημέρωση πακέτου. Μπορείτε να ενεργοποιήσετε την αποθηκευμένη αποδοχή κινδύνου επανεκκίνησης στις Ρυθμίσεις για να παραλείπονται αυτές οι ερωτήσεις.\n\n{0}¦OpenCrate te preguntará por separado antes de cada actualización de paquete. Puedes activar el consentimiento guardado del riesgo de reinicio en Configuración para omitir esas preguntas.\n\n{0}
-439¦Έναρξη όλων των ενημερώσεων¦Iniciar todas las actualizaciones
-440¦Έλεγχος ενημερώσεων μία-μία¦Revisar las actualizaciones una a una
 441¦Το OpenCrate κατέγραψε την {0} ως προηγουμένως εγκατεστημένη έκδοση. Θα επαληθεύσει ότι το WinGet έχει ακόμη αυτήν την έκδοση και θα επιχειρήσει να την επανεγκαταστήσει. Δεν υποστηρίζουν όλα τα πακέτα υποβάθμιση· τα δεδομένα ή οι ρυθμίσεις της εφαρμογής μπορεί να μην είναι συμβατά με παλαιότερες εκδόσεις. Αποθηκεύστε πρώτα την εργασία σας.¦OpenCrate registró {0} como una versión instalada anteriormente. Verificará que WinGet aún tenga esa versión e intentará reinstalarla. No todos los paquetes admiten volver a una versión anterior; los datos o ajustes de la aplicación pueden no ser compatibles con versiones antiguas. Guarda tu trabajo primero.
 442¦Δοκιμή επαναφοράς στην {0}¦Intentar volver a {0}
 443¦Επαναφορά του {0}¦Revirtiendo {0}
@@ -63,18 +58,13 @@
 473¦Το OpenCrate θα επιχειρήσει επισκευή WinGet για κάθε καταγεγραμμένο εγκατεστημένο πακέτο. Ορισμένα προγράμματα εγκατάστασης δεν υποστηρίζουν επισκευή. Η διαδικασία μπορεί να ακυρωθεί, αλλά η διακοπή ενός προγράμματος εγκατάστασης μπορεί να αφήσει μερικές αλλαγές.¦OpenCrate intentará una reparación de WinGet para cada paquete instalado registrado. Algunos instaladores no admiten reparación. El proceso se puede cancelar, pero detener un instalador puede dejar cambios parciales.
 474¦Επισκευή ομάδας εγκατάστασης¦Reparando el grupo de instalación
 475¦Το αίτημα επισκευής ομάδας απέτυχε: {0}¦La solicitud de reparación del grupo falló: {0}
-476¦{0} προαιρετικές αλλαγές · {1} αναστρέψιμες ρυθμίσεις · {2} αφαιρέσεις εφαρμογών¦{0} cambios opcionales · {1} ajustes reversibles · {2} eliminaciones de aplicaciones
 477¦Μέτριος¦Medio
 478¦Αναστρέψιμο · Αναίρεση μετά την εφαρμογή¦Reversible · Deshacer tras aplicar
 479¦Αφαίρεση εφαρμογής · επανεγκατάσταση ξεχωριστά¦Eliminación de aplicación · reinstalar por separado
-480¦Έχει εφαρμοστεί¦Aplicado anteriormente
 481¦Χειροκίνητη αλλαγή στις Ρυθμίσεις Windows¦Cambio manual en Configuración de Windows
-482¦Αναίρεση αυτής της αλλαγής¦Deshacer este cambio
-483¦Επαναφορά αποθηκευμένων τιμών¦Restaurar valores guardados
 484¦Καμία επιλογή βελτιστοποίησης δεν ταιριάζει με την αναζήτησή σας.¦Ningún ajuste coincide con tu búsqueda.
 485¦Εκτελείται ήδη άλλη λειτουργία. Περιμένετε να ολοκληρωθεί.¦Ya hay otra operación en curso. Espera a que termine.
 486¦Εφαρμογή επιλεγμένων αλλαγών Windows;¦¿Aplicar los cambios de Windows seleccionados?
-487¦Έχουν επιλεγεί {0} αλλαγές. {1} επιλεγμένα στοιχεία αφαιρούν προαιρετικές εφαρμογές και δεν μπορούν να επαναφερθούν αυτόματα. Οι ρυθμίσεις μητρώου αποθηκεύονται για αναίρεση. Δημιουργήστε σημείο επαναφοράς πριν συνεχίσετε.¦Hay {0} cambios seleccionados. {1} elementos seleccionados quitan aplicaciones opcionales y no se pueden restaurar automáticamente. Los ajustes del registro se respaldan para poder deshacerlos. Crea un punto de restauración antes de continuar.
 488¦Εφαρμογή επιλεγμένων¦Aplicar seleccionados
 489¦Εφαρμογή {0} αλλαγών βελτιστοποίησης Windows¦Aplicando {0} ajustes de Windows
 490¦αλλαγές επεξεργάστηκαν¦cambios procesados
@@ -95,14 +85,9 @@
 505¦Η αναίρεση απέτυχε.¦No se pudo deshacer.
 506¦Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων εμφάνισης.¦No se pudieron guardar los ajustes de apariencia.
 507¦Οι ρυθμίσεις εμφάνισης αποθηκεύτηκαν και εφαρμόστηκαν.¦Ajustes de apariencia guardados y aplicados.
-508¦Έλεγχος εκδόσεων beta και σταθερών του OpenCrate στο GitHub…¦Comprobando las versiones beta y estables de OpenCrate en GitHub…
 509¦Ο έλεγχος ενημερώσεων ολοκληρώθηκε.¦Comprobación de actualizaciones terminada.
 510¦Δεν ήταν δυνατός ο έλεγχος των εκδόσεων στο GitHub.¦No se pudieron comprobar las versiones en GitHub.
 511¦Το OpenCrate {0} είναι διαθέσιμο.¦OpenCrate {0} está disponible.
-512¦Το OpenCrate {0} είναι διαθέσιμο¦OpenCrate {0} está disponible
-513¦Εγκατεστημένη έκδοση: {0}.\nΤελευταία δημοσιευμένη έκδοση: {1}{2}.\n\nΑνοίξτε τη σελίδα της έκδοσης στο GitHub για να διαβάσετε τις σημειώσεις και να κατεβάσετε το πρόγραμμα εγκατάστασης. Το OpenCrate δεν αντικαθιστά αθόρυβα τα δικά του αρχεία προγράμματος.¦Versión instalada: {0}.\nÚltima versión publicada: {1}{2}.\n\nAbre la página de la versión en GitHub para revisar sus notas y descargar el instalador. OpenCrate no reemplaza sus propios archivos de programa sin avisar.
-514¦(προέκδοση beta)¦(versión preliminar beta)
-515¦Άνοιγμα έκδοσης στο GitHub¦Abrir la versión en GitHub
 516¦Έλεγχος αρχείων προγράμματος, καταλόγου, περιβάλλοντος εκτέλεσης και τοπικών δεδομένων…¦Comprobando archivos de programa, catálogo, entorno de ejecución y datos locales…
 517¦Ο έλεγχος υγείας ολοκληρώθηκε.¦Comprobación de estado terminada.
 518¦Ο έλεγχος υγείας απέτυχε: {0}¦La comprobación de estado falló: {0}
@@ -113,7 +98,6 @@
 523¦Δεν ήταν δυνατό να ανοίξει το σενάριο επισκευής.¦No se pudo abrir el script de reparación.
 524¦Τελική επιβεβαίωση¦Confirmación final
 525¦Το OpenCrate θα {0}{1}. Οι εφαρμογές τρίτων που εγκαταστάθηκαν μέσω του OpenCrate θα παραμείνουν εγκατεστημένες. Αυτή η ενέργεια δεν αναιρείται.¦OpenCrate {0}{1}. Las aplicaciones de terceros instaladas con OpenCrate seguirán instaladas. Esta acción no se puede deshacer.
-526¦διατηρήσει μόνο τις προτιμήσεις χρήστη σας¦conservará solo tus preferencias de usuario
 527¦αφαιρέσει όλες τις τοπικές ρυθμίσεις και το ιστορικό¦eliminará todos los ajustes locales y el historial
 528¦και θα διαγράψει τον φάκελο του προγράμματος¦y borrará su carpeta de programa
 529¦αφήνοντας τον φάκελο του προγράμματος στη θέση του¦y dejará la carpeta del programa en su sitio

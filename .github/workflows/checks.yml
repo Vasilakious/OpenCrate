@@ -1,0 +1,43 @@
+name: Checks
+
+# Runs on every push and pull request: syntax, the type check of the main process,
+# catalogue validation and signatures, and an up-to-date integrity manifest.
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Electron's type definitions are enough here; skip downloading the runtime.
+      ELECTRON_SKIP_BINARY_DOWNLOAD: "1"
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund --ignore-scripts
+      - name: JavaScript syntax
+        run: |
+          for f in $(git ls-files 'src/*.js' 'src/**/*.js' 'scripts/*.js'); do node --check "$f" || exit 1; done
+      - name: Type check (JSDoc, main process)
+        run: npx --yes -p typescript@5.9 tsc -p jsconfig.json
+      - name: Validate the catalogues
+        run: node scripts/catalog.js validate
+      - name: Verify published catalogue signatures
+        run: |
+          if [ -f catalog/catalog-windows.json ] || [ -f catalog/catalog-linux.json ]; then node scripts/catalog.js verify; else echo "No signed catalogue published yet."; fi
+      - name: Integrity manifest is up to date
+        run: |
+          node scripts/update-integrity.js
+          git diff --exit-code src/integrity.json || { echo "::error::src/integrity.json is out of date. Run: npm run integrity"; exit 1; }

@@ -1,6 +1,6 @@
 {
   "name": "opencrate",
-  "version": "1.6.1",
+  "version": "1.6.3",
   "description": "A curated software discovery, setup, health-check and maintenance manager for Windows and Linux.",
   "main": "src/main.js",
   "author": "Vasilakious",
@@ -12,7 +12,15 @@
     "dist:win:msi": "electron-builder --win msi --x64 --publish never",
     "dist:win:signed": "powershell -ExecutionPolicy Bypass -File scripts/build-signed.ps1",
     "winget:manifest": "node scripts/make-winget-manifest.js",
-    "dist:linux": "electron-builder --linux AppImage deb rpm --x64 --publish never"
+    "dist:linux": "electron-builder --linux AppImage deb rpm --x64 --publish never",
+    "integrity": "node scripts/update-integrity.js",
+    "catalog:validate": "node scripts/catalog.js validate",
+    "catalog:keygen": "node scripts/catalog.js keygen",
+    "catalog:publish": "node scripts/catalog.js publish",
+    "catalog:verify": "node scripts/catalog.js verify",
+    "catalog:check": "node scripts/check-catalog.js",
+    "dist:win:arm64": "electron-builder --win nsis --arm64 --publish never",
+    "dist:linux:arm64": "electron-builder --linux AppImage deb rpm --arm64 --publish never -c.appImage.artifactName=OpenCrate-${version}-aarch64.${ext} -c.deb.artifactName=OpenCrate-${version}-arm64.${ext} -c.rpm.artifactName=OpenCrate-${version}-aarch64.${ext}"
   },
   "devDependencies": {
     "electron": "^45.0.0",
@@ -42,6 +50,12 @@
       "requestedExecutionLevel": "asInvoker",
       "signExts": [
         ".dll"
+      ],
+      "extraFiles": [
+        {
+          "from": "build/cli/opencrate.cmd",
+          "to": "opencrate.cmd"
+        }
       ]
     },
     "nsis": {
@@ -91,7 +105,15 @@
     "rpm": {
       "artifactName": "OpenCrate-${version}-x86_64.${ext}"
     },
-    "copyright": "Copyright © 2026 Vasilakious"
+    "copyright": "Copyright © 2026 Vasilakious",
+    "protocols": [
+      {
+        "name": "OpenCrate collection",
+        "schemes": [
+          "opencrate"
+        ]
+      }
+    ]
   },
   "allowScripts": {
     "electron-winstaller@5.4.0": true

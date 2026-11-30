@@ -18,7 +18,6 @@
 1330¦¦
 1331¦περιβάλλον¦interfaz
 1332¦κοινότητα¦comunidad
-1333¦Διακομιστής & πρόγραμμα πολυμέσων¦Servidor y cliente multimedia
 1334¦Οργανώστε και μεταδώστε τη δική σας βιβλιοθήκη πολυμέσων σε υποστηριζόμενες συσκευές· οι προαιρετικές online υπηρεσίες είναι ξεχωριστές.¦Organiza y transmite tu propia biblioteca multimedia a dispositivos compatibles; los servicios en línea opcionales son aparte.
 1335¦Προσεγμένη εμπειρία βιβλιοθήκης σε πολλές συσκευές με επιλογές απομακρυσμένης πρόσβασης.¦Experiencia de biblioteca pulida en varios dispositivos con opciones de acceso remoto.
 1336¦Χρησιμοποιήστε το με πολυμέσα που σας ανήκουν ή στα οποία έχετε εξουσιοδοτημένη πρόσβαση. Ορισμένες λειτουργίες του Plex απαιτούν πληρωμένο πακέτο.¦Úsalo con contenido propio o al que tengas acceso autorizado. Algunas funciones de Plex requieren un plan de pago.

@@ -1,5 +1,4 @@
 2641¦Συχνότητα αυτόματης εκκαθάρισης¦Frecuencia de limpieza automática
-2642¦¦
 2643¦Εκκαθάριση & ελεύθερος χώρος¦Limpieza y espacio libre
 2644¦Ασφαλείς, γνωστές τοποθεσίες προσωρινών αρχείων και προσωρινής μνήμης. Σαρώστε για να δείτε τι μπορεί να ανακτηθεί και μετά καθαρίστε μόνο όσα επιλέξετε. Οι τοποθεσίες με σήμανση¦Ubicaciones de archivos temporales y de caché seguras y bien conocidas. Analiza para ver qué se puede recuperar y limpia solo lo que marques. Las ubicaciones marcadas con
 2645¦🛡 διαχειριστής¦🛡 admin
@@ -11,7 +10,6 @@
 2651¦Προαιρετικές ρυθμίσεις & εφαρμογές¦Ajustes y aplicaciones opcionales
 2652¦ΑΥΤΟΜΑΤΗ ΕΚΚΑΘΑΡΙΣΗ¦LIMPIEZA AUTOMÁTICA
 2653¦Αυτόματη εκκαθάριση προσωρινών αρχείων¦Limpiar los archivos temporales automáticamente
-2654¦Κατά διαστήματα, το OpenCrate καθαρίζει διακριτικά τις ασφαλείς τοποθεσίες που δεν χρειάζονται έγκριση διαχειριστή — τον φάκελο %TEMP% και την προσωρινή μνήμη μικρογραφιών — όταν ανοίγετε την εφαρμογή και έχει περάσει το διάστημα. Δεν καθαρίζει ποτέ αυτόματα το μητρώο ή τοποθεσίες επιπέδου διαχειριστή· εκτελέστε τις μόνοι σας από το Windows tune-up. Προεπιλογή: ανενεργό.¦Cada cierto tiempo, OpenCrate limpia discretamente las ubicaciones seguras que no necesitan aprobación de administrador —tu carpeta %TEMP% y la caché de miniaturas— cuando abres la aplicación y ha pasado el intervalo. Nunca limpia el registro ni las ubicaciones de nivel administrador automáticamente; ejecútalas tú mismo desde Windows tune-up. Predeterminado: desactivado.
 2655¦Ανενεργό¦Desactivado
 2656¦Εβδομαδιαία¦Semanal
 2657¦Μηνιαία¦Mensual
@@ -21,12 +19,10 @@
 2661¦Χρειάζεται έγκριση διαχειριστή¦Necesita aprobación de administrador
 2662¦Δεν ήταν δυνατή η μέτρηση του ανακτήσιμου χώρου.¦No se pudo medir el espacio recuperable.
 2663¦Η σάρωση απέτυχε: {0}¦El análisis falló: {0}
-2664¦{0} τοποθεσία(ες) επιλεγμένες{1}.\n\n{2}\n\n{3}Τα αρχεία που χρησιμοποιούνται και τα πολύ πρόσφατα προσωρινά αρχεία παραλείπονται. Αυτό διαγράφει οριστικά τα αναφερόμενα προσωρινά αρχεία και αρχεία προσωρινής μνήμης.¦{0} ubicación(es) seleccionada(s){1}.\n\n{2}\n\n{3}Se omiten los archivos en uso y los temporales muy recientes. Esto elimina de forma permanente los archivos temporales y de caché indicados.
 2665¦, περίπου {0} ανακτήσιμα¦, unos {0} recuperables
 2666¦Τα Windows θα ζητήσουν μία φορά έγκριση διαχειριστή για τον καθαρισμό των τοποθεσιών επιπέδου διαχειριστή.¦Windows pedirá una vez la aprobación del administrador para limpiar las ubicaciones de nivel administrador.
 2667¦Εκκαθάριση των επιλεγμένων τοποθεσιών;¦¿Limpiar las ubicaciones seleccionadas?
 2668¦Εκκαθάριση (εγκρίνετε το μήνυμα διαχειριστή)¦Limpiar (aprueba el aviso de administrador)
-2669¦Ελευθερώθηκαν {0} σε {1} στοιχείο(α){2}.¦Se liberaron {0} en {1} elemento(s){2}.
 2670¦· {0} στοιχείο(α) χρησιμοποιούνταν και παραλείφθηκαν¦· {0} elemento(s) estaban en uso y se omitieron
 2671¦Η εκκαθάριση δεν ολοκληρώθηκε.¦No se pudo completar la limpieza.
 2672¦Η εκκαθάριση απέτυχε: {0}¦La limpieza falló: {0}
@@ -35,8 +31,6 @@
 2675¦Η αυτόματη εκκαθάριση απενεργοποιήθηκε.¦Limpieza automática desactivada.
 2676¦Η αυτόματη εκκαθάριση ορίστηκε σε {0}.¦Limpieza automática establecida en {0}.
 2677¦Δεν ήταν δυνατή η αποθήκευση αυτής της ρύθμισης: {0}¦No se pudo guardar este ajuste: {0}
-2678¦¦
-2679¦¦
 2680¦Προσωρινά αρχεία (%TEMP%)¦Archivos temporales (%TEMP%)
 2681¦Ο φάκελος προσωρινών αρχείων του χρήστη σας, όπου εφαρμογές και προγράμματα εγκατάστασης αφήνουν πρόχειρα αρχεία. Αρχεία που άλλαξαν τα τελευταία λεπτά παραλείπονται, ώστε ένα πρόγραμμα εγκατάστασης που εκτελείται να μην διαταραχθεί ποτέ.¦Tu carpeta de archivos temporales de usuario, donde las aplicaciones e instaladores dejan archivos de trabajo. Los archivos modificados en los últimos minutos se omiten para no interrumpir nunca un instalador en marcha.
 2682¦Συχνά ελευθερώνει τον περισσότερο χώρο¦A menudo libera el mayor espacio
@@ -55,8 +49,6 @@
 2695¦Αρχεία Delivery Optimization¦Archivos de Delivery Optimization
 2696¦Ελευθερώνει χώρο προσωρινής μνήμης peer¦Libera espacio de la caché entre equipos
 2697¦Δεν επιλέχθηκαν στόχοι εκκαθάρισης.¦No se seleccionó ningún objetivo de limpieza.
-2698¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε οι τοποθεσίες επιπέδου διαχειριστή δεν καθαρίστηκαν. Οι στόχοι που δεν χρειάζονται δικαιώματα διαχειριστή δεν άλλαξαν ούτε αυτοί — εκτελέστε τους ξεχωριστά αν προτιμάτε.¦Se rechazó la aprobación de administrador, así que las ubicaciones de nivel administrador no se limpiaron. Los objetivos que no necesitan permisos de administrador tampoco se modificaron; ejecútalos por separado si lo prefieres.
-2699¦Η εκκαθάριση εκτελέστηκε, αλλά το αποτέλεσμά της δεν ήταν δυνατό να διαβαστεί. {0}¦La limpieza se ejecutó, pero su resultado no se pudo leer. {0}
 2700¦Ενημέρωση προγραμμάτων οδήγησης¦Actualizador de controladores
 2701¦Φορητό εργαλείο ανοιχτού κώδικα που βρίσκει και εγκαθιστά προγράμματα οδήγησης που λείπουν ή είναι παρωχημένα, ακόμη και εκτός σύνδεσης μετά από καθαρή εγκατάσταση των Windows. Μπορεί να δημιουργήσει σημείο επαναφοράς πριν από κάθε αλλαγή προγράμματος οδήγησης.¦Herramienta portátil y de código abierto que busca e instala controladores que faltan o están desactualizados, incluso sin conexión tras una instalación limpia de Windows. Puede crear un punto de restauración antes de cada cambio de controlador.
 2702¦Δωρεάν και ανοιχτού κώδικα (GPLv3), χωρίς adware ή πρόσθετα. Καλή εναλλακτική όταν το Windows Update και τα εργαλεία του κατασκευαστή δεν έχουν κάποιο πρόγραμμα οδήγησης.¦Gratuito y de código abierto (GPLv3), sin adware ni extras incluidos. Una buena alternativa cuando Windows Update y las herramientas del fabricante no tienen un controlador.

@@ -1,4 +1,3 @@
-3029¦OpenCrate 1.5.5¦OpenCrate 1.5.5
 3030¦Διαθέσιμη ενημέρωση¦Actualización disponible
 3031¦Λειτουργία διεπαφής¦Modo de interfaz
 3032¦Απλή¦Simple
@@ -28,7 +27,6 @@
 3056¦Για έμπειρους χρήστες. Κάθε κατηγορία, λεπτομέρεια εφαρμογής, συνοδευτική επιλογή, ρύθμιση και βελτιστοποίηση.¦Para usuarios con experiencia. Cada categoría, detalle de aplicación, sugerencia complementaria, ajuste y optimización.
 3057¦Λιγότερες κατηγορίες¦Menos categorías
 3058¦Περισσότερες κατηγορίες¦Más categorías
-3059¦Άλλες {0} προχωρημένες ρυθμίσεις είναι διαθέσιμες στη λειτουργία Για προχωρημένους (Ρυθμίσεις → Διεπαφή).¦Hay {0} ajustes avanzados más disponibles en el modo Avanzado (Ajustes → Interfaz).
 3060¦Έλεγχος εκδόσεων OpenCrate στο GitHub…¦Comprobando las versiones de OpenCrate en GitHub…
 3061¦Άνοιγμα σελίδας έκδοσης ↗¦Abrir la página de la versión ↗
 3062¦Επανεκκίνηση & εγκατάσταση {0}¦Reiniciar e instalar {0}
@@ -38,11 +36,7 @@
 3066¦Λήψη OpenCrate {0} — {1} από {2} ({3}%)¦Descargando OpenCrate {0}: {1} de {2} ({3} %)
 3067¦Το OpenCrate {0} κατέβηκε και επαληθεύτηκε. Κάντε επανεκκίνηση για να εγκατασταθεί.¦OpenCrate {0} se ha descargado y verificado. Reinicia para instalarlo.
 3068¦Ενημέρωση σε OpenCrate {0}¦Actualizar a OpenCrate {0}
-3069¦Το OpenCrate θα κατεβάσει το πρόγραμμα εγκατάστασης από το GitHub ({0}), θα το ελέγξει με το δημοσιευμένο αποτύπωμα SHA-256 και μετά θα κλείσει, θα ενημερωθεί και θα ανοίξει ξανά.\n\nΟλοκληρώστε πρώτα τυχόν εγκαταστάσεις σε εξέλιξη.¦OpenCrate descargará el instalador desde GitHub ({0}), lo comprobará con la huella SHA-256 publicada y después se cerrará, se actualizará y se volverá a abrir.\n\nTermina primero las instalaciones en curso.
 3070¦Δεν ήταν δυνατή η λήψη της ενημέρωσης.¦No se pudo descargar la actualización.
-3071¦Εγκατάσταση OpenCrate {0}¦Instalar OpenCrate {0}
-3072¦Το OpenCrate θα κλείσει, θα εγκαταστήσει την επαληθευμένη ενημέρωση και θα ανοίξει ξανά. Διαρκεί περίπου ένα λεπτό.¦OpenCrate se cerrará, instalará la actualización verificada y se volverá a abrir. Tarda alrededor de un minuto.
-3073¦Επανεκκίνηση & εγκατάσταση¦Reiniciar e instalar
 3074¦Δεν ήταν δυνατή η έναρξη της ενημέρωσης.¦No se pudo iniciar la actualización.
 3075¦Το OpenCrate {0} είναι έτοιμο. Κάντε επανεκκίνηση για ενημέρωση ή θα εγκατασταθεί όταν κλείσετε το OpenCrate.¦OpenCrate {0} está listo. Reinicia para actualizar o se instalará al cerrar OpenCrate.
 3076¦Το OpenCrate {0} είναι διαθέσιμο. Χρησιμοποιήστε το κουμπί ενημέρωσης επάνω για να το εγκαταστήσετε.¦OpenCrate {0} está disponible. Usa el botón de actualización de arriba para instalarlo.
@@ -55,8 +49,6 @@
 3083¦Το OpenCrate θα κατεβάζει και θα εγκαθιστά αυτόματα τις ενημερώσεις του.¦OpenCrate descargará e instalará sus actualizaciones automáticamente.
 3084¦Το OpenCrate θα σας ειδοποιεί όταν μια ενημέρωση είναι έτοιμη για εγκατάσταση.¦OpenCrate te avisará cuando haya una actualización lista para instalar.
 3085¦Το OpenCrate ελέγχει για ενημερώσεις μόνο όταν το ζητάτε.¦OpenCrate solo busca actualizaciones cuando se lo pides.
-3086¦OpenCrate/1.5.5 (verified qBittorrent package download)¦OpenCrate/1.5.5 (verified qBittorrent package download)
-3087¦OpenCrate/1.5.5 (qBittorrent signing-key verification)¦OpenCrate/1.5.5 (qBittorrent signing-key verification)
 3088¦OpenCrate/{0} (download counts)¦OpenCrate/{0} (download counts)
 3089¦Uninstall {0}.exe¦Uninstall {0}.exe
 3090¦Uninstall OpenCrate.exe¦Uninstall OpenCrate.exe
@@ -78,6 +70,5 @@
 3106¦Η λήψη είναι μεγαλύτερη από όσο ανέφερε το GitHub.¦La descarga es mayor de lo que indicó GitHub.
 3107¦Το πρόγραμμα εγκατάστασης που κατέβηκε δεν ταίριαζε με το αποτύπωμα που δημοσιεύει το GitHub, οπότε διαγράφηκε και δεν εγκαταστάθηκε τίποτα.¦El instalador descargado no coincidía con la huella publicada en GitHub, así que se eliminó y no se instaló nada.
 3108¦Δεν υπάρχει επαληθευμένη ενημέρωση έτοιμη για εγκατάσταση.¦No hay ninguna actualización verificada lista para instalar.
-3109¦, '--force-run'¦, '--force-run'
 3110¦Περιμένετε να ολοκληρωθούν οι τρέχουσες εγκαταστάσεις ή ενημερώσεις και μετά κάντε επανεκκίνηση για ενημέρωση.¦Espera a que terminen las instalaciones o actualizaciones en curso y después reinicia para actualizar.
 3111¦Το OpenCrate θα κλείσει, θα ενημερωθεί και θα ανοίξει ξανά.¦OpenCrate se cerrará, se actualizará y se volverá a abrir.

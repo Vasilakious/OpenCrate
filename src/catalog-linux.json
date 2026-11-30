@@ -5886,6 +5886,33 @@
       "manual": true
     },
     {
+      "id": "quickemu",
+      "name": "Quickemu (try distributions in a VM)",
+      "publisher": "Quickemu Project",
+      "category": "distributions",
+      "kind": "Virtual machines",
+      "description": "Downloads a distribution and starts it in a ready-made virtual machine with one command — the quickest way to try a distribution properly before installing it. OpenCrate uses it for the “Try in a VM” buttons.",
+      "strength": "Fast, near-native VMs with sensible defaults; no setup wizard.",
+      "website": "https://github.com/quickemu-project/quickemu",
+      "tags": [
+        "virtual machine",
+        "qemu",
+        "try",
+        "distribution",
+        "vm"
+      ],
+      "featured": false,
+      "mark": "Q",
+      "popularity": 89,
+      "license": "open-source",
+      "packages": {
+        "debian": "quickemu",
+        "fedora": "quickemu"
+      },
+      "source": "native",
+      "notice": "Packaged in Debian 13+, Ubuntu 25.04+ and Fedora 41+. On Ubuntu 24.04 and older use the Quickemu PPA; on Arch, the AUR. Needs a processor with virtualization turned on in the firmware."
+    },
+    {
       "id": "distrowatch",
       "name": "DistroWatch",
       "publisher": "DistroWatch",
@@ -14794,5 +14821,347 @@
       "flatpak-auto-update",
       "zram-swap"
     ]
-  }
+  },
+  "migration": {
+    "alternatives": {
+      "sumatrapdf": [
+        "papers"
+      ],
+      "kindle-for-pc": [
+        "foliate"
+      ],
+      "fbreader": [
+        "foliate"
+      ],
+      "whatsapp": [
+        "zapzap"
+      ],
+      "emclient": [
+        "evolution"
+      ],
+      "paintnet": [
+        "pinta"
+      ],
+      "screentogif": [
+        "kooha"
+      ],
+      "notepadpp": [
+        "kate"
+      ],
+      "wsl": [
+        "distrobox"
+      ],
+      "windows-terminal": [
+        "kitty"
+      ],
+      "heidisql": [
+        "beekeeper"
+      ],
+      "nvidia-app": [
+        "nvidia-driver"
+      ],
+      "amd-adrenalin": [
+        "lact"
+      ],
+      "intel-driver-assistant": [
+        "gnome-firmware"
+      ],
+      "snappy-driver-installer-origin": [
+        "gnome-firmware"
+      ],
+      "bluestacks": [
+        "waydroid"
+      ],
+      "google-play-games-pc": [
+        "waydroid"
+      ],
+      "gameloop": [
+        "waydroid"
+      ],
+      "ldplayer": [
+        "waydroid"
+      ],
+      "noxplayer": [
+        "waydroid"
+      ],
+      "mumu-player": [
+        "waydroid"
+      ],
+      "memu-play": [
+        "waydroid"
+      ],
+      "winrar": [
+        "ark"
+      ],
+      "notion": [
+        "appflowy"
+      ],
+      "nanazip": [
+        "ark"
+      ],
+      "epic": [
+        "heroic"
+      ],
+      "msi-afterburner": [
+        "lact",
+        "mangohud"
+      ],
+      "cpuz": [
+        "cpu-x"
+      ],
+      "battlenet": [
+        "lutris"
+      ],
+      "gpuz": [
+        "cpu-x"
+      ],
+      "ea-app": [
+        "lutris"
+      ],
+      "ubisoft-connect": [
+        "lutris"
+      ],
+      "rtss": [
+        "mangohud"
+      ],
+      "gog-galaxy": [
+        "heroic"
+      ],
+      "vortex": [
+        "limo"
+      ],
+      "reshade": [
+        "vkbasalt"
+      ],
+      "playnite": [
+        "lutris"
+      ],
+      "mod-organizer-2": [
+        "limo"
+      ],
+      "fancontrol": [
+        "coolercontrol"
+      ],
+      "nvidia-broadcast": [
+        "easyeffects"
+      ],
+      "amazon-games": [
+        "heroic"
+      ],
+      "thunderstore": [
+        "r2modman"
+      ],
+      "capframex": [
+        "mangohud"
+      ],
+      "gamesave-manager": [
+        "ludusavi"
+      ],
+      "potplayer": [
+        "celluloid"
+      ],
+      "irfanview": [
+        "gthumb"
+      ],
+      "mpchc": [
+        "haruna"
+      ],
+      "foobar2000": [
+        "fooyin"
+      ],
+      "musicbee": [
+        "strawberry"
+      ],
+      "subtitle-edit": [
+        "aegisub"
+      ],
+      "mpcbe": [
+        "haruna"
+      ],
+      "imageglass": [
+        "loupe"
+      ],
+      "mpvnet": [
+        "celluloid"
+      ],
+      "voicemeeter": [
+        "qpwgraph"
+      ],
+      "aimp": [
+        "amberol"
+      ],
+      "mp3tag": [
+        "kid3"
+      ],
+      "equalizer-apo": [
+        "easyeffects"
+      ],
+      "tidal": [
+        "high-tide"
+      ],
+      "eac": [
+        "freac"
+      ],
+      "peace-equalizer": [
+        "easyeffects"
+      ],
+      "fxsound": [
+        "easyeffects"
+      ],
+      "soundswitch": [
+        "pavucontrol"
+      ],
+      "qbittorrent-enhanced": [
+        "qbittorrent"
+      ],
+      "picotorrent": [
+        "fragments"
+      ],
+      "malwarebytes": [
+        "clamtk"
+      ],
+      "bitdefender-total-security": [
+        "clamtk"
+      ],
+      "eset-home-security-essential": [
+        "clamtk"
+      ],
+      "gpg4win": [
+        "kleopatra"
+      ],
+      "sandboxie-plus": [
+        "firejail",
+        "flatseal"
+      ],
+      "simplewall": [
+        "opensnitch",
+        "gufw"
+      ],
+      "streamlabs": [
+        "obs"
+      ],
+      "rufus": [
+        "impression",
+        "fedora-media-writer"
+      ],
+      "everything": [
+        "fsearch"
+      ],
+      "crystaldiskinfo": [
+        "gsmartcontrol"
+      ],
+      "winscp": [
+        "filezilla"
+      ],
+      "hwinfo": [
+        "mission-center"
+      ],
+      "autohotkey": [
+        "input-remapper"
+      ],
+      "hwmonitor": [
+        "resources"
+      ],
+      "crystaldiskmark": [
+        "kdiskmark"
+      ],
+      "sharex": [
+        "flameshot"
+      ],
+      "process-explorer": [
+        "mission-center"
+      ],
+      "recuva": [
+        "testdisk"
+      ],
+      "windirstat": [
+        "baobab"
+      ],
+      "wiztree": [
+        "qdirstat"
+      ],
+      "greenshot": [
+        "flameshot"
+      ],
+      "pdf24-creator": [
+        "pdfarranger"
+      ],
+      "unigetui": [
+        "warehouse"
+      ],
+      "lively-wallpaper": [
+        "hidamari"
+      ],
+      "ditto": [
+        "copyq"
+      ],
+      "eartrumpet": [
+        "pavucontrol"
+      ],
+      "windhawk": [
+        "extension-manager"
+      ],
+      "syncthingtray": [
+        "syncthingy"
+      ],
+      "meta-quest-link": [
+        "wivrn"
+      ],
+      "virtual-desktop-streamer": [
+        "wivrn"
+      ]
+    },
+    "notNeeded": {
+      "powershell7": "built-in",
+      "vc-redist": "runtime",
+      "webview2": "runtime",
+      "dotnet-desktop-runtime": "runtime",
+      "directx-legacy-runtime": "runtime",
+      "vcredist-2013": "runtime",
+      "klite-codecs": "codecs",
+      "lav-filters": "codecs",
+      "openal-soft": "runtime",
+      "ddu": "driver",
+      "nvcleanstall": "driver",
+      "oo-shutup10": "windows-tweak",
+      "open-shell": "windows-tweak",
+      "translucenttb": "windows-tweak",
+      "explorerpatcher": "windows-tweak",
+      "flux": "built-in",
+      "quicklook": "built-in",
+      "twinkle-tray": "built-in",
+      "lockhunter": "built-in",
+      "revo-uninstaller": "package-manager",
+      "bcuninstaller": "package-manager",
+      "autoruns": "opencrate",
+      "process-lasso": "windows-tweak",
+      "teracopy": "built-in",
+      "files-app": "built-in",
+      "flow-launcher": "built-in",
+      "powertoys": "built-in"
+    },
+    "web": {
+      "deezer": "https://www.deezer.com/",
+      "protondrive": "https://drive.proton.me/"
+    },
+    "noEquivalent": [
+      "xenia",
+      "xedit",
+      "bepinex",
+      "wabbajack",
+      "melonloader",
+      "deezer",
+      "frostwire",
+      "tixati",
+      "protondrive",
+      "emby-theater",
+      "fpsvr",
+      "xsoverlay",
+      "vrchat-creator-companion",
+      "meta-vr-developer-hub",
+      "openvr-advanced-settings",
+      "liv"
+    ]
+  },
+  "serial": 2026113001
 }

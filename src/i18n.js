@@ -153,8 +153,23 @@
     return language;
   }
 
+  // Extra entries delivered with a signed catalogue update (descriptions of newly added apps).
+  // They never replace a translation that ships with the app.
+  function addEntries(target, entries) {
+    const dict = locales[target];
+    if (!dict || !entries || typeof entries !== 'object') return 0;
+    let added = 0;
+    for (const [source, translated] of Object.entries(entries)) {
+      if (typeof source !== 'string' || typeof translated !== 'string' || Object.prototype.hasOwnProperty.call(dict, source)) continue;
+      dict[source] = translated; added++;
+    }
+    if (added && language === target) setLanguage(target);
+    return added;
+  }
+
   window.OpenCrateI18n = {
     setLanguage,
+    addEntries,
     translate: translateString,
     get language() { return language; },
     available: () => ['en', ...Object.keys(locales)]

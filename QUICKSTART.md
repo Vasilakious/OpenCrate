@@ -1,4 +1,4 @@
-# OpenCrate 1.6.0 — Quick Start
+# OpenCrate 1.6.3 — Quick Start
 
 Welcome to OpenCrate!
 
@@ -23,21 +23,22 @@ Visit the official GitHub Releases page:
 
 https://github.com/Vasilakious/OpenCrate/releases/latest
 
-Choose one of the Windows x64 installers:
+Choose one of the Windows installers:
 
 - **EXE:** Recommended one-click installer for the current Windows user.
 - **MSI:** Alternative Windows Installer package.
 
-For version 1.6.0, the expected filenames are:
+For version 1.6.3, the expected filenames are:
 
-- `OpenCrate-1.6.1-x64.exe`
-- `OpenCrate-1.6.1-x64.msi`
+- `OpenCrate-1.6.3-x64.exe` and `OpenCrate-1.6.3-x64.msi` (most PCs)
+- `OpenCrate-1.6.3-arm64.exe` (Windows on ARM, such as Snapdragon laptops)
 
-On Linux, choose one of these instead:
+On Linux, choose one of these instead (for ARM computers such as a Raspberry Pi 4/5, use the `aarch64` / `arm64` files):
 
-- `OpenCrate-1.6.1-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.1-x86_64.AppImage`, then open it.
-- `OpenCrate-1.6.1-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.1-amd64.deb`.
-- `OpenCrate-1.6.1-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.1-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
+- `OpenCrate-1.6.3-x86_64.AppImage`: any distribution. Run `chmod +x OpenCrate-1.6.3-x86_64.AppImage`, then open it.
+- `OpenCrate-1.6.3-amd64.deb`: Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS. Install with `sudo apt install ./OpenCrate-1.6.3-amd64.deb`.
+- `OpenCrate-1.6.3-x86_64.rpm`: Fedora, Nobara, openSUSE. Install with `sudo dnf install ./OpenCrate-1.6.3-x86_64.rpm` (or `sudo zypper install …` on openSUSE).
+- Or add the **apt or dnf repository**, or install **opencrate-bin** from the AUR, so system updates also update OpenCrate: see [docs/LINUX-REPOSITORIES.md](docs/LINUX-REPOSITORIES.md).
 
 Compare `sha256sum` of the file with `SHA256SUMS-linux.txt` on the release page.
 
@@ -58,7 +59,8 @@ The Linux version works like the Windows one, with these differences:
 
 - **Your distribution is detected.** OpenCrate reads `/etc/os-release` and shows only the options that work there. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda, openSUSE Tumbleweed and Leap, and their derivatives. Image-based systems (Silverblue, Bazzite, SteamOS and others) get Flatpak apps and clean-up only. Other distributions see a "not in the supported list yet" message; Flatpak apps still work.
 - **Apps** install as Flatpaks from Flathub for your account (no password), or from your distribution's repositories (password once per batch). The **Linux distributions** category in Explore helps you compare and try distributions.
-- **Windows Tune-up becomes Linux tune-up**, with six tabs: System monitor (live loads, temperatures, processes and specs), Clean up, Optional settings for your distribution, Customize preferences (GNOME, KDE Plasma and Cinnamon), Startup & services, and Repair & maintenance.
+- **Windows Tune-up becomes Linux tune-up**, with seven tabs: System monitor (live loads, temperatures, processes and specs), Clean up, Optional settings for your distribution, Customize preferences (GNOME, KDE Plasma and Cinnamon), Startup & services (with boot times), Repair & maintenance, and Privacy.
+- **Software sources** (Repair & maintenance) lists your third-party repositories and PPAs and flags those that are configured twice, made for another release or no longer answer — a common reason why updates fail. Switching one off is easy to undo.
 - Some Windows-only options are hidden: MPO, the Ultimate power plan, custom install folders and moving the data folder. OpenCrate's data lives in `~/.config/OpenCrate`.
 - To run from source, use `./start-opencrate.sh`.
 
@@ -150,7 +152,13 @@ Windows lists programs from their uninstall entries, not from what is on disk. I
 
 Review available application updates.
 
-You can choose which applications to update instead of automatically updating everything.
+You can choose which applications to update instead of automatically updating everything. **What's new** shows the release notes before you update. The 📌 button **pins** an app to its version, so OpenCrate, auto-update groups and `opencrate update --all` skip it; **Versions…** (Windows) installs an older or specific version.
+
+### Unused apps and uninstalling several apps
+
+**Unused apps** shows the apps you have not opened for six months or more (Windows: from Explorer's record of programs you start; Linux: from GNOME). **Select several…** lets you tick apps and **Uninstall selected**; when they are done, OpenCrate looks for leftovers of all of them in one scan.
+
+On Linux, **Permissions** on a Flatpak app shows what it may reach (network, files, devices) and switches each one, and **Snap → Flatpak** swaps Snap apps for their Flatpak versions on Ubuntu.
 
 Save your work before starting an update batch. Third-party installers may request a restart, and OpenCrate cannot guarantee that every publisher's installer will avoid restarting Windows.
 
@@ -165,6 +173,10 @@ These are suggestions, not automatically installed applications.
 Review previous installation and update activity.
 
 OpenCrate records supported application actions and their results so you can keep track of changes.
+
+### Collections
+
+In the installation plan, **Save as collection** keeps the list under Quick profiles → **Your collections**. Open a collection to add it to the plan, **Copy link** to share it (anyone with OpenCrate can open the link) or **Save file…** as a Crate file. **Open a collection…** opens a link or file someone sent you; nothing installs until you choose.
 
 ## 7. Companion picks
 
@@ -182,7 +194,38 @@ Extensions and integrations still require confirmation in their own applications
 
 Open **Windows Tune-up** for Windows cleanup, optional settings and system customization.
 
-The section is divided into three tabs.
+The section is divided into seven tabs: System monitor, Clean up & free space, Optional settings & apps, Customize preferences, Startup & services, Repair & maintenance and Privacy. The sections below describe the main ones.
+
+### Startup & services and boot impact
+
+The top of **Startup & services** shows how long the last boot took and what slowed it down. On Windows this comes from Windows' own boot log, which only administrators can read: press **Read boot history** and approve once. On Linux it comes from systemd and needs no password. Each startup app and service then shows its measured delay (for example **+3.4 s**) next to its switch. In Simple mode only the startup apps are listed.
+
+### Privacy
+
+**Privacy** shows which apps used the camera, microphone and location, and when (Windows), or which Flatpak apps can use them (Linux), plus what is using them right now. On Windows OpenCrate only reads this; **Change in Windows Settings** opens the right page. On Linux, **Reset** makes an app ask again for a permission it was given through a prompt.
+
+### Migrating from Windows to Linux
+
+**Migrating to Linux** (Windows) and **Migrating from Windows** (Linux) have their own button in the main menu, between Explore and Tune-up (Ctrl + M).
+
+1. On Windows, open **Migrating to Linux**. OpenCrate lists your apps and shows how each one fares on Linux.
+2. Choose **Save Crate file…** and copy the file to the Linux PC (a USB stick or a cloud folder works).
+3. On Linux, open **Migrating from Windows** and choose **Open Crate file…**. Matches are ticked for you; adjust them and choose **Install selected**.
+4. **Save report…** keeps a list of everything, including apps with no Linux version and what to use instead.
+5. **Try before you install:** on Windows, try distributions in your browser with DistroSea or make a USB stick with Ventoy or Rufus. On Linux, **Try in a VM** downloads a distribution with Quickemu and starts it in a window (OpenCrate offers to install Quickemu first).
+
+### Gaming mode
+
+The switch at the top of Tune-up (also in the tray menu) picks the fastest power plan, turns on Windows Game Mode or Feral GameMode, silences notifications and pauses OpenCrate's background jobs. A 🎮 pill in the top bar shows it is on; click it, or switch it off, to put everything back.
+
+### Battery health
+
+**System monitor → Battery health** shows how much of its original capacity the battery still holds, its charge cycles and a chart over time. On supported laptops it also shows the battery charge limit: Dell laptops with Dell Command | Configure can be set to 80 % here; for other makers OpenCrate says where the setting is.
+
+### Running programs in Simple mode
+
+In Simple mode the process list is tucked away. **Show running programs** opens it with a warning: ending a program closes it at once and unsaved work is lost, so use **Force** only for a program that no longer responds.
+
 
 ### Clean up & free space
 
@@ -305,6 +348,10 @@ Keyboard shortcuts can be rebound. **Ctrl + F** is the default search shortcut a
 **🐵 Monkey mode** (Settings → Interface) explains tweaks, cleanup locations, Windows switches and the trickier settings as if you were five. It is off by default.
 
 You can also toggle in-app pop-up messages and configure task-completion sounds and Windows notifications.
+
+**Alerts** (Settings → Alerts) warn you when the processor gets hotter than 90 °C or a drive is more than 95 % full; change both values there.
+
+**Command line** (Settings, Advanced mode): turn it on to use `opencrate` in a terminal, for example `opencrate install vlc`, `opencrate apply mysetup.crate` or `opencrate update --all`. Run `opencrate help` for every command.
 
 ## 11. Update OpenCrate itself
 

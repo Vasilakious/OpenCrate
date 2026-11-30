@@ -1,4 +1,3 @@
-2978¦OpenCrate 1.5.4¦OpenCrate 1.5.4
 2979¦Ctrl F¦Ctrl F
 2980¦🛡 Το OpenCrate εκτελείται ως διαχειριστής, οπότε οι αλλαγές διαχειριστή εφαρμόζονται αμέσως χωρίς ερώτηση από τα Windows.¦🛡 OpenCrate se está ejecutando como administrador, así que los cambios de administrador se aplican al momento, sin aviso de Windows.
 2981¦ΔΙΕΠΑΦΗ¦INTERFAZ
@@ -37,8 +36,6 @@
 3014¦Αναζητήστε εφαρμογές, εκδότες, ετικέτες, συνοδευτικές επιλογές και το ιστορικό σας. Πατήστε {0} από οπουδήποτε για να έρθετε κατευθείαν εδώ.¦Busca aplicaciones, editores, etiquetas, sugerencias complementarias y tu historial. Pulsa {0} desde cualquier lugar para venir directamente aquí.
 3015¦Το σχέδιο εγκατάστασής σας¦Tu plan de instalación
 3016¦Οι εφαρμογές που προσθέτετε συγκεντρώνονται εδώ. Αφαιρέστε μία με το ×, αδειάστε όλη τη λίστα με την Αφαίρεση όλων και επιλέξτε ρυθμίσεις εγκατάστασης όταν είστε έτοιμοι.¦Las aplicaciones que añades se reúnen aquí. Quita una con su ×, vacía toda la lista con Quitar todo y elige las opciones de instalación cuando estés listo.
-3017¦Τρεις ενότητες βελτιστοποίησης¦Tres secciones de optimización
-3018¦Ο Καθαρισμός & απελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις & εφαρμογές και η Προσαρμογή προτιμήσεων έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν έγκριση από τα Windows μία φορά ανά ομάδα και οι αναστρέψιμες ρυθμίσεις μπορούν να αναιρεθούν.¦Limpiar y liberar espacio, Ajustes y aplicaciones opcionales y Personalizar preferencias tienen cada una su propia pestaña. Los cambios que requieren permisos de administrador piden aprobación a Windows una vez por lote, y los ajustes reversibles se pueden deshacer.
 3019¦Εμφάνιση¦Apariencia
 3020¦Ορίστε θέμα, διάταξη, κλίμακα, μέγεθος κειμένου, αποστάσεις και γλώσσα. Οι αλλαγές εμφάνισης παραμένουν σε αναμονή μέχρι να τις αποθηκεύσετε.¦Configura el tema, el diseño, la escala, el tamaño del texto, el espaciado y el idioma. Los cambios de apariencia quedan pendientes hasta que los guardes.
 3021¦Συντομεύσεις και αναδυόμενα μηνύματα¦Atajos y mensajes emergentes
@@ -47,5 +44,3 @@
 3024¦Επιστρέψτε όποτε θέλετε¦Vuelve cuando quieras
 3025¦Δείτε ξανά αυτόν τον οδηγό από το Σχετικά με το OpenCrate. Εκεί θα βρείτε επίσης το αποθετήριο GitHub και την κοινότητα Discord για ερωτήσεις και προτάσεις εργαλείων.¦Vuelve a ver esta guía desde Acerca de OpenCrate. Allí también encontrarás el repositorio de GitHub y la comunidad de Discord para preguntas y sugerencias de herramientas.
 3026¦Τα αναδυόμενα μηνύματα είναι ενεργά.¦Los mensajes emergentes están activados.
-3027¦OpenCrate/1.5.4 (verified qBittorrent package download)¦OpenCrate/1.5.4 (verified qBittorrent package download)
-3028¦OpenCrate/1.5.4 (qBittorrent signing-key verification)¦OpenCrate/1.5.4 (qBittorrent signing-key verification)

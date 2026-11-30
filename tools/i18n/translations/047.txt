@@ -96,7 +96,6 @@
 4422¦Ένα κλικ ανοίγει αρχεία και φακέλους· το διπλό κλικ επιλέγει.¦Un clic abre archivos y carpetas; el doble clic selecciona.
 4423¦Κινήσεις παραθύρων και επιφάνειας εργασίας. Χωρίς αυτές το Plasma φαίνεται πιο γρήγορο σε πιο αργούς υπολογιστές.¦Animaciones de ventanas y escritorio. Sin ellas, Plasma se siente más ágil en PC lentos.
 4424¦Πιο ζεστά χρώματα οθόνης τη νύχτα για λιγότερη κούραση στα μάτια.¦Colores de pantalla más cálidos por la noche para cansar menos la vista.
-4425¦Οι ζωντανοί διακόπτες προτιμήσεων είναι διαθέσιμοι για GNOME και KDE Plasma. Η επιφάνεια εργασίας σου είναι {0}{1}· χρησιμοποίησε τις δικές της Ρυθμίσεις.¦Los interruptores de preferencias en directo están disponibles para GNOME y KDE Plasma. Tu escritorio es {0}{1}; usa su propia aplicación de Ajustes.
 4426¦, που δεν υποστηρίζεται ακόμα¦, que aún no es compatible
 4427¦Το GNOME δεν δέχτηκε την αλλαγή: {0}¦GNOME no aceptó el cambio: {0}
 4428¦Το Plasma δεν δέχτηκε την αλλαγή: {0}¦Plasma no aceptó el cambio: {0}

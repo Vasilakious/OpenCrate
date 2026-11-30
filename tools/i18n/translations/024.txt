@@ -1,13 +1,11 @@
 2551¦{0}: {1} Ίσως είναι εκτός σύνδεσης, έχει μετακινηθεί ή μπλοκάρει αυτόματους ελέγχους. Μπορείτε ακόμη να δοκιμάσετε να ανοίξετε τη σελίδα του εκδότη.¦{0}: {1} Puede estar sin conexión, haberse movido o bloquear las comprobaciones automáticas. Aun así, puedes intentar abrir la página del editor.
 2552¦{0}/{1} εφαρμογές αντιστοιχίστηκαν σε φακέλους¦{0}/{1} aplicaciones asignadas a carpetas
-2553¦Ενημέρωση όλων των διαθέσιμων ({0})¦Actualizar todas las disponibles ({0})
 2554¦Δεν ήταν δυνατός ο προέλεγχος της διεύθυνσης του προγράμματος εγκατάστασης ({0})· το WinGet θα επιχειρήσει τη λήψη κανονικά.¦No se pudo comprobar previamente la URL del instalador ({0}); WinGet intentará la descarga de todos modos.
 2555¦Απορρίφθηκε μη αξιόπιστη ανακατεύθυνση λήψης ({0}).¦Se rechazó una redirección de descarga no fiable ({0}).
 2556¦Απορρίφθηκε μη αξιόπιστος διακομιστής κλειδιού υπογραφής qBittorrent ({0}).¦Se rechazó un servidor de claves de firma de qBittorrent no fiable ({0}).
 2557¦Το SHA-256 του προγράμματος εγκατάστασης επαληθεύτηκε ({0}). Έλεγχος της ξεχωριστής υπογραφής PGP και του αξιόπιστου αποτυπώματος {1}…¦SHA-256 del instalador verificado ({0}). Comprobando la firma PGP independiente y la huella de confianza {1}…
 2558¦Το SHA-256 του προγράμματος εγκατάστασης επαληθεύτηκε ({0}). Έλεγχος της ξεχωριστής υπογραφής PGP…¦SHA-256 del instalador verificado ({0}). Comprobando la firma PGP independiente…
 2559¦{0}: {1} Ανοίξτε τη σελίδα του εκδότη για να βρείτε άλλο πρόγραμμα εγκατάστασης.¦{0}: {1} Abre la página del editor para buscar un instalador de sustitución.
-2560¦Το OpenCrate {0} ({1}) είναι διαθέσιμο.¦OpenCrate {0} ({1}) está disponible.
 2561¦Χρησιμοποιείτε την τελευταία δημοσιευμένη έκδοση ({0}).¦Estás usando la última versión publicada ({0}).
 2562¦{0}: αυτή η εφαρμογή δεν ήταν εγκατεστημένη για τον τρέχοντα χρήστη, οπότε δεν άλλαξε τίποτα.¦{0}: esta aplicación no estaba instalada para el usuario actual, así que no ha cambiado nada.
 2563¦ΑΠΟ {0}¦DE {0}

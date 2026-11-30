@@ -62,7 +62,6 @@
 727¦Σύνταξη JavaScript · {0}¦Sintaxis de JavaScript · {0}
 728¦Αναλύθηκε επιτυχώς.¦Analizado correctamente.
 729¦Δεδομένα καταλόγου¦Datos del catálogo
-730¦{0} εφαρμογές · {1} πρόσθετα προγράμματος περιήγησης · {2} μοναδικά αναγνωριστικά · {3} μη έγκυρες κατηγορίες εφαρμογών · {4} μη έγκυρες διευθύνσεις εφαρμογών · {5} μη έγκυρες εγγραφές πρόσθετων · {6} κατηγορία πρόσθετων που λείπει · {7} χαλασμένοι στόχοι συνοδευτικών · {8} άγνωστοι κάτοχοι προτάσεων · {9} μη έγκυροι πόροι.¦{0} aplicaciones · {1} complementos del navegador · {2} identificadores únicos · {3} categorías de aplicación no válidas · {4} URL de aplicación no válidas · {5} entradas de complementos no válidas · {6} categoría de complementos que falta · {7} destinos de complementos rotos · {8} propietarios de recomendaciones desconocidos · {9} recursos no válidos.
 731¦Σύνδεση περιβάλλοντος¦Conexiones de la interfaz
 732¦{0} διπλότυπα αναγνωριστικά HTML · {1} απαιτούμενα στοιχεία ελέγχου λείπουν{2}.¦{0} identificadores HTML duplicados · faltan {1} controles necesarios{2}.
 733¦Μεταδεδομένα πακέτου¦Metadatos del paquete
@@ -75,8 +74,6 @@
 740¦Το αρχείο ρυθμίσεων φορτώθηκε επιτυχώς.¦El archivo de ajustes se cargó correctamente.
 741¦Το WinGet {0} είναι διαθέσιμο.¦WinGet {0} está disponible.
 742¦Το WinGet δεν είναι διαθέσιμο. Εγκαταστήστε ή επισκευάστε το Microsoft App Installer από το Microsoft Store.¦WinGet no está disponible. Instala o repara Microsoft App Installer desde Microsoft Store.
-743¦Υποστήριξη Windows¦Compatibilidad con Windows
-744¦Οι λειτουργίες εγκατάστασης του OpenCrate απαιτούν Windows· εντοπίστηκε {0}.¦Las funciones de instalación de OpenCrate requieren Windows; se detectó {0}.
 745¦Εκκινητής πηγαίου κώδικα & αρχεία¦Lanzador del código fuente y recursos
 746¦Υπάρχουν {0} αρχεία εκκίνησης, επισκευής και εικονιδίων.¦Están presentes {0} archivos de inicio, reparación e iconos.
 747¦Περιβάλλον Electron¦Entorno de Electron
@@ -92,7 +89,6 @@
 757¦Το OpenCrate δεν μπόρεσε να εντοπίσει με ασφάλεια τον φάκελο δεδομένων χρήστη του. Δεν αφαιρέθηκαν αρχεία.¦OpenCrate no pudo identificar con seguridad su carpeta de datos de usuario. No se eliminó ningún archivo.
 758¦Το OpenCrate δεν μπόρεσε να εντοπίσει με ασφάλεια τον φάκελο του προγράμματός του. Δεν αφαιρέθηκαν αρχεία. Απεγκαταστήστε το από Ρυθμίσεις Windows > Εφαρμογές ή επιλέξτε καθαρισμό μόνο δεδομένων.¦OpenCrate no pudo identificar con seguridad su carpeta de programa. No se eliminó ningún archivo. Desinstálalo desde Configuración de Windows > Aplicaciones o elige limpiar solo los datos.
 759¦Δεν ήταν δυνατή η προετοιμασία της απεγκατάστασης: {0}¦No se pudo preparar el desinstalador: {0}
-760¦Τα Windows δεν εκκίνησαν το σενάριο καθαρισμού του OpenCrate. Το PowerShell μπορεί να μπλοκάρεται από πολιτική ή λογισμικό ασφαλείας. Δεν αφαιρέθηκε τίποτα. Μπορείτε να απεγκαταστήσετε το OpenCrate από Ρυθμίσεις Windows > Εφαρμογές > Εγκατεστημένες εφαρμογές.¦Windows no inició el script de limpieza de OpenCrate. Puede que una directiva o un software de seguridad bloquee PowerShell. No se eliminó nada. Puedes desinstalar OpenCrate desde Configuración de Windows > Aplicaciones > Aplicaciones instaladas.
 761¦Δεν ήταν δυνατή η εκκίνηση της απεγκατάστασης: {0}¦No se pudo iniciar el desinstalador: {0}
 762¦Η απεγκατάσταση εκτελείται. Το OpenCrate θα κλείσει τώρα· ένα μήνυμα των Windows θα επιβεβαιώσει την ολοκλήρωση του καθαρισμού.¦El desinstalador se está ejecutando. OpenCrate se cerrará ahora; un mensaje de Windows confirmará cuando termine la limpieza.
 763¦Ολοκληρώστε τις ενεργές εγκαταστάσεις ή ενημερώσεις πριν μετακινήσετε τα δεδομένα του OpenCrate.¦Termina las instalaciones o actualizaciones activas antes de mover los datos de OpenCrate.

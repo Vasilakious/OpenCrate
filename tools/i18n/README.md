@@ -35,12 +35,12 @@ Keep every `{0}`, `{1}` placeholder; `build.js` refuses a line whose placeholder
 don't match the source. `node batch.js N` prints about 1,000 words at a time for
 translating in batches.
 
-After rebuilding the locale files, update the hashes in `src/integrity.json`, or
+After rebuilding the locale files, run `npm run integrity` in the project folder, or
 Health Check will report the locale files as changed.
 
 ## Adding a language
 
 Add a column to the translation files, add the language code to `langs` in
 `build.js`, add a `<script src="locales/xx.js">` tag before `i18n.js` in
-`src/index.html`, add the language to the Settings language list, and add the new
-file to `expectedRuntimeFiles` in `src/main.js` and to `src/integrity.json`.
+`src/index.html`, add the language to the Settings language list, and and run
+`npm run integrity` (every file in `src/` is covered automatically).

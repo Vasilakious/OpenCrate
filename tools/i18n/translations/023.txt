@@ -1,9 +1,6 @@
 2511¦Εφαρμογές που εντοπίστηκαν σε αυτόν τον υπολογιστή¦Aplicaciones detectadas en este PC
 2512¦Ενημέρωση σε {0}¦Actualizar a {0}
-2513¦Δεν υπάρχει διαθέσιμη ενημέρωση¦No hay actualizaciones disponibles
 2514¦Επαναφορά της καταγεγραμμένης έκδοσης {1}¦Restaurar la versión registrada {1}
-2515¦Αυτό το αντίγραφο δεν διαχειρίζεται από το WinGet, οπότε η Επισκευή και η Ενημέρωση δεν είναι διαθέσιμες.¦Esta copia no la gestiona WinGet, así que Reparar y Actualizar no están disponibles.
-2516¦Άνοιγμα σελίδας έργου {0}¦Abrir la página del proyecto {0}
 2517¦Επίσημη σελίδα έργου¦Página oficial del proyecto
 2518¦Ιστότοπος εκδότη¦Sitio web del editor
 2519¦Άνοιγμα πηγής {1}¦Abrir la fuente {1}

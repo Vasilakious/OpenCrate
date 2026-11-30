@@ -1,0 +1,8 @@
+5765¦αποθηκεύτηκε {0}¦guardado el {0}
+5766¦πακέτο¦paquete
+5767¦υπηρεσία¦servicio
+5768¦εφαρμογή¦aplicación
+5769¦συσκευή¦dispositivo
+5770¦εκτεθειμένη στο δίκτυο¦expuesto a la red
+5771¦η εφαρμογή αφαιρέθηκε¦aplicación desinstalada
+5772¦αποκλεισμένη¦bloqueada

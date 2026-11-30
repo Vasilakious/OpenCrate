@@ -3,14 +3,7 @@
 549¦Ανοίξτε αυτήν την επισημασμένη ενότητα σε μια κάρτα εφαρμογής για να ανακαλύψετε σχετικά εργαλεία, πρόσθετα, επεκτάσεις προγράμματος περιήγησης και ενσωματώσεις. Επιλέξτε μόνο όσα θέλετε.¦Abre esta sección resaltada en una tarjeta para descubrir herramientas relacionadas, complementos, extensiones del navegador e integraciones. Marca solo las opciones que quieras.
 550¦ΤΟ ΛΟΓΙΣΜΙΚΟ ΣΑΣ¦TU SOFTWARE
 551¦Εγκατεστημένες εφαρμογές¦Aplicaciones instaladas
-552¦Η επισημασμένη κατηγορία Εγκατεστημένα εμφανίζει ως κάρτες το λογισμικό που εντοπίστηκε σε αυτό το PC, με Επισκευή, Ενημέρωση και Αφαίρεση, μαζί με το ιστορικό εγκαταστάσεων.¦La categoría resaltada Instaladas muestra como tarjetas el software detectado en este PC, con Reparar, Actualizar y Quitar, además de tu historial de instalaciones.
-553¦Βελτιστοποιήστε τα Windows προσεκτικά¦Ajusta Windows con cuidado
-554¦Επιλέξτε προαιρετικές ρυθμίσεις Windows και αλλαγές ενσωματωμένων εφαρμογών. Ελέγξτε κάθε στοιχείο πριν από την εφαρμογή· χρησιμοποιήστε την Αναίρεση για τις αναστρέψιμες αλλαγές.¦Elige ajustes opcionales de Windows y cambios en aplicaciones integradas. Revisa cada elemento antes de aplicarlo; usa Deshacer para los cambios reversibles.
 555¦ΚΑΝΤΕ ΤΟ ΔΙΚΟ ΣΑΣ¦HAZLO TUYO
-556¦Ορίστε θέμα, κλίμακα, μέγεθος κειμένου, αποστάσεις και γλώσσα. Οι αλλαγές εμφάνισης παραμένουν σε αναμονή μέχρι να τις αποθηκεύσετε. Μπορείτε να δείτε ξανά αυτόν τον οδηγό εδώ.¦Configura el tema, la escala, el tamaño del texto, el espaciado y el idioma. Los cambios de apariencia quedan pendientes hasta que los guardes. Puedes volver a ver esta guía aquí.
-557¦ΥΠΟΣΤΗΡΙΞΗ ΚΟΙΝΟΤΗΤΑΣ¦SOPORTE DE LA COMUNIDAD
-558¦Γίνετε μέλος της κοινότητας του OpenCrate¦Únete a la comunidad de OpenCrate
-559¦Χρησιμοποιήστε την Κοινότητα Discord στην αριστερή πλοήγηση ή αυτό το κουμπί για να κάνετε ερωτήσεις, να αναφέρετε προβλήματα και να προτείνετε νέα εργαλεία.¦Usa Comunidad de Discord en la navegación izquierda o este botón para hacer preguntas, informar de problemas y sugerir herramientas nuevas.
 560¦ΓΡΗΓΟΡΗ ΠΕΡΙΗΓΗΣΗ · {0} ΑΠΟ {1}¦RECORRIDO RÁPIDO · {0} DE {1}
 561¦Δεν ήταν δυνατή η αποθήκευση της ολοκλήρωσης του οδηγού.¦No se pudo guardar que completaste la guía.
 562¦Δεν ήταν δυνατή η αποθήκευση της ολοκλήρωσης του οδηγού: {0}¦No se pudo guardar que completaste la guía: {0}
@@ -74,7 +67,6 @@
 620¦Ακυρώθηκε πριν ξεκινήσει η λήψη.¦Cancelado antes de que empezara la descarga.
 621¦Η επαληθευμένη διεύθυνση του προγράμματος εγκατάστασης δεν είναι έγκυρη.¦La URL verificada del instalador no es válida.
 622¦Η λήψη από το SourceForge επέστρεψε πάρα πολλές ανακατευθύνσεις.¦La descarga de SourceForge devolvió demasiadas redirecciones.
-623¦¦
 624¦Το SourceForge επέστρεψε HTTP {0} χωρίς προορισμό ανακατεύθυνσης.¦SourceForge devolvió HTTP {0} sin destino de redirección.
 625¦Το SourceForge επέστρεψε μη έγκυρη διεύθυνση ανακατεύθυνσης.¦SourceForge devolvió una URL de redirección no válida.
 626¦Το SourceForge επέστρεψε HTTP {0} κατά τη λήψη του προγράμματος εγκατάστασης.¦SourceForge devolvió HTTP {0} al descargar el instalador.
@@ -92,7 +84,6 @@
 638¦Η λήψη του κλειδιού υπογραφής του qBittorrent ακυρώθηκε.¦Descarga de la clave de firma de qBittorrent cancelada.
 639¦Η διεύθυνση του κλειδιού υπογραφής του qBittorrent δεν είναι έγκυρη.¦La URL de la clave de firma de qBittorrent no es válida.
 640¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent επέστρεψε πάρα πολλές ανακατευθύνσεις.¦El servidor de la clave de firma de qBittorrent devolvió demasiadas redirecciones.
-641¦¦
 642¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent ανακατεύθυνε χωρίς προορισμό.¦El servidor de la clave de firma de qBittorrent redirigió sin destino.
 643¦Η ανακατεύθυνση του κλειδιού υπογραφής του qBittorrent δεν ήταν έγκυρη.¦La redirección de la clave de firma de qBittorrent no era válida.
 644¦Ο διακομιστής του κλειδιού υπογραφής του qBittorrent επέστρεψε HTTP {0}.¦El servidor de la clave de firma de qBittorrent devolvió HTTP {0}.

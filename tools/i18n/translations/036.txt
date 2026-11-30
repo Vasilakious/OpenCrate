@@ -1,6 +1,5 @@
 3112¦Για παράδειγμα: Παιχνίδια, Εργασία, Προγράμματα περιήγησης¦Por ejemplo: Juegos, Trabajo, Navegadores
 3113¦Αναζήτηση εγκατεστημένων εφαρμογών…¦Buscar aplicaciones instaladas…
-3114¦OpenCrate 1.5.6¦OpenCrate 1.5.6
 3115¦⟳ Ομάδες αυτόματης ενημέρωσης¦⟳ Grupos de actualización automática
 3116¦Ομάδες αυτόματης ενημέρωσης¦Grupos de actualización automática
 3117¦Κρατήστε μια οικογένεια εφαρμογών ενημερωμένη αυτόματα. Το OpenCrate ελέγχει κάθε ομάδα καθημερινά ή εβδομαδιαία όσο εκτελείται — και στο παρασκήνιο — και εγκαθιστά αθόρυβα όσες ενημερώσεις υπάρχουν.¦Mantén una familia de aplicaciones al día por sí sola. OpenCrate revisa cada grupo a diario o cada semana mientras está abierto —también en segundo plano— e instala en silencio las actualizaciones disponibles.
@@ -23,8 +22,6 @@
 3134¦Αποθήκευση ομάδας¦Guardar grupo
 3135¦Ρυθμίσεις για προχωρημένους — για έμπειρους χρήστες¦Ajustes avanzados: para usuarios con experiencia
 3136¦Αλλάζουν βαθύτερες λειτουργίες των Windows, αφαιρούν ενσωματωμένες εφαρμογές ή χρειάζονται δικαιώματα διαχειριστή. Ορισμένες δεν αναιρούνται με ένα κλικ. Εφαρμόστε μόνο ό,τι καταλαβαίνετε και δημιουργήστε πρώτα σημείο επαναφοράς.¦Cambian el comportamiento profundo de Windows, eliminan aplicaciones integradas o necesitan permisos de administrador. Algunos no se pueden deshacer con un clic. Aplica solo lo que entiendas y crea antes un punto de restauración.
-3137¦{0} κρυμμένες στην απλή λειτουργία¦{0} ocultos en el modo simple
-3138¦Εμφάνιση {0} ρυθμίσεων για προχωρημένους¦Mostrar igualmente {0} ajustes avanzados
 3139¦Απόκρυψη ρυθμίσεων για προχωρημένους¦Ocultar ajustes avanzados
 3140¦μόλις τώρα¦ahora mismo
 3141¦πριν από {0} λεπτά¦hace {0} min
@@ -54,8 +51,6 @@
 3165¦Η ομάδα «{0}» αποθηκεύτηκε — {1} εφαρμογές, {2}.¦«{0}» guardado: {1} aplicaciones, {2}.
 3166¦κάθε εβδομάδα¦cada semana
 3167¦κάθε μέρα¦cada día
-3168¦OpenCrate/1.5.6 (verified qBittorrent package download)¦OpenCrate/1.5.6 (verified qBittorrent package download)
-3169¦OpenCrate/1.5.6 (qBittorrent signing-key verification)¦OpenCrate/1.5.6 (qBittorrent signing-key verification)
 3170¦Άνοιγμα OpenCrate¦Abrir OpenCrate
 3171¦Αυτόματη ενημέρωση εφαρμογών…¦Actualizando aplicaciones…
 3172¦Εκτέλεση ομάδων αυτόματης ενημέρωσης τώρα¦Ejecutar ahora los grupos de actualización

@@ -18,6 +18,10 @@ const path = require('node:path');
 const os = require('node:os');
 const { spawn } = require('node:child_process');
 const { createLinuxSystemTools } = require('./linux-system.js');
+const { createLinuxInsights } = require('./linux-insights.js');
+const { createLinuxVms } = require('./linux-vms.js');
+const { createLinuxApps } = require('./linux-apps.js');
+const { createLinuxSources } = require('./linux-sources.js');
 
 const HOME = os.homedir();
 const FLATHUB_URL = 'https://dl.flathub.org/repo/flathub.flatpakrepo';
@@ -104,6 +108,7 @@ function detectSystem(options = {}) {
   const desktop = desktopFor(options.env || process.env);
   return {
     id, idLike, family, familyLabel: family ? FAMILY_LABEL[family] : null, variant,
+    codename: osRelease.VERSION_CODENAME || osRelease.UBUNTU_CODENAME || '',
     name: osRelease.NAME || 'Linux', prettyName: osRelease.PRETTY_NAME || osRelease.NAME || 'Linux', version: osRelease.VERSION_ID || '',
     packageManager, immutable, supportLevel, desktop, desktopLabel: DESKTOP_LABEL[desktop] || desktop,
     sessionType: String((options.env || process.env).XDG_SESSION_TYPE || '').toLowerCase() || null,
@@ -344,11 +349,17 @@ function createLinuxBackend(ctx) {
   }
 
   // ---- catalogue lookup ----
-  const appsById = new Map(catalog.apps.map((a) => [a.id, a]));
-  const byFlatpak = new Map(catalog.apps.filter((a) => a.installId).map((a) => [a.installId.toLowerCase(), a]));
-  const byPackage = new Map();
-  for (const a of catalog.apps) for (const list of Object.values(a.packages || {})) for (const p of String(list).split(/\s+/)) if (p && !byPackage.has(p)) byPackage.set(p, a);
-  const byName = new Map(catalog.apps.map((a) => [normalizeName(a.name), a]));
+  // Lookup tables over the catalogue; rebuilt when a signed catalogue update replaces it.
+  let appsById, byFlatpak, byPackage, byName;
+  function indexCatalog() {
+    appsById = new Map(catalog.apps.map((a) => [a.id, a]));
+    byFlatpak = new Map(catalog.apps.filter((a) => a.installId).map((a) => [a.installId.toLowerCase(), a]));
+    byPackage = new Map();
+    for (const a of catalog.apps) for (const list of Object.values(a.packages || {})) for (const p of String(list).split(/\s+/)) if (p && !byPackage.has(p)) byPackage.set(p, a);
+    byName = new Map(catalog.apps.map((a) => [normalizeName(a.name), a]));
+  }
+  indexCatalog();
+  /** @param {{ flatpakId?: string, pkg?: string, name?: string }} hint */
   function catalogFor({ flatpakId, pkg, name }) {
     return (flatpakId && byFlatpak.get(flatpakId.toLowerCase())) || (pkg && byPackage.get(pkg)) || byName.get(normalizeName(name)) || null;
   }
@@ -383,7 +394,7 @@ function createLinuxBackend(ctx) {
     const versions = await pm.versions([...byPkg.keys()]);
     for (const [pkg, { file, entry }] of byPkg) {
       const cat = catalogFor({ pkg, name: entry.Name });
-      items.push({ name: entry.Name, version: versions.get(pkg) || 'Unknown', publisher: '', id: `pkg:${pkg}`, source: `${s.packageManager || 'System'} package`, catalogId: cat?.id || null, catalogName: cat?.name || null, launchKey: launchKey({ kind: 'desktop', file, name: entry.Name }), launchName: entry.Name, packageName: pkg });
+      items.push({ name: entry.Name, version: versions.get(pkg) || 'Unknown', publisher: '', id: `pkg:${pkg}`, source: `${s.packageManager || 'System'} package`, catalogId: cat?.id || null, catalogName: cat?.name || null, launchKey: launchKey({ kind: 'desktop', file, name: entry.Name }), launchName: entry.Name, packageName: pkg, desktopId: path.basename(file) });
     }
     for (const file of listDesktopFiles(DESKTOP_DIR_USER)) {
       const entry = parseDesktopEntry(readText(file));
@@ -394,7 +405,7 @@ function createLinuxBackend(ctx) {
       const broken = Boolean(program) && !programExists(program);
       const ignored = broken && Array.isArray(ctx.getStore().brokenIgnored) && ctx.getStore().brokenIgnored.includes(file);
       const cat = catalogFor({ name: entry.Name });
-      items.push({ name: entry.Name, version: 'Unknown', publisher: '', id: null, source: 'Your launcher', registryPath: file, canUninstall: true, catalogId: cat?.id || null, catalogName: cat?.name || null, installLocation: program.includes('/') ? path.dirname(program) : '', broken: broken && !ignored, brokenIgnored: ignored, brokenReason: broken ? `The program it starts (${program}) no longer exists.` : '', launchKey: broken ? null : launchKey({ kind: 'desktop', file, name: entry.Name }), launchName: entry.Name, appImage: /\.appimage$/i.test(program) ? program : null });
+      items.push({ name: entry.Name, version: 'Unknown', publisher: '', id: null, source: 'Your launcher', registryPath: file, canUninstall: true, catalogId: cat?.id || null, catalogName: cat?.name || null, installLocation: program.includes('/') ? path.dirname(program) : '', broken: broken && !ignored, brokenIgnored: ignored, brokenReason: broken ? `The program it starts (${program}) no longer exists.` : '', launchKey: broken ? null : launchKey({ kind: 'desktop', file, name: entry.Name }), launchName: entry.Name, appImage: /\.appimage$/i.test(program) ? program : null, desktopId: path.basename(file) });
     }
     // One card per catalogue app: prefer the managed entry.
     const seen = new Set();
@@ -587,6 +598,18 @@ function createLinuxBackend(ctx) {
     }
     lastLeftoverScan = { token: Math.random().toString(36).slice(2) + Date.now().toString(36), app: name || ref?.app || ref?.name, items };
     return { ok: true, token: lastLeftoverScan.token, app: lastLeftoverScan.app, items, names: [...variants] };
+  }
+  // Several apps at once (bulk uninstall): one combined list, one token.
+  async function leftoversScanMany(_event, payload = {}) {
+    const apps = (Array.isArray(payload?.apps) ? payload.apps : []).slice(0, 50);
+    const items = []; const seen = new Set(); const skipped = [];
+    for (const info of apps) {
+      const r = await leftoversScan(null, info);
+      if (!r.ok) { skipped.push({ name: info?.name || '', message: r.message }); continue; }
+      for (const x of r.items) { if (seen.has(x.path)) continue; seen.add(x.path); items.push({ ...x, id: `lo${items.length}`, app: r.app }); }
+    }
+    lastLeftoverScan = { token: Math.random().toString(36).slice(2) + Date.now().toString(36), app: `${apps.length} apps`, items };
+    return { ok: true, token: lastLeftoverScan.token, app: lastLeftoverScan.app, items, skipped };
   }
   async function leftoversRemove(_event, payload = {}) {
     const input = ctx.isPlainObject(payload) ? payload : {};
@@ -1184,7 +1207,7 @@ function createLinuxBackend(ctx) {
   function shortcutIcon() {
     if (systemIconExists()) return 'opencrate';
     try {
-      if (!fs.existsSync(USER_ICON_FILE)) { fs.mkdirSync(path.dirname(USER_ICON_FILE), { recursive: true }); fs.writeFileSync(USER_ICON_FILE, fs.readFileSync(path.join(__dirname, 'assets', 'opencrate.png'))); }
+      if (!fs.existsSync(USER_ICON_FILE)) { fs.mkdirSync(path.dirname(USER_ICON_FILE), { recursive: true }); fs.writeFileSync(USER_ICON_FILE, fs.readFileSync(path.join(__dirname, '..', '..', 'assets', 'opencrate.png'))); }
       return USER_ICON_FILE;
     } catch { return 'opencrate'; }
   }
@@ -1317,6 +1340,7 @@ function createLinuxBackend(ctx) {
     'installed:launch': launch,
     'system:open-tool': async (_e, tool) => { if (tool === 'startup') { const dir = homePath('.config', 'autostart'); fs.mkdirSync(dir, { recursive: true }); const error = await ctx.shell.openPath(dir); return { ok: !error, message: error || '' }; } return { ok: false, message: 'This tool is part of Windows.' }; },
     'leftovers:scan': leftoversScan,
+    'leftovers:scan-many': leftoversScanMany,
     'leftovers:remove': leftoversRemove,
     'leftovers:open-backups': async () => { const error = await ctx.shell.openPath(userTrash); return { ok: !error, message: error || '' }; },
     'cleanup:get': async () => { const store = ctx.getStore(); return { items: cleanupTargets().map(({ dirs, exclude, ...t }) => t), autoCleanup: store.preferences.autoCleanup || 'off', autoCleanupConfirm: store.preferences.autoCleanupConfirm || 'ask', lastAutoCleanupAt: store.preferences.lastAutoCleanupAt || null, platform: 'linux' }; },
@@ -1334,7 +1358,7 @@ function createLinuxBackend(ctx) {
     'system:get-power-plan': async () => powerGet(),
     'system:power-plan': powerSet,
     'system:open-apps-settings': async () => {
-      const s = sys(); const candidates = s.desktop === 'kde' ? [['plasma-discover', []], ['systemsettings', []]] : [['gnome-software', []], ['gnome-control-center', ['applications']], ['mintinstall', []], ['plasma-discover', []]];
+      const s = sys(); const candidates = /** @type {Array<[string, string[]]>} */ (s.desktop === 'kde' ? [['plasma-discover', []], ['systemsettings', []]] : [['gnome-software', []], ['gnome-control-center', ['applications']], ['mintinstall', []], ['plasma-discover', []]]);
       for (const [cmd, args] of candidates) if (which(cmd)) { const child = spawn(cmd, args, { detached: true, stdio: 'ignore' }); child.on('error', () => {}); child.unref(); return { ok: true }; }
       return { ok: false, message: 'No software centre was found. Use your package manager instead.' };
     },
@@ -1358,8 +1382,16 @@ function createLinuxBackend(ctx) {
 
   const systemTools = createLinuxSystemTools({ run, runRoot, sys, which, readText, parseDesktopEntry, homePath, stepResults, lastLine, shell: ctx.shell, log, root: ctx.sysRoot || '' });
   Object.assign(handlers, systemTools.handlers);
+  const insights = createLinuxInsights({ run, which, readText, startupEntries: systemTools.startupEntries, homePath, root: ctx.sysRoot || '' });
+  Object.assign(handlers, insights.handlers);
+  const vms = createLinuxVms({ run, which, homePath, sys, log, shell: ctx.shell });
+  Object.assign(handlers, vms.handlers);
+  const apps = createLinuxApps({ run, runRoot, sys, homePath, parsePackageId, getStore: ctx.getStore, saveStore: ctx.saveStore, stepResults });
+  Object.assign(handlers, apps.handlers);
+  const sources = createLinuxSources({ run, runRoot, sys, homePath, root: ctx.sysRoot || '', getCatalog: () => ctx.catalog || { apps: [] }, logAction: (packageId, text) => notifyRenderer('package-action:log', { packageId, action: 'swap', text }) });
+  Object.assign(handlers, sources.handlers);
 
-  return { handlers, systemTools, detect: sys, rootScriptFor, __setSystem: (value) => { system = value; }, status, scanInstalled, scanUpdates, packageAction, parsePackageId, installKind, setStartup, ensureShortcuts, shortcutsGet, shortcutSet, parseFavorites, formatFavorites, desktopEntryQuote: dq, cleanupTargets, flatpak, pm, supportSummary: () => supportSummary(sys()), resetDetection: () => { system = null; } };
+  return { handlers, systemTools, insights, vms, apps, sources, catalogChanged: indexCatalog, detect: sys, rootScriptFor, __setSystem: (value) => { system = value; }, status, scanInstalled, scanUpdates, packageAction, parsePackageId, installKind, setStartup, ensureShortcuts, shortcutsGet, shortcutSet, parseFavorites, formatFavorites, desktopEntryQuote: dq, cleanupTargets, flatpak, pm, supportSummary: () => supportSummary(sys()), resetDetection: () => { system = null; } };
 }
 
 // ---------- parsers (exported for tests) ----------

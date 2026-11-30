@@ -168,3 +168,16 @@ OpenCrate 1.5.5 and later install their own updates. For that to work, each rele
 4. **No edits after publishing:** don't re-upload or edit installer assets after users may have downloaded them. Publish a new version instead.
 
 Signing the installers with a code-signing certificate is recommended. It removes SmartScreen warnings and adds a second, independent check on top of the SHA-256 verification.
+
+## 1.6.2 signed catalogue: before the first release with catalogue updates
+
+1. Run `npm run catalog:keygen` once on your own PC and back up `~/.opencrate/catalog-signing-key.pem`.
+2. Commit `src/catalog-public-key.pem` and `src/integrity.json`, then tag the release as usual.
+3. After that, new apps do not need a release: edit the catalogue, run `npm run catalog:publish` and push the `catalog/` folder. See [docs/CATALOG-UPDATES.md](docs/CATALOG-UPDATES.md).
+4. Before tagging any release, run `npm run integrity` (the Checks workflow fails when `src/integrity.json` is out of date).
+
+## 1.6.3: ARM builds and Linux repositories
+
+- The release workflow now also builds `OpenCrate-<version>-arm64.exe` (Windows on ARM) and, in the `build-linux-arm64` job on an ARM runner, the `aarch64` AppImage, `arm64.deb` and `aarch64.rpm` with their own `SHA256SUMS-linux-arm64.txt`. Older OpenCrate versions only look for the x64 file names, so these extra files are safe for their updaters.
+- After the release build finishes, `.github/workflows/linux-repos.yml` publishes the apt repository, the dnf metadata (GitHub Pages) and the AUR package. Before the first 1.6.3 release, add the `LINUX_REPO_GPG_KEY` secret (and optionally `LINUX_REPO_GPG_PASSPHRASE` and `AUR_SSH_PRIVATE_KEY`) and turn on GitHub Pages for the `gh-pages` branch — see [docs/LINUX-REPOSITORIES.md](docs/LINUX-REPOSITORIES.md).
+- Release check: `opencrate version`, `opencrate search vlc` and `opencrate apply <file> --dry-run` from a terminal (Windows: after **Settings → Command line**), and a collection link (`opencrate://…`) opens OpenCrate with the collection.

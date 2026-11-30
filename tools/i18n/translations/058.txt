@@ -1,0 +1,188 @@
+6048¦Άγνωστο αίτημα {0}.¦Solicitud desconocida {0}.
+6049¦Ο επεξεργαστής σου ζεσταίνεται πολύ¦Tu procesador se está calentando mucho
+6050¦{0} °C (η προειδοποίησή σου είναι στους {1} °C). Βεβαιώσου ότι οι αεραγωγοί είναι καθαροί· ένα απαιτητικό παιχνίδι ή εφαρμογή μπορεί να είναι η αιτία.¦{0} °C (tu alerta está en {1} °C). Comprueba que las rejillas de ventilación estén despejadas; puede deberse a un juego o una aplicación exigente.
+6051¦Ο δίσκος {0} έχει σχεδόν γεμίσει¦La unidad {0} está casi llena
+6052¦{0}% σε χρήση (η προειδοποίησή σου είναι στο {1}%). Η Βελτιστοποίηση → Εκκαθάριση & ελεύθερος χώρος μπορεί να βοηθήσει.¦{0} % en uso (tu alerta está en el {1} %). Optimización → Limpieza y espacio libre puede ayudar.
+6053¦Μόνο εγκατεστημένα πακέτα WinGet μπορούν να καρφιτσωθούν.¦Solo se pueden fijar paquetes de WinGet instalados.
+6054¦Το {0} μένει στην {1}{2}.¦{0} se queda en {1}{2}.
+6055¦την τρέχουσα έκδοσή του¦su versión actual
+6056¦(το OpenCrate παραλείπει τις ενημερώσεις του· ενημέρωσε το WinGet ώστε να το παραλείπει και το «winget upgrade --all»)¦(OpenCrate omite sus actualizaciones; actualiza WinGet para que «winget upgrade --all» también la omita)
+6057¦Για το {0} θα προτείνονται ξανά ενημερώσεις.¦{0} volverá a recibir actualizaciones.
+6058¦Το WinGet δεν μπόρεσε να διαβάσει τα στοιχεία αυτού του πακέτου.¦WinGet no pudo leer los datos de este paquete.
+6059¦Εκτέλεση από τον πηγαίο κώδικα: χρησιμοποίησε «npx electron . help».¦Ejecutándose desde el código fuente: usa «npx electron . help».
+6060¦Τα Windows δεν δέχτηκαν την αλλαγή στο PATH σου.¦Windows no aceptó el cambio en tu PATH.
+6061¦Άνοιξε νέο τερματικό και γράψε: opencrate help¦Abre una terminal nueva y escribe: opencrate help
+6062¦Η εντολή opencrate αφαιρέθηκε από το PATH σου.¦El comando opencrate se quitó de tu PATH.
+6063¦Άνοιξε νέο τερματικό και γράψε: opencrate help (το ~/.local/bin πρέπει να είναι στο PATH σου).¦Abre una terminal nueva y escribe: opencrate help (~/.local/bin debe estar en tu PATH).
+6064¦Η εντολή opencrate αφαιρέθηκε.¦Se quitó el comando opencrate.
+6065¦Αυτό είναι διαθέσιμο στο Linux.¦Esto está disponible en Linux.
+6066¦Σε παύση όσο είναι ενεργή η λειτουργία παιχνιδιού.¦En pausa mientras el modo juego está activado.
+6067¦Τα Windows δεν δημιούργησαν αναφορά μπαταρίας.¦Windows no creó un informe de la batería.
+6068¦Το Linux δεν κρατά ιστορικό μπαταρίας, οπότε το OpenCrate καταγράφει μία μέτρηση την ημέρα όσο τρέχει.¦Linux no guarda historial de la batería, así que OpenCrate registra una lectura al día mientras está abierto.
+6069¦Άνοιξε το Lenovo Vantage (ή το Lenovo Commercial Vantage) → Device → Power → Battery Charge Threshold. Τα IdeaPad και Legion το λένε «Conservation mode» (σταματά περίπου στο 60–80%).¦Abre Lenovo Vantage (o Lenovo Commercial Vantage) → Device → Power → Battery Charge Threshold. Los IdeaPad y Legion lo llaman «Conservation mode» (se detiene hacia el 60–80 %).
+6070¦Στα laptop HP βρίσκεται στο BIOS: κάνε επανεκκίνηση, πάτησε F10 και μετά Advanced → Battery Health Manager → «Maximize my battery health». Κάποια μοντέλα το δείχνουν και στο HP Power Manager ή στο myHP.¦En los portátiles HP está en la BIOS: reinicia, pulsa F10 y luego Advanced → Battery Health Manager → «Maximize my battery health». Algunos modelos también lo muestran en HP Power Manager o myHP.
+6071¦¦
+6072¦Άνοιξε την εφαρμογή Surface → Battery → Smart Charging, ή ενεργοποίησε το «Enable Battery Limit Mode» στο Surface UEFI (σταματά στο 50%).¦Abre la aplicación Surface → Battery → Smart Charging, o activa «Enable Battery Limit Mode» en la UEFI de Surface (se detiene al 50 %).
+6073¦Άνοιξε το Samsung Settings → Battery → Protect battery (σταματά στο 85%).¦Abre Samsung Settings → Battery → Protect battery (se detiene al 85 %).
+6074¦Άνοιξε το MSI Center → General Settings → Battery Health Option και διάλεξε Balanced ή Best for Battery.¦Abre MSI Center → General Settings → Battery Health Option y elige Balanced o Best for Battery.
+6075¦Άνοιξε το Acer Care Center ή το AcerSense → Battery → Battery charge limit (80%).¦Abre Acer Care Center o AcerSense → Battery → Battery charge limit (80 %).
+6076¦Κάνε επανεκκίνηση, πάτησε F2 για το BIOS και μετά Advanced → Battery Charge Limit.¦Reinicia, pulsa F2 para entrar en la BIOS y luego Advanced → Battery Charge Limit.
+6077¦Άνοιξε το PC Manager → Settings → Battery → Smart charging.¦Abre PC Manager → Settings → Battery → Smart charging.
+6078¦Άνοιξε το LG Smart Assistant → Battery Care Mode (σταματά στο 80%).¦Abre LG Smart Assistant → Battery Care Mode (se detiene al 80 %).
+6079¦Εγκατάστησε το Dell Command | Configure από το dell.com/support για να το ρυθμίζει το OpenCrate εδώ, ή χρησιμοποίησε το Dell Power Manager / Dell Optimizer → Battery → Custom (για παράδειγμα 50–80%).¦Instala Dell Command | Configure desde dell.com/support para que OpenCrate lo configure aquí, o usa Dell Power Manager / Dell Optimizer → Battery → Custom (por ejemplo 50–80 %).
+6080¦Στο Linux, χρησιμοποίησε Ρυθμίσεις Linux → Προαιρετικές ρυθμίσεις → «Όριο φόρτισης μπαταρίας στο 80%».¦En Linux, usa Optimización de Linux → Ajustes opcionales → «Limitar la carga de la batería al 80%».
+6081¦τον κατασκευαστή του laptop σου¦el fabricante de tu portátil
+6082¦Ψάξε για «battery health», «charge threshold» ή «conservation mode» στην εφαρμογή του κατασκευαστή του laptop σου ή στη ρύθμιση του BIOS.¦Busca «battery health», «charge threshold» o «conservation mode» en la aplicación del fabricante de tu portátil o en la configuración de la BIOS.
+6083¦Στο Linux ρυθμίζεται από τις Ρυθμίσεις Linux.¦En Linux se configura desde Optimización de Linux.
+6084¦Διάλεξε 60%, 80% ή 100%.¦Elige 60 %, 80 % o 100 %.
+6085¦Το Dell Command | Configure δεν είναι εγκατεστημένο.¦Dell Command | Configure no está instalado.
+6086¦Το BIOS σου έχει κωδικό ρύθμισης, οπότε το Dell Command | Configure δεν μπόρεσε να το αλλάξει. Χρησιμοποίησε το Dell Power Manager.¦Tu BIOS tiene una contraseña de configuración, así que Dell Command | Configure no pudo cambiarlo. Usa Dell Power Manager.
+6087¦Το Dell Command | Configure δεν δέχτηκε την αλλαγή. {0}¦Dell Command | Configure no aceptó el cambio. {0}
+6088¦Η μπαταρία φορτίζει ξανά έως το 100%.¦La batería vuelve a cargar hasta el 100 %.
+6089¦Η μπαταρία σταματά πλέον να φορτίζει στο {0}% (και ξαναρχίζει κάτω από το 50%).¦La batería ahora deja de cargar al {0} % (y vuelve a cargar por debajo del 50 %).
+6090¦¦
+6091¦¦
+6092¦¦
+6093¦¦
+6094¦¦
+6095¦¦
+6096¦¦
+6097¦¦
+6098¦¦
+6099¦¦
+6100¦¦
+6101¦¦
+6102¦¦
+6103¦¦
+6104¦¦
+6105¦¦
+6106¦¦
+6107¦¦
+6108¦¦
+6109¦¦
+6110¦¦
+6111¦¦
+6112¦Η συλλογή μου¦Mi colección
+6113¦Αυτός δεν είναι σύνδεσμος συλλογής του OpenCrate.¦Ese no es un enlace de colección de OpenCrate.
+6114¦Ο σύνδεσμος συλλογής είναι ελλιπής.¦El enlace de la colección está incompleto.
+6115¦Ο σύνδεσμος συλλογής είναι κατεστραμμένος.¦El enlace de la colección está dañado.
+6116¦Ο σύνδεσμος συλλογής φτιάχτηκε από νεότερο OpenCrate.¦El enlace de la colección se creó con un OpenCrate más reciente.
+6117¦Εισαγόμενη συλλογή¦Colección importada
+6118¦Αυτός ο σύνδεσμος δεν είναι έγκυρος.¦Ese enlace no es válido.
+6119¦Ανοίγουν μόνο σύνδεσμοι https://.¦Solo se pueden abrir enlaces https://.
+6120¦¦
+6121¦Ο σύνδεσμος επέστρεψε HTTP {0}.¦El enlace devolvió HTTP {0}.
+6122¦¦
+6123¦Κοινόχρηστη συλλογή¦Colección compartida
+6124¦Το αρχείο του συνδέσμου είναι πολύ μεγάλο για αρχείο Crate.¦El archivo enlazado es demasiado grande para ser un archivo Crate.
+6125¦Δεν ήταν δυνατό το άνοιγμα του συνδέσμου: {0}¦No se pudo abrir el enlace: {0}
+6126¦Πρόσθεσε τουλάχιστον μία εφαρμογή στη συλλογή.¦Añade al menos una aplicación a la colección.
+6127¦Η συλλογή δεν βρέθηκε.¦No se encontró la colección.
+6128¦Σχέδιο ενέργειας υψηλών επιδόσεων¦Plan de energía de alto rendimiento
+6129¦Το σχέδιο ενέργειας δεν άλλαξε (αυτός ο υπολογιστής κρύβει τα σχέδια υψηλών επιδόσεων)¦El plan de energía no cambió (este PC oculta los planes de alto rendimiento)
+6130¦Οι ειδοποιήσεις σίγασαν¦Notificaciones silenciadas
+6131¦Οι ειδοποιήσεις δεν μπόρεσαν να σιγάσουν¦No se pudieron silenciar las notificaciones
+6132¦Η Λειτουργία παιχνιδιού των Windows ενεργή¦Modo de juego de Windows activado
+6133¦Προφίλ ενέργειας υψηλών επιδόσεων¦Perfil de energía de rendimiento
+6134¦Αυτός ο υπολογιστής δεν έχει προφίλ υψηλών επιδόσεων¦Este equipo no tiene un perfil de rendimiento
+6135¦Τα προφίλ ενέργειας δεν είναι διαθέσιμα (λείπει το power-profiles-daemon)¦Los perfiles de energía no están disponibles (falta power-profiles-daemon)
+6136¦Το Feral GameMode ενεργό¦Feral GameMode activado
+6137¦Το Feral GameMode δεν είναι εγκατεστημένο (προαιρετικό· πρόσθεσε το «GameMode» από τον κατάλογο)¦Feral GameMode no está instalado (opcional; añade «GameMode» desde el catálogo)
+6138¦Οι ειδοποιήσεις σίγασαν (Μην ενοχλείτε)¦Notificaciones silenciadas (No molestar)
+6139¦Ειδοποιήσεις: χρησιμοποίησε τον διακόπτη «Μην ενοχλείτε» της επιφάνειας εργασίας σου¦Notificaciones: usa el interruptor «No molestar» de tu escritorio
+6140¦¦
+6141¦Οι εικονικές μηχανές με το Quickemu είναι διαθέσιμες στο OpenCrate στο Linux.¦Las máquinas virtuales con Quickemu están disponibles en OpenCrate en Linux.
+6142¦Το WinGet δεν εμφάνισε καμία έκδοση για αυτή την εφαρμογή.¦WinGet no mostró ninguna versión de esta aplicación.
+6143¦Αυτός ο αριθμός έκδοσης δεν είναι έγκυρος.¦Ese número de versión no es válido.
+6144¦¦
+6145¦Αυτή η εφαρμογή δεν μπορεί να καρφιτσωθεί.¦Esta aplicación no se puede fijar.
+6146¦¦
+6147¦¦
+6148¦¦
+6149¦¦
+6150¦¦
+6151¦¦
+6152¦¦
+6153¦¦
+6154¦Εγκατάστησε το πρόσθετο dnf versionlock (python3-dnf-plugin-versionlock) ώστε να σέβεται το καρφίτσωμα και το dnf.¦Instala el complemento dnf versionlock (python3-dnf-plugin-versionlock) para que dnf también respete la fijación.
+6155¦Το pacman δεν έχει εντολή γι' αυτό: πρόσθεσε το πακέτο στο IgnorePkg στο /etc/pacman.conf για να μην το ενημερώνει ούτε το pacman.¦pacman no tiene un comando para esto: añade el paquete a IgnorePkg en /etc/pacman.conf para que pacman tampoco lo actualice.
+6156¦Το {0} μένει στην τρέχουσα έκδοσή του{1}{2}¦{0} se queda en su versión actual{1}{2}
+6157¦στο OpenCrate.¦en OpenCrate.
+6158¦Για το {0} θα προτείνονται ξανά ενημερώσεις.{1}¦{0} volverá a recibir actualizaciones.{1}
+6159¦Οι σημειώσεις έκδοσης εμφανίζονται για εφαρμογές Flatpak. Τα πακέτα της διανομής δείχνουν τις αλλαγές τους στον διαχειριστή πακέτων σου.¦Las notas de la versión se muestran para las aplicaciones Flatpak. Los paquetes de la distribución muestran sus cambios en tu gestor de paquetes.
+6160¦Το Flathub δεν έχει σημειώσεις έκδοσης για αυτή την εφαρμογή.¦Flathub no tiene notas de la versión para esta aplicación.
+6161¦Διαδίκτυο και τοπικό δίκτυο¦Internet y red local
+6162¦Κοινόχρηστη μνήμη με άλλες εφαρμογές (τη χρειάζονται πολλές εφαρμογές X11)¦Memoria compartida con otras aplicaciones (la necesitan muchas aplicaciones X11)
+6163¦Οθόνη και ήχος¦Pantalla y sonido
+6164¦Οθόνη Wayland¦Pantalla Wayland
+6165¦Οθόνη X11 (μπορεί να βλέπει άλλα παράθυρα X11 και πληκτρολογήσεις)¦Pantalla X11 (puede ver otras ventanas X11 y pulsaciones de teclas)
+6166¦X11 μόνο όταν δεν υπάρχει Wayland¦X11 solo cuando no hay Wayland
+6167¦Ήχος και μικρόφωνο¦Sonido y micrófono
+6168¦Επιτάχυνση γραφικών (GPU)¦Aceleración gráfica (GPU)
+6169¦Όλες οι συσκευές (κάμερες, χειριστήρια παιχνιδιών, USB)¦Todos los dispositivos (cámaras, mandos de juego, USB)
+6170¦Έξυπνες κάρτες¦Tarjetas inteligentes
+6171¦Όλα τα αρχεία σου και το σύστημα (host)¦Todos tus archivos y el sistema (host)
+6172¦Όλος ο προσωπικός σου φάκελος¦Toda tu carpeta personal
+6173¦Φάκελος Έγγραφα¦Carpeta Documentos
+6174¦Φάκελος Λήψεις¦Carpeta Descargas
+6175¦Φάκελος Εικόνες¦Carpeta Imágenes
+6176¦Φάκελος Μουσική¦Carpeta Música
+6177¦Φάκελος Βίντεο¦Carpeta Vídeos
+6178¦Φάκελος Επιφάνεια εργασίας¦Carpeta Escritorio
+6179¦¦
+6180¦Άγνωστη εφαρμογή Flatpak.¦Aplicación Flatpak desconocida.
+6181¦Το Flatpak δεν μπόρεσε να διαβάσει τα δικαιώματα αυτής της εφαρμογής.¦Flatpak no pudo leer los permisos de esta aplicación.
+6182¦Τα δικαιώματα επέστρεψαν σε όσα ζητά η εφαρμογή.¦Los permisos vuelven a ser los que pide la aplicación.
+6183¦Το Flatpak δεν επανέφερε τα δικαιώματα.¦Flatpak no restableció los permisos.
+6184¦Άγνωστο δικαίωμα.¦Permiso desconocido.
+6185¦Αποθηκεύτηκε. Ξεκίνα ξανά την εφαρμογή για να ισχύσει η αλλαγή.¦Guardado. Reinicia la aplicación para que se aplique el cambio.
+6186¦Το Flatpak δεν δέχτηκε την αλλαγή.¦Flatpak no aceptó el cambio.
+6187¦Το αποθετήριο απαντά, αλλά δεν έχει πια τίποτα για αυτή την έκδοση.¦El repositorio responde, pero ya no tiene nada para esta versión.
+6188¦Το αποθετήριο απάντησε με σφάλμα (HTTP {0}).¦El repositorio respondió con un error (HTTP {0}).
+6189¦Το αποθετήριο δεν απάντησε εγκαίρως.¦El repositorio no respondió a tiempo.
+6190¦Το αποθετήριο δεν ήταν προσβάσιμο (η διεύθυνση ίσως δεν υπάρχει πια).¦No se pudo acceder al repositorio (puede que la dirección ya no exista).
+6191¦Φτιάχτηκε για το {0}, αλλά αυτό είναι το {1}.¦Hecho para {0}, pero este es {1}.
+6192¦Αυτή η πηγή δεν υπάρχει πια. Ανανέωσε τη λίστα.¦Este origen ya no existe. Actualiza la lista.
+6193¦Το OpenCrate αλλάζει πηγές μόνο στο /etc/apt/sources.list.d. Για την κύρια λίστα χρησιμοποίησε το Λογισμικό & Ενημερώσεις.¦OpenCrate solo cambia orígenes en /etc/apt/sources.list.d. Para la lista principal usa Software y actualizaciones.
+6194¦Είναι ήδη ενεργή.¦Ya está activado.
+6195¦Είναι ήδη ανενεργή.¦Ya está desactivado.
+6196¦Άγνωστο αποθετήριο.¦Repositorio desconocido.
+6197¦¦
+6198¦¦
+6199¦Το OpenCrate μόνο εμφανίζει αυτά τα αποθετήρια· επεξεργάσου το /etc/pacman.conf για να τα αλλάξεις.¦OpenCrate solo muestra estos repositorios; edita /etc/pacman.conf para cambiarlos.
+6200¦Υπάρχει ήδη αρχείο με αυτό το όνομα, οπότε δεν άλλαξε τίποτα.¦Ya existe un archivo con ese nombre, así que no se cambió nada.
+6201¦Η αλλαγή δεν πραγματοποιήθηκε.¦El cambio no se aplicó.
+6202¦Η πηγή ενεργοποιήθηκε. Έλεγξε ξανά για ενημερώσεις.¦Origen activado. Vuelve a buscar actualizaciones.
+6203¦Η πηγή απενεργοποιήθηκε. Οι ενημερώσεις από αυτήν σταματούν μέχρι να την ενεργοποιήσεις ξανά.¦Origen desactivado. Las actualizaciones de él se detienen hasta que lo vuelvas a activar.
+6204¦Το Flatpak δεν είναι ακόμη εγκατεστημένο. Πρόσθεσε πρώτα το Flatpak και το Flathub (Ρυθμίσεις Linux → Προαιρετικές ρυθμίσεις → Προσθήκη του καταστήματος Flathub).¦Flatpak aún no está instalado. Añade primero Flatpak y Flathub (Optimización de Linux → Ajustes opcionales → Añadir la tienda Flathub).
+6205¦▶ Εγκατάσταση του {0} από το Flathub…¦▶ Instalando {0} desde Flathub…
+6206¦Το Flatpak δεν εγκαταστάθηκε, οπότε το Snap έμεινε όπως ήταν. {0}¦No se pudo instalar el Flatpak, así que el Snap se dejó como estaba. {0}
+6207¦✓ Το προφίλ σου αντιγράφηκε στο {0}¦✓ Tu perfil se copió en {0}
+6208¦! Το προφίλ σου δεν αντιγράφηκε ({0}). Βρίσκεται ακόμη στο {1}.¦! No se pudo copiar tu perfil ({0}). Sigue en {1}.
+6209¦• Το Flatpak έχει ήδη προφίλ, οπότε το OpenCrate άφησε και τα δύο όπως ήταν.¦• El Flatpak ya tiene un perfil, así que OpenCrate dejó ambos como estaban.
+6210¦▶ Αφαίρεση του Snap {0}…¦▶ Quitando el Snap {0}…
+6211¦• Το Snap κρατήθηκε (ακυρώθηκε η ερώτηση κωδικού).¦• Se conservó el Snap (se canceló la petición de contraseña).
+6212¦! Το Snap δεν αφαιρέθηκε· μπορείς να το αφαιρέσεις αργότερα από τα Εγκατεστημένα.¦! No se pudo quitar el Snap; puedes quitarlo más tarde desde Instalado.
+6213¦Το {0} εγκαταστάθηκε{1}{2}.¦{0} está instalado{1}{2}.
+6214¦με το προφίλ σου¦con tu perfil
+6215¦και το Snap αφαιρέθηκε¦y se quitó el Snap
+6216¦· το Snap είναι ακόμη εγκατεστημένο¦; el Snap sigue instalado
+6217¦Ubuntu 24.04 και παλαιότερα: πρόσθεσε το PPA του Quickemu (sudo add-apt-repository ppa:flexiondotorg/quickemu) και μετά sudo apt install quickemu qemu-system-modules-spice.¦Ubuntu 24.04 y anteriores: añade el PPA de Quickemu (sudo add-apt-repository ppa:flexiondotorg/quickemu) y luego sudo apt install quickemu qemu-system-modules-spice.
+6218¦Το Quickemu βρίσκεται στο AUR: εγκατάστησέ το με τον βοηθό AUR σου, για παράδειγμα yay -S quickemu.¦Quickemu está en el AUR: instálalo con tu asistente de AUR, por ejemplo yay -S quickemu.
+6219¦Δες τον οδηγό εγκατάστασης του Quickemu για τη διανομή σου.¦Consulta la guía de instalación de Quickemu para tu distribución.
+6220¦Το OpenCrate δεν ξέρει πώς να φτιάξει VM για αυτή τη διανομή.¦OpenCrate no sabe cómo crear una VM para esta distribución.
+6221¦Το Quickemu δεν είναι εγκατεστημένο.¦Quickemu no está instalado.
+6222¦Το quickget δεν εμφάνισε καμία έκδοση του {0}. Ενημέρωσε το Quickemu και δοκίμασε ξανά.¦quickget no mostró ninguna versión de {0}. Actualiza Quickemu y vuelve a intentarlo.
+6223¦¦
+6224¦Η λήψη ακυρώθηκε.¦Descarga cancelada.
+6225¦Το quickget δεν ολοκληρώθηκε. {0}¦quickget no terminó. {0}
+6226¦Αυτή η εικονική μηχανή δεν βρέθηκε.¦No se encontró esa VM.
+6227¦¦
+6228¦Δεν ήταν δυνατή η μετακίνηση του {0} στα Απορρίμματα: {1}¦No se pudo mover {0} a la papelera: {1}
+6229¦Εικονικές μηχανές¦Máquinas virtuales
+6230¦Κατεβάζει μια διανομή και την ξεκινά σε έτοιμη εικονική μηχανή με μία εντολή — ο πιο γρήγορος τρόπος να δοκιμάσεις σωστά μια διανομή πριν την εγκαταστήσεις. Το OpenCrate το χρησιμοποιεί για τα κουμπιά «Δοκιμή σε VM».¦Descarga una distribución y la arranca en una máquina virtual lista con un solo comando: la forma más rápida de probar bien una distribución antes de instalarla. OpenCrate lo usa para los botones «Probar en una VM».
+6231¦Γρήγορες εικονικές μηχανές, σχεδόν σαν πραγματικές, με λογικές προεπιλογές· χωρίς οδηγό ρύθμισης.¦VM rápidas, casi nativas, con valores predeterminados sensatos; sin asistente de configuración.
+6232¦Πακέτο στο Debian 13+, Ubuntu 25.04+ και Fedora 41+. Στο Ubuntu 24.04 και παλαιότερα χρησιμοποίησε το PPA του Quickemu· στο Arch, το AUR. Χρειάζεται επεξεργαστή με ενεργοποιημένη εικονικοποίηση στο firmware.¦Empaquetado en Debian 13+, Ubuntu 25.04+ y Fedora 41+. En Ubuntu 24.04 y anteriores usa el PPA de Quickemu; en Arch, el AUR. Necesita un procesador con la virtualización activada en el firmware.
+6233¦εικονική μηχανή¦máquina virtual
+6234¦¦
+6235¦¦

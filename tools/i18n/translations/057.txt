@@ -1,0 +1,275 @@
+5773¦Μετάβαση στο Linux¦Migración a Linux
+5774¦Μετάβαση από τα Windows¦Migración desde Windows
+5775¦Η λειτουργία παιχνιδιού είναι ενεργή. Πάτησε για να την απενεργοποιήσεις.¦El modo juego está activado. Haz clic para desactivarlo.
+5776¦Εφαρμογές που δεν έχεις ανοίξει έξι μήνες ή περισσότερο¦Aplicaciones que no has abierto en seis meses o más
+5777¦Αντικατάσταση εφαρμογών Snap με τις εκδόσεις τους σε Flatpak¦Cambiar aplicaciones Snap por sus versiones Flatpak
+5778¦Λειτουργία παιχνιδιού¦Modo juego
+5779¦Προειδοποιήσεις¦Alertas
+5780¦Προσθήκη στο PATH¦Añadir al PATH
+5781¦Να είναι διαθέσιμη η εντολή opencrate¦Hacer disponible el comando opencrate
+5782¦Αποθήκευσε αυτές τις εφαρμογές ως συλλογή για να τις ξαναχρησιμοποιήσεις και να τις μοιραστείς¦Guarda estas aplicaciones como una colección para reutilizarla y compartirla
+5783¦Αχρησιμοποίητες εφαρμογές¦Aplicaciones sin usar
+5784¦Επιλογή πολλών…¦Seleccionar varias…
+5785¦Απεγκατάσταση επιλεγμένων¦Desinstalar seleccionadas
+5786¦¦
+5787¦Μετάβαση στο Linux…¦Migrar a Linux…
+5788¦Δες πώς τα πάνε οι εφαρμογές σου στο Linux, δοκίμασε το Linux πριν το εγκαταστήσεις και πάρε μαζί σου μια λίστα με τις εφαρμογές σου. Τίποτα δεν αλλάζει σε αυτόν τον υπολογιστή.¦Descubre cómo funcionan tus aplicaciones en Linux, prueba Linux antes de instalarlo y llévate una lista de tus aplicaciones. Nada cambia en este PC.
+5789¦Πάρε τις εφαρμογές σου μαζί σου¦Llévate tus aplicaciones
+5790¦Σάρωση αυτού του υπολογιστή ↻¦Analizar este PC ↻
+5791¦Δοκίμασε το Linux πριν το εγκαταστήσεις¦Prueba Linux antes de instalarlo
+5792¦Δοκίμασε διανομές ζωντανά στον περιηγητή σου με το DistroSea ή ξεκίνα μία από ένα USB stick χωρίς να εγκαταστήσεις τίποτα. Στο Linux, το OpenCrate μπορεί επίσης να τις τρέξει σε εικονική μηχανή με το Quickemu.¦Prueba distribuciones en directo en tu navegador con DistroSea, o arranca una desde una memoria USB sin instalar nada. En Linux, OpenCrate también puede ejecutarlas en una máquina virtual con Quickemu.
+5793¦Φτιάξε ένα USB stick με Linux¦Crea una memoria USB con Linux
+5794¦Το Ventoy ή το Rufus μετατρέπουν ένα USB stick σε πρόγραμμα εγκατάστασης Linux. Ξεκίνα τον υπολογιστή από αυτό για να δοκιμάσεις το Linux ζωντανά, χωρίς να αλλάξουν τα Windows· εγκατάστησέ το μόνο όταν είσαι έτοιμος, και κράτα πρώτα αντίγραφο των αρχείων σου.¦Ventoy o Rufus convierten una memoria USB en un instalador de Linux. Arranca el PC desde ella para probar Linux en directo sin cambiar Windows; instálalo solo cuando estés listo y haz antes una copia de tus archivos.
+5795¦Ένας διακόπτης για να παίζεις: το πιο γρήγορο σχέδιο παροχής ενέργειας, η Λειτουργία παιχνιδιού των Windows, καθόλου αναδυόμενες ειδοποιήσεις, και το OpenCrate σταματά προσωρινά τις δικές του εργασίες στο παρασκήνιο (αυτόματες ενημερώσεις, εκκαθάριση και ελέγχους καταλόγου). Απενεργοποίησέ το και όλα γυρίζουν όπως ήταν — ακόμη κι όταν κλείσεις το OpenCrate.¦Un solo interruptor para jugar: el plan de energía más rápido, el Modo de juego de Windows, sin notificaciones emergentes, y OpenCrate pausa sus propias tareas en segundo plano (actualizaciones automáticas, limpieza y comprobaciones del catálogo). Desactívalo y todo vuelve a como estaba, también al cerrar OpenCrate.
+5796¦Υγεία μπαταρίας¦Salud de la batería
+5797¦Ανάγνωση της αναφοράς μπαταρίας…¦Leyendo el informe de la batería…
+5798¦Προγράμματα σε λειτουργία¦Programas en ejecución
+5799¦Κρυμμένα στην Απλή λειτουργία. Άνοιξέ τα για να τερματίσεις ένα πρόγραμμα που δεν αποκρίνεται.¦Ocultos en el modo Simple. Ábrelos para cerrar un programa que ha dejado de responder.
+5800¦Εμφάνιση προγραμμάτων σε λειτουργία¦Mostrar programas en ejecución
+5801¦⚠ Προσοχή¦⚠ Cuidado
+5802¦Ο τερματισμός κλείνει το πρόγραμμα αμέσως και ό,τι δεν έχει αποθηκευτεί χάνεται. Χρησιμοποίησε το «Αναγκαστικά» μόνο για πρόγραμμα που δεν αποκρίνεται πια. Τμήματα των ίδιων των Windows προστατεύονται και δεν μπορούν να τερματιστούν εδώ.¦Cerrar un programa lo cierra al instante y se pierde todo lo que no esté guardado. Usa «Forzar» solo con un programa que ya no responde. Las partes del propio Windows están protegidas y no se pueden cerrar aquí.
+5803¦Πηγές λογισμικού¦Orígenes de software
+5804¦Τα αποθετήρια και τα PPA από τα οποία κατεβάζει ο διαχειριστής πακέτων σου. Μια πηγή που έχει ρυθμιστεί δύο φορές, που φτιάχτηκε για άλλη έκδοση ή που δεν απαντά πια είναι συχνή αιτία αποτυχίας των ενημερώσεων. Η απενεργοποίηση μιας πηγής αναιρείται εύκολα· οι πηγές της ίδιας της διανομής δεν αλλάζουν ποτέ εδώ.¦Los repositorios y PPA de los que descarga tu gestor de paquetes. Un origen configurado dos veces, hecho para otra versión o que ya no responde es una causa habitual de que fallen las actualizaciones. Desactivar un origen se deshace fácilmente; los orígenes de la propia distribución nunca se cambian aquí.
+5805¦Νέος έλεγχος ↻¦Comprobar de nuevo ↻
+5806¦Άνοιξε αυτή την καρτέλα για να ελέγξεις τις πηγές λογισμικού σου.¦Abre esta pestaña para comprobar tus orígenes de software.
+5807¦ΠΡΟΕΙΔΟΠΟΙΗΣΕΙΣ¦ALERTAS
+5808¦Προειδοποίησέ με όταν κάτι χρειάζεται προσοχή¦Avísame cuando algo necesite atención
+5809¦Το OpenCrate ελέγχει κάθε πέντε λεπτά όσο τρέχει — και στο παρασκήνιο — και δείχνει ειδοποίηση όταν ο επεξεργαστής ζεσταθεί πολύ ή ένας δίσκος σχεδόν γεμίσει. Κάθε προειδοποίηση επαναλαμβάνεται το πολύ κάθε έξι ώρες, και καμία δεν εμφανίζεται στη Λειτουργία παιχνιδιού. Προεπιλογή: ενεργό.¦OpenCrate comprueba cada cinco minutos mientras está abierto (también en segundo plano) y muestra una notificación cuando el procesador se calienta demasiado o una unidad está casi llena. Cada alerta se repite como mucho cada seis horas y ninguna aparece en el modo juego. Predeterminado: activado.
+5810¦Επεξεργαστής θερμότερος από¦Procesador a más de
+5811¦Δίσκος γεμάτος πάνω από¦Unidad llena por encima del
+5812¦ΓΡΑΜΜΗ ΕΝΤΟΛΩΝ¦LÍNEA DE COMANDOS
+5813¦Χρήση του OpenCrate από τερματικό¦Usar OpenCrate desde una terminal
+5814¦Αυτοματοποίησε έναν νέο υπολογιστή, ένα οικογενειακό laptop ή ένα ολόκληρο εργαστήριο: η εντολή¦Automatiza un PC nuevo, un portátil familiar o un aula entera: el comando
+5815¦εγκαθιστά, ενημερώνει και εφαρμόζει αρχεία Crate χωρίς να ανοίγει το παράθυρο. Τρέξε¦instala, actualiza y aplica archivos Crate sin abrir la ventana. Ejecuta
+5816¦¦
+5817¦για όλες τις εντολές.¦para ver todos los comandos.
+5818¦¦
+5819¦Έλεγχος…¦Comprobando…
+5820¦Αντιγραφή παραδειγμάτων¦Copiar ejemplos
+5821¦Αποθήκευση ως συλλογή¦Guardar como colección
+5822¦Συλλογή¦Colección
+5823¦Τι νέο υπάρχει¦Novedades
+5824¦Φέρε τις εφαρμογές που χρησιμοποιούσες στα Windows και δοκίμασε άλλες διανομές σε εικονική μηχανή πριν καταλήξεις σε μία. Τίποτα δεν εγκαθίσταται μέχρι να το επιλέξεις.¦Trae las aplicaciones que usabas en Windows y prueba otras distribuciones en una máquina virtual antes de decidirte por una. No se instala nada hasta que lo elijas.
+5825¦Δοκίμασε άλλες διανομές σε εικονική μηχανή¦Prueba otras distribuciones en una máquina virtual
+5826¦Το «Δοκιμή σε VM» κατεβάζει μια διανομή με το Quickemu και την ξεκινά σε ένα παράθυρο — ο ασφαλέστερος τρόπος να δεις αν σου αρέσει. Οι εικονικές μηχανές μένουν στον φάκελο VMs· το DistroSea τις δοκιμάζει στον περιηγητή χωρίς λήψη.¦«Probar en una VM» descarga una distribución con Quickemu y la arranca en una ventana: la forma más segura de ver si te gusta. Las VM se guardan en tu carpeta VMs; DistroSea las prueba en el navegador sin descargar nada.
+5827¦Ένας διακόπτης για να παίζεις: το προφίλ ενέργειας υψηλών επιδόσεων, το Feral GameMode, καθόλου αναδυόμενες ειδοποιήσεις, και το OpenCrate σταματά προσωρινά τις δικές του εργασίες στο παρασκήνιο (αυτόματες ενημερώσεις, εκκαθάριση και ελέγχους καταλόγου). Απενεργοποίησέ το και όλα γυρίζουν όπως ήταν — ακόμη κι όταν κλείσεις το OpenCrate.¦Un solo interruptor para jugar: el perfil de energía de rendimiento, Feral GameMode, sin notificaciones emergentes, y OpenCrate pausa sus propias tareas en segundo plano (actualizaciones automáticas, limpieza y comprobaciones del catálogo). Desactívalo y todo vuelve a como estaba, también al cerrar OpenCrate.
+5828¦Ο τερματισμός κλείνει το πρόγραμμα αμέσως και ό,τι δεν έχει αποθηκευτεί χάνεται. Χρησιμοποίησε το «Αναγκαστικά» μόνο για πρόγραμμα που δεν αποκρίνεται πια. Τμήματα της επιφάνειας εργασίας σου και οι υπηρεσίες συστήματος προστατεύονται και δεν μπορούν να τερματιστούν εδώ.¦Cerrar un programa lo cierra al instante y se pierde todo lo que no esté guardado. Usa «Forzar» solo con un programa que ya no responde. Partes de tu escritorio y los servicios del sistema están protegidos y no se pueden cerrar aquí.
+5829¦Να μείνει το {0} σε αυτή την έκδοση;¦¿Mantener {0} en esta versión?
+5830¦Το OpenCrate θα σταματήσει να προτείνει ενημερώσεις για το {0}{1}, και οι ομάδες αυτόματης ενημέρωσης και το «Ενημέρωση όλων» θα το παραλείπουν. {2}\n\nΌσο είναι καρφιτσωμένο παραλείπονται και οι διορθώσεις ασφαλείας, οπότε ξεκαρφίτσωσέ το ξανά όταν μπορείς.¦OpenCrate dejará de ofrecer actualizaciones para {0}{1}, y los grupos de actualización automática y «Actualizar todo» lo omitirán. {2}\n\nMientras esté fijada también se omiten las correcciones de seguridad, así que vuelve a soltarla cuando puedas.
+5831¦και θα κρατήσει την έκδοση {0}¦y mantendrá la versión {0}
+5832¦Το καρφίτσωμα το κρατά και το WinGet, οπότε το παραλείπει και το «winget upgrade --all».¦WinGet también guarda la fijación, así que «winget upgrade --all» también la omite.
+5833¦Το καρφίτσωμα το κρατά και ο διαχειριστής πακέτων σου όπου γίνεται (Flatpak mask, apt-mark hold, dnf versionlock, snap refresh --hold).¦Tu gestor de paquetes también guarda la fijación cuando puede (Flatpak mask, apt-mark hold, dnf versionlock, snap refresh --hold).
+5834¦Καρφίτσωμα αυτής της έκδοσης¦Fijar esta versión
+5835¦Αποθηκεύτηκε.¦Guardado.
+5836¦Δεν ήταν δυνατή η αλλαγή του καρφιτσώματος.¦No se pudo cambiar la fijación.
+5837¦Τι νέο υπάρχει στο {0}{1}¦Novedades de {0}{1}
+5838¦Ανάγνωση των σημειώσεων έκδοσης…¦Leyendo las notas de la versión…
+5839¦Δεν ήταν δυνατή η ανάγνωση των σημειώσεων έκδοσης.¦No se pudieron leer las notas de la versión.
+5840¦Ο εκδότης δεν συμπεριέλαβε σημειώσεις για αυτή την έκδοση.¦El editor no incluyó notas para esta versión.
+5841¦Όλες οι σημειώσεις έκδοσης ↗¦Notas completas de la versión ↗
+5842¦Εγκατάσταση παλαιότερης ή συγκεκριμένης έκδοσης¦Instalar una versión anterior o concreta
+5843¦Εκδόσεις…¦Versiones…
+5844¦{0}: επιλογή έκδοσης¦{0}: elegir una versión
+5845¦Ρωτάω το WinGet ποιες εκδόσεις έχει…¦Preguntando a WinGet qué versiones tiene…
+5846¦Το WinGet δεν απάντησε.¦WinGet no respondió.
+5847¦Εγκατεστημένη:¦Instalada:
+5848¦Καρφίτσωμα αυτής της έκδοσης μετά¦Fijar esta versión después
+5849¦Εγκατάσταση αυτής της έκδοσης¦Instalar esta versión
+5850¦Τα Windows δεν έδωσαν τη χρήση των εφαρμογών σε αυτόν τον υπολογιστή.¦Windows no compartió el uso de las aplicaciones en este PC.
+5851¦Τη χρήση εφαρμογών την καταγράφει το GNOME· άλλα περιβάλλοντα εργασίας δεν την κρατούν.¦El uso de las aplicaciones lo registra GNOME; otros escritorios no lo guardan.
+5852¦{0} εφαρμογές δεν έχουν ανοίξει έξι μήνες ή περισσότερο.¦{0} aplicaciones no se han abierto en seis meses o más.
+5853¦Κάθε εφαρμογή που μπορεί να παρακολουθήσει το OpenCrate άνοιξε τους τελευταίους έξι μήνες.¦Todas las aplicaciones que OpenCrate puede seguir se abrieron en los últimos seis meses.
+5854¦Οι ενημερώσεις αυτής της εφαρμογής έχουν σταματήσει¦Las actualizaciones de esta aplicación están en pausa
+5855¦Τελευταίο άνοιγμα {0}¦Abierta por última vez el {0}
+5856¦Δεν έχει ανοίξει {1} μήνες¦Sin abrir desde hace {1} meses
+5857¦Ξεκαρφίτσωμα: να προτείνονται ξανά ενημερώσεις¦Soltar: volver a ofrecer actualizaciones
+5858¦Καρφίτσωμα: μένει σε αυτή την έκδοση¦Fijar: quedarse en esta versión
+5859¦Ξεκαρφίτσωμα¦Soltar
+5860¦Καρφίτσωμα σε αυτή την έκδοση¦Fijar en esta versión
+5861¦Επιλογή για απεγκατάσταση¦Seleccionar para desinstalar
+5862¦Εμφάνιση όλων των εφαρμογών¦Mostrar todas las aplicaciones
+5863¦Τέλος επιλογής¦Terminar selección
+5864¦Απεγκατάσταση επιλεγμένων ({0})¦Desinstalar seleccionadas ({0})
+5865¦Απεγκατάσταση {0} εφαρμογών;¦¿Desinstalar {0} aplicaciones?
+5866¦{0}\n\n{1}Όταν τελειώσουν, το OpenCrate ψάχνει για υπολείμματα όλων τους σε μία σάρωση, και εσύ επιλέγεις τι θα αφαιρεθεί.¦{0}\n\n{1}Cuando terminen, OpenCrate busca restos de todas en un solo análisis y tú eliges qué quitar.
+5867¦Ο κωδικός σου ζητείται μία φορά για τα πακέτα συστήματος.¦Tu contraseña se pide una sola vez para los paquetes del sistema.
+5868¦Απεγκατάσταση {0} εφαρμογών¦Desinstalar {0} aplicaciones
+5869¦Απεγκατάσταση {0} εφαρμογών¦Desinstalando {0} aplicaciones
+5870¦{0} αφαιρέθηκαν · {1} απέτυχαν{2}¦{0} eliminadas · {1} fallidas{2}
+5871¦Αφαιρέθηκαν {0} εφαρμογές{1}.¦{0} aplicaciones eliminadas{1}.
+5872¦Υπολείμματα από {0} εφαρμογές που αφαιρέθηκαν¦Restos de {0} aplicaciones eliminadas
+5873¦Αναζήτηση στον προσωπικό σου φάκελο…¦Buscando en tu carpeta personal…
+5874¦Βρέθηκαν {0} στοιχεία για {1} εφαρμογές. Έλεγξέ τα, ξετσέκαρε ό,τι θέλεις να κρατήσεις και μετά αφαίρεσέ τα.¦Se encontraron {0} elementos de {1} aplicaciones. Revísalos, desmarca lo que quieras conservar y luego elimínalos.
+5875¦Δεν έμεινε τίποτα πίσω. 🎉¦No quedó nada. 🎉
+5876¦ΜΕΤΑΒΑΣΗ ΣΤΟ LINUX¦MIGRACIÓN A LINUX
+5877¦ΜΕΤΑΒΑΣΗ ΑΠΟ ΤΑ WINDOWS¦MIGRACIÓN DESDE WINDOWS
+5878¦Καρφιτσωμένη: οι ενημερώσεις σταμάτησαν¦Fijada: actualizaciones en pausa
+5879¦Λήψη…¦Descargando…
+5880¦Δοκιμή σε VM¦Probar en una VM
+5881¦Προσθήκη στο σχέδιο¦Añadir al plan
+5882¦Η λειτουργία παιχνιδιού είναι ενεργή. Καλή διασκέδαση!¦El modo juego está activado. ¡A disfrutar!
+5883¦Η λειτουργία παιχνιδιού απενεργοποιήθηκε. Οι συνηθισμένες ρυθμίσεις σου επέστρεψαν.¦El modo juego está desactivado. Tus ajustes habituales han vuelto.
+5884¦Η λειτουργία παιχνιδιού δεν μπόρεσε να αλλάξει: {0}¦No se pudo cambiar el modo juego: {0}
+5885¦Τελευταία προειδοποίηση: {0} ({1}).¦Última alerta: {0} ({1}).
+5886¦Καμία προειδοποίηση μέχρι τώρα.¦Ninguna alerta por ahora.
+5887¦Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων προειδοποιήσεων.¦No se pudieron guardar los ajustes de las alertas.
+5888¦Προειδοποιήσεις ενεργές: επεξεργαστής πάνω από {0} °C, δίσκοι γεμάτοι πάνω από {1}%.¦Alertas activadas: procesador por encima de {0} °C, unidades llenas por encima del {1} %.
+5889¦Οι προειδοποιήσεις απενεργοποιήθηκαν.¦Alertas desactivadas.
+5890¦Η θερμοκρασία επεξεργαστή δεν είναι διαθέσιμη¦Temperatura del procesador no disponible
+5891¦Όλα καλά. {0}{1}.¦Todo bien. {0}{1}.
+5892¦Χωρητικότητα μπαταρίας από {2} έως {3}: {4}% έως {5}%¦Capacidad de la batería del {2} al {3}: del {4} % al {5} %
+5893¦Καλή¦Buena
+5894¦Φθαρμένη¦Desgastada
+5895¦Αδύναμη — σκέψου αντικατάσταση¦Débil: plantéate cambiarla
+5896¦Δεν ήταν δυνατή η ανάγνωση της αναφοράς μπαταρίας.¦No se pudo leer el informe de la batería.
+5897¦Δεν βρέθηκε μπαταρία.¦No se encontró ninguna batería.
+5898¦{0}% της αρχικής της χωρητικότητας¦{0} % de su capacidad original
+5899¦Άγνωστη χωρητικότητα¦Capacidad desconocida
+5900¦{0} κύκλοι φόρτισης¦{0} ciclos de carga
+5901¦{0} από {1} Wh¦{0} de {1} Wh
+5902¦Η τάση εμφανίζεται μετά από λίγες μέρες: το Linux δεν κρατά ιστορικό μπαταρίας, οπότε το OpenCrate καταγράφει μία μέτρηση την ημέρα όσο τρέχει.¦La tendencia aparece al cabo de unos días: Linux no guarda historial de la batería, así que OpenCrate registra una lectura al día mientras está abierto.
+5903¦Τα Windows δεν έχουν καταγράψει ακόμη αρκετό ιστορικό.¦Windows aún no ha registrado suficiente historial.
+5904¦Χωρητικότητα στον χρόνο¦Capacidad a lo largo del tiempo
+5905¦Όριο φόρτισης¦Límite de carga
+5906¦Για να κρατήσει η μπαταρία περισσότερα χρόνια, οι Ρυθμίσεις Linux → Προαιρετικές ρυθμίσεις μπορούν να σταματούν τη φόρτιση στο 80% σε laptop που το υποστηρίζουν.¦Para que la batería dure más años, Optimización de Linux → Ajustes opcionales puede detener la carga al 80 % en los portátiles compatibles.
+5907¦Η διακοπή στο 80% κάνει τη μπαταρία να κρατά περισσότερα χρόνια όταν το laptop είναι κυρίως στην πρίζα. Το OpenCrate το ρυθμίζει με το Dell Command | Configure (ζητά έγκριση διαχειριστή). Αναίρεσέ το όποτε θέλεις με 100%.¦Detener la carga al 80 % hace que la batería dure más años si el portátil pasa casi siempre enchufado. OpenCrate lo configura con Dell Command | Configure (pide aprobación de administrador). Deshazlo cuando quieras con 100 %.
+5908¦Διακοπή στο 80%¦Detener al 80 %
+5909¦Διακοπή στο 60%¦Detener al 60 %
+5910¦Φόρτιση έως 100%¦Cargar hasta el 100 %
+5911¦Όριο φόρτισης · {0}¦Límite de carga · {0}
+5912¦Η διακοπή γύρω στο 80% κάνει τη μπαταρία να κρατά περισσότερα χρόνια όταν το laptop είναι κυρίως στην πρίζα. Τα Windows δεν έχουν κοινό διακόπτη γι' αυτό, οπότε βρίσκεται στην εφαρμογή του κατασκευαστή του laptop σου: {1}¦Detener la carga hacia el 80 % hace que la batería dure más años si el portátil pasa casi siempre enchufado. Windows no tiene un interruptor común para ello, así que está en la aplicación del fabricante de tu portátil: {1}
+5913¦Δεν ήταν δυνατή η αλλαγή του ορίου φόρτισης.¦No se pudo cambiar el límite de carga.
+5914¦ΟΙ ΣΥΛΛΟΓΕΣ ΣΟΥ¦TUS COLECCIONES
+5915¦Άνοιγμα συλλογής…¦Abrir una colección…
+5916¦Ήδη εγκατεστημένη¦Ya instalada
+5917¦Επεξεργασία συλλογής¦Editar colección
+5918¦Αποθήκευση ως συλλογή¦Guardar como colección
+5919¦Για παράδειγμα: Φοιτητικό laptop¦Por ejemplo: Portátil de estudiante
+5920¦Σε τι χρησιμεύει¦Para qué sirve
+5921¦Κράτα αυτό το σύνολο εφαρμογών για να το εγκαταστήσεις ξανά αργότερα ή μοιράσου το — για παράδειγμα «Streamer setup» ή «Φοιτητικό laptop». Μια συλλογή απλώς απαριθμεί εφαρμογές· δεν περιέχει ποτέ προγράμματα εγκατάστασης ή προσωπικά δεδομένα.¦Guarda este conjunto de aplicaciones para instalarlo de nuevo más adelante o compártelo, por ejemplo «Equipo de streaming» o «Portátil de estudiante». Una colección solo enumera aplicaciones; nunca contiene instaladores ni datos personales.
+5922¦Περιγραφή (προαιρετικά)¦Descripción (opcional)
+5923¦Αποθήκευση συλλογής¦Guardar colección
+5924¦{0} εφαρμογές της δεν υπάρχουν στον κατάλογο {1} και παραλείφθηκαν.¦{0} aplicaciones no están en el catálogo de {1} y se han omitido.
+5925¦Κάποιος μοιράστηκε αυτή τη συλλογή μαζί σου. Τίποτα δεν εγκαθίσταται μέχρι να το επιλέξεις.¦Alguien ha compartido esta colección contigo. No se instala nada hasta que lo elijas.
+5926¦Αποθήκευση στις συλλογές μου¦Guardar en mis colecciones
+5927¦Μετονομασία¦Cambiar nombre
+5928¦Αποθήκευση αρχείου…¦Guardar archivo…
+5929¦Αντιγραφή συνδέσμου¦Copiar enlace
+5930¦Άνοιγμα συλλογής¦Abrir una colección
+5931¦Επικόλλησε έναν σύνδεσμο συλλογής που σου έστειλαν (ξεκινά με¦Pega un enlace de colección que te hayan enviado (empieza por
+5932¦), τη διεύθυνση ενός αρχείου Crate στο web, ή άνοιξε ένα αρχείο Crate από αυτόν τον υπολογιστή.¦), la dirección web de un archivo Crate, o abre un archivo Crate de este PC.
+5933¦Σύνδεσμος¦Enlace
+5934¦Άνοιγμα αρχείου…¦Abrir archivo…
+5935¦Άνοιγμα συνδέσμου¦Abrir enlace
+5936¦{0}: {1} εφαρμογές προστέθηκαν στο σχέδιό σου{2}.¦{0}: {1} aplicaciones añadidas a tu plan{2}.
+5937¦· {0} ήδη εγκατεστημένες ή μόνο από τον ιστότοπο¦· {0} ya instaladas o solo desde su web
+5938¦Δώσε ένα όνομα στη συλλογή.¦Ponle un nombre a la colección.
+5939¦Δεν ήταν δυνατή η αποθήκευση της συλλογής.¦No se pudo guardar la colección.
+5940¦Αποθηκεύτηκε η «{0}». Θα τη βρεις στα Γρήγορα προφίλ.¦Se guardó «{0}». La encontrarás en Perfiles rápidos.
+5941¦Η «{0}» αποθηκεύτηκε στις συλλογές σου.¦«{0}» se guardó en tus colecciones.
+5942¦Δεν ήταν δυνατή η αποθήκευση.¦No se pudo guardar.
+5943¦Ο σύνδεσμος αντιγράφηκε. Όποιος έχει το OpenCrate μπορεί να τον ανοίξει για να δει τις εφαρμογές.¦Enlace copiado. Cualquiera con OpenCrate puede abrirlo para ver las aplicaciones.
+5944¦Δεν ήταν δυνατή η δημιουργία συνδέσμου.¦No se pudo crear un enlace.
+5945¦Δεν ήταν δυνατή η αποθήκευση του αρχείου.¦No se pudo guardar el archivo.
+5946¦Αυτό αφαιρεί μόνο τη συλλογή από το OpenCrate. Οι εφαρμογές που εγκατέστησες μένουν εγκατεστημένες και οι σύνδεσμοι που μοιράστηκες συνεχίζουν να λειτουργούν.¦Esto solo quita la colección de OpenCrate. Las aplicaciones que instalaste siguen instaladas y los enlaces que compartiste siguen funcionando.
+5947¦Δεν ήταν δυνατό το άνοιγμα αυτής της συλλογής.¦No se pudo abrir esta colección.
+5948¦Δεν ήταν δυνατό το άνοιγμα του συνδέσμου συλλογής.¦No se pudo abrir el enlace de la colección.
+5949¦Δεν ήταν δυνατός ο έλεγχος της εντολής.¦No se pudo comprobar el comando.
+5950¦Η εντολή opencrate εγκαθίσταται με το πακέτο και είναι έτοιμη σε κάθε τερματικό.¦El comando opencrate se instala con el paquete y está listo en cualquier terminal.
+5951¦Διαθέσιμο όταν το OpenCrate τρέχει ως AppImage ή από το πακέτο .deb / .rpm.¦Disponible cuando OpenCrate se ejecuta como AppImage o desde el paquete .deb / .rpm.
+5952¦Το αρχείο της εντολής λείπει· εγκατάστησε ξανά το OpenCrate για να επανέλθει.¦Falta el archivo del comando; reinstala OpenCrate para restaurarlo.
+5953¦Έτοιμο: άνοιξε νέο τερματικό και γράψε «opencrate help».{0}¦Listo: abre una terminal nueva y escribe «opencrate help».{0}
+5954¦Ενεργοποίησέ το για να προστεθεί ο φάκελος του OpenCrate στο PATH σου (μόνο για τον λογαριασμό σου).¦Actívalo para añadir la carpeta de OpenCrate a tu PATH (solo tu cuenta).
+5955¦Ενεργοποίησέ το για να προστεθεί ένας σύνδεσμος opencrate στο ~/.local/bin.¦Actívalo para añadir un enlace opencrate en ~/.local/bin.
+5956¦Δεν ήταν δυνατή η αλλαγή.¦No se pudo cambiar.
+5957¦¦
+5958¦Τα παραδείγματα αντιγράφηκαν.¦Ejemplos copiados.
+5959¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{9}¦INSTALADA{9}
+5960¦Δεν βρέθηκαν αχρησιμοποίητες εφαρμογές¦No se encontraron aplicaciones sin usar
+5961¦Καρφιτσωμένη: ξεκαρφίτσωσέ την για ενημέρωση¦Fijada: suéltala para actualizar
+5962¦Επαναφορά¦Revertir
+5963¦{0} Θα ελέγξει ότι το WinGet έχει ακόμη αυτή την έκδοση και μετά θα προσπαθήσει να την εγκαταστήσει ξανά. Δεν υποστηρίζουν όλα τα πακέτα υποβάθμιση· τα δεδομένα ή οι ρυθμίσεις της εφαρμογής μπορεί να μην είναι συμβατά με παλαιότερες εκδόσεις. Αποθήκευσε πρώτα τη δουλειά σου.¦{0} Comprobará que WinGet aún tiene esa versión y después intentará reinstalarla. No todos los paquetes admiten volver a una versión anterior; los datos o ajustes de la aplicación pueden no ser compatibles con versiones antiguas. Guarda antes tu trabajo.
+5964¦Το OpenCrate θα εγκαταστήσει την έκδοση {0} στη θέση της {1}.¦OpenCrate instalará la versión {0} en lugar de {1}.
+5965¦την τρέχουσα έκδοση¦la versión actual
+5966¦Το OpenCrate κατέγραψε την {0} ως έκδοση που ήταν εγκατεστημένη παλαιότερα.¦OpenCrate registró {0} como una versión instalada anteriormente.
+5967¦Εγκατάσταση {0}¦Instalar {0}
+5968¦Τι μπορεί να προσπελάσει αυτή η εφαρμογή: αρχεία, δίκτυο, συσκευές¦A qué puede acceder esta aplicación: archivos, red, dispositivos
+5969¦Ανάγνωση δικαιωμάτων…¦Leyendo permisos…
+5970¦Δεν ήταν δυνατή η ανάγνωση των δικαιωμάτων.¦No se pudieron leer los permisos.
+5971¦Απενεργοποίησε ό,τι δεν χρειάζεται το {0}. Οι αλλαγές ισχύουν την επόμενη φορά που θα ξεκινήσει η εφαρμογή. Η απενεργοποίηση μπορεί να σταματήσει μια λειτουργία — η Επαναφορά φέρνει πίσω ό,τι ζητά η εφαρμογή.¦Desactiva lo que {0} no necesite. Los cambios se aplican la próxima vez que se abra la aplicación. Desactivar algo puede hacer que una función deje de funcionar; Restablecer devuelve lo que pide la aplicación.
+5972¦το ζητά η εφαρμογή · το απενεργοποίησες εσύ¦la aplicación lo pide · desactivado por ti
+5973¦το πρόσθεσες εσύ¦añadido por ti
+5974¦Ζητά επίσης: {0}¦También pide: {0}
+5975¦Επαναφορά στις προεπιλογές της εφαρμογής¦Restablecer lo que pide la aplicación
+5976¦Έλεγχος κάθε πηγής… διαρκεί λίγα δευτερόλεπτα.¦Comprobando cada origen… tarda unos segundos.
+5977¦Οι πηγές λογισμικού δεν εμφανίζονται για αυτή τη διανομή.¦Los orígenes de software no se muestran para esta distribución.
+5978¦⚠ {0} πηγές χρειάζονται προσοχή. Η απενεργοποίησή τους συνήθως κάνει τις ενημερώσεις να δουλεύουν ξανά.¦⚠ {0} orígenes necesitan atención. Desactivarlos suele hacer que las actualizaciones vuelvan a funcionar.
+5979¦✓ Δεν βρέθηκαν προβλήματα.¦✓ No se encontraron problemas.
+5980¦Ρυθμισμένη δύο φορές (και στο {0})¦Configurado dos veces (también en {0})
+5981¦Απαντά¦Responde
+5982¦Απενεργοποίηση¦Desactivar
+5983¦Ενεργοποίηση¦Activar
+5984¦· {0} καταχωρίσεις σε αυτό το αρχείο¦· {0} entradas en este archivo
+5985¦Δεν έχεις πηγές τρίτων.¦No tienes orígenes de terceros.
+5986¦{0} πηγές της ίδιας της διανομής σου δεν εμφανίζονται.¦No se muestran {0} orígenes de tu propia distribución.
+5987¦Απενεργοποίηση αυτού του αρχείου;¦¿Desactivar este archivo?
+5988¦Το {0} περιέχει {1} πηγές. Το OpenCrate απενεργοποιεί όλο το αρχείο (μετονομάζεται, οπότε η ενεργοποίηση το επαναφέρει ακριβώς όπως ήταν).¦{0} contiene {1} orígenes. OpenCrate desactiva el archivo entero (se le cambia el nombre, así que al activarlo vuelve exactamente como estaba).
+5989¦¦
+5990¦Αντικατάσταση εφαρμογών Snap με Flatpak¦Cambiar aplicaciones Snap por Flatpak
+5991¦Αυτές οι εφαρμογές είναι εγκατεστημένες ως Snap και υπάρχουν και στο Flathub. Τα Flatpak ξεκινούν πιο γρήγορα, ακολουθούν το θέμα της επιφάνειας εργασίας σου και ενημερώνονται από ένα σημείο μαζί με τις άλλες εφαρμογές σου. {0}Οι υπόλοιπες εφαρμογές ξεκινούν με νέες ρυθμίσεις.¦Estas aplicaciones están instaladas como Snap y también existen en Flathub. Los Flatpak arrancan más rápido, siguen el tema de tu escritorio y se actualizan desde un solo sitio con tus otras aplicaciones. {0}Las demás aplicaciones empiezan con ajustes nuevos.
+5992¦Αφαίρεση του Snap μετά την εγκατάσταση του Flatpak (ζητά τον κωδικό σου)¦Quitar el Snap después de instalar el Flatpak (pide tu contraseña)
+5993¦Το Firefox και το Thunderbird κρατούν το προφίλ σου: το OpenCrate το αντιγράφει στο Flatpak.¦Firefox y Thunderbird conservan tu perfil: OpenCrate lo copia al Flatpak.
+5994¦Αλλαγή¦Cambiar
+5995¦Το προφίλ σου αντιγράφεται¦Tu perfil se copia
+5996¦Αλλαγή του {0} σε Flatpak¦Cambiando {0} a Flatpak
+5997¦¦
+5998¦Ολοκληρώθηκε.¦Terminado.
+5999¦Χρειάζεται το WinGet για την καταγραφή των εφαρμογών αυτού του υπολογιστή.¦Se necesita WinGet para enumerar las aplicaciones de este PC.
+6000¦Δοκίμασε στον περιηγητή σου¦Pruébalo en tu navegador
+6001¦Το DistroSea τρέχει διανομές ζωντανά σε μια καρτέλα του περιηγητή — χωρίς λήψη ή εγκατάσταση. Οι εικονικές μηχανές με το Quickemu είναι μέρος του OpenCrate στο Linux.¦DistroSea ejecuta distribuciones en directo en una pestaña del navegador, sin descargar ni instalar nada. Las máquinas virtuales con Quickemu forman parte de OpenCrate en Linux.
+6002¦Άνοιγμα DistroSea ↗¦Abrir DistroSea ↗
+6003¦Το Quickemu δεν είναι εγκατεστημένο¦Quickemu no está instalado
+6004¦Είναι προαιρετικό: εγκατάστησέ το μία φορά και κάθε διανομή παρακάτω αποκτά ένα κουμπί «Δοκιμή σε VM» που δουλεύει.¦Es un extra opcional: instálalo una vez y cada distribución de abajo tendrá un botón «Probar en una VM» que funciona.
+6005¦Δες τον οδηγό εγκατάστασης του Quickemu.¦Consulta la guía de instalación de Quickemu.
+6006¦Εγκατάσταση Quickemu¦Instalar Quickemu
+6007¦Πώς εγκαθίσταται ↗¦Cómo instalarlo ↗
+6008¦Δοκίμασε στον περιηγητή αντί γι' αυτό ↗¦Pruébalo en el navegador ↗
+6009¦Το Quickemu είναι έτοιμο¦Quickemu está listo
+6010¦Οι εικονικές μηχανές μένουν στο {0}. Μια λήψη είναι συνήθως 2–6 GB.¦Las VM se guardan en {0}. Una descarga suele ocupar 2–6 GB.
+6011¦Η εικονικοποίηση (KVM) δεν είναι διαθέσιμη, οπότε οι εικονικές μηχανές θα είναι πολύ αργές. Ενεργοποίησε την εικονικοποίηση (VT-x / AMD-V / SVM) στις ρυθμίσεις του firmware.¦La virtualización (KVM) no está disponible, así que las VM irán muy lentas. Activa la virtualización (VT-x / AMD-V / SVM) en la configuración del firmware.
+6012¦Φόρτωση διανομών…¦Cargando distribuciones…
+6013¦Οι εικονικές σου μηχανές¦Tus máquinas virtuales
+6014¦Εκκίνηση¦Iniciar
+6015¦Μετακίνηση στα Απορρίμματα¦Mover a la papelera
+6016¦Εγκατάστησε πρώτα το Quickemu (βήμα 2 στη Μετάβαση).¦Instala primero Quickemu (paso 2 en Migración).
+6017¦Δοκιμή του {0} σε VM;¦¿Probar {0} en una VM?
+6018¦Λήψη και εκκίνηση¦Descargar e iniciar
+6019¦Προετοιμασία {0}¦Preparando {0}
+6020¦ΕΙΚΟΝΙΚΗ ΜΗΧΑΝΗ¦MÁQUINA VIRTUAL
+6021¦Η εικονική μηχανή ξεκινά.¦La VM se está iniciando.
+6022¦Δεν ήταν δυνατή η δημιουργία της εικονικής μηχανής.¦No se pudo crear la VM.
+6023¦Προσθήκη του {0} στο σχέδιο¦Añadir {0} al plan
+6024¦Μετακίνηση του {0} στα Απορρίμματα;¦¿Mover {0} a la papelera?
+6025¦Η ρύθμιση της εικονικής μηχανής και η εικόνα δίσκου της πηγαίνουν στα Απορρίμματα. Άδειασέ τα για να ελευθερωθεί ο χώρος.¦La configuración de la VM y su imagen de disco van a la papelera. Vacíala para liberar el espacio.
+6026¦Μετάβαση στη Μετάβαση στο Linux¦Ir a Migración a Linux
+6027¦Μετάβαση στη Μετάβαση από τα Windows¦Ir a Migración desde Windows
+6028¦Εξερεύνησε λογισμικό ανάλογα με το τι θέλεις να κάνεις. Κάθε εφαρμογή έρχεται από αξιόπιστη πηγή και εγκαθίσταται με τη μία μαζί με τις άλλες που διαλέγεις.¦Explora software según lo que quieras hacer. Cada aplicación viene de una fuente de confianza y se instala de una vez junto con las demás que elijas.
+6029¦Οι εφαρμογές που προσθέτεις συγκεντρώνονται εδώ. Διάλεξε επιλογές εγκατάστασης όταν είσαι έτοιμος — ή πάτησε «Αποθήκευση ως συλλογή» για να κρατήσεις τη λίστα, να την ξαναχρησιμοποιήσεις και να τη μοιραστείς ως αρχείο ή σύνδεσμο.¦Las aplicaciones que añades se reúnen aquí. Elige las opciones de instalación cuando estés listo, o usa «Guardar como colección» para conservar la lista, reutilizarla y compartirla como archivo o enlace.
+6030¦Προφίλ και οι συλλογές σου¦Perfiles y tus colecciones
+6031¦Έτοιμα σύνολα εφαρμογών για συνηθισμένες χρήσεις, και από κάτω οι συλλογές που αποθήκευσες ή άνοιξες — για παράδειγμα «Φοιτητικό laptop» ή «Streamer setup».¦Conjuntos de aplicaciones listos para usos habituales y, debajo, las colecciones que guardaste o abriste, por ejemplo «Portátil de estudiante» o «Equipo de streaming».
+6032¦Όλα όσα έχει αυτός ο υπολογιστής μαζί με τις ενημερώσεις τους. Διάβασε τι νέο υπάρχει πριν ενημερώσεις, καρφίτσωσε μια εφαρμογή στην έκδοσή της, βρες εφαρμογές που δεν έχεις ανοίξει εδώ και μήνες και απεγκατάστησε πολλές μαζί με μία σάρωση υπολειμμάτων.¦Todo lo que hay en este PC con sus actualizaciones. Lee las novedades antes de actualizar, fija una aplicación a su versión, encuentra aplicaciones que no abres desde hace meses y desinstala varias a la vez con un solo análisis de restos.
+6033¦Όλα όσα έχει αυτός ο υπολογιστής μαζί με τις ενημερώσεις τους. Διάβασε τι νέο υπάρχει πριν ενημερώσεις, καρφίτσωσε μια εφαρμογή στην έκδοσή της, άλλαξε τι μπορεί να προσπελάσει ένα Flatpak και απεγκατάστησε πολλές εφαρμογές μαζί με μία σάρωση υπολειμμάτων.¦Todo lo que hay en este equipo con sus actualizaciones. Lee las novedades antes de actualizar, fija una aplicación a su versión, cambia a qué puede acceder un Flatpak y desinstala varias aplicaciones a la vez con un solo análisis de restos.
+6034¦Σκέφτεσαι το Linux;¦¿Pensando en Linux?
+6035¦Η Μετάβαση καταγράφει τις εφαρμογές σου με τις εκδόσεις τους για Linux, τις αποθηκεύει σε αρχείο Crate για τον νέο σου υπολογιστή, σε αφήνει να δοκιμάσεις πρώτα διανομές και φτιάχνει USB εγκατάστασης.¦Migración enumera tus aplicaciones con sus versiones para Linux, las guarda en un archivo Crate para tu nuevo PC, te deja probar antes distribuciones y crea un USB de instalación.
+6036¦Άνοιξε το αρχείο Crate από τον υπολογιστή σου με Windows για να εγκαταστήσεις τις αντίστοιχες εφαρμογές, και δοκίμασε άλλες διανομές σε εικονική μηχανή πριν αλλάξεις.¦Abre el archivo Crate de tu PC con Windows para instalar las aplicaciones equivalentes y prueba otras distribuciones en una máquina virtual antes de cambiar.
+6037¦Κράτα τον υπολογιστή σου σε φόρμα¦Mantén tu PC en forma
+6038¦Επτά καρτέλες: ζωντανή παρακολούθηση συστήματος με υγεία μπαταρίας, εκκαθάριση, προαιρετικές ρυθμίσεις, προτιμήσεις, εφαρμογές εκκίνησης, επισκευές με ένα κλικ και πίνακας ιδιωτικότητας. Τίποτα δεν αλλάζει μέχρι να το επιλέξεις, και οι αναστρέψιμες ρυθμίσεις αναιρούνται.¦Siete pestañas: un monitor del sistema en directo con la salud de la batería, limpieza, ajustes opcionales, preferencias, aplicaciones de inicio, reparaciones con un clic y un panel de privacidad. Nada cambia hasta que lo elijas y los ajustes reversibles se pueden deshacer.
+6039¦Επτά καρτέλες: ζωντανή παρακολούθηση συστήματος με υγεία μπαταρίας, εκκαθάριση, προαιρετικές ρυθμίσεις, προτιμήσεις, εφαρμογές εκκίνησης και υπηρεσίες, επισκευές με ένα κλικ μαζί με τις πηγές λογισμικού σου, και πίνακας ιδιωτικότητας. Τίποτα δεν αλλάζει μέχρι να το επιλέξεις.¦Siete pestañas: un monitor del sistema en directo con la salud de la batería, limpieza, ajustes opcionales, preferencias, aplicaciones de inicio y servicios, reparaciones con un clic junto con tus orígenes de software, y un panel de privacidad. Nada cambia hasta que lo elijas.
+6040¦ΛΕΙΤΟΥΡΓΙΑ ΠΑΙΧΝΙΔΙΟΥ¦MODO JUEGO
+6041¦Ένας διακόπτης για να παίζεις¦Un solo interruptor para jugar
+6042¦Η λειτουργία παιχνιδιού επιλέγει το πιο γρήγορο σχέδιο ενέργειας, σιγάζει τις ειδοποιήσεις και σταματά προσωρινά τις εργασίες του OpenCrate στο παρασκήνιο. Απενεργοποίησέ τη — ή κλείσε το OpenCrate — και όλα επιστρέφουν.¦El modo juego elige el plan de energía más rápido, silencia las notificaciones y pausa las tareas de OpenCrate en segundo plano. Desactívalo, o cierra OpenCrate, y todo vuelve a como estaba.
+6043¦Η λειτουργία παιχνιδιού επιλέγει το προφίλ ενέργειας υψηλών επιδόσεων, ξεκινά το Feral GameMode, σιγάζει τις ειδοποιήσεις και σταματά προσωρινά τις εργασίες του OpenCrate στο παρασκήνιο. Απενεργοποίησέ τη — ή κλείσε το OpenCrate — και όλα επιστρέφουν.¦El modo juego elige el perfil de energía de rendimiento, inicia Feral GameMode, silencia las notificaciones y pausa las tareas de OpenCrate en segundo plano. Desactívalo, o cierra OpenCrate, y todo vuelve a como estaba.
+6044¦ΕΡΓΑΛΕΙΑ ΓΙΑ ΠΡΟΧΩΡΗΜΕΝΟΥΣ¦HERRAMIENTAS AVANZADAS
+6045¦Συντομεύσεις, προειδοποιήσεις και γραμμή εντολών¦Atajos, alertas y línea de comandos
+6046¦Άλλαξε εδώ οποιαδήποτε συντόμευση πληκτρολογίου. Πιο κάτω, όρισε προειδοποιήσεις για ζεστό επεξεργαστή ή γεμάτο δίσκο και ενεργοποίησε την εντολή opencrate για να εγκαθιστάς και να ενημερώνεις από τερματικό.¦Cambia aquí cualquier atajo de teclado. Más abajo, configura alertas para un procesador caliente o una unidad llena y activa el comando opencrate para instalar y actualizar desde una terminal.
+6047¦Απόκρυψη προγραμμάτων σε λειτουργία¦Ocultar programas en ejecución

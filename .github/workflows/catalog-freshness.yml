@@ -1,0 +1,54 @@
+name: Catalogue freshness
+
+# Once a week: does every WinGet ID, Flathub ID and link in the catalogue still work?
+# Problems are written to the run summary and to one tracking issue that is updated each week
+# (and closed when everything is fine again).
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the catalogue
+        id: check
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/check-catalog.js --report catalog-report.md --json catalog-report.json
+      - name: Keep the report
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalogue-report
+          path: |
+            catalog-report.md
+            catalog-report.json
+      - name: Update the tracking issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTCOME: ${{ steps.check.outcome }}
+        run: |
+          title="Catalogue freshness report"
+          number=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ "$OUTCOME" = "failure" ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file catalog-report.md; gh issue comment "$number" --body "Updated by the weekly check on $(date -u +%F)."
+            else gh issue create --title "$title" --body-file catalog-report.md; fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Everything checked is available again ($(date -u +%F))."
+          fi
+      - name: Fail when something is broken
+        if: steps.check.outcome == 'failure'
+        run: exit 1

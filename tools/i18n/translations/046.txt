@@ -7,7 +7,6 @@
 4124¦Απόδοση¦Rendimiento
 4125¦Περιηγήσου σε έναν επιμελημένο κατάλογο εφαρμογών για Linux.¦Explora un catálogo seleccionado de aplicaciones para Linux.
 4126¦Το ιστορικό αποθηκεύεται τοπικά στον προσωπικό σου φάκελο. Καταγράφει τις εγκαταστάσεις του OpenCrate, όχι πλήρες αρχείο όλου του λογισμικού του υπολογιστή.¦El historial se guarda localmente en tu carpeta personal. Registra los intentos de instalación de OpenCrate, no todo el software del PC.
-4127¦Καθάρισε χώρο στον δίσκο, εφάρμοσε προαιρετικές ρυθμίσεις προσαρμοσμένες στη διανομή σου και άλλαξε καθημερινές προτιμήσεις της επιφάνειας εργασίας. Τίποτα στη λίστα ρυθμίσεων δεν αλλάζει μέχρι να επιλέξεις και να πατήσεις Εφαρμογή επιλεγμένων.¦Libera espacio en disco, aplica ajustes opcionales adaptados a tu distribución y cambia preferencias del escritorio. Nada de la lista de ajustes cambia hasta que elijas elementos y pulses Aplicar seleccionados.
 4128¦Ενότητες ρυθμίσεων Linux¦Secciones de optimización de Linux
 4129¦Καθαρίζει την κρυφή μνήμη μικρογραφιών και παλιές κρυφές μνήμες εφαρμογών σε πρόγραμμα — ποτέ τοποθεσίες που χρειάζονται τον κωδικό σου.¦Limpia la caché de miniaturas y las cachés antiguas de aplicaciones de forma programada; nunca ubicaciones que necesiten tu contraseña.
 4130¦Τα πρόσφατα αλλαγμένα αρχεία παραλείπονται. Τίποτα εκτός αυτών των τοποθεσιών δεν αγγίζεται, οι συμβολικοί σύνδεσμοι δεν ακολουθούνται ποτέ, και οι κρυφές μνήμες πακέτων και τα αρχεία καταγραφής καθαρίζονται από τον διαχειριστή πακέτων σου και το systemd.¦Se omiten los archivos modificados recientemente. No se toca nada fuera de estas ubicaciones, nunca se siguen enlaces simbólicos, y las cachés de paquetes y los registros los limpian tu gestor de paquetes y systemd.
@@ -18,7 +17,6 @@
 4135¦Δείχνει πόσες φορές έχει εγκατασταθεί κάθε εφαρμογή από το Flathub — ένδειξη δημοτικότητας για εφαρμογές Flatpak (τα πακέτα των διανομών δεν δημοσιεύουν αριθμούς εγκαταστάσεων). Οι αριθμοί ανανεώνονται κάθε εβδομάδα από το flathub.org. Προεπιλογή: ενεργό.¦Muestra cuántas veces se ha instalado cada aplicación desde Flathub, una señal de popularidad para las aplicaciones Flatpak (los paquetes de las distribuciones no publican cifras). Se actualiza cada semana desde flathub.org. Predeterminado: activado.
 4136¦Έλεγχος ενημερώσεων όταν συνδέομαι¦Buscar actualizaciones al iniciar sesión
 4137¦Το OpenCrate ξεκινά όταν συνδέεσαι, ελέγχει το Flatpak και το σύστημά σου για ενημερώσεις και ρωτά αν θέλεις να ξεκινήσουν.¦OpenCrate se inicia al iniciar sesión, busca actualizaciones de Flatpak y del sistema y pregunta si quieres empezar.
-4138¦Επίλεξε τι κάνει το κουμπί × του παραθύρου. Το <b>Συνέχεια λειτουργίας στο παρασκήνιο</b> κρύβει το OpenCrate στην περιοχή κατάστασης συστήματος, ώστε οι ομάδες αυτόματων ενημερώσεων να συνεχίζουν· κάνε δεξί κλικ στο εικονίδιό του εκεί για άνοιγμα ή έξοδο. Ενεργοποίησε επίσης το «Έλεγχος ενημερώσεων όταν συνδέομαι» αν θέλεις το OpenCrate να ξεκινά και μετά τη σύνδεσή σου. Προεπιλογή: έξοδος.¦Elige qué hace el botón × de la ventana. <b>Seguir en segundo plano</b> oculta OpenCrate en el área de estado del sistema, para que los grupos de actualización automática sigan funcionando; haz clic derecho en su icono para abrirlo o salir. Activa también «Buscar actualizaciones al iniciar sesión» si quieres que OpenCrate se inicie al entrar. Predeterminado: salir.
 4139¦Εκκίνηση κρυφά όταν συνδέομαι¦Iniciar oculto al iniciar sesión
 4140¦Δείχνει λεπτομερή ζωντανή έξοδο ενώ εφαρμογές εγκαθίστανται, ενημερώνονται, επισκευάζονται ή απεγκαθίστανται και ενώ τρέχουν αλλαγές από τις ρυθμίσεις Linux. Όταν είναι ανενεργό, εμφανίζεται μια μικρή γραμμή προόδου. Η κονσόλα ελαχιστοποιείται και μετακινείται οπουδήποτε από τη γραμμή τίτλου της.¦Muestra la salida detallada en directo mientras se instalan, actualizan, reparan o desinstalan aplicaciones y mientras se aplican cambios de optimización de Linux. Si está desactivado, aparece una barra de progreso compacta. La consola se puede minimizar y arrastrar por su barra de título.
 4141¦Εμφάνιση ειδοποίησης επιφάνειας εργασίας¦Mostrar una notificación del escritorio
@@ -44,9 +42,6 @@
 4161¦ΡΥΘΜΙΣΕΙΣ LINUX¦OPTIMIZACIÓN DE LINUX
 4162¦Εγκαταστάσεις Flathub¦Instalaciones de Flathub
 4163¦Εγκαταστάσεις Flathub (ενεργοποίησέ τες στις Ρυθμίσεις)¦Instalaciones de Flathub (actívalas en Ajustes)
-4164¦Εκκινητής που πρόσθεσες εσύ ή κάποια εφαρμογή (συχνά AppImage). Η Αφαίρεση τον μετακινεί στον Κάδο.¦Un lanzador que añadiste tú o una aplicación (a menudo un AppImage). Quitar lo mueve a la Papelera.
-4165¦Δικός σου εκκινητής¦Tu propio lanzador
-4166¦Δεν διαχειρίζεται από διαχειριστή πακέτων¦No lo gestiona un gestor de paquetes
 4167¦Άνοιγμα ιστότοπου ↗¦Abrir sitio web ↗
 4168¦ΙΣΤΟΤΟΠΟΣ ΟΔΗΓΟΣ¦SITIO DE AYUDA
 4169¦ΕΠΙΣΗΜΟΣ ΙΣΤΟΤΟΠΟΣ¦SITIO OFICIAL
@@ -105,7 +100,6 @@
 4227¦Δεν βρέθηκαν εφαρμογές ακόμα. Κάνε πρώτα σάρωση εγκατεστημένων εφαρμογών.¦Aún no se han encontrado aplicaciones. Analiza primero las aplicaciones instaladas.
 4228¦{0} εγκαταστάσεις του {1} από το Flathub. Δεν μετρώνται τα πακέτα των διανομών.¦{0} instalaciones de {1} desde Flathub. No cuenta los paquetes de las distribuciones.
 4229¦Ο έλεγχος εκκίνησης ολοκληρώθηκε: όλα είναι ενημερωμένα.¦Comprobación de inicio terminada: todo está al día.
-4230¦Ο Καθαρισμός & ελευθέρωση χώρου, οι Προαιρετικές ρυθμίσεις για τη διανομή σου και η Προσαρμογή προτιμήσεων έχουν η καθεμία τη δική της καρτέλα. Οι αλλαγές που χρειάζονται δικαιώματα διαχειριστή ζητούν τον κωδικό σου μία φορά ανά ομάδα, και οι αναστρέψιμες ρυθμίσεις αναιρούνται.¦Limpiar y liberar espacio, Ajustes opcionales para tu distribución y Personalizar preferencias tienen cada una su pestaña. Los cambios que necesitan permisos de administrador piden tu contraseña una vez por lote, y los ajustes reversibles se pueden deshacer.
 4233¦Διανομή Linux¦Distribución Linux
 4234¦Το Flatpak είναι εγκατεστημένο, οπότε οι εφαρμογές εγκαθίστανται από το Flathub.¦Flatpak está instalado, así que las aplicaciones se pueden instalar desde Flathub.
 4235¦Αιτήματα διαχειριστή (polkit)¦Solicitudes de administrador (polkit)

@@ -1,3 +1,118 @@
+## 1.6.3 — Migrating gets its own place, gaming mode, collections and a command line
+
+### Migrating to Linux / Migrating from Windows — a main section
+
+- A new main-menu button between **Explore** and **Tune-up**: **Migrating to Linux** on Windows, **Migrating from Windows** on Linux (shortcut Ctrl+M). The assistant moved out of its dialog into a page of its own with three steps:
+  1. **Take your apps with you** — on Windows the PC is scanned when you open the page; save the Crate file. On Linux, open it and install the matches in one go.
+  2. **Try Linux before you install it** — every distribution with **Try in a VM** (Linux) and its website.
+  3. **Make a Linux USB stick** (Windows) — Ventoy or Rufus added to your plan.
+- The wording is now “migrate” everywhere instead of “moving”.
+
+### Try a distribution in a virtual machine (Linux)
+
+- Each distribution card has **Try in a VM**. OpenCrate uses **Quickemu**: `quickget` downloads the image and writes the VM's settings, then Quickemu starts it in a window. Progress shows in the activity console; VMs are kept in `~/VMs`, where you can start or delete them again from the Migrating page.
+- Quickemu is an optional extra next to DistroSea in the Distributions category. If it is missing, OpenCrate offers to install it (Debian 13+, Ubuntu 25.04+, Fedora 41+ from the distribution; older Ubuntu and Arch get the exact steps for the PPA or AUR).
+
+### Command line and headless mode
+
+- `opencrate install vlc firefox`, `opencrate uninstall vlc`, `opencrate update --all` (pinned apps are skipped unless `--include-pinned`), `opencrate apply mysetup.crate` (also an `opencrate://` link or an https address), `opencrate list`, `opencrate search`, `opencrate pin` / `unpin`, `opencrate info`, `opencrate help`. `--json` prints machine-readable results, `--dry-run` shows what would happen. Exit codes: 0 done, 1 something failed, 2 wrong usage.
+- The command uses the same checks as the window and runs without opening it (on Linux also with no display). Installs run silently.
+- **Settings → Command line** adds the command to your PATH: on Windows OpenCrate's folder for your account (an `opencrate.cmd` wrapper prints the output and passes the exit code), for the AppImage a link in `~/.local/bin`. The .deb and .rpm packages install it already.
+
+### More ways to get OpenCrate
+
+- **Windows on ARM** (Snapdragon laptops): a native arm64 installer. **Linux aarch64** (Raspberry Pi 4/5, ARM laptops): AppImage, .deb and .rpm. The built-in updater picks the right file for your processor.
+- **apt and dnf repositories**, so system updates also update OpenCrate, and an **AUR package** (`opencrate-bin`). See [docs/LINUX-REPOSITORIES.md](docs/LINUX-REPOSITORIES.md). A Flatpak of OpenCrate itself is not planned for now: it needs full access to the host to install apps and change settings.
+
+### Installed apps
+
+- **Pin an app to its version:** the 📌 button keeps an app where it is. OpenCrate, auto-update groups and `opencrate update --all` skip it; on Windows WinGet keeps the pin too (`winget pin`), on Linux the package manager does where it can (Flatpak mask, `apt-mark hold`, dnf versionlock, `snap refresh --hold`, zypper locks).
+- **Versions…** (Windows) lists every version WinGet still has and installs the one you choose (`winget install --version`), optionally pinning it — for when an update broke something. **Revert to …** still restores the version from before the last update.
+- **What's new** next to every update shows the release notes before you update (WinGet manifest on Windows, Flathub on Linux). OpenCrate's own update window now shows its release notes too.
+- **Unused apps:** shows apps you have not opened for six months or more, with a “Not opened for 8 months” badge. Windows: from the UserAssist record Explorer keeps of programs you start; Linux: from GNOME's app usage. Apps OpenCrate cannot tell about are never flagged.
+- **Select several… → Uninstall selected:** remove a batch of apps one after another, then **one** leftover scan for all of them.
+
+### Collections you can share
+
+- **Save as collection** in the installation plan keeps the list under Quick profiles → **Your collections** — for example “Streamer setup” or “Student laptop”.
+- Share a collection as a **link** (`opencrate://collection?d=…`, copied to the clipboard; clicking it opens OpenCrate) or as a **Crate file**. **Open a collection…** accepts a link, an https address of a Crate file or a file. A collection only lists catalogue apps — never installers, settings or personal data — and nothing is installed until you choose. On Linux, Windows apps in a shared collection become their Linux versions or alternatives.
+
+### Gaming mode
+
+- One switch at the top of Tune-up (and in the tray menu): the fastest power plan (Ultimate or High performance on Windows, the performance profile on Linux), Windows Game Mode or Feral GameMode, no notification pop-ups, and OpenCrate's own background jobs (auto-update groups, scheduled cleanup, catalogue checks, alerts) pause. A 🎮 pill in the top bar shows it is on; switching it off — or quitting OpenCrate — puts everything back exactly as it was.
+
+### Alerts
+
+- **Settings → Alerts:** a notification when the processor gets hotter than 90 °C or a drive is more than 95 % full (both adjustable). Checked every five minutes while OpenCrate runs, also in the background; each alert repeats at most every six hours. Clicking it opens the System monitor or Clean up.
+
+### Battery health
+
+- **System monitor → Battery health:** how much of its original capacity the battery still holds, charge cycles and a **capacity-over-time** chart. Windows reads `powercfg /batteryreport` (history Windows has kept since it was installed); Linux keeps no history, so OpenCrate records one reading a day.
+- **Battery charge limit on Windows** (brought over from Linux tune-up): on Dell laptops with Dell Command | Configure, OpenCrate sets 80 %, 60 % or 100 % itself. For Lenovo, ASUS, HP, Surface, Samsung, MSI, Acer, Framework, Huawei and LG it says exactly where the setting lives.
+
+### Linux
+
+- **Flatpak permissions** (like Flatseal): **Permissions** on every Flatpak app shows what it may reach — network, display, sound, GPU and devices, your home folder and its sub-folders — and switches each one with `flatpak override --user`. **Reset** returns to what the app asks for.
+- **Software sources** (Tune-up → Repair & maintenance): your third-party repositories and PPAs (apt `.list` and deb822 `.sources`, dnf and zypper `.repo`, pacman.conf), flagged when they are **configured twice**, **made for another release** (PPAs left over after an upgrade) or **no longer answer** — the usual reason why updates fail. **Switch off** is easy to undo (apt files are renamed; dnf/zypper use their own disable command); the distribution's own sources are never touched.
+- **Snap → Flatpak** (Ubuntu): Installed lists Snap apps that also exist on Flathub and swaps them. Firefox and Thunderbird keep your profile (it is copied across); the Snap is removed afterwards if you want.
+
+### Simple mode and the tour
+
+- **Running programs in Simple mode:** the process list is tucked away instead of removed. **Show running programs** opens it together with a clear warning that ending a program loses unsaved work and that “Force” is for programs that no longer respond.
+- The welcome tour was rewritten around what matters most: categories, search, the installation plan and collections, Installed, **Migrating**, Tune-up, **Gaming mode**, appearance and help — 11 steps in Simple mode, 12 in Advanced.
+
+## 1.6.2 — Moving to Linux, boot impact, privacy and catalogue updates
+
+### Windows → Linux migration assistant
+
+- **On Windows:** Installed → **Moving to Linux? Export your apps…** lists the apps on the PC and shows how each one fares on Linux, then saves a **Crate file**. The file holds app names, publishers, versions and IDs only — no files, settings, user names or folder paths.
+- **On Linux:** Explore → **Coming from Windows?** (or Installed → **Import apps from Windows…**) opens the Crate file and sorts every app into:
+  - **The same app on Linux** (177 catalogue apps have a Linux version, plus name matching for apps outside the catalogue),
+  - **Linux alternatives** (Notepad++ → Kate, Paint.NET → Pinta, Microsoft Office → LibreOffice or ONLYOFFICE, and about 120 more),
+  - **Not needed on Linux** (runtimes, drivers, codecs and Windows shell add-ons, each with the reason),
+  - **No Linux version found**, with the web version where there is one, Bottles for running the Windows version, a Windows virtual machine, and a Flathub search.
+- Matches are ticked for you (apps already installed are skipped). **Install selected** puts them on the installation plan and opens the usual install step, so Flatpaks and distribution packages install in one batch.
+- **Save report…** writes the whole result as a Markdown file on either system.
+- The Windows → Linux mapping is part of the Linux catalogue, so it improves with catalogue updates (below).
+
+### Boot & startup impact (Tune-up → Startup & services)
+
+- A new strip above the startup apps shows how long the last boot took, phase by phase, and what slowed it down.
+  - **Linux:** systemd's own measurements — firmware, boot menu, kernel, early start-up and system services; the slowest services with a plain explanation, marked when the desktop actually waited for them (the critical path); and tips such as shortening the boot-menu timeout or turning off “Wait for the network at boot”.
+  - **Windows:** the boot-performance log Windows keeps (Diagnostics-Performance): total boot time, time until the desktop and settling time, the last ten boots as a small chart, and the apps, drivers and services Windows recorded slowing a boot in the last two months. Reading that log needs administrator rights, so OpenCrate asks only when you press **Read boot history**. A Fast Startup note explains why only a Restart measures a full boot.
+- **Per-app impact:** each startup app and service now shows its measured delay (for example **+3.4 s**) right next to its switch, so you can see what turning it off saves.
+
+### Privacy dashboard (new Tune-up tab)
+
+- **Windows:** which apps used the camera, microphone and location, and when, from the consent store Windows keeps for your account; what is using them **right now**; whether access is off for the PC or for your apps; and apps that have since been removed. OpenCrate only reads this record. The UI says plainly that it is a last-use record, not a full history, and **Change in Windows Settings** opens the right page.
+- **Linux:** what is using the camera or microphone right now, and every Flatpak app with camera, microphone, location or home-folder access — separating permissions granted through a prompt (which **Reset** makes the app ask for again) from access built into the app's sandbox (changed with Flatseal, which OpenCrate can open or add to your plan). Apps from distribution packages are not sandboxed, and the dashboard says so.
+
+### Signed catalogue updates
+
+- New and corrected apps now arrive **without a new OpenCrate version**. OpenCrate checks every 12 hours (or Settings → **Catalogue updates** → **Check now**) and reloads the catalogue in place, with a message naming the new apps.
+- A catalogue is accepted only when its Ed25519 signature matches the publishing key built into OpenCrate, it is for this platform and version, it is newer than every catalogue accepted before (an old file cannot be replayed), and it passes strict validation (https-only links, valid WinGet/Flatpak IDs and package names, no control characters). Tweak definitions never come from a catalogue update. The kept copy is verified again at every start.
+- **Use the built-in catalogue** goes back to the one shipped with the app; the setting can be turned off.
+- Publishing tools: `npm run catalog:keygen` (once), `npm run catalog:publish`, `npm run catalog:verify`. See [docs/CATALOG-UPDATES.md](docs/CATALOG-UPDATES.md).
+
+### Weekly catalogue freshness check
+
+- A GitHub Actions workflow runs every Monday: every WinGet ID must still exist in winget-pkgs, every Flathub ID must still resolve (end-of-life apps and their replacements are flagged), and every website, store and resource link must answer. Problems go to the run summary and to a single “Catalogue freshness report” issue, which closes itself when everything works again. Sites that block automated checks are listed separately so they do not raise false alarms.
+- A second workflow checks every push: JavaScript syntax, a TypeScript check of the main process, catalogue validation and signatures, and that `src/integrity.json` is up to date.
+
+### Simple mode
+
+- **System monitor:** the charts plus a plain sentence about how the PC is doing (“Everything looks normal”, memory nearly full, processor running hot). The process list is hidden and no longer polled; System specs start collapsed.
+- **Startup & services:** boot summary and startup apps only; the services list is for Advanced mode.
+- **Repair & maintenance:** the everyday fixes only (sound, network, DNS, printing, Explorer/desktop, icons, clock, app menu, Flatpak, interrupted installs), with a note pointing to Advanced for the deeper repairs.
+
+### Under the hood
+
+- `main.js` went from 5,243 lines to about 410. The main process is now split into 24 modules plus a shared context under `src/main/` (processes, WinGet, installed apps, leftovers, install, updater, maintenance, tray, settings, tweaks, cleanup, Windows settings, system tools, browser extensions, catalogue updates, migration…), with the platform code in `src/main/platform/`. Modules share state through that small, documented context.
+- `renderer.js` (3,973 lines) is split into 14 files under `src/renderer/` by area.
+- The main process is type-checked with TypeScript (JSDoc, `jsconfig.json`), which already caught a wrong argument count.
+- The self-repair check now covers every file in `src/` automatically; `npm run integrity` regenerates the manifest.
+- Fixed: in Settings on Linux, the “When I close the window” description showed raw `<b>` tags.
+
 ## 1.6.1 — System tools for Windows, tidier monitor
 
 ### New on Windows: System monitor, Startup & services, Repair & maintenance

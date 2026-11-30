@@ -25,7 +25,4 @@
 3220¦Verified {0} (SHA-256 {1}…); it starts as OpenCrate {2} closes, to update to {3}.¦Verified {0} (SHA-256 {1}…); it starts as OpenCrate {2} closes, to update to {3}.
 3222¦Started {0} {1}¦Started {0} {1}
 3223¦{0}Το OpenCrate {1} είναι ακόμη εγκατεστημένο, οπότε το πρόγραμμα εγκατάστασης δεν ολοκληρώθηκε — ίσως ακυρώθηκε, μπλοκαρίστηκε από λογισμικό ασφαλείας ή δεν μπόρεσε να αντικαταστήσει αρχεία σε χρήση.¦{0}OpenCrate {1} sigue instalado, así que el instalador no terminó: puede que se cancelara, que lo bloqueara el software de seguridad o que no pudiera reemplazar archivos en uso.
-3195¦OpenCrate 1.5.7¦OpenCrate 1.5.7
-3215¦OpenCrate/1.5.7 (verified qBittorrent package download)¦OpenCrate/1.5.7 (verified qBittorrent package download)
-3216¦OpenCrate/1.5.7 (qBittorrent signing-key verification)¦OpenCrate/1.5.7 (qBittorrent signing-key verification)
 3224¦Το OpenCrate κλείνει και ανοίγει το πρόγραμμα εγκατάστασης. Πατήστε «Install» και μετά «Finish» με επιλεγμένο το «Run OpenCrate» για να ανοίξει ξανά.¦Cerrando OpenCrate y abriendo el instalador. Pulsa «Install» y después «Finish» con «Run OpenCrate» marcado para volver a abrirlo.

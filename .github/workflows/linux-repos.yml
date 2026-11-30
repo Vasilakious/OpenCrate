@@ -1,0 +1,111 @@
+name: Linux repositories (apt, dnf, AUR)
+
+# After a release is built: publish OpenCrate to an apt repository, a dnf repository and the AUR,
+# so `apt upgrade`, `dnf upgrade` and AUR helpers update OpenCrate with the rest of the system.
+# Setup (once): see docs/LINUX-REPOSITORIES.md — a GPG signing key in LINUX_REPO_GPG_KEY,
+# GitHub Pages on the gh-pages branch, and (optional) AUR_SSH_PRIVATE_KEY.
+on:
+  workflow_run:
+    workflows: ["Build OpenCrate installers (Windows and Linux)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to publish, for example v1.6.3"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linux-repos
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && startsWith(github.event.workflow_run.head_branch, 'v') && !contains(github.event.workflow_run.head_branch, '-'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TAG: ${{ github.event.inputs.tag || github.event.workflow_run.head_branch }}
+      REPO_URL: https://github.com/${{ github.repository }}
+      PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the signing key
+        env:
+          KEY: ${{ secrets.LINUX_REPO_GPG_KEY }}
+        run: |
+          if [ -z "$KEY" ]; then echo "::error::LINUX_REPO_GPG_KEY is not set. See docs/LINUX-REPOSITORIES.md."; exit 1; fi
+          echo "$KEY" | gpg --batch --import
+          echo "KEY_ID=$(gpg --list-secret-keys --with-colons | awk -F: '/^sec/ {print $5; exit}')" >> "$GITHUB_ENV"
+      - name: Download the release packages
+        run: |
+          VERSION="${TAG#v}"; echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          mkdir -p pkgs
+          gh release download "$TAG" -D pkgs -p "OpenCrate-$VERSION-amd64.deb" -p "OpenCrate-$VERSION-arm64.deb" -p "OpenCrate-$VERSION-x86_64.rpm" -p "OpenCrate-$VERSION-aarch64.rpm"
+          ls -la pkgs
+      - name: Build and sign the apt repository
+        env:
+          PASSPHRASE: ${{ secrets.LINUX_REPO_GPG_PASSPHRASE }}
+        run: |
+          node scripts/linux-repo.js apt pkgs apt
+          SIGN="gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --local-user $KEY_ID"
+          echo "$PASSPHRASE" | $SIGN --clearsign -o apt/InRelease apt/Release
+          echo "$PASSPHRASE" | $SIGN --armor --detach-sign -o apt/Release.gpg apt/Release
+          gpg --export "$KEY_ID" > apt/opencrate-archive-keyring.gpg
+          gpg --armor --export "$KEY_ID" > apt/opencrate.asc
+      - name: Publish the apt repository (rolling "apt-repo" release)
+        run: |
+          if ! gh release view apt-repo >/dev/null 2>&1; then
+            gh release create apt-repo --title "OpenCrate apt repository" --notes "Package repository for apt. Do not download from here directly; see docs/LINUX-REPOSITORIES.md." --prerelease --latest=false
+          fi
+          # Drop packages of older versions, then upload the new set.
+          for old in $(gh release view apt-repo --json assets --jq '.assets[].name' | grep '\.deb$' | grep -v "OpenCrate-$VERSION-" || true); do gh release delete-asset apt-repo "$old" -y; done
+          gh release upload apt-repo apt/* --clobber
+      - name: Build and sign the dnf repository
+        env:
+          PASSPHRASE: ${{ secrets.LINUX_REPO_GPG_PASSPHRASE }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y createrepo-c
+          mkdir -p site/rpm && cp pkgs/*.rpm site/rpm/
+          # Packages stay on the GitHub release; the metadata points there with xml:base.
+          createrepo_c --baseurl "$REPO_URL/releases/download/$TAG/" site/rpm
+          find site/rpm -maxdepth 1 -name '*.rpm' -delete
+          echo "$PASSPHRASE" | gpg --batch --yes --pinentry-mode loopback --passphrase-fd 0 --local-user "$KEY_ID" --armor --detach-sign -o site/rpm/repodata/repomd.xml.asc site/rpm/repodata/repomd.xml
+          gpg --armor --export "$KEY_ID" > site/rpm/opencrate.asc
+          printf '[opencrate]\nname=OpenCrate\nbaseurl=%s/rpm\nenabled=1\ngpgcheck=0\nrepo_gpgcheck=1\ngpgkey=%s/rpm/opencrate.asc\n' "$PAGES_URL" "$PAGES_URL" > site/rpm/opencrate.repo
+          cp apt/opencrate.asc site/opencrate.asc
+          printf '<!doctype html><meta charset="utf-8"><title>OpenCrate packages</title><p>OpenCrate package repositories. See <a href="%s/blob/main/docs/LINUX-REPOSITORIES.md">the setup guide</a>.</p>\n' "$REPO_URL" > site/index.html
+      - name: Publish the dnf repository (GitHub Pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./site
+          keep_files: true
+      - name: Update the AUR package (opencrate-bin)
+        env:
+          AUR_KEY: ${{ secrets.AUR_SSH_PRIVATE_KEY }}
+        run: |
+          node scripts/linux-repo.js aur "$VERSION" "$(sha256sum pkgs/OpenCrate-$VERSION-amd64.deb | cut -d' ' -f1)" "$(sha256sum pkgs/OpenCrate-$VERSION-arm64.deb | cut -d' ' -f1)" aur
+          if [ -z "$AUR_KEY" ]; then echo "::notice::AUR_SSH_PRIVATE_KEY is not set; the PKGBUILD is kept as a workflow artifact instead."; exit 0; fi
+          mkdir -p ~/.ssh && echo "$AUR_KEY" > ~/.ssh/aur && chmod 600 ~/.ssh/aur
+          ssh-keyscan -t ed25519 aur.archlinux.org >> ~/.ssh/known_hosts
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/aur -o IdentitiesOnly=yes"
+          git clone ssh://aur@aur.archlinux.org/opencrate-bin.git aur-repo
+          cp aur/PKGBUILD aur/.SRCINFO aur-repo/
+          cd aur-repo
+          git config user.name "OpenCrate release bot" && git config user.email "vasilakious@users.noreply.github.com"
+          git add PKGBUILD .SRCINFO
+          git diff --cached --quiet || { git commit -m "Update to $VERSION" && git push origin HEAD:master; }
+      - name: Keep the AUR files
+        uses: actions/upload-artifact@v4
+        with:
+          name: aur-opencrate-bin
+          path: aur/

@@ -2,7 +2,8 @@
 // Collects every user-facing English string in OpenCrate: HTML text, attributes,
 // renderer/main-process string and template literals (with ${…} turned into {0},
 // {1}…), and catalog content. Output: strings.json (deduplicated, stable order).
-const ts = require('/opt/node22/lib/node_modules/typescript');
+let ts;
+try { ts = require('typescript'); } catch { console.error('This tool needs TypeScript: run "npm install --no-save typescript" in tools/i18n first.'); process.exit(1); }
 const fs = require('node:fs'); const path = require('node:path');
 const src = path.resolve(process.argv[2]);
 const out = new Map(); // text -> origin
@@ -69,11 +70,10 @@ const unescapeAttr = (v) => v.replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "
 for (const m of html.matchAll(/\bdata-linux(?:-title|-aria|-placeholder)?="([^"]+)"/g)) add(unescapeAttr(m[1]), 'index.html');
 for (const m of html.matchAll(/\bdata-linux-html="([^"]+)"/g)) for (const seg of unescapeAttr(m[1]).split(/<[^>]+>/)) if (/[A-Za-z]{2,}/.test(seg)) add(seg, 'index.html');
 // 2. Code
-fromCode(path.join(src, 'renderer.js'), true);
+const jsIn = (dir) => fs.readdirSync(path.join(src, dir)).filter((f) => f.endsWith('.js')).sort().map((f) => path.join(src, dir, f));
+for (const file of jsIn('renderer')) fromCode(file, true);
 fromCode(path.join(src, 'main.js'), false);
-fromCode(path.join(src, 'linux-backend.js'), false);
-fromCode(path.join(src, 'linux-system.js'), false);
-fromCode(path.join(src, 'windows-system.js'), false);
+for (const file of [...jsIn('main'), ...jsIn('main/platform')]) fromCode(file, false);
 // 3. Catalog content (product, publisher and resource names stay in their original form)
 for (const catalogFile of ['catalog.json', 'catalog-linux.json']) {
 const c = JSON.parse(fs.readFileSync(path.join(src, catalogFile), 'utf8'));
@@ -89,7 +89,7 @@ c.debloat.forEach((x) => pick(x, ['title', 'description', 'category', 'risk']));
 }
 add('BY {0}', 'renderer.js'); // card publisher line
 // Short template fragments the prose filter cannot recognise on its own.
-['Updating {0}…', '{0} h ago', 'Delete “{0}”?', '{0} cores', '{0} threads', 'swap {0}', '{0} VRAM', 'driver {0}', 'removable', 'health {0}%', '{0} cycles', 'Drive {0}', 'Battery {0}', 'Graphics {0}', 'page file {0}'].forEach((t) => add(t, 'renderer.js'));
+['Updating {0}…', '{0} h ago', 'Delete “{0}”?', '{0} cores', '{0} threads', 'swap {0}', '{0} VRAM', 'driver {0}', 'removable', 'health {0}%', '{0} cycles', 'Drive {0}', 'Battery {0}', 'Graphics {0}', 'page file {0}', 'saved {0}', 'Flatpak', 'package', 'service', 'app', 'driver', 'device', 'network-facing', 'background task', 'blocked', 'app removed'].forEach((t) => add(t, 'renderer.js'));
 // Catalog tags are lowercase single words; they were added above regardless of the prose filter.
 // Keep the ids of strings already in the output file so existing translations stay aligned.
 let previous = []; try { previous = JSON.parse(fs.readFileSync(process.argv[3], 'utf8')); } catch { /* first run */ }

@@ -66,7 +66,6 @@
 362¦Δεν ήταν δυνατή η ανανέωση της λίστας εγκατεστημένων εφαρμογών: {0}¦No se pudo actualizar la lista de aplicaciones instaladas: {0}
 363¦Ο καταγεγραμμένος φάκελος εγκατάστασης λείπει · δοκιμάστε Επισκευή¦Falta la carpeta de instalación registrada · prueba Reparar
 364¦Αθόρυβο πρόγραμμα απεγκατάστασης: η εφαρμογή μπορεί να αφαιρεθεί χωρίς τον συνηθισμένο οδηγό της.¦Desinstalador silencioso: la aplicación puede quitarse sin su asistente habitual.
-365¦ΕΓΚΑΤΕΣΤΗΜΕΝΟ{6}¦INSTALADA{6}
 366¦ΠΡΟΓΡΑΜΜΑ WINDOWS¦PROGRAMA DE WINDOWS
 367¦Περιλαμβάνεται στα εγκατεστημένα προγράμματα των Windows.¦Aparece en los programas instalados de Windows.
 368¦Καμία εγκατεστημένη εφαρμογή δεν ταιριάζει¦Ninguna aplicación instalada coincide
@@ -105,10 +104,8 @@
 401¦Το WinGet δεν μπόρεσε να ολοκληρώσει την ενέργεια.¦WinGet no pudo completar la acción.
 402¦Αυτή η εφαρμογή δεν εντοπίζεται πλέον. Σαρώστε ξανά τις εγκατεστημένες εφαρμογές.¦Esta aplicación ya no se detecta. Vuelve a analizar las aplicaciones instaladas.
 403¦Δεν ήταν δυνατό να ανοίξουν οι ρυθμίσεις εφαρμογών των Windows.¦No se pudo abrir la configuración de aplicaciones de Windows.
-404¦Αυτό το αντίγραφο δεν διαχειρίζεται από το WinGet. Χρησιμοποιήστε τις Ρυθμίσεις Windows για να το αλλάξετε.¦Esta copia no está gestionada por WinGet. Usa la Configuración de Windows para cambiarla.
 405¦Δεν υπάρχει πλέον ασφαλές καταχωρισμένο πρόγραμμα απεγκατάστασης. Χρησιμοποιήστε τις Ρυθμίσεις Windows.¦Ya no hay un desinstalador registrado seguro. Usa la Configuración de Windows.
 406¦Είναι καταχωρισμένο μόνο αθόρυβο πρόγραμμα απεγκατάστασης, οπότε ο εκδότης μπορεί να αφαιρέσει την εφαρμογή χωρίς τον κανονικό οδηγό του.¦Solo hay un desinstalador silencioso registrado, por lo que el editor puede quitar la aplicación sin mostrar su asistente habitual.
-407¦Το OpenCrate θα εκκινήσει το καταχωρισμένο πρόγραμμα απεγκατάστασης του {0}. Ελέγξτε κάθε παράθυρο του εκδότη πριν επιβεβαιώσετε την αφαίρεση. Δεδομένα εφαρμογών, ρυθμίσεις ή κοινόχρηστα στοιχεία μπορεί να παραμείνουν.{1}¦OpenCrate abrirá el desinstalador registrado de {0}. Revisa cualquier ventana del editor antes de confirmar la eliminación. Pueden quedar datos de la aplicación, ajustes o componentes compartidos.{1}
 408¦Εκκίνηση προγράμματος απεγκατάστασης¦Abrir el desinstalador
 409¦Απεγκατάσταση του {0}¦Desinstalando {0}
 410¦Δεν ήταν δυνατή η εκκίνηση του καταχωρισμένου προγράμματος απεγκατάστασης: {0}¦No se pudo abrir el desinstalador registrado: {0}
