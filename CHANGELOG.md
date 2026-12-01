@@ -1,4 +1,48 @@
+## 1.6.5 — Network: see what your apps talk to
+
+A new **Network** tab in Tune-up, on Windows and Linux.
+
+### Apps online
+- Every app with network connections, live: how many go to the **internet** and how many stay on your **local network**, and — when you open an app — each address it talks to, with the **domain name** where one is known (from Windows' DNS cache, from name lookups seen in a capture, or a reverse lookup) and the company behind it (Google, Microsoft, Akamai, Cloudflare…).
+- Windows services running inside `svchost` show which services they are (Windows Update, Delivery Optimization…).
+- On Linux, **live upload and download speeds per app** for TCP connections.
+- Filter by **Internet / Local network**, and search apps, domains and addresses. Refreshes every few seconds while the tab is open, with a **Pause** button.
+
+### Block an app from the internet (Windows)
+- **Block internet** adds two Windows Firewall rules for that program (incoming and outgoing) after one administrator approval; **Allow again** removes them. Rules are grouped under “OpenCrate”, so you can also see them in Windows Defender Firewall. The firewall itself is never turned off, and parts of Windows can't be blocked here (that could cut off your internet or Windows Update).
+- Linux has no built-in per-app firewall; the tab suggests **OpenSnitch** or **Portmaster** from the catalogue.
+
+### Open ports
+- Which apps wait for incoming connections, and whether they can be reached from **every network**, **one network** or **only this PC**.
+- Remote Desktop, file sharing (SMB, NetBIOS), VNC, SSH, Telnet, FTP and database ports open to the network are highlighted, each with a plain explanation.
+
+### Packet capture
+- Records the network traffic for 15 seconds to 10 minutes — with **Windows Packet Monitor** (built into Windows 10 2004 and newer, nothing to install) or **tcpdump** on Linux. One administrator approval per capture; the capture can be limited to a protocol, port or address.
+- OpenCrate reads the capture itself and shows:
+  - **which apps used the network** and how much they sent and received;
+  - **where the traffic went**, by name;
+  - **findings in plain words**: unencrypted traffic, incoming connection attempts from the internet, which DNS server answers your lookups, and many refused connections.
+- A **packet list** like Wireshark's, in plain language (“Lookup store.steampowered.com”, “Opens an encrypted connection to www.youtube.com”, “Connection refused or reset”), with quick filters — new connections, name lookups, unencrypted, incoming, outgoing, internet only, refused or reset — and a filter box (`dns`, `port:443`, `app:chrome`, `domain:microsoft`, `out internet`, `not tcp`, `or`…).
+- Click a packet to see its decoded layers (Ethernet, IPv4/IPv6, TCP/UDP/ICMP, DNS, the server name of a TLS connection, plain HTTP) and its raw bytes.
+- **Save capture…** as `.pcapng`/`.pcap`, or **Open in Wireshark** — or add Wireshark to your plan if you don't have it yet.
+- Only the first 512 bytes of each packet are kept, the capture stays on this PC, and it's deleted when OpenCrate closes unless you save it.
+
 ## 1.6.4 — Boot times on every Windows, tidier Rail layout
+
+### Migrating — choose a different Linux app
+
+- **Don't like the suggested Linux app? Pick another.** Click the name of any suggested app — for example **Kate** for Notepad++, or **Firefox** in “The same app on Linux” — and a list of other Linux apps that do the same job opens (Sublime Text, Neovim, VSCodium…). Click one to use it instead; click it again to go back to the suggestion.
+- **On Windows**, your choices are saved in the Crate file, and the Linux version picks them for you when you open it. **On Linux**, the app you choose replaces the suggestion in the install selection.
+- Apps with **no Linux version** now show **Similar Linux apps** when there are apps that do a similar job (Deezer → Spotify, Strawberry…).
+- The saved migration report lists the other options and your choices.
+
+### Tune-up
+
+- **Simple mode:** the bars for the hidden **advanced tweaks** and **background services** now sit at the top of the right-hand column — right where they open — instead of at the very bottom of the page.
+
+### Update window
+
+- The crate that hops along while OpenCrate updates now moves like a real object: it squashes flat and wide when it lands, springs up stretched tall and thin, is its normal shape in mid-air, and always lands on a flat side.
 
 ### Boot & startup impact (Windows)
 

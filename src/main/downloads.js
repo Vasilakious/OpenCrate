@@ -121,7 +121,7 @@ function downloadVerifiedSourceForgeFile(url, destination, expectedSha256, optio
       if (redirects > 6) return finish({ ok: false, message: 'The SourceForge download returned too many redirects.' });
       request = https.get(target, {
         headers: {
-          'User-Agent': 'OpenCrate/1.6.4 (verified qBittorrent package download)',
+          'User-Agent': 'OpenCrate/1.6.5 (verified qBittorrent package download)',
           'Accept': 'application/octet-stream,*/*',
           'Referer': 'https://sourceforge.net/'
         }
@@ -198,7 +198,7 @@ function fetchQbittorrentPublicKey(operationId = null) {
       try { target = new URL(rawUrl); } catch { return finish({ ok: false, message: 'The qBittorrent signing-key URL is invalid.' }); }
       if (target.protocol !== 'https:' || target.hostname.toLowerCase() !== allowedHost) return finish({ ok: false, message: `Refused an untrusted qBittorrent signing-key host (${target.hostname}).` });
       if (redirects > 2) return finish({ ok: false, message: 'The qBittorrent signing-key host returned too many redirects.' });
-      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.6.4 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
+      request = https.get(target, { headers: { 'User-Agent': 'OpenCrate/1.6.5 (qBittorrent signing-key verification)', 'Accept': 'text/plain,*/*' } }, (response) => {
         const status = Number(response.statusCode || 0);
         if ([301, 302, 303, 307, 308].includes(status)) {
           const location = response.headers.location;

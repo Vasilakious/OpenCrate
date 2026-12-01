@@ -1,0 +1,263 @@
+6280¦Προβολές δικτύου¦Vistas de red
+6281¦Αναζήτηση εφαρμογών, ονομάτων ή διευθύνσεων…¦Buscar apps, dominios o direcciones…
+6282¦Αναζήτηση εφαρμογών, ονομάτων ή διευθύνσεων¦Buscar apps, dominios o direcciones
+6283¦OpenCrate 1.6.5¦OpenCrate 1.6.5
+6284¦Δες ποιες εφαρμογές είναι συνδεδεμένες και με τι επικοινωνούν, ποιες δέχονται συνδέσεις από άλλες συσκευές, και κατέγραψε πακέτα για να δεις τι ακριβώς περνά από το δίκτυό σου. Τίποτα δεν μπλοκάρεται ή αλλάζει αν δεν το επιλέξεις.¦Mira qué apps están conectadas y con qué se comunican, cuáles aceptan conexiones de otros dispositivos, y captura paquetes para ver exactamente qué pasa por tu red. Nada se bloquea ni cambia salvo que tú lo elijas.
+6285¦Συνδεδεμένες εφαρμογές¦Apps conectadas
+6286¦Ανοιχτές θύρες¦Puertos abiertos
+6287¦Καταγραφή πακέτων¦Captura de paquetes
+6288¦Όλα¦Todo
+6289¦Διαδίκτυο¦Internet
+6290¦Τοπικό δίκτυο¦Red local
+6291¦Διαβάζω τις συνδέσεις δικτύου…¦Leyendo las conexiones de red…
+6292¦Δείξε και θύρες που φτάνει μόνο αυτός ο υπολογιστής¦Mostrar también los puertos que solo alcanza este PC
+6293¦Διαβάζω τις ανοιχτές θύρες…¦Leyendo los puertos abiertos…
+6294¦Ελέγχω τα εργαλεία καταγραφής…¦Comprobando las herramientas de captura…
+6295¦Δες ποιες εφαρμογές είναι συνδεδεμένες και με τι επικοινωνούν, ποιες δέχονται συνδέσεις από άλλες συσκευές, και κατέγραψε πακέτα για να δεις τι ακριβώς περνά από το δίκτυό σου. Εφαρμογές άλλων χρηστών ή του συστήματος εμφανίζονται ως «Σύστημα».¦Mira qué apps están conectadas y con qué se comunican, cuáles aceptan conexiones de otros dispositivos, y captura paquetes para ver exactamente qué pasa por tu red. Las apps de otros usuarios o del sistema aparecen como «Sistema».
+6296¦Τοπικό δίκτυο (όλοι)¦Red local (todos)
+6297¦Αυτός ο υπολογιστής¦Este PC
+6298¦ESTABLISHED¦ESTABLISHED
+6299¦Οι συνδέσεις δικτύου δεν είναι διαθέσιμες.¦Las conexiones de red no están disponibles.
+6300¦συνδεδεμένες εφαρμογές¦apps conectadas
+6301¦συνδέσεις στο διαδίκτυο¦conexiones a internet
+6302¦Οι ταχύτητες μετρώνται για τις συνδέσεις TCP ανάμεσα στις ανανεώσεις.¦Las velocidades se miden en las conexiones TCP entre actualizaciones.
+6303¦Για να δεις πόσα δεδομένα χρησιμοποιεί κάθε εφαρμογή, κάνε μια σύντομη καταγραφή πακέτων.¦Para ver cuántos datos usa cada app, haz una captura de paquetes corta.
+6304¦Σε παύση¦En pausa
+6305¦Μπλοκαρισμένες από το OpenCrate¦Bloqueadas por OpenCrate
+6306¦Επίτρεψέ την ξανά¦Permitir de nuevo
+6307¦Οι συνδέσεις εφαρμογών άλλων χρηστών ή του συστήματος εμφανίζονται ως «Σύστημα» — το Linux δείχνει τον κάτοχό τους μόνο στους διαχειριστές.¦Las conexiones de apps de otros usuarios o del sistema aparecen como «Sistema»: Linux solo muestra su propietario a los administradores.
+6308¦Μπλόκαρε το διαδίκτυο¦Bloquear internet
+6309¦μιλά με {0}¦habla con {0}
+6310¦Μπλοκαρισμένη¦Bloqueada
+6311¦Καμία εφαρμογή δεν ταιριάζει με την αναζήτησή σου.¦Ninguna app coincide con tu búsqueda.
+6312¦Καμία εφαρμογή δεν είναι συνδεδεμένη αυτή τη στιγμή.¦Ninguna app está conectada ahora mismo.
+6313¦Το Linux δεν έχει ενσωματωμένο τρόπο να μπλοκάρει μία μόνο εφαρμογή. Το OpenSnitch και το Portmaster (στην Εξερεύνηση) σε ρωτούν ποιες εφαρμογές επιτρέπεται να συνδεθούν.¦Linux no tiene una forma integrada de bloquear una sola app. OpenSnitch y Portmaster (en Explorar) te preguntan qué apps pueden conectarse.
+6314¦Πρόσθεσε το OpenSnitch στο πλάνο¦Añadir OpenSnitch al plan
+6315¦Το «Μπλόκαρε το διαδίκτυο» προσθέτει δύο κανόνες στο Windows Firewall για εκείνο το πρόγραμμα (εισερχόμενα και εξερχόμενα). Το τείχος προστασίας μένει ενεργό· τμήματα των ίδιων των Windows δεν μπλοκάρονται εδώ.¦«Bloquear internet» añade dos reglas del Firewall de Windows para ese programa (entrada y salida). El firewall sigue activado; las partes del propio Windows no se pueden bloquear aquí.
+6316¦Επιτρέπει σε άλλες συσκευές να ελέγχουν αυτόν τον υπολογιστή. Κράτησέ το μόνο αν χρησιμοποιείς την Απομακρυσμένη επιφάνεια εργασίας, και μην το ανοίγεις ποτέ στο διαδίκτυο.¦Permite que otros dispositivos controlen este PC. Mantenlo solo si usas Escritorio remoto, y nunca lo abras a internet.
+6317¦SMB (κοινή χρήση αρχείων)¦SMB (compartir archivos)
+6318¦Μοιράζεται αρχεία και εκτυπωτές με το δίκτυό σου. Εντάξει στο σπίτι· απενεργοποίησε την κοινή χρήση σε δημόσιο Wi-Fi.¦Comparte archivos e impresoras con tu red. Bien en casa; desactiva el uso compartido en wifi públicas.
+6319¦Παλιό πρωτόκολλο κοινής χρήσης αρχείων. Εντάξει στο σπίτι· απενεργοποίησε την κοινή χρήση σε δημόσιο Wi-Fi.¦Protocolo antiguo para compartir archivos. Bien en casa; desactiva el uso compartido en wifi públicas.
+6320¦VNC (απομακρυσμένη επιφάνεια εργασίας)¦VNC (escritorio remoto)
+6321¦Επιτρέπει σε άλλες συσκευές να βλέπουν και να ελέγχουν αυτόν τον υπολογιστή. Βεβαιώσου ότι έχει δυνατό κωδικό.¦Permite que otros dispositivos vean y controlen este PC. Asegúrate de que tenga una contraseña segura.
+6322¦Επιτρέπει σε άλλες συσκευές να συνδέονται σε αυτόν τον υπολογιστή. Βεβαιώσου ότι επιτρέπονται μόνο συνδέσεις με κλειδί ή δυνατό κωδικό.¦Permite que otros dispositivos inicien sesión en este PC. Asegúrate de que solo se permitan inicios con clave o contraseña segura.
+6323¦Μια παλιά, μη κρυπτογραφημένη απομακρυσμένη σύνδεση. Απενεργοποίησέ την, εκτός αν τη χρειάζεσαι πραγματικά.¦Un acceso remoto antiguo y sin cifrar. Desactívalo salvo que de verdad lo necesites.
+6324¦Μη κρυπτογραφημένη μεταφορά αρχείων. Οι κωδικοί ταξιδεύουν ως απλό κείμενο.¦Transferencia de archivos sin cifrar. Las contraseñas viajan en texto plano.
+6325¦Οι ανοιχτές θύρες δεν είναι διαθέσιμες.¦Los puertos abiertos no están disponibles.
+6326¦Κάθε δίκτυο¦Cualquier red
+6327¦Ένα δίκτυο¦Una red
+6328¦Μόνο αυτός ο υπολογιστής¦Solo este PC
+6329¦Εφαρμογή¦App
+6330¦Θύρα¦Puerto
+6331¦Τι είναι¦Qué es
+6332¦Προσβάσιμη από¦Accesible desde
+6333¦Το {0} είναι ανοιχτό (θύρα {1})¦{0} está abierto (puerto {1})
+6334¦Βεβαιώσου ότι το χρειάζεσαι.¦Asegúrate de que lo necesitas.
+6335¦Καμία θύρα απομακρυσμένου ελέγχου ή κοινής χρήσης αρχείων δεν είναι ανοιχτή στο δίκτυό σου.¦No hay puertos de control remoto ni de compartir archivos abiertos a tu red.
+6336¦Καμία εφαρμογή δεν περιμένει εισερχόμενες συνδέσεις.¦Ninguna app espera conexiones entrantes.
+6337¦Ανοιχτή θύρα σημαίνει ότι μια εφαρμογή περιμένει συνδέσεις. Το τείχος προστασίας και ο router σου αποφασίζουν αν άλλοι μπορούν πραγματικά να τη φτάσουν — «Κάθε δίκτυο» σημαίνει ότι θα δεχόταν συνδέσεις από οποιοδήποτε δίκτυο συνδέεται αυτός ο υπολογιστής.¦Un puerto abierto significa que una app espera conexiones. Tu firewall y tu router deciden si otros pueden llegar a él de verdad: «Cualquier red» significa que las aceptaría desde cualquier red a la que se conecte este PC.
+6338¦Όλα τα πακέτα¦Todos los paquetes
+6339¦Νέες συνδέσεις¦Conexiones nuevas
+6340¦Αναζητήσεις ονομάτων¦Búsquedas de nombres
+6341¦Μη κρυπτογραφημένα¦Sin cifrar
+6342¦Εισερχόμενα¦Entrantes
+6343¦Εξερχόμενα¦Salientes
+6344¦Μόνο διαδίκτυο¦Solo internet
+6345¦Απορρίφθηκαν ή διακόπηκαν¦Rechazadas o reiniciadas
+6346¦Αναζήτηση {0}{1}¦Búsqueda de {0}{1}
+6347¦Απάντηση: το {0} δεν υπάρχει¦Respuesta: {0} no existe
+6348¦CNAME¦CNAME
+6349¦Απάντηση για {0}¦Respuesta para {0}
+6350¦Ανοίγει κρυπτογραφημένη σύνδεση με {0}¦Abre una conexión cifrada con {0}
+6351¦Μη κρυπτογραφημένο {0} {1}{2}¦{0} sin cifrar {1}{2}
+6352¦Κρυπτογραφημένη κίνηση web (QUIC / HTTP/3)¦Tráfico web cifrado (QUIC / HTTP/3)
+6353¦TCP¦TCP
+6354¦Η σύνδεση απορρίφθηκε ή διακόπηκε¦Conexión rechazada o reiniciada
+6355¦Ζητά να ανοίξει σύνδεση¦Pide abrir una conexión
+6356¦Αποδέχεται τη σύνδεση¦Acepta la conexión
+6357¦Κλείνει τη σύνδεση¦Cierra la conexión
+6358¦Κρυπτογραφημένα δεδομένα · {0} bytes¦Datos cifrados · {0} bytes
+6359¦Δεδομένα · {0} bytes¦Datos · {0} bytes
+6360¦Επιβεβαίωση λήψης¦Confirmación de recepción
+6361¦ICMP¦ICMP
+6362¦Απάντηση στο ping¦Respuesta al ping
+6363¦Ping¦Ping
+6364¦Ο προορισμός δεν είναι προσβάσιμος¦Destino inalcanzable
+6365¦Έληξε ο χρόνος¦Tiempo agotado
+6366¦Ψάχνει μια συσκευή στο δίκτυο¦Busca un dispositivo en la red
+6367¦Μια συσκευή απαντά¦Un dispositivo responde
+6368¦Ψάχνει τον router¦Busca el router
+6369¦Ο router ανακοινώνει την παρουσία του¦El router se anuncia
+6370¦ARP¦ARP
+6371¦Ποιος έχει το {0};¦¿Quién tiene {0}?
+6372¦Το {0} είναι εδώ¦{0} está aquí
+6373¦UDP¦UDP
+6374¦Κενό datagram¦Datagrama vacío
+6375¦DNS¦DNS
+6376¦QUIC¦QUIC
+6377¦TLS¦TLS
+6378¦ICMP (ping)¦ICMP (ping)
+6379¦Για πόσο¦Duración
+6380¦Πρωτόκολλο¦Protocolo
+6381¦Οποιοδήποτε¦Cualquiera
+6382¦Διεύθυνση¦Dirección
+6383¦Ξεκίνα την καταγραφή¦Iniciar captura
+6384¦Καταγράφει για λίγο τα πακέτα που περνούν από τους προσαρμογείς δικτύου σου, με το Packet Monitor, που είναι ενσωματωμένο στα Windows. Χρειάζεται έγκριση διαχειριστή κάθε φορά.¦Registra durante un rato los paquetes que pasan por tus adaptadores de red, con Packet Monitor, que viene integrado en Windows. Necesita aprobación de administrador cada vez.
+6385¦Καταγράφει για λίγο τα πακέτα που περνούν από τους προσαρμογείς δικτύου σου, με το tcpdump. Ζητά τον κωδικό σου κάθε φορά.¦Registra durante un rato los paquetes que pasan por tus adaptadores de red, con tcpdump. Te pide la contraseña cada vez.
+6386¦Το OpenCrate κρατά τα πρώτα 512 bytes κάθε πακέτου — αρκετά για διευθύνσεις, ονόματα και κεφαλίδες. Η καταγραφή μένει σε αυτόν τον υπολογιστή και διαγράφεται όταν κλείσει το OpenCrate, εκτός αν την αποθηκεύσεις. Η κρυπτογραφημένη κίνηση (η περισσότερη) μένει αδιάβαστη· βλέπεις πού πηγαίνει, όχι τι λέει.¦OpenCrate guarda los primeros 512 bytes de cada paquete: suficiente para direcciones, nombres y cabeceras. La captura se queda en este PC y se borra al cerrar OpenCrate, salvo que la guardes. El tráfico cifrado (casi todo) sigue siendo ilegible: ves adónde va, no lo que dice.
+6387¦Το Packet Monitor (pktmon) δεν βρέθηκε. Είναι μέρος των Windows 10 έκδοση 2004 και νεότερων — ενημέρωσε τα Windows για να χρησιμοποιήσεις την καταγραφή πακέτων.¦No se encontró Packet Monitor (pktmon). Forma parte de Windows 10 versión 2004 y posteriores: actualiza Windows para usar la captura de paquetes.
+6388¦Για την καταγραφή πακέτων χρειάζεται το tcpdump. Εγκατάστησέ το με τον διαχειριστή πακέτων σου:¦La captura de paquetes necesita tcpdump. Instálalo con tu gestor de paquetes:
+6389¦Αντιγραφή¦Copiar
+6390¦Καταγραφή…¦Capturando…
+6391¦{0} από {1} δευτερόλεπτα¦{0} de {1} segundos
+6392¦Ενέκρινε το παράθυρο για να ξεκινήσει.¦Aprueba el aviso para empezar.
+6393¦Σταμάτα τώρα¦Detener ahora
+6394¦Διαβάζω την καταγραφή…¦Leyendo la captura…
+6395¦Η καταγραφή δεν έγινε.¦La captura no se realizó.
+6396¦Μη κρυπτογραφημένη κίνηση προς {0}{1}¦Tráfico sin cifrar hacia {0}{1}
+6397¦Οποιοσδήποτε στο ίδιο δίκτυο θα μπορούσε να τη διαβάσει. Προτίμησε εφαρμογές και ιστότοπους που χρησιμοποιούν HTTPS.¦Cualquiera en la misma red podría leerlo. Prefiere apps y sitios que usen HTTPS.
+6398¦{0} προσπάθεια(ες) εισερχόμενης σύνδεσης από το διαδίκτυο¦{0} intento(s) de conexión entrante desde internet
+6399¦Προς {0}. Αν δεν το ρύθμισες εσύ, έλεγξε τις Ανοιχτές θύρες και την προώθηση θυρών του router σου.¦A {0}. Si no lo configuraste tú, revisa Puertos abiertos y la redirección de puertos de tu router.
+6400¦Οι αναζητήσεις ονομάτων πήγαν στο {0}¦Las búsquedas de nombres fueron a {0}
+6401¦Ένας δημόσιος διακομιστής DNS απαντά απευθείας στις αναζητήσεις σου.¦Un servidor DNS público responde directamente a tus búsquedas.
+6402¦Ο router σου απαντά στις αναζητήσεις σου (συνήθως ρωτά τον πάροχο διαδικτύου σου).¦Tu router responde a tus búsquedas (normalmente pregunta a tu proveedor de internet).
+6403¦{0} διαφορετικά ονόματα αναζητήθηκαν¦{0} nombres distintos buscados
+6404¦Κάθε ιστότοπος και υπηρεσία ξεκινά με μια αναζήτηση — το φίλτρο «Αναζητήσεις ονομάτων» τις δείχνει όλες.¦Cada web y servicio empieza con una búsqueda: el filtro «Búsquedas de nombres» las muestra todas.
+6405¦{0} συνδέσεις απορρίφθηκαν ή διακόπηκαν¦{0} conexiones rechazadas o reiniciadas
+6406¦Λίγες είναι φυσιολογικές. Πολλές μπορεί να σημαίνουν ότι μια εφαρμογή ξαναπροσπαθεί σε διακομιστή που είναι εκτός λειτουργίας ή μπλοκαρισμένος.¦Unas pocas son normales. Muchas pueden indicar que una app sigue reintentando con un servidor caído o bloqueado.
+6407¦Δεν βρέθηκε τίποτα ασυνήθιστο¦No se encontró nada inusual
+6408¦Καμία μη κρυπτογραφημένη κίνηση και καμία εισερχόμενη προσπάθεια από το διαδίκτυο.¦Ni tráfico sin cifrar ni intentos entrantes desde internet.
+6409¦Στάλθηκε¦Enviado
+6410¦Ελήφθη¦Recibido
+6411¦από τη θύρα {0}¦desde el puerto {0}
+6412¦Γρήγορα φίλτρα¦Filtros rápidos
+6413¦Φιλτράρισμα πακέτων¦Filtrar paquetes
+6414¦Αποτελέσματα καταγραφής¦Resultados de la captura
+6415¦Αποθήκευση καταγραφής…¦Guardar captura…
+6416¦Άνοιγμα στο Wireshark¦Abrir en Wireshark
+6417¦Απόκτησε το Wireshark¦Conseguir Wireshark
+6418¦Η καταγραφή ήταν πολύ μεγάλη· εμφανίζονται τα πρώτα {0} πακέτα. Αποθήκευσέ την για να τα ανοίξεις όλα στο Wireshark.¦La captura era muy grande; se muestran los primeros {0} paquetes. Guárdala para abrirlo todo en Wireshark.
+6419¦Ποιες εφαρμογές χρησιμοποίησαν το δίκτυο¦Qué apps usaron la red
+6420¦Άλλη / άγνωστη¦Otra / desconocida
+6421¦Δεν καταγράφηκε κίνηση εφαρμογών.¦No se registró tráfico de apps.
+6422¦Πού πήγε η κίνηση¦Adónde fue el tráfico
+6423¦Δεν καταγράφηκε κίνηση στο διαδίκτυο.¦No se registró tráfico de internet.
+6424¦Πακέτα¦Paquetes
+6425¦Φίλτρο: π.χ. dns · port:443 · app:chrome · domain:google · out internet · not tcp¦Filtro: p. ej. dns · port:443 · app:chrome · domain:google · out internet · not tcp
+6426¦Εμφανίζονται {0} από {1} που ταιριάζουν · {2} συνολικά¦Mostrando {0} de {1} coincidencias · {2} en total
+6427¦Χρόνος¦Tiempo
+6428¦Προς / από¦Hacia / desde
+6429¦Bytes¦Bytes
+6430¦Τι έγινε¦Qué pasó
+6431¦Κανένα πακέτο δεν ταιριάζει με αυτό το φίλτρο.¦Ningún paquete coincide con este filtro.
+6432¦Δείξε περισσότερα (απομένουν {0})¦Mostrar más (quedan {0})
+6433¦Πώς λειτουργεί το φίλτρο¦Cómo funciona el filtro
+6434¦Όλες οι λέξεις πρέπει να ταιριάζουν. Χρησιμοποίησε «or» για εναλλακτικές και «not» (ή μείον) για εξαίρεση.¦Todas las palabras deben coincidir. Usa «or» para alternativas y «not» (o un signo menos) para excluir.
+6435¦(νέες συνδέσεις)¦(conexiones que empiezan)
+6436¦Κάθε άλλη λέξη ψάχνει σε εφαρμογές, ονόματα και διευθύνσεις.¦Cualquier otra palabra busca en apps, nombres y direcciones.
+6437¦Λεπτομέρειες πακέτου¦Detalles del paquete
+6438¦Πακέτο {0}¦Paquete {0}
+6439¦· κρατήθηκαν τα πρώτα {0}¦· se guardaron los primeros {0}
+6440¦Ακατέργαστα bytes¦Bytes sin procesar
+6441¦Η θύρα πρέπει να είναι αριθμός από 1 έως 65535.¦El puerto debe ser un número del 1 al 65535.
+6442¦Η διεύθυνση πρέπει να είναι διεύθυνση IP, όπως 192.168.1.10.¦La dirección debe ser una IP, como 192.168.1.10.
+6443¦Η καταγραφή δεν ξεκίνησε.¦La captura no empezó.
+6444¦Να μπλοκαριστεί το {0} από το διαδίκτυο;¦¿Bloquear {0} en internet?
+6445¦Το OpenCrate προσθέτει δύο κανόνες στο Windows Firewall για αυτό το πρόγραμμα, ώστε να μην μπορεί πια να φτάσει στο διαδίκτυο ή στο δίκτυό σου. Τα Windows ζητούν έγκριση διαχειριστή. Μπορείς να το επιτρέψεις ξανά εδώ όποτε θέλεις.¦OpenCrate añade dos reglas del Firewall de Windows para este programa, para que ya no pueda llegar a internet ni a tu red. Windows pide aprobación de administrador. Puedes volver a permitirlo aquí cuando quieras.
+6446¦Μπλόκαρέ το¦Bloquear
+6447¦Μπλοκαρίστηκε.¦Bloqueada.
+6448¦Η εφαρμογή δεν μπλοκαρίστηκε.¦La app no se bloqueó.
+6449¦Αντιγράφηκε.¦Copiado.
+6450¦Η καταγραφή δεν αποθηκεύτηκε.¦La captura no se guardó.
+6451¦Το Wireshark δεν άνοιξε.¦Wireshark no se abrió.
+6452¦OpenCrate/1.6.5 (verified qBittorrent package download)¦OpenCrate/1.6.5 (verified qBittorrent package download)
+6453¦OpenCrate/1.6.5 (qBittorrent signing-key verification)¦OpenCrate/1.6.5 (qBittorrent signing-key verification)
+6454¦Το αρχείο καταγραφής είναι κενό.¦El archivo de captura está vacío.
+6455¦Αυτό δεν είναι αρχείο καταγραφής pcap ή pcapng.¦No es un archivo de captura pcap ni pcapng.
+6456¦Το αρχείο καταγραφής είναι κατεστραμμένο.¦El archivo de captura está dañado.
+6457¦Δεδομένα FTP¦Datos FTP
+6458¦SMTP (email)¦SMTP (correo)
+6459¦POP3 (email)¦POP3 (correo)
+6460¦NTP (ώρα)¦NTP (hora)
+6461¦Windows RPC¦Windows RPC
+6462¦IMAP (email)¦IMAP (correo)
+6463¦SMTP μέσω TLS¦SMTP sobre TLS
+6464¦IPsec VPN¦VPN IPsec
+6465¦AFP (κοινή χρήση αρχείων)¦AFP (compartir archivos)
+6466¦RTSP (ροή)¦RTSP (streaming)
+6467¦Εκτύπωση (IPP)¦Impresión (IPP)
+6468¦DNS μέσω TLS¦DNS sobre TLS
+6469¦IMAP μέσω TLS¦IMAP sobre TLS
+6470¦POP3 μέσω TLS¦POP3 sobre TLS
+6471¦SQL Server¦SQL Server
+6472¦SSDP (εύρεση συσκευών)¦SSDP (descubrimiento de dispositivos)
+6473¦Xbox Live¦Xbox Live
+6474¦STUN (κλήσεις)¦STUN (llamadas)
+6475¦SIP (κλήσεις)¦SIP (llamadas)
+6476¦Υπηρεσίες Google¦Servicios de Google
+6477¦mDNS (εύρεση συσκευών)¦mDNS (descubrimiento de dispositivos)
+6478¦LLMNR (αναζήτηση ονόματος)¦LLMNR (búsqueda de nombres)
+6479¦Κοινή χρήση Windows Update¦Uso compartido de Windows Update
+6480¦HTTP (εναλλ.)¦HTTP (alt.)
+6481¦HTTPS (εναλλ.)¦HTTPS (alt.)
+6482¦WireGuard VPN¦VPN WireGuard
+6483¦Καταγραφή Linux¦Captura de Linux
+6484¦Είδος πακέτου¦Tipo de paquete
+6485¦προς αυτόν τον υπολογιστή¦hacia este PC
+6486¦προς άλλο μηχάνημα¦hacia otro equipo
+6487¦στάλθηκε από αυτόν τον υπολογιστή¦enviado por este PC
+6488¦Χρόνος ζωής (TTL)¦Tiempo de vida (TTL)
+6489¦Τμήμα IPv4¦Fragmento IPv4
+6490¦Όριο αλμάτων¦Límite de saltos
+6491¦Θύρα προέλευσης¦Puerto de origen
+6492¦Θύρα προορισμού¦Puerto de destino
+6493¦ClientHello (αρχή κρυπτογραφημένης σύνδεσης)¦ClientHello (inicio de una conexión cifrada)
+6494¦Όνομα διακομιστή¦Nombre del servidor
+6495¦HTTP (μη κρυπτογραφημένο)¦HTTP (sin cifrar)
+6496¦Πρωτόκολλο IP {0}¦Protocolo IP {0}
+6497¦Κρυπτογραφημένη κίνηση web (HTTP/3)¦Tráfico web cifrado (HTTP/3)
+6498¦Echo reply (απάντηση στο ping)¦Echo reply (respuesta al ping)
+6499¦Echo request (ping)¦Echo request (ping)
+6500¦Πολύ μεγάλο πακέτο¦Paquete demasiado grande
+6501¦Αναζήτηση router¦Solicitud de router
+6502¦Ανακοίνωση router¦Anuncio de router
+6503¦Αναζήτηση γείτονα¦Solicitud de vecino
+6504¦Ανακοίνωση γείτονα¦Anuncio de vecino
+6505¦QUIC (HTTP/3)¦QUIC (HTTP/3)
+6506¦TLS (κρυπτογραφημένο)¦TLS (cifrado)
+6507¦Akamai (CDN)¦Akamai (CDN)
+6508¦Valve (Steam)¦Valve (Steam)
+6509¦Fastly (CDN)¦Fastly (CDN)
+6510¦Αδράνεια συστήματος¦Inactividad del sistema
+6511¦Πυρήνας των Windows¦Núcleo de Windows
+6512¦Διεργασία {0}¦Proceso {0}
+6513¦Για τη λίστα συνδέσεων χρειάζεται το εργαλείο ss (μέρος του iproute2).¦Para listar las conexiones se necesita la herramienta ss (parte de iproute2).
+6514¦Δεν είναι διαθέσιμο σε αυτό το σύστημα.¦No está disponible en este sistema.
+6515¦sudo pacman -S tcpdump¦sudo pacman -S tcpdump
+6516¦sudo zypper install tcpdump¦sudo zypper install tcpdump
+6517¦sudo dnf install tcpdump¦sudo dnf install tcpdump
+6518¦sudo apt install tcpdump¦sudo apt install tcpdump
+6519¦(icmp or icmp6)¦(icmp or icmp6)
+6520¦Η καταγραφή δεν ήταν δυνατό να διαβαστεί.¦No se pudo leer la captura.
+6521¦Η καταγραφή δεν ήταν δυνατό να διαβαστεί. {0}¦No se pudo leer la captura. {0}
+6522¦Μια καταγραφή εκτελείται ήδη.¦Ya hay una captura en curso.
+6523¦Το Windows Packet Monitor (pktmon) δεν βρέθηκε. Είναι μέρος των Windows 10 έκδοση 2004 και νεότερων.¦No se encontró Windows Packet Monitor (pktmon). Forma parte de Windows 10 versión 2004 y posteriores.
+6524¦Για την καταγραφή πακέτων στο Linux χρειάζεται το tcpdump.¦Para capturar paquetes en Linux se necesita tcpdump.
+6525¦Το Packet Monitor δεν δημιούργησε καταγραφή.¦Packet Monitor no generó ninguna captura.
+6526¦Το παράθυρο κωδικού ακυρώθηκε, οπότε δεν καταγράφηκε τίποτα.¦Se canceló la petición de contraseña, así que no se capturó nada.
+6527¦Το tcpdump σταμάτησε απροσδόκητα. {0}¦tcpdump se detuvo inesperadamente. {0}
+6528¦Αυτό το πακέτο δεν είναι πια διαθέσιμο.¦Ese paquete ya no está disponible.
+6529¦Δεν υπάρχει καταγραφή για αποθήκευση.¦No hay ninguna captura que guardar.
+6530¦Αποθήκευση καταγραφής¦Guardar captura
+6531¦Η καταγραφή αποθηκεύτηκε. Μπορείς να την ανοίξεις στο Wireshark.¦Captura guardada. Puedes abrirla en Wireshark.
+6532¦Το Wireshark δεν είναι εγκατεστημένο.¦Wireshark no está instalado.
+6533¦Δεν υπάρχει καταγραφή για άνοιγμα.¦No hay ninguna captura que abrir.
+6534¦Μπορεί να μπλοκαριστεί μόνο αρχείο προγράμματος (.exe).¦Solo se puede bloquear un archivo de programa (.exe).
+6535¦Τμήματα των ίδιων των Windows δεν μπλοκάρονται εδώ — αυτό θα μπορούσε να κόψει το διαδίκτυο ή το Windows Update.¦Las partes del propio Windows no se pueden bloquear aquí: podrías quedarte sin internet o sin Windows Update.
+6536¦Το OpenCrate δεν μπορεί να μπλοκάρει τον εαυτό του.¦OpenCrate no puede bloquearse a sí mismo.
+6537¦Το μπλοκάρισμα εφαρμογών είναι διαθέσιμο στα Windows. Στο Linux, χρησιμοποίησε το OpenSnitch ή το Portmaster.¦El bloqueo de apps está disponible en Windows. En Linux, usa OpenSnitch o Portmaster.
+6538¦Το {0} δεν μπορεί πια να φτάσει στο διαδίκτυο ή στο δίκτυό σου.¦{0} ya no puede llegar a internet ni a tu red.
+6539¦Το Windows Firewall δεν δέχτηκε τον κανόνα.¦El Firewall de Windows no aceptó la regla.
+6540¦Δεν υπάρχει κάτι για ξεμπλοκάρισμα.¦No hay nada que desbloquear.
+6541¦Η εφαρμογή μπορεί ξανά να φτάσει στο διαδίκτυο.¦La app puede volver a llegar a internet.
+6542¦Ο κανόνας δεν ήταν δυνατό να αφαιρεθεί.¦No se pudo quitar la regla.

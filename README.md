@@ -60,6 +60,10 @@ Browse software and build installation plans. Manage and update installed apps, 
 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
+### What's new in 1.6.5
+
+- **Network** (Tune-up, Windows and Linux): see which apps are online and what they talk to, which apps accept incoming connections, block an app from the internet with one click (Windows), and capture packets for a short time — decoded in plain language, with filters, packet details and **Open in Wireshark**.
+
 ### What's new in 1.6.4
 
 - **Boot & startup impact on Windows** now works on every Windows language, remembers the last reading so it doesn't ask for administrator approval each time, and explains when Windows isn't recording boot times (with a one-click fix).
@@ -80,40 +84,6 @@ OpenCrate is free, needs no account, and is designed to make setting up and main
 - **Gaming mode**, **alerts** for a hot processor or a full drive, and **battery health** with capacity over time (plus the battery charge limit on supported Windows laptops).
 - **Linux:** Flatpak permissions (like Flatseal), a software-source and PPA checker that flags broken or duplicate sources, and Snap → Flatpak swaps on Ubuntu.
 - **Simple mode** can now open the running-programs list (with a clear warning), and the welcome tour shows what matters most in 12 steps or fewer.
-
-### 1.6.2
-
-- **Migrating from Windows to Linux:** OpenCrate on Windows saves your installed apps as a Crate file; OpenCrate on Linux opens it, finds the same app or a good alternative for each one, and installs them in one batch. Apps with no Linux version get a web version, Bottles or a virtual machine suggested, and the whole result can be saved as a report.
-- **Boot & startup impact:** how long your PC takes to start, phase by phase, what slowed it down, and the measured delay of each startup app and service right next to its switch.
-- **Privacy dashboard:** which apps used your camera, microphone and location and when (Windows), or which Flatpak apps can use them (Linux), and what is using them right now.
-- **New apps without waiting for a release:** the catalogue now updates on its own from a signed file, checked against OpenCrate's publishing key before it is used.
-- **Simple mode** keeps the new tune-up tabs simple: a plain-language monitor, startup apps without the services list, and the everyday repairs only.
-- Behind the scenes: a weekly check that every catalogue app and link still exists, and a cleaner code base split into small modules.
-
-### 1.6.1
-
-
-- **System monitor, Startup & services and Repair & maintenance now on Windows too:** live charts for processor, memory, graphics, network and disk, a process list, a full spec sheet you can copy, startup apps (the same switches as Task Manager), optional background services, and one-click fixes such as System File Checker, DISM, a network reset and restarting Explorer.
-- Tidier System monitor: every card is the same height, and temperatures list their sensors side by side.
-- The "Not managed by WinGet" label is gone from installed app cards.
-
-### 1.6.0 — Linux support
-
-- **OpenCrate runs on Linux**: AppImage, `.deb` and `.rpm` packages, with the same window, views and settings as on Windows.
-- **Detects your distribution** and shows only the options that work on it. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda and openSUSE Tumbleweed/Leap, plus their derivatives. Image-based systems such as Silverblue, Bazzite and SteamOS get Flatpak apps and clean-up.
-- **A Linux catalogue**: 273 apps installed as Flatpaks from Flathub or from your distribution, with Linux alternatives in place of Windows-only apps.
-- **New Linux distributions category**: Distrochooser, DistroSea, DistroWatch and 18 distributions to explore.
-- **Linux tune-up**: a live system monitor with temperatures and a process list, startup apps and services, one-click repairs, clean-up, optional settings for your distribution (zram, battery charge limit, automatic Flatpak updates and more), GNOME, KDE Plasma and Cinnamon preferences, DNS and power profiles.
-
-See [Linux at a glance](#linux-at-a-glance) and the [changelog](CHANGELOG.md).
-
-### Earlier: 1.5.9
-
-- **Sorting and filters** for the catalogue: most popular (researched for every app), Chocolatey downloads, name, publisher or category. Filter by licence, install method, account requirement and what's already installed.
-- **113 new apps**: 314 apps and 30 browser plugins across 17 categories.
-- **Safer downloads and updates**: code-signing support, signature checks for OpenCrate's own updates, a hardened app package, and a clear explanation of the Windows SmartScreen warning.
-- **Focus view from the installation plan**: click an app's icon to look over its card again.
-- **Safety and stability checks**: memory and security stress tests, plus a fix for a PowerShell quoting weakness.
 
 See the [changelog](CHANGELOG.md) for the full list.
 
@@ -166,6 +136,8 @@ Since 1.6.1 it also has a **System monitor** (live charts, processes and a copya
 Since 1.6.2, **Startup & services** also shows how long the PC takes to boot and what slows it down, with the measured delay next to each startup app and service, and a **Privacy** tab shows which apps used the camera, microphone and location, and when.
 
 On Linux this view is **Linux tune-up**, with clean-up, settings and preferences for your distribution. See [Linux at a glance](#linux-at-a-glance).
+
+Since 1.6.5, a **Network** tab shows which apps are online and what they talk to, which apps accept incoming connections, lets you block an app from the internet with Windows Firewall, and records short packet captures with Windows Packet Monitor — decoded in plain language, with filters, packet details and **Open in Wireshark**.
 
 **Clean up & free space**
 

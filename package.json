@@ -1,6 +1,6 @@
 {
   "name": "opencrate",
-  "version": "1.6.4",
+  "version": "1.6.5",
   "description": "A curated software discovery, setup, health-check and maintenance manager for Windows and Linux.",
   "main": "src/main.js",
   "author": "Vasilakious",

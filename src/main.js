@@ -397,6 +397,7 @@ Object.assign(ctx, require('./main/collections'));
 const { restoreGamingMode } = Object.assign(ctx, require('./main/gaming-mode'));
 const { startAlerts } = Object.assign(ctx, require('./main/alerts'));
 const { startBatteryRecording } = Object.assign(ctx, require('./main/battery'));
+require('./main/network');
 
 
 app.on('before-quit', () => {

@@ -213,7 +213,7 @@ async function loadRepairs() {
 }
 
 const SIMPLE_REPAIRS = new Set(['audio-restart', 'network-restart', 'dns-flush', 'print-queue', 'explorer-restart', 'time-sync', 'flatpak-repair', 'pkg-fix', 'menu-refresh', 'plasma-restart', 'cinnamon-restart', 'icon-cache']);
-const TUNEUP_TABS = ['monitor', 'cleanup', 'tweaks', 'prefs', 'startup', 'repair', 'privacy'];
+const TUNEUP_TABS = ['monitor', 'network', 'cleanup', 'tweaks', 'prefs', 'startup', 'repair', 'privacy'];
 // Windows tune-up is split into three tabs (like Installed), so each section is one click away.
 function setTuneupTab(tab) {
   state.tuneupTab = TUNEUP_TABS.includes(tab) ? tab : 'tweaks';
@@ -230,6 +230,7 @@ function setTuneupTab(tab) {
   if (state.tuneupTab === 'startup') loadStartupAndServices();
   if (state.tuneupTab === 'repair') { loadRepairs(); if (IS_LINUX) loadSources(); }
   if (state.tuneupTab === 'privacy') loadPrivacy();
+  if (state.tuneupTab === 'network') startNetwork(); else stopNetwork();
   updateTuneupCounts();
 }
 function updateTuneupCounts() {

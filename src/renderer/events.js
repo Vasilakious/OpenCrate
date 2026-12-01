@@ -467,7 +467,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   document.addEventListener('keydown', (e) => { if (state.welcomeGuideActive && e.key === 'Escape') { e.preventDefault(); skipWelcomeTour(); return; } if (handleShortcutKey(e)) return; if (e.key === 'Escape') { if (!$('#settings-unsaved-backdrop').classList.contains('hidden')) { stayInSettings(); return; } if (state.modalCancelHandler) state.modalCancelHandler(); else $('#modal-backdrop').classList.add('hidden'); $('#install-config-backdrop').classList.add('hidden'); $('#uninstall-backdrop').classList.add('hidden'); } });
   api.onInstallLog(({ appId, text }) => { appendOutput(text, { scroll: true }); const item = appById(appId); if (item) $('#drawer-status').textContent = state.paused ? `Pause requested · finishing ${item.name}…` : `Installing ${item.name}…`; });
   api.onPackageActionLog(({ packageId, action, text }) => { appendOutput(text, { scroll: true }); $('#drawer-status').textContent = `${action === 'repair' ? 'Repairing' : (action === 'uninstall' ? 'Uninstalling' : 'Updating')} ${packageId}…`; });
-  wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools();
+  wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools(); wireNetwork();
 }
 
 // Last-resort handler: a rejected request (for example a Windows-only feature

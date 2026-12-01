@@ -14126,7 +14126,7 @@
  },
  {
   "id": 2925,
-  "origin": "tuneup.js",
+  "origin": "index.html",
   "text": "Network"
  },
  {
@@ -24806,7 +24806,7 @@
  },
  {
   "id": 5113,
-  "origin": "tuneup.js",
+  "origin": "network.js",
   "text": "System"
  },
  {
@@ -26466,7 +26466,7 @@
  },
  {
   "id": 5459,
-  "origin": "windows-system.js",
+  "origin": "network.js",
   "text": "Remote Desktop"
  },
  {
@@ -30370,21 +30370,6 @@
   "text": "Windows did not accept the change. {0}"
  },
  {
-  "id": 6252,
-  "origin": "index.html",
-  "text": "OpenCrate 1.6.4"
- },
- {
-  "id": 6253,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.4 (verified qBittorrent package download)"
- },
- {
-  "id": 6254,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.4 (qBittorrent signing-key verification)"
- },
- {
   "id": 6255,
   "origin": "index.html",
   "text": "Careful"
@@ -30498,5 +30483,1320 @@
   "id": 6279,
   "origin": "migration.js",
   "text": "— your choice: {0}"
+ },
+ {
+  "id": 6280,
+  "origin": "index.html",
+  "text": "Network views"
+ },
+ {
+  "id": 6281,
+  "origin": "index.html",
+  "text": "Search apps, domains or addresses…"
+ },
+ {
+  "id": 6282,
+  "origin": "index.html",
+  "text": "Search apps, domains or addresses"
+ },
+ {
+  "id": 6283,
+  "origin": "index.html",
+  "text": "OpenCrate 1.6.5"
+ },
+ {
+  "id": 6284,
+  "origin": "index.html",
+  "text": "See which apps are online and what they talk to, which apps accept connections from other devices, and capture packets to see exactly what travels over your network. Nothing is blocked or changed unless you choose it."
+ },
+ {
+  "id": 6285,
+  "origin": "index.html",
+  "text": "Apps online"
+ },
+ {
+  "id": 6286,
+  "origin": "index.html",
+  "text": "Open ports"
+ },
+ {
+  "id": 6287,
+  "origin": "index.html",
+  "text": "Packet capture"
+ },
+ {
+  "id": 6288,
+  "origin": "index.html",
+  "text": "Everything"
+ },
+ {
+  "id": 6289,
+  "origin": "index.html",
+  "text": "Internet"
+ },
+ {
+  "id": 6290,
+  "origin": "index.html",
+  "text": "Local network"
+ },
+ {
+  "id": 6291,
+  "origin": "index.html",
+  "text": "Reading network connections…"
+ },
+ {
+  "id": 6292,
+  "origin": "index.html",
+  "text": "Also show ports only this PC can reach"
+ },
+ {
+  "id": 6293,
+  "origin": "index.html",
+  "text": "Reading open ports…"
+ },
+ {
+  "id": 6294,
+  "origin": "index.html",
+  "text": "Checking the capture tools…"
+ },
+ {
+  "id": 6295,
+  "origin": "index.html",
+  "text": "See which apps are online and what they talk to, which apps accept connections from other devices, and capture packets to see exactly what travels over your network. Apps run by other users or the system appear as “System”."
+ },
+ {
+  "id": 6296,
+  "origin": "network.js",
+  "text": "Local network (everyone)"
+ },
+ {
+  "id": 6297,
+  "origin": "network.js",
+  "text": "This PC"
+ },
+ {
+  "id": 6298,
+  "origin": "network.js",
+  "text": "ESTABLISHED"
+ },
+ {
+  "id": 6299,
+  "origin": "network.js",
+  "text": "Network connections are not available."
+ },
+ {
+  "id": 6300,
+  "origin": "network.js",
+  "text": "apps online"
+ },
+ {
+  "id": 6301,
+  "origin": "network.js",
+  "text": "internet connections"
+ },
+ {
+  "id": 6302,
+  "origin": "network.js",
+  "text": "Speeds are measured for TCP connections between refreshes."
+ },
+ {
+  "id": 6303,
+  "origin": "network.js",
+  "text": "To see how much data each app uses, run a short packet capture."
+ },
+ {
+  "id": 6304,
+  "origin": "network.js",
+  "text": "Paused"
+ },
+ {
+  "id": 6305,
+  "origin": "network.js",
+  "text": "Blocked by OpenCrate"
+ },
+ {
+  "id": 6306,
+  "origin": "network.js",
+  "text": "Allow again"
+ },
+ {
+  "id": 6307,
+  "origin": "network.js",
+  "text": "Connections of apps run by other users or by the system are listed as “System” — Linux only shows their owner to administrators."
+ },
+ {
+  "id": 6308,
+  "origin": "network.js",
+  "text": "Block internet"
+ },
+ {
+  "id": 6309,
+  "origin": "network.js",
+  "text": "talks to {0}"
+ },
+ {
+  "id": 6310,
+  "origin": "network.js",
+  "text": "Blocked"
+ },
+ {
+  "id": 6311,
+  "origin": "network.js",
+  "text": "No app matches your search."
+ },
+ {
+  "id": 6312,
+  "origin": "network.js",
+  "text": "No app is connected right now."
+ },
+ {
+  "id": 6313,
+  "origin": "network.js",
+  "text": "Linux has no built-in way to block a single app. OpenSnitch and Portmaster (in Explore) ask you which apps may go online."
+ },
+ {
+  "id": 6314,
+  "origin": "network.js",
+  "text": "Add OpenSnitch to the plan"
+ },
+ {
+  "id": 6315,
+  "origin": "network.js",
+  "text": "“Block internet” adds two Windows Firewall rules for that program (in and out). The firewall stays on; parts of Windows itself cannot be blocked here."
+ },
+ {
+  "id": 6316,
+  "origin": "network.js",
+  "text": "Lets other devices control this PC. Keep it only if you use Remote Desktop, and never open it to the internet."
+ },
+ {
+  "id": 6317,
+  "origin": "network.js",
+  "text": "SMB (file sharing)"
+ },
+ {
+  "id": 6318,
+  "origin": "network.js",
+  "text": "Shares files and printers with your network. Fine at home; turn sharing off on public Wi-Fi."
+ },
+ {
+  "id": 6319,
+  "origin": "network.js",
+  "text": "Old file-sharing protocol. Fine at home; turn sharing off on public Wi-Fi."
+ },
+ {
+  "id": 6320,
+  "origin": "network.js",
+  "text": "VNC (remote desktop)"
+ },
+ {
+  "id": 6321,
+  "origin": "network.js",
+  "text": "Lets other devices see and control this PC. Make sure it has a strong password."
+ },
+ {
+  "id": 6322,
+  "origin": "network.js",
+  "text": "Lets other devices log in to this PC. Make sure only key or strong-password logins are allowed."
+ },
+ {
+  "id": 6323,
+  "origin": "network.js",
+  "text": "An old, unencrypted remote login. Turn it off unless you really need it."
+ },
+ {
+  "id": 6324,
+  "origin": "network.js",
+  "text": "Unencrypted file transfer. Passwords travel in plain text."
+ },
+ {
+  "id": 6325,
+  "origin": "network.js",
+  "text": "Open ports are not available."
+ },
+ {
+  "id": 6326,
+  "origin": "network.js",
+  "text": "Every network"
+ },
+ {
+  "id": 6327,
+  "origin": "network.js",
+  "text": "One network"
+ },
+ {
+  "id": 6328,
+  "origin": "network.js",
+  "text": "This PC only"
+ },
+ {
+  "id": 6329,
+  "origin": "network.js",
+  "text": "App"
+ },
+ {
+  "id": 6330,
+  "origin": "network.js",
+  "text": "Port"
+ },
+ {
+  "id": 6331,
+  "origin": "network.js",
+  "text": "What it is"
+ },
+ {
+  "id": 6332,
+  "origin": "network.js",
+  "text": "Reachable from"
+ },
+ {
+  "id": 6333,
+  "origin": "network.js",
+  "text": "{0} is open (port {1})"
+ },
+ {
+  "id": 6334,
+  "origin": "network.js",
+  "text": "Make sure you need it."
+ },
+ {
+  "id": 6335,
+  "origin": "network.js",
+  "text": "No remote-control or file-sharing ports are open to your network."
+ },
+ {
+  "id": 6336,
+  "origin": "network.js",
+  "text": "No app is waiting for incoming connections."
+ },
+ {
+  "id": 6337,
+  "origin": "network.js",
+  "text": "An open port means an app is waiting for connections. Your firewall and router decide whether others can actually reach it — “Every network” means it would accept them from any network this PC joins."
+ },
+ {
+  "id": 6338,
+  "origin": "network.js",
+  "text": "All packets"
+ },
+ {
+  "id": 6339,
+  "origin": "network.js",
+  "text": "New connections"
+ },
+ {
+  "id": 6340,
+  "origin": "network.js",
+  "text": "Name lookups"
+ },
+ {
+  "id": 6341,
+  "origin": "network.js",
+  "text": "Unencrypted"
+ },
+ {
+  "id": 6342,
+  "origin": "network.js",
+  "text": "Incoming"
+ },
+ {
+  "id": 6343,
+  "origin": "network.js",
+  "text": "Outgoing"
+ },
+ {
+  "id": 6344,
+  "origin": "network.js",
+  "text": "Internet only"
+ },
+ {
+  "id": 6345,
+  "origin": "network.js",
+  "text": "Refused or reset"
+ },
+ {
+  "id": 6346,
+  "origin": "network.js",
+  "text": "Lookup {0}{1}"
+ },
+ {
+  "id": 6347,
+  "origin": "network.js",
+  "text": "Answer: {0} does not exist"
+ },
+ {
+  "id": 6348,
+  "origin": "network.js",
+  "text": "CNAME"
+ },
+ {
+  "id": 6349,
+  "origin": "network.js",
+  "text": "Answer for {0}"
+ },
+ {
+  "id": 6350,
+  "origin": "network.js",
+  "text": "Opens an encrypted connection to {0}"
+ },
+ {
+  "id": 6351,
+  "origin": "network.js",
+  "text": "Unencrypted {0} {1}{2}"
+ },
+ {
+  "id": 6352,
+  "origin": "network.js",
+  "text": "Encrypted web traffic (QUIC / HTTP/3)"
+ },
+ {
+  "id": 6353,
+  "origin": "network.js",
+  "text": "TCP"
+ },
+ {
+  "id": 6354,
+  "origin": "network.js",
+  "text": "Connection refused or reset"
+ },
+ {
+  "id": 6355,
+  "origin": "network.js",
+  "text": "Asks to open a connection"
+ },
+ {
+  "id": 6356,
+  "origin": "network.js",
+  "text": "Accepts the connection"
+ },
+ {
+  "id": 6357,
+  "origin": "network.js",
+  "text": "Closes the connection"
+ },
+ {
+  "id": 6358,
+  "origin": "network.js",
+  "text": "Encrypted data · {0} bytes"
+ },
+ {
+  "id": 6359,
+  "origin": "network.js",
+  "text": "Data · {0} bytes"
+ },
+ {
+  "id": 6360,
+  "origin": "network.js",
+  "text": "Acknowledgement"
+ },
+ {
+  "id": 6361,
+  "origin": "network.js",
+  "text": "ICMP"
+ },
+ {
+  "id": 6362,
+  "origin": "network.js",
+  "text": "Ping answer"
+ },
+ {
+  "id": 6363,
+  "origin": "network.js",
+  "text": "Ping"
+ },
+ {
+  "id": 6364,
+  "origin": "network.js",
+  "text": "Destination unreachable"
+ },
+ {
+  "id": 6365,
+  "origin": "network.js",
+  "text": "Time exceeded"
+ },
+ {
+  "id": 6366,
+  "origin": "network.js",
+  "text": "Looks for a device on the network"
+ },
+ {
+  "id": 6367,
+  "origin": "network.js",
+  "text": "A device answers"
+ },
+ {
+  "id": 6368,
+  "origin": "network.js",
+  "text": "Looks for the router"
+ },
+ {
+  "id": 6369,
+  "origin": "network.js",
+  "text": "The router announces itself"
+ },
+ {
+  "id": 6370,
+  "origin": "network.js",
+  "text": "ARP"
+ },
+ {
+  "id": 6371,
+  "origin": "network.js",
+  "text": "Who has {0}?"
+ },
+ {
+  "id": 6372,
+  "origin": "network.js",
+  "text": "{0} is here"
+ },
+ {
+  "id": 6373,
+  "origin": "network.js",
+  "text": "UDP"
+ },
+ {
+  "id": 6374,
+  "origin": "network.js",
+  "text": "Empty datagram"
+ },
+ {
+  "id": 6375,
+  "origin": "network.js",
+  "text": "DNS"
+ },
+ {
+  "id": 6376,
+  "origin": "network.js",
+  "text": "QUIC"
+ },
+ {
+  "id": 6377,
+  "origin": "network.js",
+  "text": "TLS"
+ },
+ {
+  "id": 6378,
+  "origin": "network.js",
+  "text": "ICMP (ping)"
+ },
+ {
+  "id": 6379,
+  "origin": "network.js",
+  "text": "How long"
+ },
+ {
+  "id": 6380,
+  "origin": "network.js",
+  "text": "Protocol"
+ },
+ {
+  "id": 6381,
+  "origin": "network.js",
+  "text": "Any"
+ },
+ {
+  "id": 6382,
+  "origin": "network.js",
+  "text": "Address"
+ },
+ {
+  "id": 6383,
+  "origin": "network.js",
+  "text": "Start capture"
+ },
+ {
+  "id": 6384,
+  "origin": "network.js",
+  "text": "Records the packets that pass through your network adapters for a short time, using Packet Monitor, which is built into Windows. It needs administrator approval each time."
+ },
+ {
+  "id": 6385,
+  "origin": "network.js",
+  "text": "Records the packets that pass through your network adapters for a short time, using tcpdump. It asks for your password each time."
+ },
+ {
+  "id": 6386,
+  "origin": "network.js",
+  "text": "OpenCrate keeps the first 512 bytes of each packet — enough for addresses, names and headers. The capture stays on this PC and is deleted when OpenCrate closes, unless you save it. Encrypted traffic (most of it) stays unreadable; you see where it goes, not what it says."
+ },
+ {
+  "id": 6387,
+  "origin": "network.js",
+  "text": "Packet Monitor (pktmon) was not found. It is part of Windows 10 version 2004 and newer — update Windows to use packet capture."
+ },
+ {
+  "id": 6388,
+  "origin": "network.js",
+  "text": "tcpdump is needed for packet capture. Install it with your package manager:"
+ },
+ {
+  "id": 6389,
+  "origin": "network.js",
+  "text": "Copy"
+ },
+ {
+  "id": 6390,
+  "origin": "network.js",
+  "text": "Capturing…"
+ },
+ {
+  "id": 6391,
+  "origin": "network.js",
+  "text": "{0} of {1} seconds"
+ },
+ {
+  "id": 6392,
+  "origin": "network.js",
+  "text": "Approve the prompt to start."
+ },
+ {
+  "id": 6393,
+  "origin": "network.js",
+  "text": "Stop now"
+ },
+ {
+  "id": 6394,
+  "origin": "network.js",
+  "text": "Reading the capture…"
+ },
+ {
+  "id": 6395,
+  "origin": "network.js",
+  "text": "The capture did not run."
+ },
+ {
+  "id": 6396,
+  "origin": "network.js",
+  "text": "Unencrypted traffic to {0}{1}"
+ },
+ {
+  "id": 6397,
+  "origin": "network.js",
+  "text": "Anyone on the same network could read it. Prefer apps and sites that use HTTPS."
+ },
+ {
+  "id": 6398,
+  "origin": "network.js",
+  "text": "{0} incoming connection attempt(s) from the internet"
+ },
+ {
+  "id": 6399,
+  "origin": "network.js",
+  "text": "To {0}. If you didn't set this up, check Open ports and your router's port forwarding."
+ },
+ {
+  "id": 6400,
+  "origin": "network.js",
+  "text": "Name lookups went to {0}"
+ },
+ {
+  "id": 6401,
+  "origin": "network.js",
+  "text": "A public DNS server answers your lookups directly."
+ },
+ {
+  "id": 6402,
+  "origin": "network.js",
+  "text": "Your router answers your lookups (it usually asks your internet provider)."
+ },
+ {
+  "id": 6403,
+  "origin": "network.js",
+  "text": "{0} different names looked up"
+ },
+ {
+  "id": 6404,
+  "origin": "network.js",
+  "text": "Every website and service starts with a lookup — the Name lookups filter shows them all."
+ },
+ {
+  "id": 6405,
+  "origin": "network.js",
+  "text": "{0} connections were refused or reset"
+ },
+ {
+  "id": 6406,
+  "origin": "network.js",
+  "text": "A few are normal. Many can mean an app keeps retrying a server that is down or blocked."
+ },
+ {
+  "id": 6407,
+  "origin": "network.js",
+  "text": "Nothing unusual found"
+ },
+ {
+  "id": 6408,
+  "origin": "network.js",
+  "text": "No unencrypted traffic and no incoming attempts from the internet."
+ },
+ {
+  "id": 6409,
+  "origin": "network.js",
+  "text": "Sent"
+ },
+ {
+  "id": 6410,
+  "origin": "network.js",
+  "text": "Received"
+ },
+ {
+  "id": 6411,
+  "origin": "network.js",
+  "text": "from port {0}"
+ },
+ {
+  "id": 6412,
+  "origin": "network.js",
+  "text": "Quick filters"
+ },
+ {
+  "id": 6413,
+  "origin": "network.js",
+  "text": "Filter packets"
+ },
+ {
+  "id": 6414,
+  "origin": "network.js",
+  "text": "Capture results"
+ },
+ {
+  "id": 6415,
+  "origin": "network.js",
+  "text": "Save capture…"
+ },
+ {
+  "id": 6416,
+  "origin": "network.js",
+  "text": "Open in Wireshark"
+ },
+ {
+  "id": 6417,
+  "origin": "network.js",
+  "text": "Get Wireshark"
+ },
+ {
+  "id": 6418,
+  "origin": "network.js",
+  "text": "The capture was very large; the first {0} packets are shown. Save it to open everything in Wireshark."
+ },
+ {
+  "id": 6419,
+  "origin": "network.js",
+  "text": "Which apps used the network"
+ },
+ {
+  "id": 6420,
+  "origin": "network.js",
+  "text": "Other / unknown"
+ },
+ {
+  "id": 6421,
+  "origin": "network.js",
+  "text": "No app traffic was recorded."
+ },
+ {
+  "id": 6422,
+  "origin": "network.js",
+  "text": "Where the traffic went"
+ },
+ {
+  "id": 6423,
+  "origin": "network.js",
+  "text": "No internet traffic was recorded."
+ },
+ {
+  "id": 6424,
+  "origin": "network.js",
+  "text": "Packets"
+ },
+ {
+  "id": 6425,
+  "origin": "network.js",
+  "text": "Filter: e.g. dns · port:443 · app:chrome · domain:google · out internet · not tcp"
+ },
+ {
+  "id": 6426,
+  "origin": "network.js",
+  "text": "Showing {0} of {1} matching · {2} in total"
+ },
+ {
+  "id": 6427,
+  "origin": "network.js",
+  "text": "Time"
+ },
+ {
+  "id": 6428,
+  "origin": "network.js",
+  "text": "To / from"
+ },
+ {
+  "id": 6429,
+  "origin": "network.js",
+  "text": "Bytes"
+ },
+ {
+  "id": 6430,
+  "origin": "network.js",
+  "text": "What happened"
+ },
+ {
+  "id": 6431,
+  "origin": "network.js",
+  "text": "No packet matches this filter."
+ },
+ {
+  "id": 6432,
+  "origin": "network.js",
+  "text": "Show more ({0} left)"
+ },
+ {
+  "id": 6433,
+  "origin": "network.js",
+  "text": "How the filter works"
+ },
+ {
+  "id": 6434,
+  "origin": "network.js",
+  "text": "Words must all match. Use “or” for alternatives and “not” (or a minus sign) to exclude."
+ },
+ {
+  "id": 6435,
+  "origin": "network.js",
+  "text": "(connection starts)"
+ },
+ {
+  "id": 6436,
+  "origin": "network.js",
+  "text": "Any other word searches apps, names and addresses."
+ },
+ {
+  "id": 6437,
+  "origin": "network.js",
+  "text": "Packet details"
+ },
+ {
+  "id": 6438,
+  "origin": "network.js",
+  "text": "Packet {0}"
+ },
+ {
+  "id": 6439,
+  "origin": "network.js",
+  "text": "· first {0} kept"
+ },
+ {
+  "id": 6440,
+  "origin": "network.js",
+  "text": "Raw bytes"
+ },
+ {
+  "id": 6441,
+  "origin": "network.js",
+  "text": "The port must be a number from 1 to 65535."
+ },
+ {
+  "id": 6442,
+  "origin": "network.js",
+  "text": "The address must be an IP address, like 192.168.1.10."
+ },
+ {
+  "id": 6443,
+  "origin": "network.js",
+  "text": "The capture did not start."
+ },
+ {
+  "id": 6444,
+  "origin": "network.js",
+  "text": "Block {0} from the internet?"
+ },
+ {
+  "id": 6445,
+  "origin": "network.js",
+  "text": "OpenCrate adds two Windows Firewall rules for this program, so it can no longer reach the internet or your network. Windows asks for administrator approval. You can allow it again here at any time."
+ },
+ {
+  "id": 6446,
+  "origin": "network.js",
+  "text": "Block it"
+ },
+ {
+  "id": 6447,
+  "origin": "network.js",
+  "text": "Blocked."
+ },
+ {
+  "id": 6448,
+  "origin": "network.js",
+  "text": "The app was not blocked."
+ },
+ {
+  "id": 6449,
+  "origin": "network.js",
+  "text": "Copied."
+ },
+ {
+  "id": 6450,
+  "origin": "network.js",
+  "text": "The capture was not saved."
+ },
+ {
+  "id": 6451,
+  "origin": "network.js",
+  "text": "Wireshark did not open."
+ },
+ {
+  "id": 6452,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.5 (verified qBittorrent package download)"
+ },
+ {
+  "id": 6453,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.5 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 6454,
+  "origin": "net-decode.js",
+  "text": "The capture file is empty."
+ },
+ {
+  "id": 6455,
+  "origin": "net-decode.js",
+  "text": "This is not a pcap or pcapng capture file."
+ },
+ {
+  "id": 6456,
+  "origin": "net-decode.js",
+  "text": "The capture file is damaged."
+ },
+ {
+  "id": 6457,
+  "origin": "net-decode.js",
+  "text": "FTP data"
+ },
+ {
+  "id": 6458,
+  "origin": "net-decode.js",
+  "text": "SMTP (mail)"
+ },
+ {
+  "id": 6459,
+  "origin": "net-decode.js",
+  "text": "POP3 (mail)"
+ },
+ {
+  "id": 6460,
+  "origin": "net-decode.js",
+  "text": "NTP (time)"
+ },
+ {
+  "id": 6461,
+  "origin": "net-decode.js",
+  "text": "Windows RPC"
+ },
+ {
+  "id": 6462,
+  "origin": "net-decode.js",
+  "text": "IMAP (mail)"
+ },
+ {
+  "id": 6463,
+  "origin": "net-decode.js",
+  "text": "SMTP over TLS"
+ },
+ {
+  "id": 6464,
+  "origin": "net-decode.js",
+  "text": "IPsec VPN"
+ },
+ {
+  "id": 6465,
+  "origin": "net-decode.js",
+  "text": "AFP (file sharing)"
+ },
+ {
+  "id": 6466,
+  "origin": "net-decode.js",
+  "text": "RTSP (streaming)"
+ },
+ {
+  "id": 6467,
+  "origin": "net-decode.js",
+  "text": "Printing (IPP)"
+ },
+ {
+  "id": 6468,
+  "origin": "net-decode.js",
+  "text": "DNS over TLS"
+ },
+ {
+  "id": 6469,
+  "origin": "net-decode.js",
+  "text": "IMAP over TLS"
+ },
+ {
+  "id": 6470,
+  "origin": "net-decode.js",
+  "text": "POP3 over TLS"
+ },
+ {
+  "id": 6471,
+  "origin": "net-decode.js",
+  "text": "SQL Server"
+ },
+ {
+  "id": 6472,
+  "origin": "net-decode.js",
+  "text": "SSDP (device discovery)"
+ },
+ {
+  "id": 6473,
+  "origin": "net-decode.js",
+  "text": "Xbox Live"
+ },
+ {
+  "id": 6474,
+  "origin": "net-decode.js",
+  "text": "STUN (calls)"
+ },
+ {
+  "id": 6475,
+  "origin": "net-decode.js",
+  "text": "SIP (calls)"
+ },
+ {
+  "id": 6476,
+  "origin": "net-decode.js",
+  "text": "Google services"
+ },
+ {
+  "id": 6477,
+  "origin": "net-decode.js",
+  "text": "mDNS (device discovery)"
+ },
+ {
+  "id": 6478,
+  "origin": "net-decode.js",
+  "text": "LLMNR (name lookup)"
+ },
+ {
+  "id": 6479,
+  "origin": "net-decode.js",
+  "text": "Windows Update sharing"
+ },
+ {
+  "id": 6480,
+  "origin": "net-decode.js",
+  "text": "HTTP (alt.)"
+ },
+ {
+  "id": 6481,
+  "origin": "net-decode.js",
+  "text": "HTTPS (alt.)"
+ },
+ {
+  "id": 6482,
+  "origin": "net-decode.js",
+  "text": "WireGuard VPN"
+ },
+ {
+  "id": 6483,
+  "origin": "net-decode.js",
+  "text": "Linux capture"
+ },
+ {
+  "id": 6484,
+  "origin": "net-decode.js",
+  "text": "Packet type"
+ },
+ {
+  "id": 6485,
+  "origin": "net-decode.js",
+  "text": "to this PC"
+ },
+ {
+  "id": 6486,
+  "origin": "net-decode.js",
+  "text": "to another host"
+ },
+ {
+  "id": 6487,
+  "origin": "net-decode.js",
+  "text": "sent by this PC"
+ },
+ {
+  "id": 6488,
+  "origin": "net-decode.js",
+  "text": "Time to live"
+ },
+ {
+  "id": 6489,
+  "origin": "net-decode.js",
+  "text": "IPv4 fragment"
+ },
+ {
+  "id": 6490,
+  "origin": "net-decode.js",
+  "text": "Hop limit"
+ },
+ {
+  "id": 6491,
+  "origin": "net-decode.js",
+  "text": "Source port"
+ },
+ {
+  "id": 6492,
+  "origin": "net-decode.js",
+  "text": "Destination port"
+ },
+ {
+  "id": 6493,
+  "origin": "net-decode.js",
+  "text": "ClientHello (start of an encrypted connection)"
+ },
+ {
+  "id": 6494,
+  "origin": "net-decode.js",
+  "text": "Server name"
+ },
+ {
+  "id": 6495,
+  "origin": "net-decode.js",
+  "text": "HTTP (not encrypted)"
+ },
+ {
+  "id": 6496,
+  "origin": "net-decode.js",
+  "text": "IP protocol {0}"
+ },
+ {
+  "id": 6497,
+  "origin": "net-decode.js",
+  "text": "Encrypted web traffic (HTTP/3)"
+ },
+ {
+  "id": 6498,
+  "origin": "net-decode.js",
+  "text": "Echo reply (ping answer)"
+ },
+ {
+  "id": 6499,
+  "origin": "net-decode.js",
+  "text": "Echo request (ping)"
+ },
+ {
+  "id": 6500,
+  "origin": "net-decode.js",
+  "text": "Packet too big"
+ },
+ {
+  "id": 6501,
+  "origin": "net-decode.js",
+  "text": "Router solicitation"
+ },
+ {
+  "id": 6502,
+  "origin": "net-decode.js",
+  "text": "Router advertisement"
+ },
+ {
+  "id": 6503,
+  "origin": "net-decode.js",
+  "text": "Neighbor solicitation"
+ },
+ {
+  "id": 6504,
+  "origin": "net-decode.js",
+  "text": "Neighbor advertisement"
+ },
+ {
+  "id": 6505,
+  "origin": "net-decode.js",
+  "text": "QUIC (HTTP/3)"
+ },
+ {
+  "id": 6506,
+  "origin": "net-decode.js",
+  "text": "TLS (encrypted)"
+ },
+ {
+  "id": 6507,
+  "origin": "network.js",
+  "text": "Akamai (CDN)"
+ },
+ {
+  "id": 6508,
+  "origin": "network.js",
+  "text": "Valve (Steam)"
+ },
+ {
+  "id": 6509,
+  "origin": "network.js",
+  "text": "Fastly (CDN)"
+ },
+ {
+  "id": 6510,
+  "origin": "network.js",
+  "text": "System Idle"
+ },
+ {
+  "id": 6511,
+  "origin": "network.js",
+  "text": "Windows kernel"
+ },
+ {
+  "id": 6512,
+  "origin": "network.js",
+  "text": "Process {0}"
+ },
+ {
+  "id": 6513,
+  "origin": "network.js",
+  "text": "The ss tool (part of iproute2) is needed to list connections."
+ },
+ {
+  "id": 6514,
+  "origin": "network.js",
+  "text": "Not available on this system."
+ },
+ {
+  "id": 6515,
+  "origin": "network.js",
+  "text": "sudo pacman -S tcpdump"
+ },
+ {
+  "id": 6516,
+  "origin": "network.js",
+  "text": "sudo zypper install tcpdump"
+ },
+ {
+  "id": 6517,
+  "origin": "network.js",
+  "text": "sudo dnf install tcpdump"
+ },
+ {
+  "id": 6518,
+  "origin": "network.js",
+  "text": "sudo apt install tcpdump"
+ },
+ {
+  "id": 6519,
+  "origin": "network.js",
+  "text": "(icmp or icmp6)"
+ },
+ {
+  "id": 6520,
+  "origin": "network.js",
+  "text": "The capture could not be read."
+ },
+ {
+  "id": 6521,
+  "origin": "network.js",
+  "text": "The capture could not be read. {0}"
+ },
+ {
+  "id": 6522,
+  "origin": "network.js",
+  "text": "A capture is already running."
+ },
+ {
+  "id": 6523,
+  "origin": "network.js",
+  "text": "Windows Packet Monitor (pktmon) was not found. It is part of Windows 10 version 2004 and newer."
+ },
+ {
+  "id": 6524,
+  "origin": "network.js",
+  "text": "tcpdump is needed to capture packets on Linux."
+ },
+ {
+  "id": 6525,
+  "origin": "network.js",
+  "text": "Packet Monitor did not produce a capture."
+ },
+ {
+  "id": 6526,
+  "origin": "network.js",
+  "text": "The password prompt was cancelled, so nothing was captured."
+ },
+ {
+  "id": 6527,
+  "origin": "network.js",
+  "text": "tcpdump stopped unexpectedly. {0}"
+ },
+ {
+  "id": 6528,
+  "origin": "network.js",
+  "text": "That packet is no longer available."
+ },
+ {
+  "id": 6529,
+  "origin": "network.js",
+  "text": "There is no capture to save."
+ },
+ {
+  "id": 6530,
+  "origin": "network.js",
+  "text": "Save capture"
+ },
+ {
+  "id": 6531,
+  "origin": "network.js",
+  "text": "Capture saved. You can open it in Wireshark."
+ },
+ {
+  "id": 6532,
+  "origin": "network.js",
+  "text": "Wireshark is not installed."
+ },
+ {
+  "id": 6533,
+  "origin": "network.js",
+  "text": "There is no capture to open."
+ },
+ {
+  "id": 6534,
+  "origin": "network.js",
+  "text": "Only a program file (.exe) can be blocked."
+ },
+ {
+  "id": 6535,
+  "origin": "network.js",
+  "text": "Parts of Windows itself cannot be blocked here — that could cut off your internet or Windows Update."
+ },
+ {
+  "id": 6536,
+  "origin": "network.js",
+  "text": "OpenCrate cannot block itself."
+ },
+ {
+  "id": 6537,
+  "origin": "network.js",
+  "text": "Blocking apps is available on Windows. On Linux, use OpenSnitch or Portmaster."
+ },
+ {
+  "id": 6538,
+  "origin": "network.js",
+  "text": "{0} can no longer reach the internet or your network."
+ },
+ {
+  "id": 6539,
+  "origin": "network.js",
+  "text": "Windows Firewall did not accept the rule."
+ },
+ {
+  "id": 6540,
+  "origin": "network.js",
+  "text": "Nothing to unblock."
+ },
+ {
+  "id": 6541,
+  "origin": "network.js",
+  "text": "The app can reach the internet again."
+ },
+ {
+  "id": 6542,
+  "origin": "network.js",
+  "text": "The rule could not be removed."
  }
 ]
