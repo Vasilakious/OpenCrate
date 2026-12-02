@@ -1,3 +1,23 @@
+## 1.6.6 — Microsoft Store version
+
+OpenCrate can now be published on the **Microsoft Store** as an MSIX/AppX package. The Store signs the package, so no code-signing certificate is needed. The normal EXE, MSI and Linux downloads are unchanged.
+
+### Building the Store package
+- `store/identity.json` holds the three Product identity values from Partner Center (and, optionally, the Store ID). They are public, not secret.
+- `npm run dist:store` (on Windows) or the new **Build Microsoft Store package** GitHub workflow builds `OpenCrate-<version>-store-x64.appx` and `-arm64.appx`. The workflow keeps them as a workflow artifact; they are never attached to the GitHub release, because an unsigned package cannot be installed by double-clicking.
+- `store/AppxManifest.xml` declares `opencrate://` collection links, an `opencrate-app.exe` app alias and the capabilities OpenCrate needs. Tile and logo images are in `build/appx`.
+- See `store/STORE-GUIDE.md` for every Partner Center step.
+
+### What is different in the Store version
+- **Updates come from the Microsoft Store.** OpenCrate still tells you when a new version is out, and links to its Store page, but never downloads an installer itself.
+- **Check for updates at Windows startup** starts OpenCrate through its app alias, so it keeps working after Store updates.
+- **Uninstall:** Windows removes the program (Settings > Apps). OpenCrate's own uninstaller only offers removing your settings and history.
+- `opencrate://` links are registered by the package, and OpenCrate keeps the package's own taskbar identity so notifications and taskbar grouping work.
+- The `opencrate` command-line helper is not included, because the Store program folder is read-only and changes with every update.
+
+### Translations
+- New text is translated into Greek and Spanish.
+
 ## 1.6.5 — Network: see what your apps talk to
 
 A new **Network** tab in Tune-up, on Windows and Linux.
@@ -29,21 +49,6 @@ A new **Network** tab in Tune-up, on Windows and Linux.
 
 ## 1.6.4 — Boot times on every Windows, tidier Rail layout
 
-### Migrating — choose a different Linux app
-
-- **Don't like the suggested Linux app? Pick another.** Click the name of any suggested app — for example **Kate** for Notepad++, or **Firefox** in “The same app on Linux” — and a list of other Linux apps that do the same job opens (Sublime Text, Neovim, VSCodium…). Click one to use it instead; click it again to go back to the suggestion.
-- **On Windows**, your choices are saved in the Crate file, and the Linux version picks them for you when you open it. **On Linux**, the app you choose replaces the suggestion in the install selection.
-- Apps with **no Linux version** now show **Similar Linux apps** when there are apps that do a similar job (Deezer → Spotify, Strawberry…).
-- The saved migration report lists the other options and your choices.
-
-### Tune-up
-
-- **Simple mode:** the bars for the hidden **advanced tweaks** and **background services** now sit at the top of the right-hand column — right where they open — instead of at the very bottom of the page.
-
-### Update window
-
-- The crate that hops along while OpenCrate updates now moves like a real object: it squashes flat and wide when it lands, springs up stretched tall and thin, is its normal shape in mid-air, and always lands on a flat side.
-
 ### Boot & startup impact (Windows)
 
 - **Fixed: on a Windows that isn't in English, the boot history never appeared.** OpenCrate recognised “access denied” by Windows' English error text, so on other languages it showed “Windows has not recorded a boot measurement yet” instead of the **Read boot history** button. The log is now read in a way that doesn't depend on the language.
@@ -60,6 +65,21 @@ A new **Network** tab in Tune-up, on Windows and Linux.
 - **Background services in Simple mode:** they are no longer hidden completely. Like the advanced tweaks, they stay tucked away behind a bar; **Show background services** opens the list with a short warning, and **Hide background services** closes it again. Advanced mode shows them as before.
 - **Migrating → Make a Linux USB stick:** the Ventoy and Rufus buttons sit centred on the right of the card.
 - **Pop-up windows always fit the screen.** With the **Interface scale** above 100%, tall pop-ups — the focus view with **Explore companion picks** opened, **Where should these apps go?** with grouped folders, collections, confirmations and others — ran past the top and bottom of the window. They now stay inside it and scroll inside themselves, with the ✕ and the action buttons (Run, Remove, Start installation…) always in view. The ✕ of **Where should these apps go?** sits on the dialog again instead of the window's corner.
+
+### Migrating — choose a different Linux app
+
+- **Don't like the suggested Linux app? Pick another.** Click the name of any suggested app — for example **Kate** for Notepad++, or **Firefox** in “The same app on Linux” — and a list of other Linux apps that do the same job opens (Sublime Text, Neovim, VSCodium…). Click one to use it instead; click it again to go back to the suggestion.
+- **On Windows**, your choices are saved in the Crate file, and the Linux version picks them for you when you open it. **On Linux**, the app you choose replaces the suggestion in the install selection.
+- Apps with **no Linux version** now show **Similar Linux apps** when there are apps that do a similar job (Deezer → Spotify, Strawberry…).
+- The saved migration report lists the other options and your choices.
+
+### Tune-up
+
+- **Simple mode:** the bars for the hidden **advanced tweaks** and **background services** now sit at the top of the right-hand column — right where they open — instead of at the very bottom of the page.
+
+### Update window
+
+- The crate that hops along while OpenCrate updates now moves like a real object: it squashes flat and wide when it lands, springs up stretched tall and thin, is its normal shape in mid-air, and always lands on a flat side.
 
 ### Installed-app detection (Windows)
 

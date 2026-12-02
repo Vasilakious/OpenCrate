@@ -117,6 +117,13 @@ async function launchDependencyRepair() {
   notify(result.message || (result.ok ? 'Repair script opened.' : 'Could not open the repair script.'), result.ok ? 'success' : 'error');
 }
 async function uninstallOpenCrate() {
+  // Microsoft Store version: Windows removes the program itself (Settings > Apps), so only the
+  // settings clean-up is offered here.
+  const store = state.appUpdateState?.installKind === 'store';
+  const removeProgram = $('#uninstall-remove-program');
+  if (store) removeProgram.checked = false;
+  removeProgram.disabled = store;
+  removeProgram.closest('.uninstall-option')?.classList.toggle('is-disabled', store);
   $('#uninstall-backdrop').classList.remove('hidden');
 }
 async function confirmUninstallOpenCrate() {

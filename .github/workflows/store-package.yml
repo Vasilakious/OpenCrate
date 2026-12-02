@@ -1,0 +1,61 @@
+name: Build Microsoft Store package
+
+# Builds the MSIX/AppX packages you upload to Partner Center. They are unsigned on purpose:
+# the Microsoft Store signs them. They are kept as a workflow artifact, never attached to the
+# GitHub release, because an unsigned package cannot be installed by double-clicking.
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-store:
+    runs-on: windows-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Check store/identity.json
+        id: identity
+        shell: pwsh
+        run: |
+          node store/identity-check.js
+          if ($LASTEXITCODE -eq 0) { "ready=true" >> $env:GITHUB_OUTPUT }
+          else {
+            "ready=false" >> $env:GITHUB_OUTPUT
+            Write-Host '::notice title=Store package skipped::Fill in store/identity.json with the values from Partner Center to build the Microsoft Store package. See store/STORE-GUIDE.md.'
+          }
+          exit 0
+      - name: Set up Node.js
+        if: steps.identity.outputs.ready == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install dependencies
+        if: steps.identity.outputs.ready == 'true'
+        run: npm ci --no-audit --no-fund
+      - name: Install Electron runtime
+        if: steps.identity.outputs.ready == 'true'
+        run: npx install-electron --no
+      - name: Build Store packages (x64 and arm64)
+        if: steps.identity.outputs.ready == 'true'
+        shell: pwsh
+        run: |
+          # One architecture per run, like the normal installers.
+          foreach ($arch in 'x64', 'arm64') {
+            npx electron-builder --win appx "--$arch" --config store/electron-builder.store.js --publish never
+            if ($LASTEXITCODE -ne 0) { throw "electron-builder failed for the $arch Store package (exit $LASTEXITCODE)." }
+          }
+          $files = Get-ChildItem dist -File | Where-Object { $_.Name -match '^OpenCrate-.*-store-.*\.appx$' }
+          if (-not $files) { throw 'No Store packages were found in dist.' }
+          $files | ForEach-Object { '{0}  {1:N1} MB' -f $_.Name, ($_.Length / 1MB) }
+      - name: Keep the Store packages
+        if: steps.identity.outputs.ready == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: OpenCrate-Microsoft-Store-Packages
+          path: dist/OpenCrate-*-store-*.appx
+          if-no-files-found: error

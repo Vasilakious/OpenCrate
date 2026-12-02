@@ -30500,11 +30500,6 @@
   "text": "Search apps, domains or addresses"
  },
  {
-  "id": 6283,
-  "origin": "index.html",
-  "text": "OpenCrate 1.6.5"
- },
- {
   "id": 6284,
   "origin": "index.html",
   "text": "See which apps are online and what they talk to, which apps accept connections from other devices, and capture packets to see exactly what travels over your network. Nothing is blocked or changed unless you choose it."
@@ -31345,16 +31340,6 @@
   "text": "Wireshark did not open."
  },
  {
-  "id": 6452,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.5 (verified qBittorrent package download)"
- },
- {
-  "id": 6453,
-  "origin": "downloads.js",
-  "text": "OpenCrate/1.6.5 (qBittorrent signing-key verification)"
- },
- {
   "id": 6454,
   "origin": "net-decode.js",
   "text": "The capture file is empty."
@@ -31798,5 +31783,40 @@
   "id": 6542,
   "origin": "network.js",
   "text": "The rule could not be removed."
+ },
+ {
+  "id": 6543,
+  "origin": "index.html",
+  "text": "OpenCrate 1.6.6"
+ },
+ {
+  "id": 6544,
+  "origin": "index.html",
+  "text": "You have the Microsoft Store version, so the Microsoft Store keeps OpenCrate up to date. Checking here only tells you when a new version is out."
+ },
+ {
+  "id": 6545,
+  "origin": "settings.js",
+  "text": "Open in Microsoft Store ↗"
+ },
+ {
+  "id": 6546,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.6 (verified qBittorrent package download)"
+ },
+ {
+  "id": 6547,
+  "origin": "downloads.js",
+  "text": "OpenCrate/1.6.6 (qBittorrent signing-key verification)"
+ },
+ {
+  "id": 6548,
+  "origin": "maintenance.js",
+  "text": "This is the Microsoft Store version of OpenCrate, so Windows removes it: open Windows Settings > Apps > Installed apps and uninstall OpenCrate there. To remove your OpenCrate settings and history too, first run this with “Remove OpenCrate program files too” unticked."
+ },
+ {
+  "id": 6549,
+  "origin": "updater.js",
+  "text": "Microsoft Store installs it for you; a new version usually reaches the Store a day or two after it is published on GitHub."
  }
 ]

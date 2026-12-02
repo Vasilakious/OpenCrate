@@ -166,7 +166,10 @@ function renderAppUpdateButtons() {
   $('#app-update-check').classList.toggle('button-primary', !available && !st.ready);
   $('#app-update-check').classList.toggle('button-quiet', available || Boolean(st.ready));
   notes.classList.toggle('hidden', !available || !info.releaseUrl);
-  if (available && !info.canSelfUpdate) {
+  if (available && info.installKind === 'store') {
+    // Microsoft Store version: the Store installs updates; offer its product page when known.
+    install.classList.toggle('hidden', !info.storeUrl); install.textContent = 'Open in Microsoft Store ↗'; install.dataset.mode = 'store';
+  } else if (available && !info.canSelfUpdate) {
     install.classList.remove('hidden'); install.textContent = 'Open release page ↗'; install.dataset.mode = 'page';
   } else if (available || st.ready) {
     install.classList.remove('hidden'); install.dataset.mode = 'install';
@@ -180,6 +183,7 @@ function renderAppUpdateButtons() {
 }
 function renderAppUpdateState(value) {
   state.appUpdateState = value || {};
+  $('#app-update-store-note')?.classList.toggle('hidden', state.appUpdateState.installKind !== 'store');
   updateDialogFromState(state.appUpdateState);
   const st = state.appUpdateState; const bar = $('#app-update-progress');
   if (st.phase === 'downloading') {
@@ -256,6 +260,7 @@ async function runUpdateDialog() {
 }
 async function downloadAndInstallUpdate() {
   const info = state.appUpdate;
+  if ($('#app-update-install').dataset.mode === 'store' && info?.storeUrl) { openLink(info.storeUrl); return; }
   if ($('#app-update-install').dataset.mode === 'page' && info?.releaseUrl) { openLink(info.releaseUrl); return; }
   openUpdateDialog();
 }

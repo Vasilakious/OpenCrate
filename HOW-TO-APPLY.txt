@@ -1,0 +1,15 @@
+OpenCrate 1.6.6 — Microsoft Store version
+=========================================
+
+1. Copy everything in this folder over your OpenCrate project folder (E:\OpenCrate), replacing files.
+   New folders: store\  and  build\appx\   New workflow: .github\workflows\store-package.yml
+
+2. In PowerShell, in the project folder:
+     npm run integrity
+   (This adds your catalogue public key file back into src\integrity.json. Expect 75 runtime files.)
+
+3. Fill in store\identity.json with the four values from Partner Center
+   (Product management > Product identity). Full steps: store\STORE-GUIDE.md
+
+4. git add -A, commit, push. Then tag v1.6.6 as usual. The normal release builds as before;
+   the new "Build Microsoft Store package" workflow builds the two .appx files for Partner Center.

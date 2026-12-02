@@ -1,0 +1,7 @@
+{
+  "_help": "Copy these values from Partner Center > your app > Product management > Product identity. They are public, not secret. See store/STORE-GUIDE.md.",
+  "identityName": "OpenCrate.OpenCrate",
+  "publisher": "CN=607F823C-1441-44B1-B764-71E861B32CD5",
+  "publisherDisplayName": "OpenCrate",
+  "storeId": "9MX4FS1PV642"
+}

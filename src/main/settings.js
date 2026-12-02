@@ -4,6 +4,7 @@ const { Notification, app } = require('electron');
 const path = require('node:path');
 const fs = require('node:fs');
 const ctx = require('./context');
+const { loginItemPath } = require('./store-package');
 const { handleIpc, defaultStore, saveStore, SHORTCUT_PATTERN, SHORTCUT_ACTIONS, APP_ICON_PATH, IS_LINUX, linuxBackend } = ctx;
 const { isPlainObject } = require('./util');
 
@@ -138,7 +139,8 @@ handleIpc('settings:set-startup', (_event, enabled) => {
   if (process.platform === 'win32') {
     try {
       const args = app.isPackaged ? ['--opencrate-startup-check'] : [app.getAppPath(), '--opencrate-startup-check'];
-      app.setLoginItemSettings({ openAtLogin: value, path: process.execPath, args, name: 'OpenCrate' });
+      // The Store version starts through its app alias (store-package.js), which survives Store updates.
+      app.setLoginItemSettings({ openAtLogin: value, path: loginItemPath(), args, name: 'OpenCrate' });
     } catch (error) {
       ctx.store.preferences.startupUpdateCheckEnabled = !value;
       saveStore();

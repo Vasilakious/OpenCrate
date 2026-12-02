@@ -8,6 +8,7 @@ const { createHash, randomUUID } = require('node:crypto');
 const vm = require('node:vm');
 const SRC_DIR = path.resolve(__dirname, '..');
 const ctx = require('./context');
+const { isStorePackage, loginItemPath } = require('./store-package');
 const { handleIpc, IS_LINUX, defaultStore, saveStore, linuxBackend, DATA_LOCATION_CONFIG, OPENCRATE_DISCORD_INVITE, OPENCRATE_DISCORD_CODE } = ctx;
 const { powershellLiteral, ensureWindows } = require('./util');
 const { runProcess, activeProcesses, activeDownloads, killProcessTree } = require('./processes');
@@ -389,6 +390,8 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
   const removeProgramFiles = Boolean(options?.removeProgramFiles);
   const userData = getVerifiedUserDataRoot();
   if (!userData) return { ok: false, message: 'OpenCrate could not safely identify its own user-data folder. No files were removed.' };
+  // Microsoft Store version: Windows owns the program folder and removes it from Settings > Apps.
+  if (removeProgramFiles && isStorePackage()) return { ok: false, offerWindowsSettings: true, message: 'This is the Microsoft Store version of OpenCrate, so Windows removes it: open Windows Settings > Apps > Installed apps and uninstall OpenCrate there. To remove your OpenCrate settings and history too, first run this with “Remove OpenCrate program files too” unticked.' };
   const programRoot = removeProgramFiles ? getVerifiedProgramRoot() : null;
   if (removeProgramFiles && !programRoot) return { ok: false, offerWindowsSettings: app.isPackaged, message: 'OpenCrate could not safely identify its own program folder. No files were removed. Use Windows Settings > Apps to uninstall it, or choose data-only cleanup.' };
   const preservedPreferences = {
@@ -411,7 +414,7 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
     } catch (error) {
       return { ok: false, offerWindowsSettings: true, message: `Windows did not start OpenCrate's uninstaller (${error.code || error.message}). Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; it will ask whether to remove your settings too.` };
     }
-    try { app.setLoginItemSettings({ openAtLogin: false, path: process.execPath, name: 'OpenCrate' }); ctx.store.preferences.startupUpdateCheckEnabled = false; saveStore(); } catch { /* best effort */ }
+    try { app.setLoginItemSettings({ openAtLogin: false, path: loginItemPath(), name: 'OpenCrate' }); ctx.store.preferences.startupUpdateCheckEnabled = false; saveStore(); } catch { /* best effort */ }
     setTimeout(() => app.quit(), 400);
     const message = keepSettings ? 'OpenCrate\'s uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings will be kept.'
       : movedData ? `OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish. Your data folder was moved to ${userData}; delete that folder yourself afterwards.`
@@ -481,7 +484,7 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
       if (settled) return;
       if (fs.existsSync(startedMarker)) {
         try {
-          app.setLoginItemSettings({ openAtLogin: false, path: process.execPath, name: 'OpenCrate' });
+          app.setLoginItemSettings({ openAtLogin: false, path: loginItemPath(), name: 'OpenCrate' });
           ctx.store.preferences.startupUpdateCheckEnabled = false;
           saveStore();
         } catch { /* startup removal is best effort; cleanup still proceeds */ }

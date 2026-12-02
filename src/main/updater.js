@@ -10,6 +10,7 @@ const ctx = require('./context');
 const { OPENCRATE_GITHUB, IS_LINUX, linuxBackend, saveStore, OPENCRATE_REPOSITORY_URL, handleIpc } = ctx;
 const { parseSemver, compareVersions, isPlainObject, powershellLiteral, extractPowerShellJson, releaseNotesText } = require('./util');
 const { runPowerShell, runProcess, activeProcesses, activeDownloads } = require('./processes');
+const { isStorePackage, storeProductUrl } = require('./store-package');
 
 function fetchLatestGitHubRelease(options = {}) {
   return new Promise((resolve) => {
@@ -69,6 +70,8 @@ function updatesDirectory() { return path.join(app.getPath('userData'), 'updates
 const SELF_UPDATE_KINDS = new Set(['nsis', 'msi', 'appimage', 'deb', 'rpm']);
 function appInstallKind() {
   if (!app.isPackaged) return 'source';
+  // Microsoft Store version: the Store installs updates, so OpenCrate never downloads one itself.
+  if (isStorePackage()) return 'store';
   if (IS_LINUX) { const kind = linuxBackend().installKind(); return ['appimage', 'deb', 'rpm'].includes(kind) ? kind : 'unsupported'; }
   if (process.platform !== 'win32') return 'unsupported';
   const dir = path.dirname(process.execPath);
@@ -163,10 +166,10 @@ async function checkAppUpdate() {
     ok: true, configured: true, currentVersion, repositoryUrl: OPENCRATE_REPOSITORY_URL,
     latestVersion: latest.version, releaseName: latest.name, releaseUrl: latest.url, publishedAt: latest.publishedAt,
     releaseNotes: latest.body, releaseNotesText: releaseNotesText(latest.body), prerelease: latest.prerelease, updateAvailable,
-    canSelfUpdate, installKind: kind, assetName: asset?.name || null, assetSize: asset?.size || 0,
+    canSelfUpdate, installKind: kind, storeUrl: kind === 'store' ? storeProductUrl() : '', assetName: asset?.name || null, assetSize: asset?.size || 0,
     ready: Boolean(pending && pending.verified && pending.version === latest.version && fs.existsSync(pending.file || '')),
     message: updateAvailable
-      ? `OpenCrate ${latest.version} (${channel}) is available.${kind === 'source' ? ' You are running OpenCrate from source, so update it with git or download the new release.' : (!asset ? ' This release has no installer for your installation type yet.' : '')}`
+      ? `OpenCrate ${latest.version} (${channel}) is available.${kind === 'store' ? ' Microsoft Store installs it for you; a new version usually reaches the Store a day or two after it is published on GitHub.' : kind === 'source' ? ' You are running OpenCrate from source, so update it with git or download the new release.' : (!asset ? ' This release has no installer for your installation type yet.' : '')}`
       : `You are using the latest published release (${currentVersion}).`
   };
 }

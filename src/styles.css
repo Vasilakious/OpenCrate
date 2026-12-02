@@ -2244,3 +2244,6 @@ html[data-theme="light"] .net-pkts .proc-head { background:#f4f6f8; }
 .net-capture-form .settings-select { min-width:130px; padding:0 10px; }
 .net-capture-intro .fine-print { margin:0; }
 html[data-theme="light"] .settings-input { background:#fff; color:#17202a; border-color:rgba(0,0,0,.18); }
+
+/* 1.6.6 Microsoft Store version */
+.uninstall-option.is-disabled{opacity:.55;cursor:not-allowed}

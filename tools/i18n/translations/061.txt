@@ -1,7 +1,6 @@
 6280¦Προβολές δικτύου¦Vistas de red
 6281¦Αναζήτηση εφαρμογών, ονομάτων ή διευθύνσεων…¦Buscar apps, dominios o direcciones…
 6282¦Αναζήτηση εφαρμογών, ονομάτων ή διευθύνσεων¦Buscar apps, dominios o direcciones
-6283¦OpenCrate 1.6.5¦OpenCrate 1.6.5
 6284¦Δες ποιες εφαρμογές είναι συνδεδεμένες και με τι επικοινωνούν, ποιες δέχονται συνδέσεις από άλλες συσκευές, και κατέγραψε πακέτα για να δεις τι ακριβώς περνά από το δίκτυό σου. Τίποτα δεν μπλοκάρεται ή αλλάζει αν δεν το επιλέξεις.¦Mira qué apps están conectadas y con qué se comunican, cuáles aceptan conexiones de otros dispositivos, y captura paquetes para ver exactamente qué pasa por tu red. Nada se bloquea ni cambia salvo que tú lo elijas.
 6285¦Συνδεδεμένες εφαρμογές¦Apps conectadas
 6286¦Ανοιχτές θύρες¦Puertos abiertos
@@ -170,8 +169,6 @@
 6449¦Αντιγράφηκε.¦Copiado.
 6450¦Η καταγραφή δεν αποθηκεύτηκε.¦La captura no se guardó.
 6451¦Το Wireshark δεν άνοιξε.¦Wireshark no se abrió.
-6452¦OpenCrate/1.6.5 (verified qBittorrent package download)¦OpenCrate/1.6.5 (verified qBittorrent package download)
-6453¦OpenCrate/1.6.5 (qBittorrent signing-key verification)¦OpenCrate/1.6.5 (qBittorrent signing-key verification)
 6454¦Το αρχείο καταγραφής είναι κενό.¦El archivo de captura está vacío.
 6455¦Αυτό δεν είναι αρχείο καταγραφής pcap ή pcapng.¦No es un archivo de captura pcap ni pcapng.
 6456¦Το αρχείο καταγραφής είναι κατεστραμμένο.¦El archivo de captura está dañado.

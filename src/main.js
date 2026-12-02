@@ -407,7 +407,9 @@ app.on('before-quit', () => {
 });
 
 // Windows only shows toast notifications for an app with an AppUserModelID (matches build.appId).
-if (process.platform === 'win32') app.setAppUserModelId('app.opencrate.desktop');
+// The Store version already has an app identity from its package; a different id would break its
+// taskbar grouping and notifications.
+if (process.platform === 'win32' && !require('./main/store-package').isStorePackage()) app.setAppUserModelId('app.opencrate.desktop');
 
 app.whenReady().then(() => {
   if (!hasSingleInstanceLock) return;
@@ -433,7 +435,8 @@ app.whenReady().then(() => {
   startAlerts();
   startBatteryRecording();
   // opencrate:// collection links (also when OpenCrate was started by one).
-  if (app.isPackaged) { try { app.setAsDefaultProtocolClient('opencrate'); } catch { /* not supported here */ } }
+  // The Store version declares opencrate:// in its package manifest instead.
+  if (app.isPackaged && !require('./main/store-package').isStorePackage()) { try { app.setAsDefaultProtocolClient('opencrate'); } catch { /* not supported here */ } }
   try { ctx.handleProtocolArgs?.(process.argv); } catch { /* no link */ }
 }).catch((error) => {
   dialog.showErrorBox('OpenCrate could not start', `OpenCrate could not prepare its data folder:\n\n${error?.message || error}`);
