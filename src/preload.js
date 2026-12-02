@@ -161,6 +161,7 @@ contextBridge.exposeInMainWorld('opencrate', {
   setPowerPlan: (payload) => ipcRenderer.invoke('system:power-plan', payload),
   isStartupLaunch: () => ipcRenderer.invoke('app:is-startup-launch'),
   getDebloat: () => ipcRenderer.invoke('debloat:get'),
+  detectDebloat: () => ipcRenderer.invoke('debloat:detect'),
   applyDebloat: (payload) => ipcRenderer.invoke('debloat:apply', payload),
   undoDebloat: (payload) => ipcRenderer.invoke('debloat:undo', payload),
   openExternal: (url) => ipcRenderer.invoke('external:open', url),

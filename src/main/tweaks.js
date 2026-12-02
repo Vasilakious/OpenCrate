@@ -490,4 +490,76 @@ async function undoSystemTweak(id) {
   return { ok: true, message: `${title} undone. The original Windows values were restored.` };
 }
 
-module.exports = { SYSTEM_TWEAKS, splitSystemTweak, systemTweakNeedsAdmin, buildSystemTweakScript };
+// ---------------------------------------------------------------------------
+// 1.6.7: read what Windows already has, so a tweak someone made themselves (or with another
+// tool) shows as done, and a change undone outside OpenCrate shows that too. Only reads: nothing
+// is written, and no backup is invented, so Undo still only restores what OpenCrate changed.
+// ---------------------------------------------------------------------------
+function tweakDetectionPlan(items = catalog.debloat) {
+  const plan = {};
+  for (const item of items || []) {
+    const id = item.id;
+    if (DEBLOAT_REGISTRY[id]) { plan[id] = { reg: DEBLOAT_REGISTRY[id].map((e) => ({ path: e.path, name: e.name, value: e.value })) }; continue; }
+    if (DEBLOAT_APPX[id]) { plan[id] = { appx: DEBLOAT_APPX[id] }; continue; }
+    const def = SYSTEM_TWEAKS[id];
+    if (!def || def.action) continue;
+    const reg = (def.reg || []).map((e) => (e.remove ? { path: registryProviderPath(e.path), name: e.name, remove: true } : { path: registryProviderPath(e.path), name: e.name, value: e.value }));
+    const keys = (def.keys || []).map((k) => registryProviderPath(k.path));
+    const services = (def.services || []).map((x) => ({ name: x.name, startType: x.startType }));
+    // Tweaks made only of commands (Teredo, reserved storage) leave nothing simple to read.
+    if (reg.length || keys.length || services.length) plan[id] = { reg, keys, services };
+  }
+  return plan;
+}
+function buildTweakDetectionScript(plan) {
+  const reads = []; const keys = new Set(); const services = new Set(); const seen = new Set();
+  for (const entry of Object.values(plan)) {
+    for (const e of entry.reg || []) { const k = `${e.path}|${e.name}`; if (!seen.has(k)) { seen.add(k); reads.push({ path: e.path, name: e.name }); } }
+    for (const k of entry.keys || []) keys.add(k);
+    for (const x of entry.services || []) services.add(x.name);
+  }
+  const wantsAppx = Object.values(plan).some((entry) => entry.appx);
+  const json = JSON.stringify({ reads, keys: [...keys], services: [...services] });
+  return `
+    $ErrorActionPreference = 'SilentlyContinue'
+    ${PS_REGISTRY_HELPERS}
+    $want = ConvertFrom-Json -InputObject ${powershellLiteral(json)}
+    $values = @(); foreach ($i in @($want.reads)) { $values += OCRead $i.path $i.name }
+    $keys = @(); foreach ($k in @($want.keys)) { $keys += [pscustomobject]@{ path=$k; exists=[bool](Test-Path -LiteralPath $k) } }
+    $services = @(); foreach ($n in @($want.services)) { $svc = Get-Service -Name $n -ErrorAction SilentlyContinue; $services += [pscustomobject]@{ name=$n; exists=[bool]$svc; startType=$(if ($svc) { [string]$svc.StartType } else { $null }) } }
+    $appx = @(); ${wantsAppx ? '$appx = @(Get-AppxPackage -ErrorAction SilentlyContinue | ForEach-Object { [string]$_.Name } | Sort-Object -Unique)' : ''}
+    OCEmit ([pscustomobject]@{ values=$values; keys=$keys; services=$services; appx=$appx }) $null
+  `;
+}
+const sameRegistryValue = (actual, wanted) => String(Array.isArray(actual) ? actual.join(',') : actual) === String(Array.isArray(wanted) ? wanted.join(',') : wanted);
+// 'set': Windows already matches the tweak · 'not-set': it does not · 'not-installed' / 'installed': app removals.
+function evaluateTweakDetection(plan, data) {
+  data = data && typeof data === 'object' ? data : {};
+  const values = Array.isArray(data.values) ? data.values : [];
+  const keys = Array.isArray(data.keys) ? data.keys : [];
+  const services = Array.isArray(data.services) ? data.services : [];
+  const appx = new Set((Array.isArray(data.appx) ? data.appx : []).map((n) => String(n).toLowerCase()));
+  const states = {};
+  for (const [id, entry] of Object.entries(plan)) {
+    if (entry.appx) { states[id] = appx.has(entry.appx.toLowerCase()) ? 'installed' : 'not-installed'; continue; }
+    const regOk = (entry.reg || []).every((e) => {
+      const v = values.find((x) => x && x.path === e.path && x.name === e.name);
+      return e.remove ? !v?.exists : Boolean(v?.exists) && sameRegistryValue(v.value, e.value);
+    });
+    const keysOk = (entry.keys || []).every((k) => keys.find((x) => x && x.path === k)?.exists === true);
+    // A service that is not on this PC cannot run, so it counts as already off.
+    const servicesOk = (entry.services || []).every((x) => { const found = services.find((y) => y && y.name === x.name); return !found?.exists || found.startType === x.startType; });
+    states[id] = regOk && keysOk && servicesOk ? 'set' : 'not-set';
+  }
+  return states;
+}
+handleIpc('debloat:detect', async () => {
+  try { ensureWindows(); } catch { return { ok: true, states: {} }; }
+  const plan = tweakDetectionPlan();
+  if (!Object.keys(plan).length) return { ok: true, states: {} };
+  const run = await runOpenCrateScript(() => buildTweakDetectionScript(plan), false, 90000);
+  if (!run.ok || !run.value?.[0]) return { ok: false, states: {}, message: run.message || 'Could not read the current Windows settings.' };
+  return { ok: true, states: evaluateTweakDetection(plan, run.value[0]) };
+});
+
+module.exports = { SYSTEM_TWEAKS, splitSystemTweak, systemTweakNeedsAdmin, buildSystemTweakScript, tweakDetectionPlan, buildTweakDetectionScript, evaluateTweakDetection };

@@ -34,7 +34,7 @@ These values are public (they appear in every installed copy). Committing them i
 **With GitHub (recommended):** commit and push `store/identity.json`. Then on GitHub go to
 **Actions → Build Microsoft Store package → Run workflow**. It also runs on every `v*` tag.
 When it finishes, open the run and download **OpenCrate-Microsoft-Store-Packages** at the bottom.
-Inside are `OpenCrate-1.6.6-store-x64.appx` and `OpenCrate-1.6.6-store-arm64.appx`.
+Inside are `OpenCrate-1.6.7-store-x64.appx` and `OpenCrate-1.6.7-store-arm64.appx`.
 
 **On your own Windows PC:** `npm ci`, then `npm run dist:store` (x64 only). The file lands in `dist`.
 
@@ -50,7 +50,7 @@ The package is unsigned, so double-clicking it does not install it. To try it:
 3. In PowerShell, in the folder with the `.appx`:
 
 ```powershell
-Copy-Item .\OpenCrate-1.6.6-store-x64.appx .\oc-store.zip
+Copy-Item .\OpenCrate-1.6.7-store-x64.appx .\oc-store.zip
 Expand-Archive .\oc-store.zip -DestinationPath .\oc-store
 Add-AppxPackage -Register .\oc-store\AppxManifest.xml
 ```
@@ -109,7 +109,7 @@ You get an email either way.
 
 - Every new version: bump the version and tag as usual. The workflow builds new Store packages;
   in Partner Center create a **new submission**, replace the packages, submit. The version must be
-  higher than the last one in the Store (the package version is `1.6.6.0` for 1.6.6).
+  higher than the last one in the Store (the package version is `1.6.7.0` for 1.6.7).
 - Store users get the update from the Store. The OpenCrate update card tells them it is coming and
   links to the Store page.
 - Keep publishing the normal EXE and MSI on GitHub; nothing changes there.

@@ -6,7 +6,7 @@ const fs = require('node:fs');
 const { randomUUID } = require('node:crypto');
 const ctx = require('./context');
 const { handleIpc, catalog, createdInstallFolders, notifyRenderer } = ctx;
-const { ensureWindows, isPlainObject, isInsideWindowsDirectory, validGroupId, safePackageVersion } = require('./util');
+const { ensureDirectory, ensureWindows, isPlainObject, isInsideWindowsDirectory, validGroupId, safePackageVersion } = require('./util');
 const { runProcess, normalizeOperationId, cancelledOperations } = require('./processes');
 const { recordInstallation } = require('./history');
 const { checkHttpsUrl, isQbittorrentVerifiedManifest, installQbittorrentVerified, checkInstallerUrlReachability } = require('./downloads');
@@ -144,10 +144,13 @@ handleIpc('installer:run', async (event, payload = {}) => {
       return { ok: false, message: 'The selected install destination is not a valid absolute path.' };
     }
     installPath = path.resolve(payload.installPath);
+    if (path.parse(installPath).root === installPath) {
+      return { ok: false, message: 'Choose a folder for the app, not a whole drive. Create or pick a folder on that drive, such as Apps.' };
+    }
     if (isInsideWindowsDirectory(installPath)) {
       return { ok: false, message: 'Applications cannot be installed inside the Windows system folder. Choose another destination.' };
     }
-    try { fs.mkdirSync(installPath, { recursive: true }); }
+    try { ensureDirectory(installPath); }
     catch (error) { return { ok: false, message: `Could not create the selected destination: ${error.message}` }; }
   }
 

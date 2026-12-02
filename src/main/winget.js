@@ -4,7 +4,7 @@ const path = require('node:path');
 const fs = require('node:fs');
 const ctx = require('./context');
 const { lastKnownRegistryEntries, catalog, lastKnownPackageIds, handleIpc, saveStore, notifyRenderer, IS_LINUX, linuxBackend } = ctx;
-const { compareVersions, ensureWindows, isWinGetInvalidArguments, describeWinGetExitCode, cleanPowerShellDiagnostics, safePackageVersion, normalizeWingetSource, safeRecoveryInstallLocation, isPlainObject } = require('./util');
+const { ensureDirectory, compareVersions, ensureWindows, isWinGetInvalidArguments, describeWinGetExitCode, cleanPowerShellDiagnostics, safePackageVersion, normalizeWingetSource, safeRecoveryInstallLocation, isPlainObject } = require('./util');
 const { normalizeInstalledName, buildCatalogNameIndex, catalogIdForInstalled, packageIdAllowed, buildStorePackageIndex, catalogIdForPackage } = require('./matching');
 const { runProcess, cancelledOperations, normalizeOperationId } = require('./processes');
 const { getRollbackVersion } = require('./history');
@@ -457,7 +457,7 @@ async function runWingetPackageAction(action, packageId, context = {}, operation
     if (packageId.toLowerCase() === 'qbittorrent.qbittorrent' && selectedVersion === QBITTORRENT_VERIFIED_SOURCEFORGE.version) {
       if (recoveryInstallLocation) {
         try {
-          fs.mkdirSync(recoveryInstallLocation, { recursive: true });
+          ensureDirectory(recoveryInstallLocation);
           if (!fs.statSync(recoveryInstallLocation).isDirectory()) throw new Error('The saved installation destination is not a directory.');
         } catch (error) {
           return { ...result, message: `${result.message || 'The publisher repair operation failed.'} The verified qBittorrent reinstall was not started because OpenCrate could not safely recreate the recorded destination: ${error.message}` };
@@ -482,7 +482,7 @@ async function runWingetPackageAction(action, packageId, context = {}, operation
     const reinstallArgs = ['install', '--id', packageId, '--exact', ...sourceArgs, '--version', selectedVersion, '--force', '--interactive', '--accept-source-agreements', '--accept-package-agreements'];
     if (recoveryInstallLocation) {
       try {
-        fs.mkdirSync(recoveryInstallLocation, { recursive: true });
+        ensureDirectory(recoveryInstallLocation);
         if (!fs.statSync(recoveryInstallLocation).isDirectory()) throw new Error('The saved installation destination is not a directory.');
         reinstallArgs.push('--location', recoveryInstallLocation);
         notifyRenderer('package-action:log', { packageId, action: 'repair', stream: 'system', text: `

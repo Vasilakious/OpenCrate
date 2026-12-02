@@ -1,6 +1,7 @@
 'use strict';
 // Small pure helpers shared by the main-process modules: value checks, PowerShell quoting, version comparison, WinGet exit codes and JSON extraction.
 const path = require('node:path');
+const fs = require('node:fs');
 
 function isPlainObject(value) {
   return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
@@ -135,4 +136,34 @@ function releaseNotesText(markdown) {
   return String(markdown || '').replace(/\r/g, '').replace(/<[^>]+>/g, '').replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/^#{1,6}\s*/gm, '').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1').replace(/\n{3,}/g, '\n\n').trim().slice(0, 8000);
 }
 
-module.exports = { releaseNotesText, isPlainObject, sleepSync, ensureWindows, normalizeWingetSource, safePackageVersion, isInsideWindowsDirectory, safeRecoveryInstallLocation, parseSemver, compareVersions, cleanPowerShellDiagnostics, extractPowerShellJson, describeWinGetExitCode, isWinGetInvalidArguments, validGroupId, powershellLiteral };
+// Creates a folder the user chose (for example E:\Apps\7-Zip) and any missing parent folders.
+// Unlike fs.mkdirSync(..., { recursive: true }), it never asks Windows to create a folder that
+// already exists, such as the drive root itself: Windows can refuse that with EPERM (seen in the
+// Microsoft Store version), even though the drive is perfectly usable.
+/** @param {string} target @param {typeof fs} [fsApi] */
+function ensureDirectory(target, fsApi = fs) {
+  const full = path.resolve(target);
+  const missing = [];
+  let current = full;
+  for (;;) {
+    let stat = null;
+    try { stat = fsApi.statSync(current); } catch (error) { if (!['ENOENT', 'ENOTDIR'].includes(/** @type {any} */ (error).code)) throw error; }
+    if (stat) {
+      if (!stat.isDirectory()) throw new Error(`${current} exists but is not a folder.`);
+      break;
+    }
+    const parent = path.dirname(current);
+    if (parent === current) throw new Error(`The drive ${current} is not available.`);
+    missing.unshift(current);
+    current = parent;
+  }
+  for (const folder of missing) {
+    try { fsApi.mkdirSync(folder); }
+    catch (error) {
+      if (/** @type {any} */ (error).code !== 'EEXIST' || !fsApi.statSync(folder).isDirectory()) throw error;
+    }
+  }
+  return full;
+}
+
+module.exports = { ensureDirectory, releaseNotesText, isPlainObject, sleepSync, ensureWindows, normalizeWingetSource, safePackageVersion, isInsideWindowsDirectory, safeRecoveryInstallLocation, parseSemver, compareVersions, cleanPowerShellDiagnostics, extractPowerShellJson, describeWinGetExitCode, isWinGetInvalidArguments, validGroupId, powershellLiteral };

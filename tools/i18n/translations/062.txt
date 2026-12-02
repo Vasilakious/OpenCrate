@@ -1,7 +1,13 @@
-6543¦OpenCrate 1.6.6¦OpenCrate 1.6.6
 6544¦Έχεις την έκδοση του Microsoft Store, οπότε το Microsoft Store κρατά το OpenCrate ενημερωμένο. Ο έλεγχος εδώ απλώς σου λέει πότε βγήκε νέα έκδοση.¦Tienes la versión de Microsoft Store, así que Microsoft Store mantiene OpenCrate actualizado. Comprobar aquí solo te avisa cuando sale una versión nueva.
 6545¦Άνοιγμα στο Microsoft Store ↗¦Abrir en Microsoft Store ↗
-6546¦OpenCrate/1.6.6 (verified qBittorrent package download)¦OpenCrate/1.6.6 (verified qBittorrent package download)
-6547¦OpenCrate/1.6.6 (qBittorrent signing-key verification)¦OpenCrate/1.6.6 (qBittorrent signing-key verification)
 6548¦Αυτή είναι η έκδοση του OpenCrate από το Microsoft Store, οπότε την αφαιρούν τα Windows: άνοιξε τις Ρυθμίσεις των Windows > Εφαρμογές > Εγκατεστημένες εφαρμογές και απεγκατάστησε το OpenCrate από εκεί. Για να αφαιρέσεις και τις ρυθμίσεις και το ιστορικό σου στο OpenCrate, εκτέλεσε πρώτα αυτό με το «Αφαίρεση και των αρχείων προγράμματος του OpenCrate» ξετσεκαρισμένο.¦Esta es la versión de OpenCrate de Microsoft Store, así que la quita Windows: abre Configuración de Windows > Aplicaciones > Aplicaciones instaladas y desinstala OpenCrate desde ahí. Para quitar también tus ajustes y tu historial de OpenCrate, ejecuta primero esto con «Quitar también los archivos de programa de OpenCrate» sin marcar.
 6549¦Το Microsoft Store την εγκαθιστά για σένα· μια νέα έκδοση συνήθως φτάνει στο Store μία ή δύο μέρες αφού δημοσιευτεί στο GitHub.¦Microsoft Store la instala por ti; una versión nueva suele llegar a la Store uno o dos días después de publicarse en GitHub.
+6550¦Το {0} υπάρχει αλλά δεν είναι φάκελος.¦{0} existe, pero no es una carpeta.
+6551¦Ο δίσκος {0} δεν είναι διαθέσιμος.¦La unidad {0} no está disponible.
+6552¦Διάλεξε έναν φάκελο για την εφαρμογή, όχι ολόκληρο δίσκο. Δημιούργησε ή διάλεξε έναν φάκελο σε αυτόν τον δίσκο, π.χ. Apps.¦Elige una carpeta para la app, no una unidad entera. Crea o elige una carpeta en esa unidad, como Apps.
+6553¦OpenCrate 1.6.7¦OpenCrate 1.6.7
+6554¦OpenCrate/1.6.7 (verified qBittorrent package download)¦OpenCrate/1.6.7 (verified qBittorrent package download)
+6555¦OpenCrate/1.6.7 (qBittorrent signing-key verification)¦OpenCrate/1.6.7 (qBittorrent signing-key verification)
+6556¦Άλλαξε ξανά εκτός OpenCrate¦Se cambió de nuevo fuera de OpenCrate
+6557¦Δεν είναι εγκατεστημένη¦No está instalada
+6558¦Ήδη ρυθμισμένο στα Windows¦Ya configurado en Windows

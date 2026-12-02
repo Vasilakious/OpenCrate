@@ -1,3 +1,18 @@
+## 1.6.7 — Install to a drive of your choice
+
+### Fixed
+- Choosing a whole drive (such as `E:\`) as an app's install folder failed with “operation not permitted”. OpenCrate now installs into the app's own folder on that drive (for example `E:\7-Zip`) and shows that path before installing.
+- Creating a custom install folder no longer asks Windows to re-create folders that already exist, such as the drive root. That could fail with the same error. This also covers the folder qBittorrent repair recreates.
+
+### Tweaks show what Windows already has
+- Tune-up → Optional settings & apps now reads your current Windows settings (read only, nothing is changed). A tweak you already made yourself, in Windows Settings or with another tool, shows **✓ Already set in Windows**, and an app that is not on your PC shows **✓ Not installed**. Presets skip both.
+- A tweak OpenCrate applied that was later changed back (by you, Windows or an update) shows **Changed back outside OpenCrate**, so you can apply it again. Undo still restores your original values.
+- Undo is only offered where OpenCrate made the change, because only then is there an original value to restore.
+- The Customize preferences switches (taskbar alignment, dark theme, file extensions…) already showed your current Windows settings, and still do.
+
+### Microsoft Store
+- 1.6.7 is the first version to submit to the Microsoft Store (see `store/STORE-GUIDE.md`).
+
 ## 1.6.6 — Microsoft Store version
 
 OpenCrate can now be published on the **Microsoft Store** as an MSIX/AppX package. The Store signs the package, so no code-signing certificate is needed. The normal EXE, MSI and Linux downloads are unchanged.

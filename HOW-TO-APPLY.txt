@@ -1,15 +1,23 @@
-OpenCrate 1.6.6 — Microsoft Store version
-=========================================
+OpenCrate 1.6.7 — install-folder fix + tweaks that show what Windows already has
+================================================================================
 
-1. Copy everything in this folder over your OpenCrate project folder (E:\OpenCrate), replacing files.
-   New folders: store\  and  build\appx\   New workflow: .github\workflows\store-package.yml
+This zip does NOT include package.json, package-lock.json or store\identity.json,
+so your npm audit fix and your Partner Center details stay as they are.
 
-2. In PowerShell, in the project folder:
+1. Copy everything in this folder over E:\OpenCrate, replacing files.
+
+2. In PowerShell, in E:\OpenCrate:
+     npm version 1.6.7 --no-git-tag-version
      npm run integrity
-   (This adds your catalogue public key file back into src\integrity.json. Expect 75 runtime files.)
+   (The first command sets the version in package.json and package-lock.json.
+    The second should report 75 runtime files, version 1.6.7.)
 
-3. Fill in store\identity.json with the four values from Partner Center
-   (Product management > Product identity). Full steps: store\STORE-GUIDE.md
+3. Test with  npm start :
+   a) Install 7-Zip with "Choose a location for each app" and pick E:\
+      → the list shows E:\7-Zip before you start.
+   b) Tune-up → "Optional settings & apps": a second or two after the list appears, tweaks you already
+      set in Windows show "✓ Already set in Windows", and built-in apps that are not
+      on your PC show "✓ Not installed".
+   c) Tune-up → "Customize preferences": "Centred taskbar icons" is off if your taskbar is on the left.
 
-4. git add -A, commit, push. Then tag v1.6.6 as usual. The normal release builds as before;
-   the new "Build Microsoft Store package" workflow builds the two .appx files for Partner Center.
+4. Commit, push, then tag v1.6.7 as usual.

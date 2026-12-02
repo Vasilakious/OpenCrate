@@ -139,7 +139,7 @@ function attachEvents() {
       renderInstallFolderGroups();
     }
   });
-  $('#individual-path-list').addEventListener('click', async (e) => { const b = e.target.closest('[data-pick-app]'); if (!b) return; const item = appById(b.dataset.pickApp); const p = await browseDirectory(`Choose destination for ${item.name}`); if (p) { state.individualPaths[item.id] = p; renderIndividualPaths(); } });
+  $('#individual-path-list').addEventListener('click', async (e) => { const b = e.target.closest('[data-pick-app]'); if (!b) return; const item = appById(b.dataset.pickApp); const p = await browseDirectory(`Choose destination for ${item.name}`); if (p) { state.individualPaths[item.id] = isDriveRoot(p) ? `${p.replace(/[\\/]+$/g, '')}\\${installAppFolderName(item)}` : p; renderIndividualPaths(); } });
   $('#drawer-close').addEventListener('click', () => $('#install-drawer').classList.remove('drawer-visible'));
   $('#drawer-minimize').addEventListener('click', toggleConsoleMinimized);
   setupConsoleDragging();

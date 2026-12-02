@@ -2247,3 +2247,7 @@ html[data-theme="light"] .settings-input { background:#fff; color:#17202a; borde
 
 /* 1.6.6 Microsoft Store version */
 .uninstall-option.is-disabled{opacity:.55;cursor:not-allowed}
+/* 1.6.7 tweaks already set in Windows, or changed back outside OpenCrate */
+.tweak-row.already-set .tweak-status { opacity:.85; }
+.tweak-row.changed-back .tweak-status { color:var(--orange); }
+html[data-theme="light"] .tweak-row.changed-back .tweak-status { color:#9a5a00; }

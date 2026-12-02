@@ -9,6 +9,12 @@ function setBusy(isBusy, title = '', options = {}) {
   $('#install-drawer').classList.toggle('is-running', Boolean(isBusy));
   if (title) $('#drawer-title').textContent = title;
 }
+// Folder name for one app inside a chosen location: its name without characters Windows forbids.
+function installAppFolderName(item) {
+  return item.name.replace(/[<>:"/\\|?*\x00-\x1F]/g, ' ').replace(/[. ]+$/g, '').trim() || item.id;
+}
+function isDriveRoot(folder) { return /^[A-Za-z]:[\\/]?$/.test(String(folder || '').trim()); }
+
 async function cancelCurrentOperation() {
   if (!state.operationId || state.cancelRequested) return;
   state.cancelRequested = true;
@@ -181,15 +187,16 @@ async function startInstallQueue() {
       const groupId = assignments.get(item.id);
       const group = state.installFolderGroups.find((entry) => entry.id === groupId);
       // Keep each application's files isolated inside the shared group directory.
-      const safeAppFolder = item.name.replace(/[<>:"/\\|?*\x00-\x1F]/g, ' ').replace(/[. ]+$/g, '').trim() || item.id;
-      destinations[item.id] = `${group.folderPath.replace(/[\\/]+$/g, '')}\\${safeAppFolder}`;
+      destinations[item.id] = `${group.folderPath.replace(/[\\/]+$/g, '')}\\${installAppFolderName(item)}`;
     }
   } else if (mode === 'individual') {
     for (const item of items) {
       if (!item.installId || item.manual) continue;
       const selected = state.individualPaths[item.id] || await browseDirectory(`Choose installation folder for ${item.name}`);
       if (!selected) { state.installConfigSubmitting = false; $('#install-config-start').disabled = false; notify(`No location selected for ${item.name}; installation cancelled.`, 'error'); return; }
-      destinations[item.id] = selected; state.individualPaths[item.id] = selected;
+      // A whole drive (E:\) gets the app's own folder (E:\7-Zip) instead of files in the drive root.
+      const destination = isDriveRoot(selected) ? `${selected.replace(/[\\/]+$/g, '')}\\${installAppFolderName(item)}` : selected;
+      destinations[item.id] = destination; state.individualPaths[item.id] = destination;
     }
   }
   // Do not stack the confirmation dialog behind the destination dialog.

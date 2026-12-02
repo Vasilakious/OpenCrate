@@ -428,18 +428,49 @@ async function runSystemControl(button, call, after) {
   catch (error) { notify(`Could not apply this change: ${error.message}`, 'error'); }
   finally { button.disabled = false; }
 }
-async function loadDebloat() { const result = await api.getDebloat(); state.debloat = result.items || []; state.debloatNote = result.distro?.note || ''; renderDebloat(); }
+async function loadDebloat() { const result = await api.getDebloat(); state.debloat = result.items || []; state.debloatNote = result.distro?.note || ''; renderDebloat(); detectDebloat(); }
+// 1.6.7: ask Windows what is already set (read only), then mark those tweaks. Runs after the list
+// is shown, so a slow read never holds up the page.
+async function detectDebloat() {
+  if (IS_LINUX || !api.detectDebloat) return;
+  try {
+    const r = await api.detectDebloat();
+    if (!r?.ok) return;
+    state.debloatDetected = r.states || {};
+    renderDebloat();
+  } catch { /* keep showing OpenCrate's own record */ }
+}
+// What Windows says compared with what OpenCrate recorded.
+function tweakSystemState(item) {
+  const found = state.debloatDetected?.[item.id];
+  if (!found || item.action) return { alreadySet: false, changedBack: false, notInstalled: false };
+  const notInstalled = found === 'not-installed' && !item.removed;
+  const alreadySet = !item.applied && !item.removed && (found === 'set' || notInstalled);
+  const changedBack = Boolean(item.applied) && found === 'not-set';
+  return { alreadySet, changedBack, notInstalled };
+}
+// Done = nothing left to apply: OpenCrate applied it (and it is still in place) or Windows already has it.
+function tweakIsDone(item) {
+  if (item.action) return false;
+  const st = tweakSystemState(item);
+  return (Boolean(item.applied) && !st.changedBack) || st.alreadySet;
+}
 // Compact tweak row (1.5.8): title, small risk pill, 🛡 for admin, one-line description; the 👁
 // button expands the full description and details (kind, category, restart).
 function debloatCard(item, focus = false) {
   const checked = state.debloatSelection.has(item.id);
-  const done = item.applied || item.removed;
+  const sys = tweakSystemState(item);
+  const done = (item.applied && !sys.changedBack) || item.removed || sys.alreadySet;
   const open = focus === true;
   const riskClass = item.risk === 'High' ? 'risk-high' : item.risk === 'Medium' ? 'risk-medium' : 'risk-low';
-  const status = item.action ? (done ? 'Ran before' : '') : done ? 'Applied' : (item.manualAction ? 'Manual change in Windows Settings' : '');
+  const status = item.action ? (item.applied || item.removed ? 'Ran before' : '')
+    : sys.changedBack ? 'Changed back outside OpenCrate'
+    : sys.notInstalled ? 'Not installed'
+    : sys.alreadySet ? 'Already set in Windows'
+    : done ? 'Applied' : (item.manualAction ? 'Manual change in Windows Settings' : '');
   const kind = item.action ? 'One-time action' : item.reversible ? 'Reversible · Undo after applying' : 'App removal · reinstall separately';
   const undo = item.reversible && !item.action && (item.applied || item.backupAvailable) ? `<button type="button" class="mini-action" data-undo-debloat="${escapeHtml(item.id)}">${item.applied ? 'Undo' : 'Restore'}</button>` : '';
-  return `<div class="tweak-row debloat-card${done && !item.action ? ' applied' : ''}${checked ? ' selected' : ''}${open ? ' open' : ''}" data-tweak-row="${escapeHtml(item.id)}">
+  return `<div class="tweak-row debloat-card${done && !item.action ? ' applied' : ''}${sys.alreadySet ? ' already-set' : ''}${sys.changedBack ? ' changed-back' : ''}${checked ? ' selected' : ''}${open ? ' open' : ''}" data-tweak-row="${escapeHtml(item.id)}">
     <input type="checkbox" class="tweak-check" data-debloat-check="${escapeHtml(item.id)}" ${checked ? 'checked' : ''} aria-label="${escapeHtml(item.title)}">
     <div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(item.title)}</strong>${item.admin ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}<span class="risk-pill ${riskClass}">${escapeHtml(item.risk)}</span>${status ? `<span class="tweak-status">${done ? '✓ ' : ''}${escapeHtml(status)}</span>` : ''}</div>
     <p class="tweak-desc">${escapeHtml(eli5Text('tweak', item.id, item.description))}</p>
@@ -477,7 +508,7 @@ function renderDebloat() {
 }
 function selectTweakPreset(name) {
   const ids = state.catalog?.tweakPresets?.[name] || [];
-  state.debloatSelection = new Set(ids.filter((id) => state.debloat.some((x) => x.id === id && !(x.applied && !x.action))));
+  state.debloatSelection = new Set(ids.filter((id) => state.debloat.some((x) => x.id === id && !tweakIsDone(x))));
   renderDebloat();
   notify(name === 'minimal' ? `Minimal preset selected (${state.debloatSelection.size} items not yet applied).` : `Standard preset selected (${state.debloatSelection.size} items not yet applied).`, 'info');
 }

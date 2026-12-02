@@ -60,6 +60,11 @@ Browse software and build installation plans. Manage and update installed apps, 
 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
+### What's new in 1.6.7
+
+- Choosing a whole drive as an install folder now installs into the app's own folder on that drive instead of failing.
+- Tweaks you already made in Windows show as **Already set**, and tweaks changed back outside OpenCrate are flagged.
+
 ### What's new in 1.6.6
 
 - **Microsoft Store version:** OpenCrate can be built as an MSIX/AppX package for the Microsoft Store, which signs it for free. In the Store version, updates come from the Store. See `store/STORE-GUIDE.md`.
