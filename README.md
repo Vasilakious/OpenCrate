@@ -73,63 +73,6 @@ OpenCrate is free, needs no account, and is designed to make setting up and main
 
 - **Network** (Tune-up, Windows and Linux): see which apps are online and what they talk to, which apps accept incoming connections, block an app from the internet with one click (Windows), and capture packets for a short time — decoded in plain language, with filters, packet details and **Open in Wireshark**.
 
-### What's new in 1.6.4
-
-- **Boot & startup impact on Windows** now works on every Windows language, remembers the last reading so it doesn't ask for administrator approval each time, and explains when Windows isn't recording boot times (with a one-click fix).
-- **Rail layout:** installed apps show their version, “Versions…” and “Revert” neatly under the action buttons, and the installation-plan buttons fit the panel.
-- **Tune-up:** click anywhere on a preference, startup-app or service card to flip its switch, like the Settings cards.
-- **Simple mode** can now open the background services list too, behind a short warning.
-- **Pop-ups always fit the window**, even with a larger interface scale: the ✕ and the action buttons stay in view.
-- **Microsoft Store apps** such as Spotify are now recognised as installed.
-- **Migrating:** click a suggested Linux app to see other apps that do the same job, and pick the one you like instead — on Windows your choice is saved in the Crate file.
-- **Simple mode:** advanced tweaks and background services are announced at the top of the page, not the bottom.
-
-### 1.6.3
-
-- **Migrating to Linux / from Windows** is now a main section of its own, between Explore and Tune-up: take your apps with you as a Crate file, try distributions first, and make a USB installer.
-- **Try in a VM (Linux):** every distribution can be tried in a virtual machine with Quickemu, downloaded and started with one click.
-- **Command line:** `opencrate install vlc`, `opencrate apply mysetup.crate`, `opencrate update --all` — script new PCs, family laptops or labs.
-- **Windows on ARM and Linux aarch64** builds, plus **apt and dnf repositories** and an **AUR package** so system updates also update OpenCrate.
-- **Installed apps:** pin an app to its version or install an older one, read **what's new** before updating, find **apps you haven't opened in six months**, and uninstall several apps with one leftover scan.
-- **Collections** you can share as a file or link, such as “Streamer setup” or “Student laptop”.
-- **Gaming mode**, **alerts** for a hot processor or a full drive, and **battery health** with capacity over time (plus the battery charge limit on supported Windows laptops).
-- **Linux:** Flatpak permissions (like Flatseal), a software-source and PPA checker that flags broken or duplicate sources, and Snap → Flatpak swaps on Ubuntu.
-- **Simple mode** can now open the running-programs list (with a clear warning), and the welcome tour shows what matters most in 12 steps or fewer.
-
-### 1.6.2
-
-- **Migrating from Windows to Linux:** OpenCrate on Windows saves your installed apps as a Crate file; OpenCrate on Linux opens it, finds the same app or a good alternative for each one, and installs them in one batch. Apps with no Linux version get a web version, Bottles or a virtual machine suggested, and the whole result can be saved as a report.
-- **Boot & startup impact:** how long your PC takes to start, phase by phase, what slowed it down, and the measured delay of each startup app and service right next to its switch.
-- **Privacy dashboard:** which apps used your camera, microphone and location and when (Windows), or which Flatpak apps can use them (Linux), and what is using them right now.
-- **New apps without waiting for a release:** the catalogue now updates on its own from a signed file, checked against OpenCrate's publishing key before it is used.
-- **Simple mode** keeps the new tune-up tabs simple: a plain-language monitor, startup apps without the services list, and the everyday repairs only.
-- Behind the scenes: a weekly check that every catalogue app and link still exists, and a cleaner code base split into small modules.
-
-### 1.6.1
-
-
-- **System monitor, Startup & services and Repair & maintenance now on Windows too:** live charts for processor, memory, graphics, network and disk, a process list, a full spec sheet you can copy, startup apps (the same switches as Task Manager), optional background services, and one-click fixes such as System File Checker, DISM, a network reset and restarting Explorer.
-- Tidier System monitor: every card is the same height, and temperatures list their sensors side by side.
-- The "Not managed by WinGet" label is gone from installed app cards.
-
-### 1.6.0 — Linux support
-
-- **OpenCrate runs on Linux**: AppImage, `.deb` and `.rpm` packages, with the same window, views and settings as on Windows.
-- **Detects your distribution** and shows only the options that work on it. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda and openSUSE Tumbleweed/Leap, plus their derivatives. Image-based systems such as Silverblue, Bazzite and SteamOS get Flatpak apps and clean-up.
-- **A Linux catalogue**: 273 apps installed as Flatpaks from Flathub or from your distribution, with Linux alternatives in place of Windows-only apps.
-- **New Linux distributions category**: Distrochooser, DistroSea, DistroWatch and 18 distributions to explore.
-- **Linux tune-up**: a live system monitor with temperatures and a process list, startup apps and services, one-click repairs, clean-up, optional settings for your distribution (zram, battery charge limit, automatic Flatpak updates and more), GNOME, KDE Plasma and Cinnamon preferences, DNS and power profiles.
-
-See [Linux at a glance](#linux-at-a-glance) and the [changelog](CHANGELOG.md).
-
-### Earlier: 1.5.9
-
-- **Sorting and filters** for the catalogue: most popular (researched for every app), Chocolatey downloads, name, publisher or category. Filter by licence, install method, account requirement and what's already installed.
-- **113 new apps**: 314 apps and 30 browser plugins across 17 categories.
-- **Safer downloads and updates**: code-signing support, signature checks for OpenCrate's own updates, a hardened app package, and a clear explanation of the Windows SmartScreen warning.
-- **Focus view from the installation plan**: click an app's icon to look over its card again.
-- **Safety and stability checks**: memory and security stress tests, plus a fix for a PowerShell quoting weakness.
-
 See the [changelog](CHANGELOG.md) for the full list.
 
 ## Features
@@ -439,13 +382,10 @@ The project uses electron-builder to package the application.
 |---|---|
 | [Quick start](QUICKSTART.md) | Installation and usage guidance |
 | [Changelog](CHANGELOG.md) | Version history and improvements |
-| [Catalogue sources](CATALOG-SOURCES.md) | Software catalogue references |
 | [Windows trust & code signing](docs/WINDOWS-TRUST.md) | SmartScreen, signing and WinGet publishing |
-| [Release guide](RELEASE-GUIDE.md) | Windows release and publishing process |
 | [Catalogue updates](docs/CATALOG-UPDATES.md) | Publishing new apps without a new release (signed catalogue) |
 | [Linux repositories](docs/LINUX-REPOSITORIES.md) | apt, dnf and AUR installation, and how the repositories are published |
 | [Windows reliability tests](WINDOWS-RELIABILITY-TESTS.md) | Reliability testing notes |
-| [Package download reliability](PACKAGE-DOWNLOAD-RELIABILITY.md) | How package downloads are made reliable |
 | [License](LICENSE) | OpenCrate Proprietary Freeware License |
 
 ## Contributing and feedback

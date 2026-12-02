@@ -12,8 +12,7 @@ const SRC = path.join(ROOT, 'src');
 const SOURCE_FILES = [
   'START-OPENCRATE.bat', 'INSTALL-DEPENDENCIES.bat', 'INSTALL-DEPENDENCIES.ps1', 'REPAIR-OPENCRATE.bat', 'REPAIR-OPENCRATE.ps1',
   'CHECK-OPENCRATE.bat', 'BUILD-WINDOWS-INSTALLERS.bat', '.github/workflows/windows-release.yml', 'assets/opencrate.ico',
-  'assets/opencrate.png', 'README.md', 'QUICKSTART.md', 'CHANGELOG.md', 'CATALOG-SOURCES.md', 'RELEASE-GUIDE.md',
-  'PACKAGE-DOWNLOAD-RELIABILITY.md', 'WINDOWS-RELIABILITY-TESTS.md', 'LICENSE', 'build/installer.nsh', 'scripts/ci-build.ps1',
+  'assets/opencrate.png', 'README.md', 'QUICKSTART.md', 'CHANGELOG.md', 'WINDOWS-RELIABILITY-TESTS.md', 'LICENSE', 'build/installer.nsh', 'scripts/ci-build.ps1',
   'scripts/verify-signatures.ps1', 'scripts/build-signed.ps1', 'scripts/make-winget-manifest.js', 'docs/WINDOWS-TRUST.md',
   'docs/RELEASE-NOTES-TEMPLATE.md', 'start-opencrate.sh'
 ];
