@@ -1,0 +1,56 @@
+WHAT OPENCRATE IS
+OpenCrate is a free, open-source Windows setup and maintenance utility (https://github.com/Vasilakious/OpenCrate). It helps a user (1) install apps through the Windows Package Manager (WinGet) from a curated catalogue, (2) see, update and remove the programs installed on the PC, (3) apply optional, user-selected Windows settings ("tweaks") and (4) clean temporary files and leftovers of removed programs. By its nature it must change system and per-user state that belongs to Windows and to other programs, so that state must not be redirected into a private copy that only OpenCrate can see.
+
+1. SPECIFIC REGISTRY MODIFICATIONS
+All are visible, named options in Tune-up; none is applied unless the user selects it.
+Current user (HKCU):
+ - Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced (taskbar alignment, file extensions, hidden files, Search/Task View/Widgets buttons)
+ - Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager (suggestions/ads in Start and Settings)
+ - Software\Microsoft\Windows\CurrentVersion\Themes\Personalize (dark/light theme)
+ - Software\Policies\Microsoft\Windows\CloudContent, ...\Explorer, ...\WindowsCopilot
+ - Software\Microsoft\Windows\CurrentVersion\Explorer\VisualEffects, Software\Microsoft\Windows\DWM
+ - Software\Microsoft\GameBar, System\GameConfigStore
+ - Software\Microsoft\Windows\CurrentVersion\PushNotifications, BackgroundAccessApplications, StorageSense
+ - Control Panel\Desktop, Mouse, Keyboard, Accessibility (animations, mouse precision, sticky keys prompts)
+ - Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2} (classic context menu)
+Local machine (HKLM), only after a Windows administrator (UAC) prompt:
+ - SOFTWARE\Policies\Microsoft\Windows\DataCollection, WindowsAI, WindowsCopilot, CloudContent, System, DeliveryOptimization, Personalization, Device Metadata; SOFTWARE\Policies\Microsoft\EdgeUpdate and WindowsNotepad
+ - SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System and DataCollection; SYSTEM\CurrentControlSet\Control\Power, FileSystem, Session Manager, CrashControl
+Uninstall keys (HKLM/HKCU ...\CurrentVersion\Uninstall) are READ to list installed programs; leftovers of programs the user has removed can be deleted only after a preview and confirmation.
+Startup: if the user turns on "Start with Windows", the Store build registers startup through its packaged alias (opencrate-app.exe), not through a path inside WindowsApps.
+
+2. FILE SYSTEM ACCESS
+ - OpenCrate's own settings and history: the user data folder (AppData\Roaming\OpenCrate, or a folder the user chooses).
+ - Cleanup (user-selected, with sizes shown first): %TEMP%, C:\Windows\Temp, Prefetch, thumbnail/icon caches, Windows Update download cache, Delivery Optimization cache, Recycle Bin.
+ - Programs installed by WinGet or their own installers write to Program Files, ProgramData and the user's AppData and, if requested, to a folder the user picks (including another drive). Those installers are started by OpenCrate and must install normally, not into a hidden per-package copy.
+ - Leftover cleanup scans Program Files, ProgramData and AppData for folders belonging to programs the user removed, and only deletes what the user ticks.
+
+3. WHY NOT SELECTIVE EXCLUSIONS
+The set of locations is open-ended and decided by what the user chooses: any program in the catalogue (hundreds) writes to its own registry keys and folders, and any installer started by OpenCrate would write to places we cannot list in advance. Per-key exclusions cannot describe "whatever the installer of the app the user picked writes". Without disabled virtualization, installers and tweaks run from OpenCrate would write into a private package copy: the settings would not reach Windows, and installed programs would not behave as installed. Virtualization would also hide the real state the app must show (installed programs, applied tweaks).
+
+4. USER CONSENT
+Nothing is changed automatically. Every install, tweak, cleanup and removal is chosen by the user and confirmed in a dialog showing what will change. Installations show the destination before starting. No extra applications are installed or bundled. Startup entry is off by default and is a setting the user turns on. OpenCrate has no ads, no analytics and no accounts.
+
+5. BACKUP AND RESTORATION
+ - Before a registry tweak is applied, OpenCrate reads the previous value of each affected key (existence, value and type) and saves this record in its data. If the previous values cannot be read or verified, or the record cannot be saved, the tweak is NOT applied and the user is told why.
+ - A tweak OpenCrate applied can be undone from the same screen, restoring each value or removing the key if it did not exist.
+ - Tweaks already present in Windows are detected (read only) and shown as "Already set"; Undo is offered only where OpenCrate has an original value to restore.
+ - Registry entries removed during leftover cleanup are first exported to a .reg backup file.
+ - A failed operation reports an error and does not continue past the failed step.
+
+6. SECURITY SAFEGUARDS
+ - Fixed allowlist of changes: the renderer sends only an item ID; the main process looks up the registry paths and values from built-in definitions and refuses unknown IDs. The user interface cannot supply arbitrary keys, commands or file paths.
+ - Strict content-security policy with no network connections from the interface; external links are https only.
+ - OpenCrate verifies its own files against an integrity list (Repair) and downloads package files only from official sources with checksum/signature checks.
+ - Installs are delegated to WinGet using exact package IDs.
+
+7. ELEVATION
+OpenCrate itself runs as a normal user. Only HKLM tweaks, system-folder cleanup (Windows Temp, Prefetch, Windows Update cache) and removal of system-wide leftovers need administrator rights; they are grouped into one Windows UAC prompt, and the user can decline. Per-user tweaks and cleanup run without elevation.
+
+8. SUPPORTING EVIDENCE
+Screenshots attached: Tune-up list, a tweak's confirmation and Undo, "Already set" detection, Cleanup preview with sizes, install-destination dialog, leftover-removal preview. Source code is public on GitHub.
+
+9. WEBSITE, PRIVACY, SUPPORT, TERMS
+ - Source and support: https://github.com/Vasilakious/OpenCrate (issues: https://github.com/Vasilakious/OpenCrate/issues)
+ - Website and privacy policy: https://opencrate.netlify.app/ and https://opencrate.netlify.app/privacy
+ - License: see LICENSE in the repository (linked in the listing as additional license terms). No separate terms of service.
