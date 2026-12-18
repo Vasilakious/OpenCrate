@@ -256,9 +256,9 @@ Use the MSI package when you prefer the Windows Installer format. It installs fo
 
 ### Option 3 — Linux (AppImage, .deb or .rpm)
 
-- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.4-x86_64.AppImage`), then open it. It updates itself.
-- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-amd64.deb): `sudo apt install ./OpenCrate-1.6.4-amd64.deb`
-- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.4-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.4-x86_64.rpm` (openSUSE)
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.9-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-amd64.deb): `sudo apt install ./OpenCrate-1.6.9-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.9-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.9-x86_64.rpm` (openSUSE)
 
 After installing, find OpenCrate in your app menu (press the Super key and type **OpenCrate**). Downloaded `.deb` and `.rpm` files don't appear in Ubuntu's App Center, which only lists store apps. The first time OpenCrate runs, it adds a desktop shortcut; you can change this, or pin it to the dock, in **Settings → Shortcuts**.
 
@@ -286,7 +286,7 @@ To continue:
 
 To check that your download is the official file:
 
-- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.4-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.9-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 - **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
 - **Only download from this repository's Releases page.** Copies on other websites are not official.
 
