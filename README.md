@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
     &nbsp;
@@ -38,7 +38,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.6.4-16a34a" alt="Version 1.6.4">
+    <img src="https://img.shields.io/badge/version-1.6.9-16a34a" alt="Version 1.6.9">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%7C%20Linux-0078D4" alt="Windows 10 / 11 and Linux">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/Linux_catalogue-273_apps_%2B_21_distributions-E95420" alt="Linux catalogue: 273 apps and 21 distribution entries">
@@ -81,63 +81,6 @@ OpenCrate is free, needs no account, and is designed to make setting up and main
 ### What's new in 1.6.5
 
 - **Network** (Tune-up, Windows and Linux): see which apps are online and what they talk to, which apps accept incoming connections, block an app from the internet with one click (Windows), and capture packets for a short time — decoded in plain language, with filters, packet details and **Open in Wireshark**.
-
-### What's new in 1.6.4
-
-- **Boot & startup impact on Windows** now works on every Windows language, remembers the last reading so it doesn't ask for administrator approval each time, and explains when Windows isn't recording boot times (with a one-click fix).
-- **Rail layout:** installed apps show their version, “Versions…” and “Revert” neatly under the action buttons, and the installation-plan buttons fit the panel.
-- **Tune-up:** click anywhere on a preference, startup-app or service card to flip its switch, like the Settings cards.
-- **Simple mode** can now open the background services list too, behind a short warning.
-- **Pop-ups always fit the window**, even with a larger interface scale: the ✕ and the action buttons stay in view.
-- **Microsoft Store apps** such as Spotify are now recognised as installed.
-- **Migrating:** click a suggested Linux app to see other apps that do the same job, and pick the one you like instead — on Windows your choice is saved in the Crate file.
-- **Simple mode:** advanced tweaks and background services are announced at the top of the page, not the bottom.
-
-### 1.6.3
-
-- **Migrating to Linux / from Windows** is now a main section of its own, between Explore and Tune-up: take your apps with you as a Crate file, try distributions first, and make a USB installer.
-- **Try in a VM (Linux):** every distribution can be tried in a virtual machine with Quickemu, downloaded and started with one click.
-- **Command line:** `opencrate install vlc`, `opencrate apply mysetup.crate`, `opencrate update --all` — script new PCs, family laptops or labs.
-- **Windows on ARM and Linux aarch64** builds, plus **apt and dnf repositories** and an **AUR package** so system updates also update OpenCrate.
-- **Installed apps:** pin an app to its version or install an older one, read **what's new** before updating, find **apps you haven't opened in six months**, and uninstall several apps with one leftover scan.
-- **Collections** you can share as a file or link, such as “Streamer setup” or “Student laptop”.
-- **Gaming mode**, **alerts** for a hot processor or a full drive, and **battery health** with capacity over time (plus the battery charge limit on supported Windows laptops).
-- **Linux:** Flatpak permissions (like Flatseal), a software-source and PPA checker that flags broken or duplicate sources, and Snap → Flatpak swaps on Ubuntu.
-- **Simple mode** can now open the running-programs list (with a clear warning), and the welcome tour shows what matters most in 12 steps or fewer.
-
-### 1.6.2
-
-- **Migrating from Windows to Linux:** OpenCrate on Windows saves your installed apps as a Crate file; OpenCrate on Linux opens it, finds the same app or a good alternative for each one, and installs them in one batch. Apps with no Linux version get a web version, Bottles or a virtual machine suggested, and the whole result can be saved as a report.
-- **Boot & startup impact:** how long your PC takes to start, phase by phase, what slowed it down, and the measured delay of each startup app and service right next to its switch.
-- **Privacy dashboard:** which apps used your camera, microphone and location and when (Windows), or which Flatpak apps can use them (Linux), and what is using them right now.
-- **New apps without waiting for a release:** the catalogue now updates on its own from a signed file, checked against OpenCrate's publishing key before it is used.
-- **Simple mode** keeps the new tune-up tabs simple: a plain-language monitor, startup apps without the services list, and the everyday repairs only.
-- Behind the scenes: a weekly check that every catalogue app and link still exists, and a cleaner code base split into small modules.
-
-### 1.6.1
-
-
-- **System monitor, Startup & services and Repair & maintenance now on Windows too:** live charts for processor, memory, graphics, network and disk, a process list, a full spec sheet you can copy, startup apps (the same switches as Task Manager), optional background services, and one-click fixes such as System File Checker, DISM, a network reset and restarting Explorer.
-- Tidier System monitor: every card is the same height, and temperatures list their sensors side by side.
-- The "Not managed by WinGet" label is gone from installed app cards.
-
-### 1.6.0 — Linux support
-
-- **OpenCrate runs on Linux**: AppImage, `.deb` and `.rpm` packages, with the same window, views and settings as on Windows.
-- **Detects your distribution** and shows only the options that work on it. Supported: Ubuntu, Linux Mint, Pop!_OS, Zorin OS, elementary OS, Debian, Fedora, Nobara, Arch Linux, Manjaro, EndeavourOS, CachyOS, Garuda and openSUSE Tumbleweed/Leap, plus their derivatives. Image-based systems such as Silverblue, Bazzite and SteamOS get Flatpak apps and clean-up.
-- **A Linux catalogue**: 273 apps installed as Flatpaks from Flathub or from your distribution, with Linux alternatives in place of Windows-only apps.
-- **New Linux distributions category**: Distrochooser, DistroSea, DistroWatch and 18 distributions to explore.
-- **Linux tune-up**: a live system monitor with temperatures and a process list, startup apps and services, one-click repairs, clean-up, optional settings for your distribution (zram, battery charge limit, automatic Flatpak updates and more), GNOME, KDE Plasma and Cinnamon preferences, DNS and power profiles.
-
-See [Linux at a glance](#linux-at-a-glance) and the [changelog](CHANGELOG.md).
-
-### Earlier: 1.5.9
-
-- **Sorting and filters** for the catalogue: most popular (researched for every app), Chocolatey downloads, name, publisher or category. Filter by licence, install method, account requirement and what's already installed.
-- **113 new apps**: 314 apps and 30 browser plugins across 17 categories.
-- **Safer downloads and updates**: code-signing support, signature checks for OpenCrate's own updates, a hardened app package, and a clear explanation of the Windows SmartScreen warning.
-- **Focus view from the installation plan**: click an app's icon to look over its card again.
-- **Safety and stability checks**: memory and security stress tests, plus a fix for a PowerShell quoting weakness.
 
 See the [changelog](CHANGELOG.md) for the full list.
 
@@ -301,21 +244,21 @@ The installer includes everything OpenCrate needs to run. You don't need Node.js
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.6.4 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.exe)
+[Download OpenCrate 1.6.9 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.exe)
 
 The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.6.4 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x64.msi)
+[Download OpenCrate 1.6.9 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
 
 ### Option 3 — Linux (AppImage, .deb or .rpm)
 
-- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.4-x86_64.AppImage`), then open it. It updates itself.
-- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-amd64.deb): `sudo apt install ./OpenCrate-1.6.4-amd64.deb`
-- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.4/OpenCrate-1.6.4-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.4-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.4-x86_64.rpm` (openSUSE)
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.4-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-amd64.deb): `sudo apt install ./OpenCrate-1.6.4-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.4-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.4-x86_64.rpm` (openSUSE)
 
 After installing, find OpenCrate in your app menu (press the Super key and type **OpenCrate**). Downloaded `.deb` and `.rpm` files don't appear in Ubuntu's App Center, which only lists store apps. The first time OpenCrate runs, it adds a desktop shortcut; you can change this, or pin it to the dock, in **Settings → Shortcuts**.
 
