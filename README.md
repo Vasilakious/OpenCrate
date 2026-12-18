@@ -76,7 +76,7 @@ OpenCrate is free, needs no account, and is designed to make setting up and main
 
 ### What's new in 1.6.6
 
-- **Microsoft Store version:** OpenCrate can be built as an MSIX/AppX package for the Microsoft Store, which signs it for free. In the Store version, updates come from the Store. See `store/STORE-GUIDE.md`.
+- **Microsoft Store version:** OpenCrate can be built as an MSIX/AppX package for the Microsoft Store, which signs it for free. In the Store version, updates come from the Store.
 
 ### What's new in 1.6.5
 
