@@ -67,7 +67,7 @@ OpenCrate is free, needs no account, and is designed to make setting up and main
 
 ### What's new in 1.6.8
 
-- Optional donate button: paste your Ko-fi, Buy Me a Coffee or PayPal link into `src/support-config.js` and a Support button appears (not in the Microsoft Store build).
+- Optional donate button.
 
 ### What's new in 1.6.7
 
