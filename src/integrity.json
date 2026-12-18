@@ -81,7 +81,7 @@
     "renderer/tour.js": "476672febd1c4f26afb8aeae5bea6aae3a6278f8f169a677784fe98c287d820f",
     "renderer/tuneup.js": "4730af8b62b855d490899801bc03c62b47967756433f991baa0071dd1ad84f1b",
     "styles.css": "62cea88bbdc5b420fa9b795ac2f80ac09497c384a5394e2250f2645a82423a40",
-    "support-config.js": "3f0405d813fe49e2775a5f45bc96b2a8a29318df61a692244904cd23d6290d34",
+    "support-config.js": "238642f200206800aa8d17d145f26a2672ff8138afb21f47199410d5cecb9bba",
     "../package.json": "e5906f70f3193ef58e156fa79eb186e02f883f183ccd985bb41136a4c241dd46"
   },
   "sourceFiles": {
@@ -95,7 +95,7 @@
     "../.github/workflows/windows-release.yml": "aad5590b41ba527edb75fd8934d453ecb2e5fc9744c615c312f08f65e89ffaa7",
     "../assets/opencrate.ico": "ac2a4b868ff99fcdcf33548405e5d3dd16a09eaaab5434c0c75cbedc54574f49",
     "../assets/opencrate.png": "e41023b2de29c6a9af9b416b202bf0f309ca5c208ba1c72739eb1f1d80c11eef",
-    "../README.md": "aa2ea1e7854ab7f9a8bcf6dc5aa65904ad26e98bd7674f51bf25a947ac4d97ac",
+    "../README.md": "9202a802f15eeb855d53e597b385c2a9bbb6be00717ded8c35c9f00ffd4b299d",
     "../QUICKSTART.md": "efae058b353f897c71acdfac4b21a676e312b5e0f66c26b0471f6bb68e2f6c9d",
     "../CHANGELOG.md": "a12b8cd375507f9e9af44eaa539525e541c04419db5746c9098972424a07799b",
     "../WINDOWS-RELIABILITY-TESTS.md": "f5054a422c2b2ca5d57f916fa7b9761cd3c6099577a005717656b24e3c053d9c",
