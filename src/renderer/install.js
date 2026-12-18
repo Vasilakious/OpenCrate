@@ -213,6 +213,13 @@ async function startInstallQueue() {
     return;
   }
   state.installConfigSubmitting = false; $('#install-config-start').disabled = false;
+  // 1.6.9: what happens to the computer afterwards, and the journal that lets an interrupted plan continue.
+  const wf = readWhenFinished('install');
+  const resume = state.resumeRun; state.resumeRun = null;
+  const eligibleForJournal = items.filter((item) => item.installId && !item.manual);
+  try { await api.beginRun({ items: eligibleForJournal.map((item) => ({ id: item.id, dest: destinations[item.id] || null })), whenFinished: wf, resumeId: resume?.id }); } catch { /* the journal is optional */ }
+  let keepingAwake = false; try { await api.keepAwake(true); keepingAwake = true; } catch { /* optional */ }
+  let rebootNeeded = false; const needsRebootIds = new Set(); let stoppedForRestart = false;
   const groupId = `ocg-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
   state.installing = true; state.cancelRequested = false; state.paused = false; state.operationId = newOperationId(); renderPlan(); openInstallDrawer(`Installing ${items.length} selected tool(s)`); setBusy(true); $('#pause-operation').disabled = false; updateQueueProgress(0, items.length);
   let processed = 0; let successes = 0; let failures = 0; let manualCount = 0; const completedPlanIds = new Set();
@@ -228,11 +235,17 @@ async function startInstallQueue() {
       $('#drawer-status').textContent = state.paused ? `Pause requested · finishing ${item.name}…` : `Installing ${item.name}…`;
       appendOutput(`\n\n=== ${item.name} (${item.installId}) ===\n`);
       let result;
+      api.markRunItem(item.id, 'running').catch(() => {});
       try { result = await api.installApp({ appId: item.id, installPath: destinations[item.id] || null, groupId, groupName, operationId: state.operationId }); }
       catch (error) { result = { ok: false, message: `Installer request failed: ${error.message || 'Unknown error.'}`, publisherUrl: item.website }; }
+      if (result.rebootKind) rebootNeeded = true;
+      if (result.rebootKind === 'before' || result.rebootKind === 'initiated') { needsRebootIds.add(item.id); api.markRunItem(item.id, 'needs-reboot').catch(() => {}); }
+      else if (!result.cancelled) api.markRunItem(item.id, result.ok ? 'done' : 'failed').catch(() => {});
       appendOutput(`${result.output || ''}\n${result.message || ''}\n`, { scroll: true });
       if (result.cancelled) { state.cancelRequested = true; break; }
       completedPlanIds.add(item.id); processed++; updateQueueProgress(processed, items.length);
+      // The installer is restarting the PC itself: stop here; the journal offers to continue afterwards.
+      if (result.rebootKind === 'initiated') { stoppedForRestart = true; break; }
       if (result.ok) { successes++; notify(`${item.name} installed.`, 'success'); }
       else {
         failures++; notify(result.message || `Could not install ${item.name}.`, 'error');
@@ -244,12 +257,15 @@ async function startInstallQueue() {
       }
     }
   } finally {
+    if (keepingAwake) api.keepAwake(false).catch(() => {});
+    // Forget the plan unless some app still waits for a restart (then the next start offers to continue).
+    if (!needsRebootIds.size && !stoppedForRestart) api.finishRun().catch(() => {});
     await finishCurrentOperation(); state.paused = false; $('#pause-operation').disabled = true; state.installing = false;
     state.plan = state.cancelRequested ? state.plan.filter((id) => !completedPlanIds.has(id)) : [];
     renderPlan(); renderApps();
     $('#drawer-status').textContent = state.cancelRequested ? `Cancelled · ${successes} installed · ${failures} failed · ${manualCount} manual link(s)` : `Finished · ${successes} installed · ${failures} failed · ${manualCount} manual download(s)`;
     $('#drawer-title').textContent = state.cancelRequested ? 'Installation queue cancelled' : 'Installation queue finished';
-    await loadHistory();
+    await loadHistory().catch(() => {});
     // Keep an already-scanned inventory current after new installs (runs in the background).
     if (state.installedScanned && successes) scanInstalled({ force: true }).then(() => scanUpdates()).catch(() => {});
   }
@@ -257,6 +273,17 @@ async function startInstallQueue() {
   if (!state.cancelRequested && (successes || failures || manualCount)) {
     announceCompletion(failures ? 'Installs finished with problems' : 'All installs finished', `${successes} installed · ${failures} failed · ${manualCount} manual download(s)`);
   }
+  if (!state.cancelRequested) await afterInstallPower({ wf, success: failures === 0 && !needsRebootIds.size, rebootNeeded, needsReboot: needsRebootIds.size });
+}
+async function afterInstallPower({ wf, success, rebootNeeded, needsReboot }) {
+  try {
+    if (wf && wf.action !== 'none') {
+      await api.requestPowerAction({ ...wf, success, rebootSignal: rebootNeeded, source: 'install' });
+    } else if (rebootNeeded) {
+      const go = await askModal({ title: 'A restart is needed', body: needsReboot ? 'An installer needs the PC to restart before it can finish. After the restart OpenCrate offers to continue with the rest of your plan.' : 'An installer asked for a restart to finish. Restart now? You get a 60-second countdown first and can cancel it.', confirmText: 'Restart now', cancelText: 'Later', icon: '↻' });
+      if (go === true) await api.requestPowerAction({ action: 'restart', acknowledged: true, success: true, onlyIfSuccess: false, rebootSignal: true, source: 'install' });
+    }
+  } catch { /* power actions are optional */ }
 }
 
 // Completion alerts: a short two-note chime (Web Audio, no sound file) and a Windows notification.

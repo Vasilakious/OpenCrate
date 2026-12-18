@@ -128,20 +128,34 @@ handleIpc('cleanup:scan', async (_event, payload = {}) => {
   return { ok: true, targets: byId };
 });
 
-// Clean the selected targets. If any need administrator rights, the whole run is
-// elevated once (a single UAC prompt); the elevated copy writes its result to a
-// temp file that this process then reads.
+// Clean the selected targets. Locations that do not need administrator rights are cleaned first,
+// in a normal (not elevated) process. Only the admin-level locations run in a second, separate
+// process behind one UAC prompt, so ordinary folders such as %TEMP% are never touched with admin
+// rights, and declining the prompt still keeps the first batch's work (1.6.8).
+function splitCleanupBatches(targets) {
+  return { user: targets.filter((t) => !t.elevated), admin: targets.filter((t) => t.elevated) };
+}
 handleIpc('cleanup:run', async (_event, payload = {}) => {
   ensureWindows();
-  const ids = (Array.isArray(payload.ids) ? payload.ids : []).map(String);
+  const ids = [...new Set((Array.isArray(payload.ids) ? payload.ids : []).map(String))];
   const targets = ids.map(cleanupTargetById).filter(Boolean);
   if (!targets.length) return { ok: false, message: 'No cleanup targets were selected.' };
-  const needsAdmin = targets.some((t) => t.elevated);
-  const resolved = targets.map(resolveCleanupFolders);
-  // One shared runner: un-elevated when possible, otherwise a single administrator prompt.
-  const run = await runOpenCrateScript((file) => buildCleanupPowerShell('clean', resolved, file), needsAdmin, 300000);
-  if (!run.ok) return { ok: false, declined: Boolean(run.declined), message: run.declined ? 'Administrator approval was declined, so nothing was cleaned. Locations that do not need admin rights can be cleaned on their own.' : (run.message || 'The cleanup could not be completed.'), output: run.output };
-  const rows = run.value.filter(Boolean);
+  const batches = splitCleanupBatches(targets);
+  const rows = [];
+  let adminDeclined = false; let adminFailed = '';
+  let userFailed = '';
+  for (const [name, group] of [['user', batches.user], ['admin', batches.admin]]) {
+    if (!group.length) continue;
+    const resolved = group.map(resolveCleanupFolders);
+    const run = await runOpenCrateScript((file) => buildCleanupPowerShell('clean', resolved, file), name === 'admin', 300000);
+    if (run.ok) { rows.push(...run.value.filter(Boolean)); continue; }
+    if (name === 'admin') { if (run.declined) adminDeclined = true; else adminFailed = run.message || 'The administrator cleanup could not be completed.'; }
+    else userFailed = run.message || 'The cleanup could not be completed.';
+  }
+  if (!rows.length) {
+    if (adminDeclined) return { ok: false, declined: true, message: 'Administrator approval was declined, so nothing was cleaned.' };
+    return { ok: false, message: userFailed || adminFailed || 'The cleanup could not be completed.' };
+  }
   let freed = 0; let deleted = 0; let errors = 0;
   const byId = {};
   for (const row of rows) {
@@ -149,7 +163,11 @@ handleIpc('cleanup:run', async (_event, payload = {}) => {
     byId[row.id] = { freed: f, deleted: d, errors: Number(row.errors) || 0 };
     if (f > 0) freed += f; if (d > 0) deleted += d; errors += Number(row.errors) || 0;
   }
-  return { ok: true, freed, deleted, errors, targets: byId };
+  const notes = [];
+  if (adminDeclined) notes.push('Administrator approval was declined, so the admin-level locations were skipped.');
+  else if (adminFailed) notes.push(adminFailed);
+  if (userFailed) notes.push(userFailed);
+  return { ok: true, freed, deleted, errors, targets: byId, adminDeclined, partial: Boolean(adminDeclined || adminFailed || userFailed), message: notes.join(' ') };
 });
 // Periodic cleanup: on launch, if enabled and the interval has elapsed, quietly
 // sweep only the safe, non-elevated locations (no UAC prompt, never the registry).
@@ -183,4 +201,4 @@ function maybeRunAutoCleanup() {
     .catch(() => { /* a failed automatic sweep simply retries next launch */ });
 }
 
-module.exports = { CLEANUP_TARGETS, cleanupTargetById, resolveCleanupFolders, buildCleanupPowerShell, autoCleanupDue, maybeRunAutoCleanup };
+module.exports = { CLEANUP_TARGETS, splitCleanupBatches, cleanupTargetById, resolveCleanupFolders, buildCleanupPowerShell, autoCleanupDue, maybeRunAutoCleanup };

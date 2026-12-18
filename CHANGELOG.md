@@ -1,3 +1,35 @@
+## 1.6.9 — When finished, restart-and-continue, right-click uninstall
+
+### When finished (sleep, restart, shut down)
+- Install plans and auto-update groups have a **When finished** choice: do nothing (default), sleep, restart or shut down. Choosing one asks you to confirm first.
+- Safe by design: a 60-second countdown with **Cancel** and **Do it now** always runs first (plus a notification if OpenCrate is in the background). Apps are never closed by force. Nothing happens after a failed run unless you turn that off, never while gaming mode is on, and never while another person is signed in. Optional: only if a restart is needed, only if you have been away for 5, 15 or 30 minutes.
+- Auto-update groups only act when something was actually updated, and only for groups where you confirmed the action. OpenCrate keeps the PC awake while a long queue runs.
+- If a restart is already pending when you chose Shut down, the countdown offers **Restart instead**.
+
+### Restart-aware installs
+- OpenCrate now recognises restart-required results (exit codes 3010, 1641 and WinGet's own restart codes). An app that installed but needs a restart counts as installed; one that must wait for a restart is kept for later. After a queue it offers **Restart now** (with the same countdown).
+- OpenCrate remembers which apps of a running plan are done. If the PC restarts (or OpenCrate closes) before the plan finishes, the next start asks **“Continue your earlier install? (12 of 30 done)”**. Continue only puts the remaining apps back in your plan; you start it yourself. Each app is tried at most twice, a plan can be resumed at most three times, and only catalogue apps are accepted from the saved file.
+- Not included on purpose: continuing automatically before you sign in.
+
+### Right-click “Uninstall with OpenCrate” (Settings → Right-click, off by default)
+- Windows: adds an entry for programs and shortcuts (under “Show more options” on Windows 11). Linux: adds an entry for Dolphin, Nemo or Files (Scripts) when found.
+- OpenCrate only uses the file to look up the installed app, then uses the normal uninstall flow with its usual confirmation (on Linux including the check for other packages that depend on it). Nothing is ever uninstalled silently, no administrator rights are needed, Windows system files, Store apps and OpenCrate itself are refused, and unclear matches are refused instead of guessed.
+- Turning it off, or uninstalling OpenCrate, removes the entry. Not available in the Microsoft Store version.
+
+### Fixed
+- A confirmation asked from inside the auto-update group editor now appears above it.
+
+## 1.6.8 — Optional donate button
+
+### Added
+- An optional **Support** button (side menu) and a **Support OpenCrate** card in About that open your donation page (Ko-fi, Buy Me a Coffee, PayPal, Liberapay, Patreon, Open Collective or GitHub Sponsors). Nothing shows until a link is pasted into `src/support-config.js`.
+- Only https links on those services are accepted; anything else is ignored and the buttons stay hidden.
+- The Microsoft Store build never shows donate buttons, because Store policy does not allow sending people to an outside payment page.
+- OpenCrate itself stays free, with no ads, no tracking and no locked features.
+
+### Safer cleanup
+- Clean up now runs the normal locations (such as your Temp folder) first, without administrator rights. Only the admin-level locations (Windows Temp, Prefetch, Windows Update cache…) run in a second, separate process behind one UAC prompt. If you decline the prompt, the normal locations are still cleaned and the admin ones are skipped.
+
 ## 1.6.7 — Install to a drive of your choice
 
 ### Fixed

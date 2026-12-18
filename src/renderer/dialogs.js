@@ -410,6 +410,7 @@ function openGroupEditor(group) {
   $('#group-name').value = group?.name || '';
   $('#group-frequency').value = group?.frequency || 'daily';
   $('#group-search').value = '';
+  setWhenFinished('group', group?.whenFinished);
   $('#group-picked-count').textContent = String(picked.size);
   renderGroupEditorApps();
   $('#group-editor-backdrop').classList.remove('hidden');
@@ -433,7 +434,7 @@ async function saveGroupEditor() {
   if (!name) { notify('Please give the group a name.', 'warning'); $('#group-name').focus(); return; }
   if (!ed.picked.size) { notify('Choose at least one app for the group.', 'warning'); return; }
   const existing = state.autoGroups.find((g) => g.id === ed.id);
-  const r = await api.saveAutoUpdateGroup({ group: { ...(existing || {}), id: ed.id || undefined, name, frequency: $('#group-frequency').value, enabled: existing ? existing.enabled : true, packages: [...ed.picked.values()] } });
+  const r = await api.saveAutoUpdateGroup({ group: { ...(existing || {}), id: ed.id || undefined, name, frequency: $('#group-frequency').value, enabled: existing ? existing.enabled : true, whenFinished: readWhenFinished('group'), packages: [...ed.picked.values()] } });
   if (!r?.ok) { notify(r?.message || 'The group could not be saved.', 'error'); return; }
   state.autoGroups = r.groups; state.autoGroupsOpen = true; state.autoGroupsTouched = true; closeGroupEditor(); renderAutoGroups();
   notify(`“${r.group.name}” saved — ${r.group.packages.length} app(s), ${r.group.frequency === 'weekly' ? 'every week' : 'every day'}.`, 'success');

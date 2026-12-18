@@ -8,6 +8,7 @@ const { isPlainObject, ensureWindows } = require('./util');
 const { activeProcesses, activeDownloads } = require('./processes');
 const { scanWingetShared, runWingetPackageAction } = require('./winget');
 const { showMainWindow, refreshTrayMenu } = require('./tray');
+const { sanitizeWhenFinished, classifyRebootCode, requestPowerAction, acquireKeepAwake, releaseKeepAwake } = require('./power');
 
 // ---- Auto-update groups (1.5.6) ----
 // A group is a named set of WinGet package IDs that OpenCrate updates on its own, daily or
@@ -30,6 +31,8 @@ function sanitizeAutoUpdateGroup(value) {
     id, name, packages,
     frequency: Object.prototype.hasOwnProperty.call(AUTO_UPDATE_FREQUENCIES, value.frequency) ? value.frequency : 'daily',
     enabled: value.enabled !== false,
+    // What happens to the computer after this group has updated something (1.6.9). Off by default.
+    whenFinished: sanitizeWhenFinished(value.whenFinished),
     lastRunAt: typeof value.lastRunAt === 'string' ? value.lastRunAt : null,
     lastResult: isPlainObject(value.lastResult) ? { updated: Number(value.lastResult.updated) || 0, failed: Number(value.lastResult.failed) || 0, upToDate: Number(value.lastResult.upToDate) || 0, message: String(value.lastResult.message || '').slice(0, 300) } : null
   };
@@ -49,6 +52,10 @@ async function runAutoUpdateGroups(groups) {
   if (!scan?.ok) return { ok: false, message: scan?.message || 'WinGet could not check for updates.' };
   const available = new Map((scan.items || []).filter((item) => item.id).map((item) => [String(item.id).toLowerCase(), item]));
   const summary = [];
+  let rebootSignal = false;
+  const wantsPower = groups.some((g) => g.whenFinished && g.whenFinished.action !== 'none' && g.whenFinished.acknowledged);
+  if (wantsPower) acquireKeepAwake();
+  try {
   for (const group of groups) {
     let updated = 0; let failed = 0; let upToDate = 0; const names = [];
     for (const pkg of group.packages) {
@@ -62,12 +69,14 @@ async function runAutoUpdateGroups(groups) {
       sendAutoUpdateStatus({ current: { group: group.name, app: pkg.name } });
       let result;
       try { result = IS_LINUX ? await linuxBackend().packageAction('update', candidate.id, {}, null) : await runWingetPackageAction('update', candidate.id, { catalogId: pkg.catalogId }, null); } catch (error) { result = { ok: false, message: error.message }; }
+      if (classifyRebootCode(result?.code)) rebootSignal = true;
       if (result?.ok) { updated++; names.push(pkg.name); available.delete(pkg.id.toLowerCase()); } else failed++;
     }
     group.lastRunAt = new Date().toISOString();
     group.lastResult = { updated, failed, upToDate, message: updated ? `Updated ${names.slice(0, 6).join(', ')}${names.length > 6 ? '…' : ''}` : (failed ? 'Some updates could not be installed.' : 'Everything was already up to date.') };
-    summary.push({ group: group.name, updated, failed, names });
+    summary.push({ group: group.name, updated, failed, names, whenFinished: group.whenFinished });
   }
+  } finally { if (wantsPower) releaseKeepAwake(); }
   saveStore();
   const totalUpdated = summary.reduce((n, s) => n + s.updated, 0); const totalFailed = summary.reduce((n, s) => n + s.failed, 0);
   if ((totalUpdated || totalFailed) && ctx.store.preferences.notifyOnComplete !== false && Notification.isSupported()) {
@@ -77,7 +86,19 @@ async function runAutoUpdateGroups(groups) {
       note.on('click', showMainWindow); ctx.lastCompletionNotification = note; note.show();
     } catch { /* notifications are optional */ }
   }
-  return { ok: true, summary, updated: totalUpdated, failed: totalFailed };
+  // "When finished": only when something was actually updated, only for groups the person confirmed.
+  // If groups disagree, the most complete stop wins (shut down, then restart, then sleep).
+  const power = await maybePowerAfterGroups(summary, rebootSignal);
+  return { ok: true, summary, updated: totalUpdated, failed: totalFailed, power };
+}
+const POWER_RANK = { shutdown: 3, restart: 2, sleep: 1 };
+async function maybePowerAfterGroups(summary, rebootSignal) {
+  const eligible = summary.filter((s) => s.updated > 0 && s.whenFinished && s.whenFinished.action !== 'none' && s.whenFinished.acknowledged);
+  if (!eligible.length) return null;
+  const chosen = eligible.slice().sort((a, b) => POWER_RANK[b.whenFinished.action] - POWER_RANK[a.whenFinished.action])[0];
+  const w = chosen.whenFinished;
+  try { return await requestPowerAction({ action: w.action, acknowledged: true, success: eligible.every((s) => s.failed === 0), onlyIfSuccess: eligible.some((s) => s.whenFinished.onlyIfSuccess), onlyIfRestartNeeded: eligible.every((s) => s.whenFinished.onlyIfRestartNeeded), idleMinutes: Math.max(...eligible.map((s) => s.whenFinished.idleMinutes)), rebootSignal, source: 'update' }); }
+  catch { return null; }
 }
 async function runDueAutoUpdateGroups({ force = false, groupId = null } = {}) {
   if (ctx.autoUpdateRun) return ctx.autoUpdateRun;

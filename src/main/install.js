@@ -11,6 +11,7 @@ const { runProcess, normalizeOperationId, cancelledOperations } = require('./pro
 const { recordInstallation } = require('./history');
 const { checkHttpsUrl, isQbittorrentVerifiedManifest, installQbittorrentVerified, checkInstallerUrlReachability } = require('./downloads');
 const { showWingetPackage, getWingetPackageVersions } = require('./winget');
+const { classifyRebootCode } = require('./power');
 
 handleIpc('app:check-source', async (_event, appId) => {
   const item = catalog.apps.find((entry) => entry.id === appId);
@@ -26,13 +27,15 @@ handleIpc('app:check-source', async (_event, appId) => {
 
 handleIpc('system:status', async () => {
   const isWindows = process.platform === 'win32';
-  if (!isWindows) return { supported: false, platform: process.platform, winget: false, message: 'The installer currently supports Windows 10/11 only.' };
+  const storeBuild = require('./store-package').isStorePackage();
+  if (!isWindows) return { supported: false, platform: process.platform, winget: false, storeBuild, message: 'The installer currently supports Windows 10/11 only.' };
   const result = await runProcess('winget.exe', ['--version'], { timeout: 15000 });
   const version = (result.output || '').trim().split(/\r?\n/)[0];
   const winget = result.ok && /^v?\d/i.test(version);
   return {
     supported: true,
     platform: process.platform,
+    storeBuild,
     winget,
     wingetVersion: winget ? version : null,
     message: winget ? `Windows Package Manager ${version} is ready.` : 'Windows Package Manager (App Installer) was not found.'
@@ -187,6 +190,9 @@ handleIpc('installer:run', async (event, payload = {}) => {
     payload: { appId: item.id },
     operationId: typeof payload.operationId === 'string' ? payload.operationId : null
   });
+  // A restart-required exit code (3010, 1641, WinGet's own) means the app IS installed and only a restart is missing.
+  const rebootKind = classifyRebootCode(result.code);
+  if (rebootKind === 'finish') { result.ok = true; result.message = 'Completed. A restart is needed to finish the installation.'; }
   const groupId = validGroupId(payload.groupId) ? payload.groupId : randomUUID();
   const groupName = String(payload.groupName || 'OpenCrate installs').trim().slice(0, 80) || 'OpenCrate installs';
   const installedVersionInfo = result.ok ? await getWingetPackageVersions(item.installId.trim(), payload.operationId || null) : null;
@@ -204,6 +210,7 @@ handleIpc('installer:run', async (event, payload = {}) => {
     publisherUrl: item.website,
     installerHost,
     stalled: result.stalled,
+    rebootKind,
     groupId
   };
 });

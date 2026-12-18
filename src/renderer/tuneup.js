@@ -294,7 +294,7 @@ async function runCleanup() {
 
 ${items.map((t) => `• ${t.label}`).join('\n')}
 
-${needsAdmin ? L('Windows will ask once for administrator approval to clean the admin-level locations. ', 'Your password is needed once for the locations marked admin. ') : ''}${L('Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files.', 'Recently changed files are skipped. This permanently deletes the listed cache files; package caches and logs are cleaned by your package manager and systemd.')}`;
+${needsAdmin ? L('Normal locations are cleaned first without administrator rights. Windows then asks once for approval to clean only the admin-level locations; if you decline, the rest stays cleaned. ', 'Normal locations are cleaned first. Your password is needed once for the locations marked admin only. ') : ''}${L('Files in use and very recent temporary files are skipped. This permanently deletes the listed temporary and cache files.', 'Recently changed files are skipped. This permanently deletes the listed cache files; package caches and logs are cleaned by your package manager and systemd.')}`;
   const ok = await askModal({ title: 'Clean the selected locations?', body, confirmText: needsAdmin ? 'Clean (approve admin prompt)' : 'Clean selected', icon: '🧹' });
   if (!ok) return;
   state.cleanupRunning = true; renderCleanup();
@@ -303,6 +303,7 @@ ${needsAdmin ? L('Windows will ask once for administrator approval to clean the 
     if (result.ok) {
       for (const [id, info] of Object.entries(result.targets || {})) { state.cleanupSizes[id] = { ...(state.cleanupSizes[id] || {}), bytes: 0, freed: info.freed > 0 ? info.freed : 0, emptied: info.deleted < 0, unknown: false }; }
       notify(`Freed ${formatBytes(result.freed)}${result.deleted > 0 ? ` across ${result.deleted} item(s)` : ''}${result.errors ? (IS_LINUX ? ` · ${result.errors} item(s) could not be cleaned` : ` · ${result.errors} item(s) were in use and skipped`) : ''}.`, result.errors ? 'warning' : 'success');
+      if (result.adminDeclined) notify(result.message, 'warning');
       state.cleanupSelection.clear();
     } else if (result.declined) notify(result.message, 'warning');
     else notify(result.message || 'The cleanup could not be completed.', 'error');

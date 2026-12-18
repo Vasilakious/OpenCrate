@@ -68,7 +68,7 @@ if (!hasSingleInstanceLock) {
   app.quit();
 } else if (!cliRequest) {
   // A second start brings the window forward; an opencrate:// collection link is passed on.
-  app.on('second-instance', (_event, argv) => { showMainWindow(); try { ctx.handleProtocolArgs?.(argv); } catch { /* not a link */ } });
+  app.on('second-instance', (_event, argv) => { showMainWindow(); try { ctx.handleProtocolArgs?.(argv); } catch { /* not a link */ } try { ctx.handleShellArgs?.(argv); } catch { /* not a request */ } });
 }
 
 function defaultStore() {
@@ -383,6 +383,9 @@ Object.assign(ctx, require('./main/install'));
 const { cleanupInstalledUpdate, pickUpdateAsset, expectedUpdateDigest, appInstallKind, publicUpdateState, fetchLatestGitHubRelease, installerCommand, sha256FileSync, launchPendingInstaller, startPendingInstallerNow, evaluateUpdateSignature, signerCommonName } = Object.assign(ctx, require('./main/updater'));
 const { UNINSTALL_SCRIPT } = Object.assign(ctx, require('./main/maintenance'));
 const { showMainWindow, showTrayHint, ensureTray } = Object.assign(ctx, require('./main/tray'));
+Object.assign(ctx, require('./main/power'));
+Object.assign(ctx, require('./main/run-journal'));
+const { refreshShellUninstall } = Object.assign(ctx, require('./main/shell-uninstall'));
 const { sanitizeAutoUpdateGroup, startAutoUpdateScheduler, autoUpdateGroupDue } = Object.assign(ctx, require('./main/auto-update-groups'));
 const { parseChocolateyFeed, chocoTitleMatches } = Object.assign(ctx, require('./main/download-stats'));
 const { sanitizeShortcuts } = Object.assign(ctx, require('./main/settings'));
@@ -438,6 +441,8 @@ app.whenReady().then(() => {
   // The Store version declares opencrate:// in its package manifest instead.
   if (app.isPackaged && !require('./main/store-package').isStorePackage()) { try { app.setAsDefaultProtocolClient('opencrate'); } catch { /* not supported here */ } }
   try { ctx.handleProtocolArgs?.(process.argv); } catch { /* no link */ }
+  try { ctx.handleShellArgs?.(process.argv); } catch { /* no request */ }
+  setTimeout(() => { refreshShellUninstall().catch(() => {}); }, 20000).unref?.();
 }).catch((error) => {
   dialog.showErrorBox('OpenCrate could not start', `OpenCrate could not prepare its data folder:\n\n${error?.message || error}`);
   app.quit();

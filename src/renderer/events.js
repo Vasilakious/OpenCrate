@@ -455,6 +455,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   $('#community-copy-invite').addEventListener('click', copyCommunityInvite);
   $('#community-open-invite').addEventListener('click', openCommunityInvite);
   $('#community-discord').addEventListener('click', openCommunityInvite);
+  wireSupport();
   $('#plan-clear-all').addEventListener('click', clearPlan);
   wirePlanScroller();
   $('#repair-toggle').addEventListener('click', () => setRepairExpanded($('#repair-toggle').getAttribute('aria-expanded') !== 'true'));
@@ -467,7 +468,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   document.addEventListener('keydown', (e) => { if (state.welcomeGuideActive && e.key === 'Escape') { e.preventDefault(); skipWelcomeTour(); return; } if (handleShortcutKey(e)) return; if (e.key === 'Escape') { if (!$('#settings-unsaved-backdrop').classList.contains('hidden')) { stayInSettings(); return; } if (state.modalCancelHandler) state.modalCancelHandler(); else $('#modal-backdrop').classList.add('hidden'); $('#install-config-backdrop').classList.add('hidden'); $('#uninstall-backdrop').classList.add('hidden'); } });
   api.onInstallLog(({ appId, text }) => { appendOutput(text, { scroll: true }); const item = appById(appId); if (item) $('#drawer-status').textContent = state.paused ? `Pause requested · finishing ${item.name}…` : `Installing ${item.name}…`; });
   api.onPackageActionLog(({ packageId, action, text }) => { appendOutput(text, { scroll: true }); $('#drawer-status').textContent = `${action === 'repair' ? 'Repairing' : (action === 'uninstall' ? 'Uninstalling' : 'Updating')} ${packageId}…`; });
-  wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools(); wireNetwork();
+  wirePower(); wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools(); wireNetwork();
 }
 
 // Last-resort handler: a rejected request (for example a Windows-only feature
@@ -491,8 +492,9 @@ async function init() {
     state.systemStatus = await api.getSystemStatus();
     // On Linux the install engine is Flatpak/the package manager; "winget" means "ready to install" here.
     if (IS_LINUX) state.systemStatus.winget = Boolean(state.systemStatus.supported);
-    setSystemStatus(state.systemStatus);
+    setSystemStatus(state.systemStatus); wireSupport();
     if (!state.systemStatus.winget) notify(state.systemStatus.message, 'error');
+    window.setTimeout(() => { checkInterruptedRun().catch(() => {}); }, 2500);
     const startup = await api.isStartupLaunch();
     if (startup && state.settings.startupUpdateCheckEnabled) await startupCheckIfNeeded();
     // Initial inventory so catalog apps already on this PC show Repair / Update / Remove.

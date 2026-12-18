@@ -11,3 +11,95 @@
 6556¦Άλλαξε ξανά εκτός OpenCrate¦Se cambió de nuevo fuera de OpenCrate
 6557¦Δεν είναι εγκατεστημένη¦No está instalada
 6558¦Ήδη ρυθμισμένο στα Windows¦Ya configurado en Windows
+6559¦Υποστήριξε το OpenCrate με μια δωρεά¦Apoya OpenCrate con una donación
+6560¦Υποστήριξη¦Apoyar
+6561¦♥ Υποστήριξε το OpenCrate¦♥ Apoya OpenCrate
+6562¦Το OpenCrate είναι δωρεάν, χωρίς διαφημίσεις και χωρίς παρακολούθηση. Αν σου γλιτώνει χρόνο, μπορείς να στηρίξεις την ανάπτυξή του με μια μικρή δωρεά. Είναι εντελώς προαιρετικό και όλες οι λειτουργίες παραμένουν δωρεάν σε κάθε περίπτωση.¦OpenCrate es gratuito, sin anuncios y sin seguimiento. Si te ahorra tiempo, puedes apoyar su desarrollo con una pequeña donación. Es totalmente opcional y todas las funciones siguen siendo gratuitas en cualquier caso.
+6563¦Donar ↗¦Donar ↗
+6564¦ko-fi.com¦ko-fi.com
+6565¦OpenCrate 1.6.8¦OpenCrate 1.6.8
+6566¦OpenCrate/1.6.8 (verified qBittorrent package download)¦OpenCrate/1.6.8 (verified qBittorrent package download)
+6567¦OpenCrate/1.6.8 (qBittorrent signing-key verification)¦OpenCrate/1.6.8 (qBittorrent signing-key verification)
+6568¦Οι κανονικές τοποθεσίες καθαρίζονται πρώτα χωρίς δικαιώματα διαχειριστή. Έπειτα τα Windows ζητούν μία φορά έγκριση για να καθαριστούν μόνο οι τοποθεσίες διαχειριστή· αν αρνηθείς, ό,τι καθαρίστηκε ήδη παραμένει καθαρισμένο.¦Las ubicaciones normales se limpian primero sin permisos de administrador. Después Windows pide aprobación una vez para limpiar solo las ubicaciones de administrador; si la rechazas, lo ya limpiado se queda limpio.
+6569¦Οι κανονικές τοποθεσίες καθαρίζονται πρώτα. Ο κωδικός σου χρειάζεται μία φορά μόνο για τις τοποθεσίες που φέρουν την ένδειξη διαχειριστή.¦Las ubicaciones normales se limpian primero. Tu contraseña se necesita una vez, solo para las ubicaciones marcadas como administrador.
+6570¦Ο καθαρισμός διαχειριστή δεν ολοκληρώθηκε.¦No se pudo completar la limpieza de administrador.
+6571¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε δεν καθαρίστηκε τίποτα.¦Se rechazó la aprobación de administrador, así que no se limpió nada.
+6572¦Η έγκριση διαχειριστή απορρίφθηκε, οπότε παραλείφθηκαν οι τοποθεσίες διαχειριστή.¦Se rechazó la aprobación de administrador, así que se omitieron las ubicaciones de administrador.
+6573¦ΔΕΞΙ ΚΛΙΚ¦CLIC DERECHO
+6574¦Πρόσθεσε το «Uninstall with OpenCrate» στο μενού δεξιού κλικ¦Añade «Uninstall with OpenCrate» al menú del clic derecho
+6575¦Κάνε δεξί κλικ σε μια εγκατεστημένη εφαρμογή ή στη συντόμευσή της για να ξεκινήσει η απεγκατάστασή της στο OpenCrate. Το OpenCrate απλώς αναζητά το αρχείο, ρωτά πάντα πριν αφαιρέσει οτιδήποτε και δεν χρειάζεται ποτέ δικαιώματα διαχειριστή. Στα Windows 11 η επιλογή βρίσκεται στο «Εμφάνιση περισσότερων επιλογών». Προεπιλογή: ανενεργό.¦Haz clic derecho en una aplicación instalada o en su acceso directo para iniciar su desinstalación en OpenCrate. OpenCrate solo busca el archivo, siempre pregunta antes de quitar nada y nunca necesita permisos de administrador. En Windows 11 la opción está en «Mostrar más opciones». Por defecto: desactivado.
+6576¦Χρειάζεται επανεκκίνηση¦Hace falta reiniciar
+6577¦Ένα πρόγραμμα εγκατάστασης χρειάζεται επανεκκίνηση του υπολογιστή για να ολοκληρωθεί. Μετά την επανεκκίνηση το OpenCrate θα σε ρωτήσει αν θέλεις να συνεχίσει με τα υπόλοιπα του πλάνου σου.¦Un instalador necesita que el PC se reinicie para terminar. Tras el reinicio, OpenCrate te preguntará si quieres seguir con el resto de tu plan.
+6578¦Ένα πρόγραμμα εγκατάστασης ζήτησε επανεκκίνηση για να ολοκληρωθεί. Να γίνει επανεκκίνηση τώρα; Θα δεις πρώτα αντίστροφη μέτρηση 60 δευτερολέπτων και μπορείς να την ακυρώσεις.¦Un instalador ha pedido reiniciar para terminar. ¿Reiniciar ahora? Primero verás una cuenta atrás de 60 segundos y puedes cancelarla.
+6579¦Επανεκκίνηση τώρα¦Reiniciar ahora
+6580¦Αργότερα¦Más tarde
+6581¦Καμία ενέργεια¦No hacer nada
+6582¦Αναστολή λειτουργίας του υπολογιστή (ύπνος)¦Suspender el equipo
+6583¦Επανεκκίνηση του υπολογιστή¦Reiniciar el equipo
+6584¦Τερματισμός του υπολογιστή¦Apagar el equipo
+6585¦Όταν τελειώσει¦Al terminar
+6586¦Μόνο αν πέτυχαν όλα¦Solo si todo se completó bien
+6587¦Μόνο αν χρειάζεται επανεκκίνηση¦Solo si hace falta reiniciar
+6588¦Μόνο αν έχω λείψει για¦Solo si he estado ausente durante
+6589¦χωρίς αναμονή¦sin esperar
+6590¦Θα δεις πρώτα αντίστροφη μέτρηση 60 δευτερολέπτων και μπορείς να την ακυρώσεις. Το OpenCrate δεν κλείνει ποτέ βίαια τις εφαρμογές σου και δεν κάνει τίποτα όσο είναι συνδεδεμένος άλλος χρήστης ή είναι ενεργή η λειτουργία παιχνιδιού.¦Primero verás una cuenta atrás de 60 segundos y puedes cancelarla. OpenCrate nunca cierra tus aplicaciones a la fuerza y no hace nada mientras haya otra persona conectada o el modo juego esté activado.
+6591¦{0} όταν τελειώσει;¦¿{0} al terminar?
+6592¦Μόλις τελειώσει αυτό, το OpenCrate θα μετρήσει αντίστροφα από το 60 (μπορείς να ακυρώσεις) και μετά θα το κάνει. Αποθήκευσε πρώτα τη δουλειά σου: οι εφαρμογές δεν κλείνουν ποτέ βίαια, αλλά μια επανεκκίνηση μπορεί να διακόψει μη αποθηκευμένη δουλειά σε προγράμματα που δεν ρωτούν. Δεν γίνεται τίποτα αν κάτι απέτυχε, εκτός αν το απενεργοποιήσεις.¦Cuando esto termine, OpenCrate hará una cuenta atrás desde 60 (puedes cancelarla) y luego lo hará. Guarda antes tu trabajo: las aplicaciones nunca se cierran a la fuerza, pero un reinicio puede interrumpir trabajo sin guardar en programas que no preguntan. No ocurre nada si algo falló, salvo que lo desactives.
+6593¦Ναι, κάνε το¦Sí, hazlo
+6594¦cleanup-due-backdrop hidden¦cleanup-due-backdrop hidden
+6595¦Επανεκκίνηση αντί γι' αυτό¦Reiniciar en su lugar
+6596¦Κάνε το τώρα¦Hacerlo ahora
+6597¦μπει σε ύπνο¦se suspenda
+6598¦τερματιστεί¦se apague
+6599¦Ο υπολογιστής δεν δέχτηκε το αίτημα.¦El equipo no aceptó la solicitud.
+6600¦Ακυρώθηκε. Ο υπολογιστής σου μένει ανοιχτός.¦Cancelado. Tu equipo sigue encendido.
+6601¦Ο υπολογιστής σου θα {0} σε {1} δ.¦Tu equipo va a {0} en {1} s
+6602¦Ό,τι έκανε το OpenCrate ολοκληρώθηκε. Αποθήκευσε τη δουλειά σου τώρα ή ακύρωσε για να μείνει ανοιχτός.¦OpenCrate ha terminado todo lo que estaba haciendo. Guarda tu trabajo ahora o cancela para quedarte.
+6603¦Τα Windows ή ένα πρόγραμμα εγκατάστασης περιμένει επανεκκίνηση για να ολοκληρώσει.¦Windows o un instalador está esperando un reinicio para terminar.
+6604¦Να συνεχίσεις την προηγούμενη εγκατάστασή σου; ({0} από {1} έτοιμα)¦¿Continuar tu instalación anterior? ({0} de {1} listas)
+6605¦(ήταν πριν από λίγο καιρό)¦(fue hace un tiempo)
+6606¦Απόρριψη των υπολοίπων¦Descartar el resto
+6607¦Ρώτα με αργότερα¦Pregúntame más tarde
+6608¦Αυτή η εκτέλεση δεν είναι πλέον διαθέσιμη.¦Esa ejecución ya no está disponible.
+6609¦Αυτές οι εφαρμογές δεν υπάρχουν πια στον κατάλογο.¦Esas aplicaciones ya no están en el catálogo.
+6610¦Δεν είναι διαθέσιμο στην έκδοση του Microsoft Store: το Store δεν επιτρέπει σε εφαρμογές να προσθέτουν καταχωρίσεις δεξιού κλικ.¦No disponible en la versión de Microsoft Store: la Store no permite que las aplicaciones añadan entradas al clic derecho.
+6611¦Διαθέσιμο αφού εγκατασταθεί το OpenCrate.¦Disponible cuando OpenCrate esté instalado.
+6612¦Διαχειριστές αρχείων που βρέθηκαν: {0}.¦Administradores de archivos encontrados: {0}.
+6613¦Δεν βρέθηκε υποστηριζόμενος διαχειριστής αρχείων (Dolphin, Nemo, Files).¦No se encontró un administrador de archivos compatible (Dolphin, Nemo, Files).
+6614¦Είναι ενεργό, αλλά τα Windows δεν έχουν καταχώριση. Απενεργοποίησέ το και ενεργοποίησέ το ξανά.¦Está activado, pero Windows no tiene la entrada. Desactívalo y vuelve a activarlo.
+6615¦Εκτελείται άλλη λειτουργία. Δοκίμασε ξανά όταν τελειώσει.¦Se está ejecutando otra operación. Inténtalo de nuevo cuando termine.
+6616¦Αναζήτηση της εφαρμογής…¦Buscando la aplicación…
+6617¦Το OpenCrate δεν μπόρεσε να αντιστοιχίσει αυτό το αρχείο σε εγκατεστημένη εφαρμογή.¦OpenCrate no pudo relacionar ese archivo con una aplicación instalada.
+6618¦Αυτή η εφαρμογή δεν υπάρχει στη λίστα εγκατεστημένων ή ταιριάζουν περισσότερες από μία καταχωρίσεις, οπότε το OpenCrate δεν έκανε εικασίες.¦Esa aplicación no está en tu lista de instaladas o coinciden varias entradas, así que OpenCrate no adivinó.
+6619¦Δεν βρέθηκε ασφαλές πρόγραμμα απεγκατάστασης για αυτή την εφαρμογή. Χρησιμοποίησε τις Ρυθμίσεις των Windows.¦No se encontró un desinstalador seguro para esta aplicación. Usa la Configuración de Windows.
+6620¦Δεν ήταν δυνατή η αλλαγή της καταχώρισης δεξιού κλικ.¦No se pudo cambiar la entrada del clic derecho.
+6621¦Ολοκληρώθηκε. Χρειάζεται επανεκκίνηση για να τελειώσει η εγκατάσταση.¦Completado. Hace falta reiniciar para terminar la instalación.
+6622¦Αυτή η ενέργεια δεν είναι διαθέσιμη σε αυτό το σύστημα.¦Esta acción no está disponible en este sistema.
+6623¦Ο υπολογιστής δεν δέχτηκε το αίτημα {0}{1}¦El equipo no aceptó la solicitud de {0}{1}
+6624¦Ο υπολογιστής σου θα {0} σε {1} δευτερόλεπτα. Άνοιξε το OpenCrate για να ακυρώσεις.¦Tu equipo va a {0} en {1} segundos. Abre OpenCrate para cancelar.
+6625¦Δεν έχει προγραμματιστεί τίποτα.¦No hay nada programado.
+6626¦Δεν υπάρχει τίποτα να θυμηθεί.¦No hay nada que recordar.
+6627¦Uninstall with OpenCrate¦Uninstall with OpenCrate
+6628¦αρχεία συστήματος των Windows¦archivos del sistema de Windows
+6629¦εφαρμογές του Microsoft Store¦aplicaciones de Microsoft Store
+6630¦το ίδιο το OpenCrate¦OpenCrate en sí
+6631¦Διάλεξε ένα πρόγραμμα (.exe) ή τη συντόμευσή του (.lnk) σε τοπικό δίσκο.¦Elige un programa (.exe) o su acceso directo (.lnk) en una unidad local.
+6632¦Αυτή η συντόμευση δεν δείχνει σε πρόγραμμα σε τοπικό δίσκο.¦Ese acceso directo no apunta a un programa de una unidad local.
+6633¦Το OpenCrate δεν μπόρεσε να διαβάσει αυτό το αρχείο.¦OpenCrate no pudo leer ese archivo.
+6634¦Δεν μπορεί να απεγκατασταθεί από εδώ: {0}.¦No se puede desinstalar desde aquí: {0}.
+6635¦Περισσότερες από μία εγκατεστημένες εφαρμογές διεκδικούν αυτό το αρχείο, οπότε το OpenCrate δεν έκανε εικασίες. Χρησιμοποίησε την καρτέλα Εγκατεστημένα.¦Más de una aplicación instalada reclama este archivo, así que OpenCrate no adivinó. Usa la pestaña Instaladas.
+6636¦Αυτό το αρχείο δεν ανήκει σε εφαρμογή που τα Windows θεωρούν εγκατεστημένη, οπότε το OpenCrate δεν έχει τι να απεγκαταστήσει.¦Este archivo no pertenece a una aplicación que Windows considere instalada, así que OpenCrate no tiene nada que desinstalar.
+6637¦Διάλεξε ένα εικονίδιο εφαρμογής (αρχείο .desktop) από το φάκελο εφαρμογών σου.¦Elige un lanzador de aplicación (archivo .desktop) de tu carpeta de aplicaciones.
+6638¦Αυτό δεν είναι διαθέσιμο σε αυτό το σύστημα.¦Esto no está disponible en este sistema.
+6639¦New-Item -Force -Path {0} | Out-Null¦New-Item -Force -Path {0} | Out-Null
+6640¦Set-ItemProperty -LiteralPath {0} -Name '(default)' -Value {1}¦Set-ItemProperty -LiteralPath {0} -Name '(default)' -Value {1}
+6641¦Set-ItemProperty -LiteralPath {0} -Name 'Icon' -Value {1}¦Set-ItemProperty -LiteralPath {0} -Name 'Icon' -Value {1}
+6642¦Remove-Item -Recurse -Force -LiteralPath {0}¦Remove-Item -Recurse -Force -LiteralPath {0}
+6643¦Η έκδοση του OpenCrate από το Microsoft Store δεν μπορεί να προσθέσει καταχωρίσεις δεξιού κλικ.¦La versión de OpenCrate de Microsoft Store no puede añadir entradas al clic derecho.
+6644¦Η καταχώριση δεξιού κλικ αφαιρέθηκε.¦Se quitó la entrada del clic derecho.
+6645¦Αυτό το αντίγραφο του OpenCrate δεν είναι εγκατεστημένο, οπότε δεν μπορεί να προσθέσει καταχώριση δεξιού κλικ. Εγκατάστησέ το πρώτα.¦Esta copia de OpenCrate no está instalada, así que no puede añadir una entrada al clic derecho. Instálala primero.
+6646¦Τα Windows δεν δέχτηκαν την καταχώριση δεξιού κλικ. Δεν άλλαξε τίποτα.¦Windows no aceptó la entrada del clic derecho. No se cambió nada.
+6647¦Δεν ήταν δυνατή η εγγραφή της καταχώρισης στον διαχειριστή αρχείων: {0}¦No se pudo escribir la entrada del administrador de archivos: {0}
+6648¦Δεν βρέθηκε υποστηριζόμενος διαχειριστής αρχείων (Dolphin, Nemo ή Files/Nautilus).¦No se encontró un administrador de archivos compatible (Dolphin, Nemo o Files/Nautilus).
+6649¦Προστέθηκε. Κάνε δεξί κλικ σε μια εφαρμογή ή τη συντόμευσή της· στα Windows 11 βρίσκεται στο «Εμφάνιση περισσότερων επιλογών».¦Añadido. Haz clic derecho en una aplicación o su acceso directo; en Windows 11 está en «Mostrar más opciones».
+6650¦Προστέθηκε στον διαχειριστή αρχείων σου. Κάνε δεξί κλικ σε εκκινητή (αρχείο .desktop)· στο Files/Nautilus βρίσκεται στο Scripts.¦Añadido a tu administrador de archivos. Haz clic derecho en un lanzador (archivo .desktop); en Files/Nautilus está en Scripts.

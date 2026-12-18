@@ -394,6 +394,8 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
   if (removeProgramFiles && isStorePackage()) return { ok: false, offerWindowsSettings: true, message: 'This is the Microsoft Store version of OpenCrate, so Windows removes it: open Windows Settings > Apps > Installed apps and uninstall OpenCrate there. To remove your OpenCrate settings and history too, first run this with “Remove OpenCrate program files too” unticked.' };
   const programRoot = removeProgramFiles ? getVerifiedProgramRoot() : null;
   if (removeProgramFiles && !programRoot) return { ok: false, offerWindowsSettings: app.isPackaged, message: 'OpenCrate could not safely identify its own program folder. No files were removed. Use Windows Settings > Apps to uninstall it, or choose data-only cleanup.' };
+  // The right-click entry must not outlive the program it starts.
+  try { await ctx.setShellUninstall?.(false); } catch { /* best effort */ }
   const preservedPreferences = {
     ...(ctx.store.preferences || defaultStore().preferences),
     // The old Windows startup registration points to the old executable path.
