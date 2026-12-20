@@ -61,7 +61,7 @@ Browse software and build installation plans. Manage and update installed apps, 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
 ### What's new in 1.7.0
-- **Playful look**: the website's friendly style (display headings, label tags, chunky buttons, taped pop-ups and cards, a corner fold and lift on card hover, bounce, and a big fading OPENCRATE wordmark) with the same dark-and-green colours. Optional in Settings; the light theme keeps the classic look.
+- **Playful look**: the website's new style (display headings, label tags, chunky buttons, taped pop-ups and cards, a corner fold and lift on card hover, bounce, and a big fading OPENCRATE wordmark) with the same dark-and-green colours. Optional in Settings; the light theme keeps the classic look.
 - **Crate, the helper**: a small talking box that explains important buttons and settings when you hover over them and comments now and then on what happens (adding apps, finished jobs, errors). Drag him anywhere, double-click to send him home. It only talks, never acts, and both the helper and its comments can be turned off in Settings.
 - **Start OpenCrate with Windows** (or when you sign in on Linux) as its own switch, separate from the startup update check.
 - **Interactive guides**: topics, tick-off steps that remember your progress, and shortcut buttons into the matching part of OpenCrate.
