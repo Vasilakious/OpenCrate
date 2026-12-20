@@ -1168,12 +1168,12 @@ function createLinuxBackend(ctx) {
     setTimeout(() => ctx.app.quit(), 400);
     return { ok: true, message: `OpenCrate is closing.${removedProgram ? ' The program was removed.' : ''}${keep ? ' Your settings were kept.' : ' Your settings, history and logs will be deleted.'}${note}` };
   }
-  function setStartup(enabled) {
+  function setStartup(enabled, checkUpdates = true) {
     const dir = homePath('.config', 'autostart'); const file = path.join(dir, 'opencrate.desktop');
     if (!enabled) { try { fs.rmSync(file, { force: true }); } catch { /* none */ } return { ok: true }; }
     try {
       fs.mkdirSync(dir, { recursive: true });
-      fs.writeFileSync(file, `[Desktop Entry]\nType=Application\nName=OpenCrate\nComment=Check for app updates at sign-in\nExec=${launchCommand(['--opencrate-startup-check'])}\nIcon=${shortcutIcon()}\nX-GNOME-Autostart-enabled=true\nNoDisplay=false\n`);
+      fs.writeFileSync(file, `[Desktop Entry]\nType=Application\nName=OpenCrate\nComment=${checkUpdates ? 'Check for app updates at sign-in' : 'Open OpenCrate at sign-in'}\nExec=${launchCommand([checkUpdates ? '--opencrate-startup-check' : '--opencrate-login'])}\nIcon=${shortcutIcon()}\nX-GNOME-Autostart-enabled=true\nNoDisplay=false\n`);
       return { ok: true };
     } catch (error) { return { ok: false, message: error.message }; }
   }

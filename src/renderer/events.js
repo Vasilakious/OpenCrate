@@ -436,6 +436,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
     const checkbox = card?.querySelector('[data-debloat-check]');
     if (checkbox && !checkbox.disabled) checkbox.click();
   });
+  $('#launch-login-toggle').addEventListener('change', async (e) => { const r = await api.setLaunchAtLogin(e.target.checked); if (!r.ok) { e.target.checked = !e.target.checked; notify(r.message, 'error'); } else { state.settings.launchAtLogin = r.enabled; notify(r.message, 'success'); } });
   $('#startup-updates-toggle').addEventListener('change', async (e) => { const r = await api.setStartupUpdateCheck(e.target.checked); if (!r.ok) { e.target.checked = !e.target.checked; notify(r.message, 'error'); } else { state.settings.startupUpdateCheckEnabled = r.enabled; notify(r.message, 'success'); } });
   $('#accept-update-restart-risk-toggle').addEventListener('change', async (e) => { const requested = e.target.checked; e.target.disabled = true; try { const r = await api.setUpdateRestartConsent(requested); if (!r.ok) { e.target.checked = !requested; notify(r.message || 'Could not save restart-risk consent.', 'error'); } else { state.settings.acceptUpdateRestartRisk = r.enabled; notify(r.message, 'success'); } } catch (error) { e.target.checked = !requested; notify(error.message || 'Could not save restart-risk consent.', 'error'); } finally { e.target.disabled = false; } });
   ['theme-select','ui-scale','text-size-select','density-select','language-select'].forEach((id) => $(`#${id}`).addEventListener('change', updateAppearanceSaveState));
@@ -468,7 +469,7 @@ window.addEventListener('orientationchange', () => { if (state.welcomeGuideActiv
   document.addEventListener('keydown', (e) => { if (state.welcomeGuideActive && e.key === 'Escape') { e.preventDefault(); skipWelcomeTour(); return; } if (handleShortcutKey(e)) return; if (e.key === 'Escape') { if (!$('#settings-unsaved-backdrop').classList.contains('hidden')) { stayInSettings(); return; } if (state.modalCancelHandler) state.modalCancelHandler(); else $('#modal-backdrop').classList.add('hidden'); $('#install-config-backdrop').classList.add('hidden'); $('#uninstall-backdrop').classList.add('hidden'); } });
   api.onInstallLog(({ appId, text }) => { appendOutput(text, { scroll: true }); const item = appById(appId); if (item) $('#drawer-status').textContent = state.paused ? `Pause requested · finishing ${item.name}…` : `Installing ${item.name}…`; });
   api.onPackageActionLog(({ packageId, action, text }) => { appendOutput(text, { scroll: true }); $('#drawer-status').textContent = `${action === 'repair' ? 'Repairing' : (action === 'uninstall' ? 'Uninstalling' : 'Updating')} ${packageId}…`; });
-  wirePower(); wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools(); wireNetwork();
+  wirePower(); wireGuides(); wireAbout(); wireCrate(); wireInsights(); wireCatalogUpdates(); wireMigration(); wireAppCare(); wireExtras(); wireLinuxTools(); wireNetwork();
 }
 
 // Last-resort handler: a rejected request (for example a Windows-only feature

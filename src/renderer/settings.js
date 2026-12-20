@@ -48,6 +48,7 @@ function applyAppearance(appearance = {}) {
   const textSize = ['small', 'normal', 'large'].includes(appearance.textSize) ? appearance.textSize : 'normal';
   const density = ['compact', 'comfortable', 'spacious'].includes(appearance.density) ? appearance.density : 'comfortable';
   document.documentElement.dataset.theme = theme;
+  if (typeof syncCrateLook === 'function') syncCrateLook();
   document.body.style.zoom = `${scale}%`;
   document.body.style.setProperty('--inverse-ui-scale', String(100 / scale));
   document.body.dataset.textSize = textSize;
@@ -98,6 +99,7 @@ async function loadSettings() {
   state.settings.acceptUpdateRestartRisk = Boolean(state.settings.acceptUpdateRestartRisk);
   state.settings.welcomeGuideCompleted = Boolean(state.settings.welcomeGuideCompleted);
   $('#accept-update-restart-risk-toggle').checked = state.settings.acceptUpdateRestartRisk;
+  if ($('#launch-login-toggle')) $('#launch-login-toggle').checked = Boolean(state.settings.launchAtLogin);
   $('#startup-updates-toggle').checked = Boolean(state.settings.startupUpdateCheckEnabled);
   state.settings.consoleEnabled = state.settings.consoleEnabled !== false;
   state.settings.consoleMinimized = Boolean(state.settings.consoleMinimized);

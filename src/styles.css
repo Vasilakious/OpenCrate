@@ -2267,3 +2267,58 @@ html[data-theme="light"] .tweak-row.changed-back .tweak-status { color:#9a5a00; 
 .wf-check input[type="checkbox"] { width:16px; height:16px; accent-color:var(--green); }
 .wf-check .wf-idle { height:30px; padding:0 8px; }
 .wf-note { margin:2px 0 0; font-size:11.5px; color:var(--muted); line-height:1.5; }
+
+/* 1.7.0: stack Startup apps and Background services by the room the panel really has (the window minus the side menus and
+   the plan, and the interface zoom), not by the window width, so the two columns can never overlap. */
+.startup-panel { container-type: inline-size; container-name: startup; }
+@container startup (max-width: 900px) {
+  .startup-columns, .startup-columns.simple-startup { grid-template-columns: minmax(0, 1fr); }
+  .startup-col > .cleanup-head { min-height: 0; }
+}
+
+/* ===== 1.7.0 — Guides & learn, About ===== */
+.guide-progress { display:flex; align-items:center; gap:16px; margin:18px 0 12px; padding:12px 14px; border:1px solid var(--line2); border-radius:12px; background:rgba(255,255,255,.02); }
+.guide-progress-copy { display:grid; gap:2px; flex:1; min-width:0; }
+.guide-progress-copy strong { font-size:12px; } .guide-progress-copy span { font-size:10px; color:var(--muted); }
+.guide-progress-bar { flex:0 0 160px; height:8px; border-radius:99px; background:#1b2430; overflow:hidden; }
+.guide-progress-bar span { display:block; height:100%; border-radius:99px; background:var(--green); transition:width .4s; }
+.guide-topics { margin:0 0 12px; }
+.guide-topics .filter-chip b { margin-left:6px; }
+.guide-badge { display:inline-block; margin-right:8px; padding:2px 7px; border-radius:99px; border:1px solid var(--line2); color:var(--muted); font:700 9px 'DM Mono',Consolas,monospace; }
+.guide-badge.done { color:var(--green); border-color:var(--green2); }
+.guide-meter { display:flex; align-items:center; gap:12px; margin:12px 0 4px; font:700 10px 'DM Mono',Consolas,monospace; color:var(--muted); letter-spacing:.04em; }
+.guide-meter .guide-progress-bar { flex:1; }
+.guide-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 4px; padding:10px 12px; border:1px dashed var(--line2); border-radius:12px; }
+.guide-actions > span { font:700 9px 'DM Mono',Consolas,monospace; letter-spacing:.14em; color:var(--green); margin-right:4px; }
+.guide-actions .button { height:30px; font-size:10px; }
+.guide-steps li { align-items:flex-start; }
+.guide-tick { flex:none; width:34px; height:30px; border:1px solid var(--line2); border-radius:9px; background:transparent; color:var(--green); font:700 10px 'DM Mono',Consolas,monospace; cursor:pointer; transition:background .15s, border-color .15s, transform .2s; }
+.guide-tick span { padding:0 !important; color:inherit; }
+.guide-steps li.ticked .guide-tick span { color:#10170c; }
+.guide-tick:hover { border-color:var(--green2); transform:scale(1.06); }
+.guide-steps li.ticked .guide-tick { background:var(--green); border-color:var(--green); color:#10170c; }
+.guide-steps li.ticked p { color:var(--muted); text-decoration:line-through; text-decoration-color:rgba(183,243,107,.45); }
+.guide-bottom-actions { display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end; }
+@media (max-width:900px) { .guide-progress { flex-direction:column; align-items:stretch; } .guide-progress-bar { flex-basis:auto; } }
+
+.about-hero { display:flex; align-items:center; gap:26px; margin:24px 0 14px; padding:22px 26px; border:1px solid var(--line2); border-radius:16px; background:linear-gradient(120deg,rgba(183,243,107,.07),rgba(255,255,255,.015) 60%); }
+.about-hero-crate { flex:none; width:110px; }
+.about-hero-crate svg { width:100%; height:auto; display:block; }
+.about-hero-copy h2 { font:600 22px/1.2 'Space Grotesk','Segoe UI',Arial,sans-serif; margin:8px 0 8px; letter-spacing:-.4px; }
+.about-hero-copy p { margin:0; max-width:520px; color:#aeb8c5; font-size:12px; line-height:1.7; }
+.about-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin:0 0 6px; }
+.about-fact { padding:14px 16px; border:1px solid var(--line2); border-radius:12px; background:rgba(255,255,255,.02); display:grid; gap:2px; }
+.about-fact strong { font:700 26px/1 'Space Grotesk','Segoe UI',Arial,sans-serif; color:var(--green); }
+.about-fact span { font-size:10px; color:var(--muted); }
+.about-toolbox, .about-credits { margin-top:18px; padding:16px 18px; border:1px solid var(--line2); border-radius:14px; background:rgba(255,255,255,.015); }
+.about-toolbox h3, .about-credits h3 { margin:0 0 8px; font-size:14px; }
+.about-tool-row { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:10px 0; border-top:1px solid var(--line); }
+.about-tool-row:first-of-type { border-top:0; }
+.about-tool-row > div { display:grid; gap:2px; min-width:0; }
+.about-tool-row strong { font-size:12px; } .about-tool-row span { font-size:10px; color:var(--muted); line-height:1.5; }
+.about-tool-row .button { flex:none; display:inline-flex; align-items:center; text-decoration:none; }
+.about-credits p { margin:0; font-size:10px; line-height:1.7; color:var(--muted); }
+@media (max-width:900px) { .about-hero { flex-direction:column; text-align:center; } .about-tool-row { flex-direction:column; align-items:stretch; } }
+html[data-theme="light"] .guide-progress, html[data-theme="light"] .about-hero, html[data-theme="light"] .about-fact, html[data-theme="light"] .about-toolbox, html[data-theme="light"] .about-credits { background:#f7f9fb; border-color:#dce3ea; }
+html[data-theme="light"] .guide-progress-bar { background:#e2e8ee; }
+html[data-theme="light"] .about-hero-copy p { color:#4b5a69; }

@@ -103,3 +103,145 @@
 6648¦Δεν βρέθηκε υποστηριζόμενος διαχειριστής αρχείων (Dolphin, Nemo ή Files/Nautilus).¦No se encontró un administrador de archivos compatible (Dolphin, Nemo o Files/Nautilus).
 6649¦Προστέθηκε. Κάνε δεξί κλικ σε μια εφαρμογή ή τη συντόμευσή της· στα Windows 11 βρίσκεται στο «Εμφάνιση περισσότερων επιλογών».¦Añadido. Haz clic derecho en una aplicación o su acceso directo; en Windows 11 está en «Mostrar más opciones».
 6650¦Προστέθηκε στον διαχειριστή αρχείων σου. Κάνε δεξί κλικ σε εκκινητή (αρχείο .desktop)· στο Files/Nautilus βρίσκεται στο Scripts.¦Añadido a tu administrador de archivos. Haz clic derecho en un lanzador (archivo .desktop); en Files/Nautilus está en Scripts.
+6651¦OpenCrate 1.7.0¦OpenCrate 1.7.0
+6652¦Παιχνιδιάρικη εμφάνιση¦Aspecto divertido
+6653¦Χρησιμοποιεί τη φιλική γραμματοσειρά του ιστότοπου, επικεφαλίδες τύπου ετικέτας και λίγο σάλτο. Τα χρώματα μένουν ακριβώς ίδια και το φωτεινό θέμα κρατά πάντα την κλασική εμφάνιση. Προεπιλογή: ενεργό.¦Usa la tipografía amable del sitio web, títulos tipo etiqueta y un poco de rebote. Los colores se quedan exactamente igual y el tema claro siempre mantiene el aspecto clásico. Predeterminado: activado.
+6654¦Η Crate, η βοηθός¦Crate, la ayudante
+6655¦Ένα μικρό κουτί που μιλάει στη γωνία και εξηγεί σημαντικά κουμπιά και ρυθμίσεις όταν περνάς το ποντίκι από πάνω τους. Μόνο μιλάει· ποτέ δεν πατάει ή αλλάζει κάτι. Προεπιλογή: ενεργό.¦Una pequeña caja parlante en la esquina que explica los botones y ajustes importantes cuando pasas el ratón por encima. Solo habla; nunca hace clic ni cambia nada. Predeterminado: activado.
+6656¦Στη συνέχεια μπορείς να δεις πού και πώς εγκαθίστανται όλα. Τίποτα δεν ξεκινά μέχρι να επιβεβαιώσεις.¦A continuación puedes comprobar dónde y cómo se instala todo. Nada empieza hasta que lo confirmes.
+6657¦Αποθηκεύει αυτό το πλάνο ως συλλογή που μπορείς να ανοίξεις ξανά αργότερα, σε αυτόν ή σε άλλον υπολογιστή.¦Guarda este plan como una colección que puedes abrir de nuevo más tarde, en este u otro PC.
+6658¦Αδειάζει μόνο το πλάνο. Τίποτα από ό,τι είναι ήδη εγκατεστημένο δεν αφαιρείται.¦Solo vacía el plan. No se quita nada de lo que ya está instalado.
+6659¦Αναζήτηση σε ονόματα, εκδότες και ετικέτες. Το Ctrl+F έρχεται εδώ από παντού.¦Busca en nombres, editores y etiquetas. Ctrl+F salta aquí desde cualquier sitio.
+6660¦Περιόρισε τη λίστα, για παράδειγμα ανάλογα με την προέλευση μιας εφαρμογής.¦Reduce la lista, por ejemplo según de dónde viene una aplicación.
+6661¦Κοιτάζει τι είναι εγκατεστημένο σε αυτόν τον υπολογιστή. Μόνο διαβάζει· δεν αλλάζει τίποτα.¦Mira qué hay instalado en este PC. Solo lee; no cambia nada.
+6662¦Ανοίγει τη λίστα με τις ενημερώσεις που περιμένουν, για να διαλέξεις ποιες θα τρέξουν.¦Abre la lista de actualizaciones pendientes para que elijas cuáles ejecutar.
+6663¦Ενημερώνει μόνο τις εφαρμογές που επέλεξες.¦Actualiza solo las aplicaciones que marcaste.
+6664¦Βρίσκει υπολείμματα εφαρμογών που έχουν ήδη φύγει. Ελέγχεις τη λίστα πριν αφαιρεθεί οτιδήποτε.¦Encuentra restos de aplicaciones que ya no están. Revisas la lista antes de quitar nada.
+6665¦Δείχνει εφαρμογές που δεν έχουν ανοιχτεί για έξι μήνες ή περισσότερο.¦Muestra aplicaciones que no se han abierto en seis meses o más.
+6666¦Επίλεξε πολλές εφαρμογές για να τις απεγκαταστήσεις μαζί. Επιβεβαιώνεις πάντα πρώτα.¦Marca varias aplicaciones para desinstalarlas juntas. Siempre confirmas antes.
+6667¦Απεγκαθιστά αυτή την εφαρμογή. Πρώτα παίρνεις επιβεβαίωση.¦Desinstala esta aplicación. Antes recibes una confirmación.
+6668¦Ενημερώνει μόνο αυτή την εφαρμογή στην τελευταία έκδοση.¦Actualiza solo esta aplicación a la última versión.
+6669¦Χρειάζεσαι παλαιότερη έκδοση; Μπορείς να εγκαταστήσεις συγκεκριμένη εδώ.¦¿Necesitas una versión anterior? Puedes instalar una concreta aquí.
+6670¦Γυρίζει στην έκδοση που είχες πριν από την τελευταία ενημέρωση.¦Vuelve a la versión que tenías antes de la última actualización.
+6671¦Οι προτάσεις συνοδείας είναι προαιρετικά extra που ταιριάζουν με αυτή την εφαρμογή.¦Las sugerencias complementarias son extras opcionales que combinan con esta aplicación.
+6672¦Μετράει τι μπορεί να καθαριστεί. Τίποτα δεν διαγράφεται ακόμη.¦Mide qué se puede limpiar. Todavía no se borra nada.
+6673¦Αφαιρεί μόνο ό,τι επέλεξες. Πρώτα οι κανονικές θέσεις· οι θέσεις διαχειριστή ζητούν μία επιπλέον άδεια.¦Quita solo lo que marcaste. Primero las ubicaciones normales; las de administrador piden un permiso más.
+6674¦Εφαρμόζει τις επιλεγμένες ρυθμίσεις. Καθεμία μπορεί να αναιρεθεί αργότερα.¦Aplica los ajustes marcados. Cada uno se puede deshacer más tarde.
+6675¦Η λειτουργία παιχνιδιού παύει τις εργασίες παρασκηνίου του OpenCrate και αλλάζει το σχέδιο ενέργειας. Όταν την κλείσεις, όλα επιστρέφουν.¦El modo juego pausa las tareas en segundo plano de OpenCrate y cambia el plan de energía. Al desactivarlo, todo vuelve a como estaba.
+6676¦Διάλεξε τι γίνεται αφού τελειώσουν όλα. Έχεις πάντα αντίστροφη μέτρηση 60 δευτερολέπτων που μπορείς να ακυρώσεις.¦Elige qué pasa cuando todo termine. Siempre tienes una cuenta atrás de 60 segundos que puedes cancelar.
+6677¦Εξηγεί τα δύσκολα σημεία με τα πιο απλά λόγια που βρίσκω.¦Explica las partes complicadas con las palabras más sencillas que encuentro.
+6678¦Το Απλό δείχνει τα βασικά της καθημερινότητας. Το Σύνθετο δείχνει κάθε λεπτομέρεια.¦Simple muestra lo esencial del día a día. Avanzado muestra cada detalle.
+6679¦Οι αλλαγές εμφάνισης και διάταξης περιμένουν εδώ μέχρι να τις αποθηκεύσεις.¦Los cambios de aspecto y diseño esperan aquí hasta que los guardes.
+6680¦Αυτός είμαι εγώ! Μπορείς να με διώξεις από εδώ όποτε θέλεις.¦¡Ese soy yo! Puedes mandarme lejos desde aquí cuando quieras.
+6681¦Ενεργοποιεί ή απενεργοποιεί τις παιχνιδιάρικες γραμματοσειρές, ετικέτες και σάλτα. Τα χρώματα μένουν ίδια.¦Activa o desactiva las fuentes, etiquetas y rebotes divertidos. Los colores no cambian.
+6682¦Αφαιρεί το ίδιο το OpenCrate, όχι τις εφαρμογές που εγκατέστησες με αυτό.¦Quita OpenCrate en sí, no las aplicaciones que instalaste con él.
+6683¦Ελέγχει για νεότερο OpenCrate. Τίποτα δεν εγκαθίσταται χωρίς το ΟΚ σου.¦Busca un OpenCrate más reciente. No se instala nada sin tu visto bueno.
+6684¦Γεια σου!¦¡Hola!
+6685¦Χρειάζεσαι βοήθεια; Πέρασε το ποντίκι πάνω από ένα κουμπί και θα σου πω τι κάνει.¦¿Necesitas ayuda? Pasa el ratón sobre un botón y te diré qué hace.
+6686¦Είμαι μόνο ένα κουτί, αλλά προσπαθώ.¦Solo soy una caja, pero lo intento.
+6687¦Συμβουλή: το Ctrl+F πάει στην αναζήτηση.¦Consejo: Ctrl+F salta a la búsqueda.
+6688¦Όλα πακεταρισμένα και έτοιμα.¦Todo empaquetado y listo.
+6689¦Προσοχή, είμαι σχεδόν από χαρτόνι.¦Cuidado, soy casi de cartón.
+6690¦(prefers-reduced-motion: reduce)¦(prefers-reduced-motion: reduce)
+6691¦Γεια, είμαι η Crate! Πέρασε το ποντίκι πάνω από κουμπιά και ρυθμίσεις και θα τα εξηγήσω. Μπορείς να με διώξεις από τις Ρυθμίσεις.¦¡Hola, soy Crate! Pasa el ratón sobre botones y ajustes y te los explicaré. Puedes mandarme lejos en Ajustes.
+6692¦OpenCrate/1.7.0 (verified qBittorrent package download)¦OpenCrate/1.7.0 (verified qBittorrent package download)
+6693¦OpenCrate/1.7.0 (qBittorrent signing-key verification)¦OpenCrate/1.7.0 (qBittorrent signing-key verification)
+6694¦Θέματα οδηγών¦Temas de las guías
+6695¦Το OpenCrate με μια ματιά¦OpenCrate de un vistazo
+6696¦Τσέκαρε τα βήματα καθώς προχωράς και χρησιμοποίησε τα κουμπιά για να πας κατευθείαν στο σημείο του OpenCrate που αφορά κάθε οδηγός.¦Marca los pasos según avances y usa los botones para ir directo a la parte de OpenCrate de la que trata cada guía.
+6697¦Η Crate σχολιάζει όσα συμβαίνουν¦Crate comenta lo que sucede
+6698¦Εκτός από τις συμβουλές όταν περνάς το ποντίκι, η Crate αντιδρά πού και πού σε πράγματα όπως η προσθήκη εφαρμογών, η ολοκλήρωση μιας εργασίας, ένα σφάλμα ή η αλλαγή σελίδας. Δεν μιλάει ποτέ πιο συχνά από μία φορά κάθε λίγα δευτερόλεπτα και μόνο μιλάει, ποτέ δεν κάνει κάτι. Απενεργοποίησέ το για να μείνουν μόνο οι συμβουλές. Προεπιλογή: ενεργό.¦Además de los consejos al pasar el ratón, Crate reacciona de vez en cuando a cosas como añadir aplicaciones, terminar una tarea, un error o cambiar de página. Nunca habla más de una vez cada pocos segundos y solo habla, nunca actúa. Desactívalo para conservar solo los consejos. Predeterminado: activado.
+6699¦Εκκίνηση του OpenCrate με τα Windows¦Iniciar OpenCrate con Windows
+6700¦Το OpenCrate ανοίγει μόνο του όταν συνδέεσαι στα Windows. Ανοίγει απλώς το παράθυρό του· δεν ελέγχει και δεν αλλάζει τίποτα από μόνο του. Προεπιλογή: ανενεργό.¦OpenCrate se abre solo cuando inicias sesión en Windows. Solo abre su ventana; no comprueba ni cambia nada por sí mismo. Predeterminado: desactivado.
+6701¦ΦΤΙΑΓΜΕΝΟ ΑΠΟ ΕΝΑΝ ΑΝΘΡΩΠΟ, ΓΙΑ ΟΛΟΥΣ¦HECHO POR UNA PERSONA, PARA TODOS
+6702¦Δωρεάν, ιδιωτικό και ειλικρινές για το τι κάνει.¦Gratis, privado y sincero sobre lo que hace.
+6703¦Χωρίς λογαριασμούς, διαφημίσεις ή παρακολούθηση. Το OpenCrate εγκαθιστά από αξιόπιστα κανάλια, σου δείχνει τι πρόκειται να κάνει και δεν αλλάζει ποτέ το σύστημά σου αν δεν το πεις εσύ.¦Sin cuentas, sin anuncios y sin rastreo. OpenCrate instala desde canales de confianza, te muestra lo que va a hacer y nunca cambia tu sistema hasta que tú lo digas.
+6704¦Εργαλεία¦Herramientas
+6705¦Αντιγραφή στοιχείων για αναφορά σφάλματος¦Copiar datos para un informe de error
+6706¦Έκδοση, σύστημα και στοιχεία καταλόγου σε ένα μπλοκ, χωρίς τίποτα προσωπικό.¦Versión, sistema y datos del catálogo en un bloque, sin nada personal.
+6707¦Αντιγραφή στοιχείων¦Copiar datos
+6708¦Αναφορά προβλήματος ή πρόταση εργαλείου¦Informar de un problema o sugerir una herramienta
+6709¦Ανοίγει τη σελίδα προβλημάτων του GitHub στο πρόγραμμα περιήγησής σου.¦Abre la página de incidencias de GitHub en tu navegador.
+6710¦Άνοιγμα προβλημάτων GitHub ↗¦Abrir incidencias de GitHub ↗
+6711¦Τι άλλαξε σε αυτή την έκδοση¦Qué ha cambiado en esta versión
+6712¦Οι σημειώσεις έκδοσης, με κάθε διόρθωση.¦Las notas de la versión, con cada corrección.
+6713¦Δες ξανά την ξενάγηση¦Repite el recorrido
+6714¦Πήγαινε στους οδηγούς ή ξαναδές την ξενάγηση καλωσορίσματος παρακάτω.¦Ve a las guías o repite el recorrido de bienvenida más abajo.
+6715¦Άνοιγμα των οδηγών¦Abrir las guías
+6716¦Φτιαγμένο με¦Hecho con
+6717¦Electron και Chromium για το παράθυρο· Windows Package Manager, Flathub και ο δικός σου διαχειριστής πακέτων για τις εγκαταστάσεις· Archivo Black και DM Sans (SIL Open Font License) για τα γράμματα. Τα ονόματα και τα λογότυπα των εφαρμογών ανήκουν στους κατόχους τους και το OpenCrate δεν συνδέεται με αυτούς.¦Electron y Chromium para la ventana; Windows Package Manager, Flathub y tu propio gestor de paquetes para instalar; Archivo Black y DM Sans (SIL Open Font License) para las letras. Los nombres y logotipos de las aplicaciones pertenecen a sus dueños y OpenCrate no está afiliado a ellos.
+6718¦Εκκίνηση του OpenCrate όταν συνδέομαι¦Iniciar OpenCrate cuando inicio sesión
+6719¦Το OpenCrate ανοίγει μόνο του όταν συνδέεσαι. Ανοίγει απλώς το παράθυρό του· δεν ελέγχει και δεν αλλάζει τίποτα από μόνο του. Προεπιλογή: ανενεργό.¦OpenCrate se abre solo cuando inicias sesión. Solo abre su ventana; no comprueba ni cambia nada por sí mismo. Predeterminado: desactivado.
+6720¦Ωραία θέση. Διπλό κλικ πάνω μου για να γυρίσω σπίτι.¦Buen sitio. Haz doble clic en mí para mandarme a casa.
+6721¦Ευχαριστώ για τη βόλτα!¦¡Gracias por el paseo!
+6722¦Ωραία θέα από εδώ.¦Qué buenas vistas desde aquí.
+6723¦Πίσω στο σπίτι!¦¡De vuelta a casa!
+6724¦Εντάξει, εντάξει, ξύπνησα!¦¡Vale, vale, estoy despierta!
+6725¦Εξερεύνηση: πάτα το + σε μια εφαρμογή και μπαίνει στο πλάνο σου. Τίποτα δεν εγκαθίσταται μέχρι να επιβεβαιώσεις.¦Explorar: pulsa el + de una aplicación y pasa a tu plan. No se instala nada hasta que lo confirmes.
+6726¦Έρχεσαι από τα Windows; Αυτή η σελίδα αντιστοιχίζει ό,τι χρησιμοποιούσες με ό,τι τρέχει σε Linux.¦¿Vienes de Windows? Esta página relaciona lo que usabas con lo que funciona en Linux.
+6727¦Βελτιστοποίηση: πρώτα κοίτα, μετά άλλαξε. Σχεδόν όλα εδώ αναιρούνται.¦Puesta a punto: primero mira, después cambia. Casi todo se puede deshacer.
+6728¦Δωρεάν εναλλακτικές ανοιχτού κώδικα, η καθεμία εξηγημένη.¦Alternativas gratuitas y de código abierto, cada una explicada.
+6729¦Σύντομοι οδηγοί βήμα προς βήμα. Πάρε ό,τι χρειάζεσαι.¦Guías cortas paso a paso. Toma lo que necesites.
+6730¦Ρυθμίσεις. Πέρασε το ποντίκι πάνω από έναν διακόπτη και θα σου πω τι κάνει.¦Ajustes. Pasa el ratón sobre un interruptor y te diré qué hace.
+6731¦Αυτό είναι το OpenCrate, και είναι πολύ κουτί.¦Eso es OpenCrate, y es mucha caja.
+6732¦Μπαίνει στο κουτί!¦¡Dentro de la caja va!
+6733¦Η πρώτη μέσα. Ωραία επιλογή.¦La primera dentro. Buena elección.
+6734¦Πέντε εφαρμογές. Το κουτί γεμίζει όμορφα.¦Cinco aplicaciones. La caja se va llenando.
+6735¦Δέκα! Μπορείς να αποθηκεύσεις αυτό το πλάνο ως συλλογή για να μη χρειαστεί να τα διαλέξεις ξανά.¦¡Diez! Puedes guardar este plan como colección para no tener que elegirlas otra vez.
+6736¦Είκοσι πέντε εφαρμογές. Ένα πραγματικά μεγάλο κουτί.¦Veinticinco aplicaciones. Una caja enorme.
+6737¦Άδειο κουτί. Δεν απεγκαταστάθηκε τίποτα, το πλάνο απλώς καθάρισε.¦Caja vacía. No se desinstaló nada, solo se vació el plan.
+6738¦Πάρε χρόνο. Τίποτα δεν αφαιρείται μέχρι να επιβεβαιώσεις.¦Tómate tu tiempo. No se quita nada hasta que lo confirmes.
+6739¦Άλλαξες γνώμη; Μπορείς να ακυρώσεις την αντίστροφη μέτρηση.¦¿Has cambiado de idea? Puedes cancelar la cuenta atrás.
+6740¦Τίποτα εδώ. Δοκίμασε λιγότερες λέξεις ή καθάρισε τα φίλτρα.¦Nada por aquí. Prueba con menos palabras o quita los filtros.
+6741¦Καμία αντιστοιχία. Ίσως μια πιο σύντομη αναζήτηση;¦Sin resultados. ¿Quizá una búsqueda más corta?
+6742¦Η κονσόλα δείχνει τι συμβαίνει. Θα προσέχω εγώ.¦La consola muestra lo que ocurre. Yo vigilo.
+6743¦Δουλεύει. Μπορείς να μικρύνεις την κονσόλα με την παύλα.¦Trabajando en ello. Puedes minimizar la consola con el guion.
+6744¦Ωχ, νέα εμφάνιση.¦Oh, un aspecto nuevo.
+6745¦Φρέσκο χρώμα!¦¡Pintura fresca!
+6746¦Καλώς ήρθες πάλι!¦¡Bienvenido de nuevo!
+6747¦Να σε. Κράτησα το κουτί ζεστό.¦Ahí estás. Mantuve la caja calentita.
+6748¦Ωχ. Το μήνυμα από πάνω λέει τι πήγε στραβά. Τίποτα άλλο δεν άλλαξε.¦Vaya. El mensaje de arriba dice qué salió mal. No se cambió nada más.
+6749¦Αυτό δεν δούλεψε. Η κονσόλα ή το μήνυμα έχουν λεπτομέρειες.¦Eso no funcionó. La consola o el mensaje tienen los detalles.
+6750¦Έτοιμο!¦¡Hecho!
+6751¦Ωραία.¦Bien.
+6752¦Πήγε καλά.¦Salió bien.
+6753¦Όλα πακεταρισμένα.¦Todo empaquetado.
+6754¦Ζζζ… α, γεια!¦Zzz… ¡oh, hola!
+6755¦Έκλεισα τα μάτια μόνο για λίγο.¦Solo cerré los ojos un segundo.
+6756¦Όλοι οι οδηγοί¦Todas las guías
+6757¦Πρώτα βήματα¦Primeros pasos
+6758¦Ασφάλεια και απόρρητο¦Seguridad y privacidad
+6759¦Παιχνίδια και πολυμέσα¦Juegos y multimedia
+6760¦Φροντίδα και επισκευή¦Cuidado y reparación
+6761¦Δες τα απαραίτητα¦Ver lo esencial
+6762¦Δες τι είναι εγκατεστημένο¦Ver lo que está instalado
+6763¦Άνοιγμα του χάρτη Windows προς Linux¦Abrir el mapa de Windows a Linux
+6764¦Δες ποιες εφαρμογές είναι online¦Ver qué aplicaciones están en línea
+6765¦Εργαλεία απορρήτου και ασφάλειας¦Herramientas de privacidad y seguridad
+6766¦Εργαλεία επικοινωνίας¦Herramientas de comunicación
+6767¦{0} από {1} οδηγούς ολοκληρώθηκαν¦{0} de {1} guías terminadas
+6768¦Τσέκαρε τα βήματα καθώς προχωράς. Το OpenCrate θυμάται πού έμεινες, μόνο σε αυτόν τον υπολογιστή.¦Marca los pasos según avances. OpenCrate recuerda dónde te quedaste, solo en este PC.
+6769¦✓ Όλα τα βήματα έγιναν¦✓ Todos los pasos hechos
+6770¦{0} από {1} βήματα έγιναν¦{0} de {1} pasos hechos
+6771¦ΚΑΝΕ ΤΟ ΣΤΟ OPENCRATE¦HAZLO EN OPENCRATE
+6772¦Το βήμα {3} έγινε¦Paso {3} hecho
+6773¦Ξεκίνα από την αρχή¦Empezar de nuevo
+6774¦Επόμενος οδηγός →¦Siguiente guía →
+6775¦Αυτό το σημείο του OpenCrate δεν είναι διαθέσιμο εδώ.¦Esa parte de OpenCrate no está disponible aquí.
+6776¦Πλατφόρμα: {0}¦Plataforma: {0}
+6777¦Μηχανή εγκατάστασης: {0}¦Motor de instalación: {0}
+6778¦Κατάλογος: {0} εφαρμογές, {1} κατηγορίες, {2} οδηγοί¦Catálogo: {0} aplicaciones, {1} categorías, {2} guías
+6779¦Περιβάλλον: {0}, {1}, διάταξη {2}¦Interfaz: {0}, {1}, diseño {2}
+6780¦εφαρμογές στον κατάλογο¦aplicaciones en el catálogo
+6781¦οδηγοί για να μάθεις¦guías para aprender
+6782¦εγκατεστημένες (σάρωσε για να δεις)¦instaladas (escanea para ver)
+6783¦εφαρμογές σε αυτόν τον υπολογιστή¦aplicaciones en este PC
+6784¦Τα στοιχεία αντιγράφηκαν. Επικόλλησέ τα στην αναφορά σφάλματος.¦Datos copiados. Pégalos en tu informe de error.
+6785¦Η καταχώριση εκκίνησης δεν μπόρεσε να γραφτεί· η προτίμηση δεν άλλαξε: {0}¦No se pudo escribir la entrada de inicio; la preferencia no se cambió: {0}
+6786¦Το OpenCrate δεν θα ελέγχει πλέον για ενημερώσεις όταν συνδέεσαι.¦OpenCrate ya no buscará actualizaciones cuando inicies sesión.
+6787¦Το OpenCrate δεν θα ελέγχει πλέον για ενημερώσεις κατά την εκκίνηση των Windows.¦OpenCrate ya no buscará actualizaciones al iniciar Windows.
+6788¦Το OpenCrate θα ανοίγει όταν συνδέεσαι.¦OpenCrate se abrirá cuando inicies sesión.
+6789¦Το OpenCrate θα ανοίγει όταν συνδέεσαι στα Windows.¦OpenCrate se abrirá cuando inicies sesión en Windows.
+6790¦Το OpenCrate δεν θα ανοίγει μόνο του όταν συνδέεσαι.¦OpenCrate no se abrirá solo cuando inicies sesión.
+6791¦Έλεγχος για ενημερώσεις εφαρμογών κατά τη σύνδεση¦Buscar actualizaciones de aplicaciones al iniciar sesión
+6792¦Άνοιγμα του OpenCrate κατά τη σύνδεση¦Abrir OpenCrate al iniciar sesión

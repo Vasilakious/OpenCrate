@@ -76,6 +76,7 @@ function defaultStore() {
     schemaVersion: 4,
     preferences: {
       startupUpdateCheckEnabled: false,
+      launchAtLogin: false,
       acceptUpdateRestartRisk: false,
       welcomeGuideCompleted: false,
       // Activity console shown during installs, updates and Windows tune-up.
@@ -246,7 +247,7 @@ function createWindow() {
   mainWindow.loadFile(INDEX_HTML_PATH);
   // Started by Windows at sign-in while "keep running in the background" is on: stay in the
   // hidden-icons area instead of popping up a window.
-  const startHidden = process.argv.includes('--opencrate-startup-check') && store.preferences.closeAction === 'tray' && store.preferences.startHiddenInTray !== false;
+  const startHidden = (process.argv.includes('--opencrate-startup-check') || process.argv.includes('--opencrate-login')) && store.preferences.closeAction === 'tray' && store.preferences.startHiddenInTray !== false;
   mainWindow.once('ready-to-show', () => { if (!startHidden) mainWindow.show(); });
   mainWindow.on('close', (event) => {
     if (appIsQuitting || store.preferences.closeAction !== 'tray' || !tray) return;
@@ -384,6 +385,7 @@ const { cleanupInstalledUpdate, pickUpdateAsset, expectedUpdateDigest, appInstal
 const { UNINSTALL_SCRIPT } = Object.assign(ctx, require('./main/maintenance'));
 const { showMainWindow, showTrayHint, ensureTray } = Object.assign(ctx, require('./main/tray'));
 Object.assign(ctx, require('./main/power'));
+require('./main/crate');
 Object.assign(ctx, require('./main/run-journal'));
 const { refreshShellUninstall } = Object.assign(ctx, require('./main/shell-uninstall'));
 const { sanitizeAutoUpdateGroup, startAutoUpdateScheduler, autoUpdateGroupDue } = Object.assign(ctx, require('./main/auto-update-groups'));
