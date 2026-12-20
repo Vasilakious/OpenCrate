@@ -127,28 +127,38 @@ handleIpc('settings:save', (_event, payload = {}) => {
   saveStore();
   return { ok: true, appearance: ctx.store.preferences.appearance };
 });
-handleIpc('settings:set-startup', (_event, enabled) => {
-  const value = Boolean(enabled);
-  ctx.store.preferences.startupUpdateCheckEnabled = value;
-  saveStore();
-  if (IS_LINUX) {
-    const result = linuxBackend().setStartup(value);
-    if (!result.ok) { ctx.store.preferences.startupUpdateCheckEnabled = !value; saveStore(); return { ok: false, enabled: !value, message: `The autostart entry could not be written; the preference was not changed: ${result.message}` }; }
-    return { ok: true, enabled: value, message: value ? 'OpenCrate will start when you sign in and ask before applying available updates.' : 'OpenCrate will not start automatically when you sign in.' };
-  }
+// Sign-in start-up (1.7.0): two independent choices share one system entry. "Start OpenCrate when I sign in"
+// just opens the app; "Check for updates at startup" also asks about updates. The entry exists when either is on.
+function applyLoginEntry() {
+  const prefs = ctx.store.preferences;
+  const check = Boolean(prefs.startupUpdateCheckEnabled); const launch = Boolean(prefs.launchAtLogin);
+  const want = check || launch;
+  if (IS_LINUX) return linuxBackend().setStartup(want, check);
   if (process.platform === 'win32') {
     try {
-      const args = app.isPackaged ? ['--opencrate-startup-check'] : [app.getAppPath(), '--opencrate-startup-check'];
+      const extra = check ? ['--opencrate-startup-check'] : ['--opencrate-login'];
+      const args = app.isPackaged ? extra : [app.getAppPath(), ...extra];
       // The Store version starts through its app alias (store-package.js), which survives Store updates.
-      app.setLoginItemSettings({ openAtLogin: value, path: loginItemPath(), args, name: 'OpenCrate' });
-    } catch (error) {
-      ctx.store.preferences.startupUpdateCheckEnabled = !value;
-      saveStore();
-      return { ok: false, enabled: !value, message: `Windows startup registration failed; the preference was not changed: ${error.message}` };
-    }
+      app.setLoginItemSettings({ openAtLogin: want, path: loginItemPath(), args, name: 'OpenCrate' });
+    } catch (error) { return { ok: false, message: error.message }; }
   }
-  return { ok: true, enabled: value, message: value ? 'OpenCrate will start with Windows and ask before applying available updates.' : 'OpenCrate will not start automatically with Windows.' };
-});
+  return { ok: true };
+}
+function setLoginPref(key, value, labels) {
+  const prefs = ctx.store.preferences; const before = Boolean(prefs[key]);
+  prefs[key] = value; saveStore();
+  const result = applyLoginEntry();
+  if (!result.ok) { prefs[key] = before; saveStore(); applyLoginEntry(); return { ok: false, enabled: before, message: `The start-up entry could not be written; the preference was not changed: ${result.message}` }; }
+  return { ok: true, enabled: value, message: value ? labels.on : labels.off };
+}
+handleIpc('settings:set-startup', (_event, enabled) => setLoginPref('startupUpdateCheckEnabled', Boolean(enabled), {
+  on: IS_LINUX ? 'OpenCrate will start when you sign in and ask before applying available updates.' : 'OpenCrate will start with Windows and ask before applying available updates.',
+  off: IS_LINUX ? 'OpenCrate will no longer check for updates when you sign in.' : 'OpenCrate will no longer check for updates at Windows startup.'
+}));
+handleIpc('settings:set-launch-at-login', (_event, enabled) => setLoginPref('launchAtLogin', Boolean(enabled), {
+  on: IS_LINUX ? 'OpenCrate will open when you sign in.' : 'OpenCrate will open when you sign in to Windows.',
+  off: 'OpenCrate will not open by itself when you sign in.'
+}));
 handleIpc('app:is-startup-launch', () => process.argv.includes('--opencrate-startup-check'));
 
 module.exports = { sanitizeShortcuts };

@@ -20,7 +20,7 @@ const state = {
   activeGuide: null, tuneupTab: 'tweaks', tweakDetails: new Set(), cleanupDetails: new Set(), cardDetails: new Set(), autoGroups: [], autoGroupsRunning: false, autoGroupsOpen: false, groupEditor: null, showAdvancedTweaks: false, downloadCounts: {}, showAllCategories: false, appUpdate: null, appUpdateState: null, systemStatus: null, installed: [], installedScanned: false, updates: [], history: [], installedTab: 'apps', updateSelection: new Set(),
   debloat: [], debloatSelection: new Set(), prefs: [], prefsLoaded: false, prefsBusy: new Set(), pickedCategories: new Set(), cleanup: [], cleanupSelection: new Set(), cleanupSizes: {}, cleanupScanning: false, cleanupRunning: false, installFolderGroups: [], installFolderNextIndex: 0, individualPaths: {}, scanning: false,
   operationId: null, cancelRequested: false, paused: false, pauseWaiters: [], modalCancelHandler: null,
-  settings: { startupUpdateCheckEnabled: false, acceptUpdateRestartRisk: false, welcomeGuideCompleted: false, appearance: { theme: 'dark', uiScale: 110, textSize: 'normal', density: 'comfortable', language: 'en', layout: 'dock' } },
+  settings: { startupUpdateCheckEnabled: false, launchAtLogin: false, acceptUpdateRestartRisk: false, welcomeGuideCompleted: false, appearance: { theme: 'dark', uiScale: 110, textSize: 'normal', density: 'comfortable', language: 'en', layout: 'dock' } },
   pendingView: null, settingsAppearanceLoaded: false, welcomeGuideIndex: 0, welcomeGuideActive: false, pendingWelcomeGuideStart: false, installConfigSubmitting: false
 };
 const $ = (selector) => document.querySelector(selector);

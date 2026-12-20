@@ -1,3 +1,26 @@
+## 1.7.0 — Playful look and Crate, the helper
+
+### Also in 1.7.0
+- **Duct tape**: translucent green tape on the corners of every pop-up window including the activity console, between the console's progress bar and its output, and under the tab strips. Taped plan cards keep their tape.
+- **App cards** lift, tilt and light up with the website's green corner fold on hover. The opened (focus) card stays still.
+- **Crate can be dragged anywhere** (double-click sends him home; he remembers the spot). He now reacts to adding apps, finished jobs, errors, new pages, the console opening, empty searches, theme changes and more, with a few seconds between comments. Settings → "Crate comments on what happens" keeps only the hover tips.
+- **Start OpenCrate with Windows** (Linux: when you sign in) is its own switch in Settings, separate from "check for updates at startup".
+- **Guides & learn**: topics, tick-off steps that remember your progress, and shortcut buttons that jump to the matching part of OpenCrate.
+- **About**: real catalogue counts, "copy details for a bug report", links to issues and release notes, credits.
+- The big fading OPENCRATE wordmark from the website sits behind the content.
+- Fixed: Startup apps and Background services overlapping when the window was narrow (they now stack by the room the panel really has).
+
+### Playful look
+- OpenCrate borrows the friendly style of the website: chunky display headings with a green highlighter swipe, shipping-label section tags, buttons with a hard bottom shadow, hopping nav icons, taped plan cards and dialogs, a moving "conveyor" on progress bars, and soft bounce on switches and toasts.
+- **Colours are unchanged**: dark with green, exactly as before. Only type, shape and motion change. The light theme always keeps the classic look. Reduced-motion settings switch all the animation off.
+- Settings → **Playful look** turns it off for the classic interface. Default: on.
+- Two fonts are bundled (Archivo Black and DM Sans, both SIL Open Font License; licences are in `src/assets/fonts`). Nothing is loaded from the internet.
+
+### Crate, the helper
+- A small talking box in the bottom-right corner that explains important buttons and settings when you hover over them (about 30 of them: install, update, clean-up, tune-up apply, gaming mode, when-finished, right-click uninstall and more).
+- It only talks. It never clicks or changes anything. It does not repeat the same tip for 8 minutes, waits a moment before speaking, falls asleep when you are idle, and hides on narrow windows.
+- Settings → **Crate, the helper** turns it off completely. Default: on.
+
 ## 1.6.9 — When finished, restart-and-continue, right-click uninstall
 
 ### When finished (sleep, restart, shut down)

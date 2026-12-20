@@ -399,7 +399,8 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
   const preservedPreferences = {
     ...(ctx.store.preferences || defaultStore().preferences),
     // The old Windows startup registration points to the old executable path.
-    startupUpdateCheckEnabled: false
+    startupUpdateCheckEnabled: false,
+    launchAtLogin: false
   };
   // EXE (NSIS) installs: hand over to OpenCrate's own Windows uninstaller, the same one Windows
   // Settings runs. No PowerShell or script is involved, so security software and execution
@@ -416,7 +417,7 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
     } catch (error) {
       return { ok: false, offerWindowsSettings: true, message: `Windows did not start OpenCrate's uninstaller (${error.code || error.message}). Nothing was removed. You can uninstall OpenCrate from Windows Settings > Apps > Installed apps; it will ask whether to remove your settings too.` };
     }
-    try { app.setLoginItemSettings({ openAtLogin: false, path: loginItemPath(), name: 'OpenCrate' }); ctx.store.preferences.startupUpdateCheckEnabled = false; saveStore(); } catch { /* best effort */ }
+    try { app.setLoginItemSettings({ openAtLogin: false, path: loginItemPath(), name: 'OpenCrate' }); ctx.store.preferences.startupUpdateCheckEnabled = false; ctx.store.preferences.launchAtLogin = false; saveStore(); } catch { /* best effort */ }
     setTimeout(() => app.quit(), 400);
     const message = keepSettings ? 'OpenCrate\'s uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish; your settings will be kept.'
       : movedData ? `OpenCrate's uninstaller is opening and OpenCrate will now close. Follow the uninstaller to finish. Your data folder was moved to ${userData}; delete that folder yourself afterwards.`
@@ -488,6 +489,7 @@ handleIpc('app:uninstall', async (_event, options = {}) => {
         try {
           app.setLoginItemSettings({ openAtLogin: false, path: loginItemPath(), name: 'OpenCrate' });
           ctx.store.preferences.startupUpdateCheckEnabled = false;
+          ctx.store.preferences.launchAtLogin = false;
           saveStore();
         } catch { /* startup removal is best effort; cleanup still proceeds */ }
         child.unref();

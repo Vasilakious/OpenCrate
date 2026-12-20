@@ -517,17 +517,7 @@ function renderResources() {
   const list = state.catalog.resources.filter((r) => [r.name, r.category, r.description, r.kind].join(' ').toLowerCase().includes(q));
   $('#resource-grid').innerHTML = list.map((item, i) => `<article class="resource-card" tabindex="0" data-resource-card="${escapeHtml(item.id)}" aria-label="Open ${escapeHtml(item.name)} source"><div class="resource-top"><span class="resource-number">${String(i + 1).padStart(2, '0')}</span><span class="resource-badge">${escapeHtml(item.badge || 'OPEN RESOURCE')}</span></div><div class="resource-symbol">${['⌕', '♫', '✧', '▧', '▶', '✳', '◈', '⇣'][i % 8]}</div><div class="resource-category">${escapeHtml((item.category || '').toUpperCase())}</div><h3>${escapeHtml(item.name)}</h3><p>${escapeHtml(item.description)}</p><div class="resource-foot"><span>${escapeHtml(item.kind || '')}</span><button data-resource-open="${escapeHtml(item.id)}">Visit source ↗</button></div></article>`).join('') || '<div class="empty-resource">No sources match that search.</div>';
 }
-function renderGuides() {
-  const q = state.guideSearch.trim().toLowerCase();
-  const guides = state.catalog.guides.filter((g) => [g.title, g.summary, g.time, ...(g.steps || [])].join(' ').toLowerCase().includes(q));
-  $('#guide-list').innerHTML = guides.map((g, i) => `<button class="guide-row ${state.activeGuide === g.id ? 'selected' : ''}" data-guide="${escapeHtml(g.id)}"><span class="guide-index">${String(i + 1).padStart(2, '0')}</span><span class="guide-row-copy"><strong>${escapeHtml(g.title)}</strong><small>${escapeHtml(g.summary)}</small></span><span class="guide-time">${escapeHtml(g.time || '')} ↗</span></button>`).join('') || '<div class="empty-panel">No guides match your search.</div>';
-  if (state.activeGuide && guides.some((g) => g.id === state.activeGuide)) showGuide(state.activeGuide);
-}
-function showGuide(id) {
-  const g = state.catalog.guides.find((x) => x.id === id); if (!g) return;
-  state.activeGuide = id; $$('.guide-row').forEach((e) => e.classList.toggle('selected', e.dataset.guide === id));
-  $('#guide-detail').innerHTML = `<div class="detail-topline"><span>FIELD NOTE / ${escapeHtml((g.time || '').toUpperCase())}</span><span>OPENCRATE GUIDE</span></div><h2>${escapeHtml(g.title)}</h2><p class="guide-lede">${escapeHtml(g.summary)}</p><ol class="guide-steps">${g.steps.map((s, i) => `<li><span>${String(i + 1).padStart(2, '0')}</span><p>${escapeHtml(s)}</p></li>`).join('')}</ol><div class="guide-bottom"><span>KEEP THIS GUIDE HANDY</span><button class="copy-guide" data-copy-guide="${escapeHtml(id)}">Copy checklist ↗</button></div>`;
-}
+// renderGuides() and showGuide() live in guides.js (1.7.0: topics, step progress and shortcuts into OpenCrate).
 function applyProfile(id) {
   if (isPlanLocked()) { notify('Finish the current package operation before changing the installation plan.', 'warning'); return; }
   const profile = state.catalog.profiles.find((p) => p.id === id); if (!profile) return;
