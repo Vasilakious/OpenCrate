@@ -14,11 +14,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.exe">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x64.exe">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_EXE-16803C?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows EXE">
     </a>
     &nbsp;
-    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.msi">
+    <a href="https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x64.msi">
       <img src="https://img.shields.io/badge/DOWNLOAD-WINDOWS_MSI-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows MSI">
     </a>
     &nbsp;
@@ -38,7 +38,7 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/version-1.6.9-16a34a" alt="Version 1.6.9">
+    <img src="https://img.shields.io/badge/version-1.7.0-16a34a" alt="Version 1.7.0">
     <img src="https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20%7C%20Linux-0078D4" alt="Windows 10 / 11 and Linux">
     <img src="https://img.shields.io/badge/architecture-x64-blue" alt="x64">
     <img src="https://img.shields.io/badge/Linux_catalogue-273_apps_%2B_21_distributions-E95420" alt="Linux catalogue: 273 apps and 21 distribution entries">
@@ -60,27 +60,18 @@ Browse software and build installation plans. Manage and update installed apps, 
 
 OpenCrate is free, needs no account, and is designed to make setting up and maintaining a PC more organized and straightforward.
 
+### What's new in 1.7.0
+- **Playful look**: the website's friendly style (display headings, label tags, chunky buttons, taped pop-ups and cards, a corner fold and lift on card hover, bounce, and a big fading OPENCRATE wordmark) with the same dark-and-green colours. Optional in Settings; the light theme keeps the classic look.
+- **Crate, the helper**: a small talking box that explains important buttons and settings when you hover over them and comments now and then on what happens (adding apps, finished jobs, errors). Drag him anywhere, double-click to send him home. It only talks, never acts, and both the helper and its comments can be turned off in Settings.
+- **Start OpenCrate with Windows** (or when you sign in on Linux) as its own switch, separate from the startup update check.
+- **Interactive guides**: topics, tick-off steps that remember your progress, and shortcut buttons into the matching part of OpenCrate.
+- **A richer About page**: real catalogue counts, a copy-details button for bug reports, links to issues and release notes, and credits.
+- Fixed Startup apps and Background services overlapping in narrow windows.
+
 ### What's new in 1.6.9
 - **When finished**: sleep, restart or shut down after an install plan or auto-update group, always with a cancellable countdown.
 - **Restart-aware installs**: OpenCrate remembers an interrupted plan and offers to continue after a restart.
 - **Right-click “Uninstall with OpenCrate”** (optional, off by default) on Windows and Linux file managers.
-
-### What's new in 1.6.8
-
-- Optional donate button.
-
-### What's new in 1.6.7
-
-- Choosing a whole drive as an install folder now installs into the app's own folder on that drive instead of failing.
-- Tweaks you already made in Windows show as **Already set**, and tweaks changed back outside OpenCrate are flagged.
-
-### What's new in 1.6.6
-
-- **Microsoft Store version:** OpenCrate can be built as an MSIX/AppX package for the Microsoft Store, which signs it for free. In the Store version, updates come from the Store.
-
-### What's new in 1.6.5
-
-- **Network** (Tune-up, Windows and Linux): see which apps are online and what they talk to, which apps accept incoming connections, block an app from the internet with one click (Windows), and capture packets for a short time — decoded in plain language, with filters, packet details and **Open in Wireshark**.
 
 See the [changelog](CHANGELOG.md) for the full list.
 
@@ -186,7 +177,7 @@ OpenCrate provides a catalogue and installation guidance. Third-party applicatio
 
 <img width="2020" height="685" alt="image" src="https://github.com/user-attachments/assets/ac38e037-76d4-4e19-a833-025077cd51c8" />
 
-OpenCrate includes practical guides and links to useful free and open resources.
+OpenCrate includes practical guides and links to useful free and open resources. Guides are grouped by topic (getting started, safety & privacy, games & media, care & repair), each step can be ticked off with your progress remembered on your PC, and shortcut buttons jump to the part of OpenCrate the guide is about.
 
 Examples include:
 - Updating drivers without unnecessary bundled software.
@@ -209,6 +200,9 @@ Choose how OpenCrate looks and behaves.
 - Rebindable keyboard shortcuts.
 - Task-completion notifications and sounds, and optional pop-up messages.
 - **Keep running in the background** when you close the window, so auto-updates and cleanup continue.
+- **Start OpenCrate with Windows** (or at sign-in on Linux), independent of the startup update check.
+- **Playful look** (display fonts, label tags, taped pop-ups, card hover) with unchanged colours, and **Crate, the helper**, a draggable mascot that explains controls as you hover over them. Both are optional.
+- **When finished** actions (sleep, restart or shut down with a cancellable countdown) and an optional right-click **Uninstall with OpenCrate** entry.
 
 ### 7. Safety and health
 
@@ -244,21 +238,21 @@ The installer includes everything OpenCrate needs to run. You don't need Node.js
 
 ### Option 1 — Windows EXE (recommended)
 
-[Download OpenCrate 1.6.9 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.exe)
+[Download OpenCrate 1.7.0 for Windows (.exe)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x64.exe)
 
 The EXE installer lets you install OpenCrate for yourself or for everyone on the PC, choose the install folder, and creates Start Menu and desktop shortcuts.
 
 ### Option 2 — Windows MSI
 
-[Download OpenCrate 1.6.9 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x64.msi)
+[Download OpenCrate 1.7.0 Windows Installer (.msi)](https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x64.msi)
 
 Use the MSI package when you prefer the Windows Installer format. It installs for the current Windows user.
 
 ### Option 3 — Linux (AppImage, .deb or .rpm)
 
-- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.6.9-x86_64.AppImage`), then open it. It updates itself.
-- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-amd64.deb): `sudo apt install ./OpenCrate-1.6.9-amd64.deb`
-- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.6.9/OpenCrate-1.6.9-x86_64.rpm): `sudo dnf install ./OpenCrate-1.6.9-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.6.9-x86_64.rpm` (openSUSE)
+- [AppImage — any distribution](https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x86_64.AppImage): make it executable (`chmod +x OpenCrate-1.7.0-x86_64.AppImage`), then open it. It updates itself.
+- [.deb — Ubuntu, Debian, Linux Mint, Pop!_OS, Zorin OS](https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-amd64.deb): `sudo apt install ./OpenCrate-1.7.0-amd64.deb`
+- [.rpm — Fedora, Nobara, openSUSE](https://github.com/Vasilakious/OpenCrate/releases/download/v1.7.0/OpenCrate-1.7.0-x86_64.rpm): `sudo dnf install ./OpenCrate-1.7.0-x86_64.rpm` (Fedora) or `sudo zypper install ./OpenCrate-1.7.0-x86_64.rpm` (openSUSE)
 
 After installing, find OpenCrate in your app menu (press the Super key and type **OpenCrate**). Downloaded `.deb` and `.rpm` files don't appear in Ubuntu's App Center, which only lists store apps. The first time OpenCrate runs, it adds a desktop shortcut; you can change this, or pin it to the dock, in **Settings → Shortcuts**.
 
@@ -286,7 +280,7 @@ To continue:
 
 To check that your download is the official file:
 
-- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.6.9-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
+- **Fingerprint:** in PowerShell, run `Get-FileHash .\OpenCrate-1.7.0-x64.exe`. The result must match the line in `SHA256SUMS.txt` on the [release page](https://github.com/Vasilakious/OpenCrate/releases/latest).
 - **Second opinion:** drop the file on [virustotal.com](https://www.virustotal.com) to see the results from dozens of antivirus engines.
 - **Only download from this repository's Releases page.** Copies on other websites are not official.
 
