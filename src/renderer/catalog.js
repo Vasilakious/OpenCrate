@@ -73,8 +73,29 @@ function setView(view) {
   return true;
 }
 
+// Small line icons for the preset profiles (stroke follows the text colour, so every theme and layout works).
+const PROFILE_ICON_PATHS = {
+  starter: '<path d="M4 11.5 12 5l8 6.5"/><path d="M6 10.5V19h12v-8.5"/><path d="M10 19v-5h4v5"/>',
+  media: '<rect x="4" y="5" width="16" height="14" rx="2.5"/><path d="m10.5 9.5 4 2.5-4 2.5z"/>',
+  privacy: '<path d="M12 4 5 6.8v5.2c0 4 2.8 6.6 7 8 4.2-1.4 7-4 7-8V6.8z"/><path d="m9.2 12.2 2.1 2.1 3.7-4"/>',
+  creator: '<path d="M5 19l1-4L16.5 4.5a2 2 0 0 1 3 3L9 18z"/><path d="m14.5 6.5 3 3"/>',
+  'p2p-legal': '<path d="M8 5v12"/><path d="m4.5 13.5 3.5 3.5 3.5-3.5"/><path d="M16 19V7"/><path d="m12.5 10.5 3.5-3.5 3.5 3.5"/>',
+  developer: '<path d="m8.5 8-4 4 4 4"/><path d="m15.5 8 4 4-4 4"/><path d="m13.2 6-2.4 12"/>',
+  'gaming-modder': '<rect x="3.5" y="8" width="17" height="9" rx="4.5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.5" cy="13.5" r=".9"/>',
+  'media-streaming': '<circle cx="12" cy="12" r="1.6"/><path d="M8.6 8.6a4.8 4.8 0 0 0 0 6.8M15.4 8.6a4.8 4.8 0 0 1 0 6.8M5.8 5.8a8.8 8.8 0 0 0 0 12.4M18.2 5.8a8.8 8.8 0 0 1 0 12.4"/>',
+  'music-studio': '<path d="M9 17.5V6.5l10-2v11"/><circle cx="6.8" cy="17.5" r="2.2"/><circle cx="16.8" cy="15.5" r="2.2"/>',
+  'windows-switcher': '<path d="M5 8h13"/><path d="m14.5 4.5 3.5 3.5-3.5 3.5"/><path d="M19 16H6"/><path d="m9.5 12.5-3.5 3.5 3.5 3.5"/>'
+};
+PROFILE_ICON_PATHS.gaming = PROFILE_ICON_PATHS['gaming-modder'];
+function profileIcon(id) {
+  const d = PROFILE_ICON_PATHS[id] || '<path d="M12 4.5 14 10l5.5 2-5.5 2-2 5.5L10 14l-5.5-2L10 10z"/>';
+  return `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
+}
+
+// A drawn plus, so it is always exactly centred in its box (a text plus sits off-centre in most fonts).
+function planPlusIcon() { return '<svg viewBox="0 0 24 24" width="1em" height="1em" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg>'; }
 function renderProfiles() {
-  $('#profile-list').innerHTML = state.catalog.profiles.map((p) => `<button class="profile-button" data-profile="${escapeHtml(p.id)}"><span class="profile-swatch">✳</span><span>${escapeHtml(p.name)}</span><span class="profile-arrow">↗</span></button>`).join('');
+  $('#profile-list').innerHTML = state.catalog.profiles.map((p) => `<button class="profile-button" data-profile="${escapeHtml(p.id)}"><span class="profile-swatch">${profileIcon(p.id)}</span><span>${escapeHtml(p.name)}</span><span class="profile-arrow">↗</span></button>`).join('');
   if (typeof renderCollectionsInProfiles === 'function') renderCollectionsInProfiles();
 }
 function renderCategories() {
@@ -462,7 +483,7 @@ function renderPlan() {
   $('#plan-intro').textContent = items.length ? 'Review your picks, group them and choose where they should go.' : 'Build a setup that fits the way you use your PC.';
   $('#install-selected').disabled = !items.length || state.installing;
   $('#install-selected').textContent = state.installing ? 'Installation in progress…' : 'Choose install options →';
-  $('#plan-items').innerHTML = items.length ? items.map((item) => `<div class="plan-item"><button type="button" class="plan-focus" data-plan-focus="${escapeHtml(item.id)}" title="Show details" aria-label="Show details for ${escapeHtml(item.name)}">${appIconMarkup(item, true)}</button><div class="plan-item-copy"><strong>${escapeHtml(item.name)}</strong><small>${item.installId && !item.manual ? 'Ready for WinGet' : 'Publisher download'}</small></div><button class="plan-open" data-plan-open="${escapeHtml(item.id)}" aria-label="Open publisher page">↗</button><button class="remove-plan" data-remove="${escapeHtml(item.id)}" aria-label="Remove">×</button></div>`).join('') : `<div class="plan-empty"><div>＋</div><strong>Your list is empty</strong><p>Add tools from the catalog to create a setup plan.</p></div>`;
+  $('#plan-items').innerHTML = items.length ? items.map((item) => `<div class="plan-item"><button type="button" class="plan-focus" data-plan-focus="${escapeHtml(item.id)}" title="Show details" aria-label="Show details for ${escapeHtml(item.name)}">${appIconMarkup(item, true)}</button><div class="plan-item-copy"><strong>${escapeHtml(item.name)}</strong><small>${item.installId && !item.manual ? 'Ready for WinGet' : 'Publisher download'}</small></div><button class="plan-open" data-plan-open="${escapeHtml(item.id)}" aria-label="Open publisher page">↗</button><button class="remove-plan" data-remove="${escapeHtml(item.id)}" aria-label="Remove">×</button></div>`).join('') : `<div class="plan-empty"><div class="plan-plus">${planPlusIcon()}</div><strong>Your list is empty</strong><p>Add tools from the catalog to create a setup plan.</p></div>`;
   wireAppIcons($('#plan-items'));
   updatePlanScrollHints();
 }

@@ -108,12 +108,21 @@ async function loadShellUninstall() {
   toggle.disabled = !r.packaged && !r.enabled; toggle.checked = r.enabled;
   status.textContent = !r.packaged ? 'Available once OpenCrate is installed.' : (IS_LINUX ? (r.managers.length ? `File managers found: ${r.managers.join(', ')}.` : 'No supported file manager found (Dolphin, Nemo, Files).') : (r.enabled && !r.registered ? 'Turned on, but Windows has no entry. Turn it off and on again.' : ''));
 }
+// A right-click request that cannot be carried out must say so in a window, not in a toast that may be switched off or missed.
+async function shellUninstallProblem(title, body) {
+  try { setView('installed'); } catch { /* optional */ }
+  const open = await askModal({ title, body, confirmText: 'Open the Installed tab', cancelText: 'Close', icon: '!' });
+  if (open) { try { setView('apps'); document.querySelector('#category-filters [data-category="installed"]')?.click(); } catch { /* optional */ } }
+}
 async function handleShellUninstallRequest(req) {
-  const p = req && req.path; if (!p || state.installing || state.operationId) { if (p) notify('Another operation is running. Try again when it has finished.', 'warning'); return; }
+  const p = req && req.path;
+  if (!p) return;
+  if (state.installing || state.operationId) { await shellUninstallProblem('Another operation is running', 'OpenCrate is busy with another install or removal. Right-click the app again when it has finished.'); return; }
+  try { window.focus(); } catch { /* optional */ }
   notify('Looking up the app…', 'info');
   try { await scanInstalled({ force: true }); } catch { /* the lookup reports it */ }
   const r = await api.resolveShellUninstall(p);
-  if (!r?.ok) { notify(r?.message || 'OpenCrate could not match that file to an installed app.', 'warning'); return; }
+  if (!r?.ok) { await shellUninstallProblem('OpenCrate could not start that uninstall', `${r?.message || 'OpenCrate could not match that file to an installed app.'}\n\nYou can still remove it from the Installed tab.`); return; }
   let item = null;
   if (r.kind === 'windows') item = state.installed.find((x) => x.registryPath === r.registryPath);
   else {
@@ -121,11 +130,18 @@ async function handleShellUninstallRequest(req) {
     const byName = state.installed.filter((x) => x.id && String(x.name).toLowerCase() === String(r.name).toLowerCase());
     item = hits.length === 1 ? hits[0] : (!hits.length && byName.length === 1 ? byName[0] : null);
   }
-  if (!item) { notify('That app is not in your installed list, or more than one entry matches, so OpenCrate did not guess.', 'warning'); return; }
+  if (!item) { await shellUninstallProblem('That app is not in the installed list', 'OpenCrate did not find that app in its installed list, or more than one entry matched, so it did not guess. Use the Installed tab instead.'); return; }
+  // Always ask first. A match made only by the file's name gets an extra sentence so the person can check it is the right app.
+  const sure = await askModal({
+    title: `Uninstall ${item.name}?`,
+    body: `You chose “Uninstall with OpenCrate” for this app.${r.weak ? ` OpenCrate matched the file to “${item.name}” by its name only, so please check that this is the app you meant.` : ''} Nothing is removed until you confirm.`,
+    confirmText: 'Continue', cancelText: 'Cancel', icon: '−'
+  });
+  if (!sure) return;
   try { setView('installed'); } catch { /* optional */ }
   if (item.id) { doPackageAction('uninstall', item.id, item.catalogId || null); return; }
   if (item.registryPath && item.canUninstall) { doRegistryUninstall(item.registryPath); return; }
-  notify('A safe uninstaller was not found for this app. Use Windows Settings instead.', 'warning');
+  await shellUninstallProblem('No safe uninstaller found', 'A safe uninstaller was not found for this app. Use Windows Settings instead.');
 }
 function wireShellUninstall() {
   const toggle = $('#shell-uninstall-toggle'); if (!toggle) return;

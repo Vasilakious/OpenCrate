@@ -94,6 +94,8 @@ function crateApply() {
   if (on) crateWake();
 }
 async function crateSave(patch) {
+  // Turning Crate off or on sends him back to his home corner.
+  if ('mascot' in patch && Boolean(patch.mascot) !== Boolean(crateState.prefs.mascot)) crateResetPos();
   crateState.prefs = { ...crateState.prefs, ...patch }; crateApply();
   try { const r = await api.setCratePrefs(patch); if (r && r.prefs) { crateState.prefs = r.prefs; crateApply(); } } catch { /* keep the local choice */ }
 }
@@ -138,19 +140,22 @@ async function wireCrate() {
 
 // ---- 1.7.0 part 2: drag Crate anywhere, and let him react to what happens ----
 const CRATE_POS_KEY = 'opencrate.crate.pos';
-function crateClampPos(x, y) {
-  const r = crateState.root; const w = r.offsetWidth || 70, h = r.offsetHeight || 70;
-  const vw = document.documentElement.clientWidth, vh = document.documentElement.clientHeight;
-  return { x: Math.max(4, Math.min(vw - w - 4, x)), y: Math.max(4, Math.min(vh - h - 4, y)) };
-}
-// Place the whole buddy (mascot + bubble) at left/top. The bubble goes to the side that has the room.
+// Positions are in on-screen pixels (the same space as pointer events). The window can be zoomed (interface scale),
+// so the CSS left/top are measured against what the browser really draws instead of being assumed 1:1.
 function crateSetPos(x, y) {
-  const r = crateState.root; if (!r) return; const p = crateClampPos(x, y);
+  const r = crateState.root; if (!r) return null;
   const slot = r.querySelector('#crate-slot'); const slotW = slot ? slot.offsetWidth : 60;
-  r.style.width = `${slotW}px`;
-  r.classList.add('placed'); r.style.left = `${p.x}px`; r.style.top = `${p.y}px`; r.style.right = 'auto'; r.style.bottom = 'auto';
-  const onRight = p.x + slotW / 2 > document.documentElement.clientWidth / 2;
+  r.style.width = `${slotW}px`; r.classList.add('placed'); r.style.right = 'auto'; r.style.bottom = 'auto';
+  r.style.left = '100px'; r.style.top = '100px';
+  const probe = r.getBoundingClientRect(); const kx = probe.left > 0 ? probe.left / 100 : 1; const ky = probe.top > 0 ? probe.top / 100 : 1;
+  const sb = (slot || r).getBoundingClientRect(); const w = sb.width || 60, h = sb.height || 60, m = 8;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  // Keep the whole mascot on screen: it stops at the window edges instead of going half out.
+  const cx = Math.max(m, Math.min(vw - w - m, x)), cy = Math.max(m, Math.min(vh - h - m, y));
+  r.style.left = `${cx / kx}px`; r.style.top = `${cy / ky}px`;
+  const onRight = cx + w / 2 > vw / 2;
   r.style.flexDirection = onRight ? 'row' : 'row-reverse'; r.classList.toggle('flip', !onRight);
+  return { x: cx, y: cy };
 }
 function crateResetPos() {
   const r = crateState.root; if (!r) return;

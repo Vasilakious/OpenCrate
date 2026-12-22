@@ -114,7 +114,7 @@ while ($true) {
   let nvidiaCache = { at: 0, rows: [] };
   async function nvidia() {
     if (!fs.existsSync(NVIDIA_SMI)) return [];
-    if (Date.now() - nvidiaCache.at < 1500) return nvidiaCache.rows;
+    if (Date.now() - nvidiaCache.at < 700) return nvidiaCache.rows;
     const r = await runProcess(NVIDIA_SMI, ['--query-gpu=name,utilization.gpu,memory.used,memory.total,temperature.gpu,power.draw', '--format=csv,noheader,nounits'], { timeout: 8000 });
     const n = (x) => (Number.isFinite(Number(x)) ? Number(x) : null);
     const rows = r.ok ? String(r.stdout || r.output || '').trim().split(/\r?\n/).filter(Boolean).map((line) => { const [name, util, used, total, temp, power] = line.split(',').map((x) => x.trim()); return { name, busy: n(util), vramUsed: n(used) === null ? null : n(used) * 1048576, vramTotal: n(total) === null ? null : n(total) * 1048576, celsius: n(temp), watts: n(power) }; }) : [];

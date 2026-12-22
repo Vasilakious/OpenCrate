@@ -63,11 +63,22 @@ function matchEntryForPath(target, entries) {
     if (!score && unExe && path.win32.isAbsolute(unExe) && !tooBroadFolder(unExe) && underWin(target, unExe)) score = unExe.length - 0.5;
     if (score) candidates.push({ e, score });
   }
+  // Many apps register no install folder or a different icon file. As a last resort, match the file's own name
+  // (Everything.exe -> "Everything 1.4"), and tell the person it was a name match so they can check it.
+  if (!candidates.length) {
+    const base = path.win32.basename(target, path.win32.extname(target)).toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (base.length >= 4) {
+      for (const e of entries) {
+        const n = String(e && e.name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+        if (e && e.registryPath && n.length >= 4 && (n === base || n.startsWith(base) || (base.length >= 5 && n.includes(base)))) candidates.push({ e, score: 1, weak: true });
+      }
+    }
+  }
   if (!candidates.length) return { ok: false, reason: 'unknown' };
   candidates.sort((a, b) => b.score - a.score);
   const top = candidates.filter((c) => c.score === candidates[0].score);
   if (new Set(top.map((c) => c.e.registryPath)).size > 1) return { ok: false, reason: 'ambiguous' };
-  return { ok: true, entry: candidates[0].e };
+  return { ok: true, entry: candidates[0].e, weak: Boolean(candidates[0].weak) };
 }
 
 const LINUX_DESKTOP_DIRS = () => [
@@ -120,7 +131,7 @@ handleIpc('shell-uninstall:resolve', (_event, payload = {}) => {
     if (why) return { ok: false, message: `${why} cannot be uninstalled from here.` };
     const match = matchEntryForPath(target, [...lastKnownRegistryEntries.values()]);
     if (!match.ok) return { ok: false, message: match.reason === 'ambiguous' ? 'More than one installed app claims this file, so OpenCrate did not guess. Use the Installed tab.' : 'This file does not belong to an app Windows lists as installed, so OpenCrate has nothing to uninstall.' };
-    return { ok: true, kind: 'windows', name: match.entry.name, registryPath: match.entry.registryPath };
+    return { ok: true, kind: 'windows', name: match.entry.name, registryPath: match.entry.registryPath, weak: match.weak };
   }
   if (process.platform === 'linux') {
     const info = linuxLauncherInfo(raw);

@@ -245,3 +245,27 @@
 6790¦Το OpenCrate δεν θα ανοίγει μόνο του όταν συνδέεσαι.¦OpenCrate no se abrirá solo cuando inicies sesión.
 6791¦Έλεγχος για ενημερώσεις εφαρμογών κατά τη σύνδεση¦Buscar actualizaciones de aplicaciones al iniciar sesión
 6792¦Άνοιγμα του OpenCrate κατά τη σύνδεση¦Abrir OpenCrate al iniciar sesión
+6793¦OpenCrate 1.7.1¦OpenCrate 1.7.1
+6794¦Ζωντανή δραστηριότητα επεξεργαστή, μνήμης, καρτών γραφικών, δικτύου και δίσκου μαζί με θερμοκρασίες, από τα δεδομένα απόδοσης των Windows. Ανανεώνεται κάθε δευτερόλεπτο όσο η καρτέλα είναι ανοιχτή και σταματά όταν φύγεις.¦Actividad en vivo del procesador, la memoria, los gráficos, la red y el disco, además de temperaturas, leída de los datos de rendimiento de Windows. Se actualiza cada segundo mientras esta pestaña está abierta y se detiene al salir.
+6795¦Ζωντανή δραστηριότητα επεξεργαστή, μνήμης, καρτών γραφικών, δικτύου και δίσκου μαζί με θερμοκρασίες, απευθείας από τον πυρήνα του Linux. Ανανεώνεται κάθε δευτερόλεπτο όσο η καρτέλα είναι ανοιχτή και σταματά όταν φύγεις.¦Actividad en vivo del procesador, la memoria, los gráficos, la red y el disco, además de temperaturas, leída directamente del kernel de Linux. Se actualiza cada segundo mientras esta pestaña está abierta y se detiene al salir.
+6796¦Άνοιγμα της καρτέλας Εγκατεστημένα¦Abrir la pestaña Instaladas
+6797¦Εκτελείται άλλη λειτουργία¦Hay otra operación en curso
+6798¦Το OpenCrate είναι απασχολημένο με άλλη εγκατάσταση ή αφαίρεση. Κάνε ξανά δεξί κλικ στην εφαρμογή όταν τελειώσει.¦OpenCrate está ocupado con otra instalación o eliminación. Haz clic derecho en la aplicación de nuevo cuando termine.
+6799¦Το OpenCrate δεν μπόρεσε να ξεκινήσει αυτή την απεγκατάσταση¦OpenCrate no pudo iniciar esa desinstalación
+6800¦{0}\n\nΜπορείς ακόμη να την αφαιρέσεις από την καρτέλα Εγκατεστημένα.¦{0}\n\nTodavía puedes quitarla desde la pestaña Instaladas.
+6801¦Αυτή η εφαρμογή δεν βρίσκεται στη λίστα εγκατεστημένων¦Esa aplicación no está en la lista de instaladas
+6802¦Το OpenCrate δεν βρήκε αυτή την εφαρμογή στη λίστα εγκατεστημένων ή ταίριαξαν περισσότερες από μία καταχωρίσεις, οπότε δεν έκανε εικασία. Χρησιμοποίησε την καρτέλα Εγκατεστημένα.¦OpenCrate no encontró esa aplicación en su lista de instaladas, o coincidieron varias entradas, así que no adivinó. Usa la pestaña Instaladas.
+6803¦Επέλεξες «Απεγκατάσταση με το OpenCrate» για αυτή την εφαρμογή.{0} Τίποτα δεν αφαιρείται μέχρι να επιβεβαιώσεις.¦Elegiste «Desinstalar con OpenCrate» para esta aplicación.{0} No se quita nada hasta que lo confirmes.
+6804¦Το OpenCrate ταίριαξε το αρχείο με το «{0}» μόνο από το όνομά του, οπότε έλεγξε ότι είναι η εφαρμογή που εννοούσες.¦OpenCrate relacionó el archivo con «{0}» solo por su nombre, así que comprueba que sea la aplicación que querías.
+6805¦Δεν βρέθηκε ασφαλές πρόγραμμα απεγκατάστασης¦No se encontró un desinstalador seguro
+6806¦Μόνιμο¦Permanente
+6807¦Έλεγξε πρώτα¦Revisa primero
+6808¦⚠ Δεν αναιρείται.¦⚠ No se puede deshacer.
+6809¦⚠ Πρόσεχε.¦⚠ Ten cuidado.
+6810¦Δεν χρειάζεται: τα Windows το ξαναχτίζουν και οι επόμενες εκκινήσεις εφαρμογών μπορεί να είναι λίγο πιο αργές.¦No hace falta: Windows lo reconstruye y los próximos inicios de aplicaciones pueden ser algo más lentos.
+6811¦Μόνιμο: τα αδειασμένα αρχεία δεν επαναφέρονται. Έλεγξε πρώτα τον Κάδο Ανακύκλωσης.¦Permanente: los archivos vaciados no se pueden restaurar. Revisa antes la Papelera de reciclaje.
+6812¦Τα Windows μπορεί να χρειαστεί να κατεβάσουν ξανά κάποιες ενημερώσεις και μια ενημέρωση σε εκκρεμότητα μπορεί να επηρεαστεί.¦Windows puede tener que descargar de nuevo algunas actualizaciones, y una actualización pendiente podría verse afectada.
+6813¦OpenCrate/1.7.1 (verified qBittorrent package download)¦OpenCrate/1.7.1 (verified qBittorrent package download)
+6814¦OpenCrate/1.7.1 (qBittorrent signing-key verification)¦OpenCrate/1.7.1 (qBittorrent signing-key verification)
+6815¦Μόνιμο: τα αδειασμένα αρχεία δεν επαναφέρονται. Έλεγξε πρώτα τον Κάδο.¦Permanente: los archivos vaciados no se pueden restaurar. Revisa antes la Papelera.
+6816¦Έλεγξε πρώτα τη λίστα: ένα πακέτο που ακόμα χρησιμοποιείς μπορεί περιστασιακά να σημανθεί ως περιττό.¦Revisa antes la lista: un paquete que todavía usas puede marcarse a veces como innecesario.

@@ -1,3 +1,16 @@
+## 1.7.1 — Polish and fixes
+
+- **Uninstall with OpenCrate (right-click)**: a request that cannot be carried out now opens a window that says why (it used to be a toast that could be switched off or missed), and apps that register no install folder are matched by the file's name as a last resort, with a clear "matched by name only" check before anything happens. Starting an uninstall always asks for confirmation first.
+- **Duct tape** is now only on the top-left and top-right corners, diagonal, with vertical stripes. The bottom pieces are gone.
+- **Bolder tilt** on titles, section tags and category chips, straightening on hover.
+- The **"+"** in the plan bar is a drawn icon, exactly centred.
+- **Preset profiles** have their own SVG icons.
+- **System monitor** refreshes twice as often (every second; the process list every two). The graphs still show two minutes. On Windows the real rate also depends on how fast Windows answers.
+- **Clean up**: items that deserve care are marked amber (Check first) or red (Permanent, cannot be undone), with a short explanation.
+- **Customize preferences**: battery options are hidden on PCs without a battery.
+- **Crate dragging**: he stays under the cursor while you drag (even with the interface scale changed), stops at the window edges so he is never half hidden, and goes back to the bottom-right corner whenever you turn him off and on.
+- Fixes: the tape on a selected card is no longer covered by the card next to it; the Windows → Linux tag sits above the Migrating title; System specs open correctly when you visit Customize preferences first.
+
 ## 1.7.0 — Playful look and Crate, the helper
 
 ### Also in 1.7.0

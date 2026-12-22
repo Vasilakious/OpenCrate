@@ -130,31 +130,19 @@ body.crate-theme .cleanup-due::before, body.crate-theme .cleanup-due::after, bod
 body.crate-theme .leftovers-dialog::before, body.crate-theme .leftovers-dialog::after, body.crate-theme .update-dialog::before, body.crate-theme .update-dialog::after,
 body.crate-theme .collection-dialog::before, body.crate-theme .collection-dialog::after, body.crate-theme .group-editor::before, body.crate-theme .group-editor::after,
 body.crate-theme .broken-dialog::before, body.crate-theme .broken-dialog::after, body.crate-theme .install-drawer::before, body.crate-theme .install-drawer::after {
-  content: ""; position: absolute; top: -11px; width: 74px; height: 22px; pointer-events: none; z-index: 2;
-  background: rgba(183, 243, 107, .22); border: 1px solid rgba(183, 243, 107, .28);
+  content: ""; position: absolute; top: -8px; width: 82px; height: 22px; pointer-events: none; z-index: 2;
+  background: repeating-linear-gradient(90deg, rgba(183, 243, 107, .1) 0 4px, rgba(183, 243, 107, .3) 4px 8px); border: 1px solid rgba(183, 243, 107, .3);
 }
 body.crate-theme .modal::before, body.crate-theme .install-config::before, body.crate-theme .cleanup-due::before, body.crate-theme .uninstall-dialog::before,
 body.crate-theme .leftovers-dialog::before, body.crate-theme .update-dialog::before, body.crate-theme .collection-dialog::before, body.crate-theme .group-editor::before,
-body.crate-theme .broken-dialog::before, body.crate-theme .install-drawer::before { left: 26px; transform: rotate(-6deg); }
+body.crate-theme .broken-dialog::before, body.crate-theme .install-drawer::before { left: -26px; transform: rotate(-38deg); }
 body.crate-theme .modal::after, body.crate-theme .install-config::after, body.crate-theme .cleanup-due::after, body.crate-theme .uninstall-dialog::after,
 body.crate-theme .leftovers-dialog::after, body.crate-theme .update-dialog::after, body.crate-theme .collection-dialog::after, body.crate-theme .group-editor::after,
-body.crate-theme .broken-dialog::after, body.crate-theme .install-drawer::after { right: 26px; transform: rotate(5deg); }
+body.crate-theme .broken-dialog::after, body.crate-theme .install-drawer::after { right: -26px; transform: rotate(38deg); }
 /* Windows that scroll inside (they clip anything outside), so their tape sits on the edge instead of above it. */
-body.crate-theme .install-config::before, body.crate-theme .install-config::after { top: -1px; height: 12px; }
+body.crate-theme .install-config::before, body.crate-theme .install-config::after { top: 4px; }
+body.crate-theme .install-config::before { left: -30px; } body.crate-theme .install-config::after { right: -30px; }
 
-/* Tape joining two panes: the console's progress bar to its output, the tab strips to the page below them. */
-body.crate-theme .queue-progress { position: relative; }
-body.crate-theme .queue-progress::after {
-  content: ""; position: absolute; left: 50%; bottom: -9px; width: 92px; height: 16px; margin-left: -46px; transform: rotate(-1.5deg); pointer-events: none; z-index: 2;
-  background: rgba(183, 243, 107, .2); border: 1px solid rgba(183, 243, 107, .26);
-}
-body.crate-theme .installed-subtabs { position: relative; }
-body.crate-theme .installed-subtabs::before, body.crate-theme .installed-subtabs::after {
-  content: ""; position: absolute; bottom: -9px; width: 54px; height: 15px; pointer-events: none; z-index: 1;
-  background: rgba(183, 243, 107, .17); border: 1px solid rgba(183, 243, 107, .22);
-}
-body.crate-theme .installed-subtabs::before { left: 22px; transform: rotate(-3deg); }
-body.crate-theme .installed-subtabs::after { right: 22px; transform: rotate(3deg); }
 body.crate-theme .modal-icon { border-radius: 12px; }
 @keyframes crate-dialog-in { from { opacity: 0; transform: translateY(18px) scale(.96) rotate(-.8deg); } }
 @keyframes crate-toast-in { from { opacity: 0; transform: translateX(30px) rotate(3deg); } }
@@ -253,3 +241,33 @@ body.crate-theme::after {
 .crate-buddy.placed .crate-bubble::before { right: -5px; left: auto; }
 .crate-buddy.placed.flip .crate-bubble { right: auto; left: calc(100% + 6px); }
 .crate-buddy.placed.flip .crate-bubble::before { right: auto; left: -5px; }
+
+/* ===== 1.7.1 ===== */
+/* Tilt: bolder and varied, so it reads as playful on purpose rather than as misplaced. Hover straightens things. */
+body.crate-theme .section-kicker, body.crate-theme .kicker, body.crate-theme .settings-section-title { transform: rotate(-2.6deg); transform-origin: left center; transition: transform .25s var(--pop); }
+body.crate-theme .section-kicker:nth-of-type(even), body.crate-theme .settings-section-title:nth-of-type(even) { transform: rotate(2.2deg); }
+body.crate-theme .section-kicker:hover, body.crate-theme .settings-section-title:hover { transform: rotate(0) scale(1.04); }
+body.crate-theme .page-heading h1, body.crate-theme .explore-title h1 { display: inline-block; transform: rotate(-1.6deg); transform-origin: left bottom; }
+body.crate-theme .app-card:nth-child(4n+1) h3, body.crate-theme .resource-card:nth-child(3n+1) h3 { display: inline-block; transform: rotate(-1.4deg); transform-origin: left center; }
+body.crate-theme .app-card:nth-child(4n+3) h3 { display: inline-block; transform: rotate(1.1deg); transform-origin: left center; }
+@media (prefers-reduced-motion: reduce) { body.crate-theme .filter-chip:hover { transform: none; } }
+
+/* Duct tape: stripes run across the tape, and the plan-card tape matches the window tape. */
+body.crate-theme .app-card.in-plan::after {
+  top: -8px; right: -20px; width: 70px; height: 20px; transform: rotate(38deg);
+  background: repeating-linear-gradient(90deg, rgba(183, 243, 107, .1) 0 4px, rgba(183, 243, 107, .3) 4px 8px); border: 1px solid rgba(183, 243, 107, .3);
+}
+
+/* Settings: keep the cards a readable width on wide windows. */
+/* Selected cards sit above their neighbours so the tape is never covered. */
+body.crate-theme .app-card.in-plan { z-index: 3; }
+/* Page tag sits right above the page title. */
+body.crate-theme .migrate-heading { display: flex; flex-direction: column; align-items: flex-start; }
+body.crate-theme .migrate-heading .kicker { order: 1; margin: 0 0 4px; }
+body.crate-theme .migrate-heading h1 { order: 2; }
+body.crate-theme .migrate-heading p { order: 3; }
+
+/* Preset profile icons and the drawn plus. */
+.profile-swatch svg { width: 14px; height: 14px; display: block; }
+.plan-empty > .plan-plus { display: grid; place-items: center; line-height: 1; }
+.plan-empty > .plan-plus svg { display: block; width: 1em; height: 1em; }

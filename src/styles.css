@@ -2322,3 +2322,15 @@ html[data-theme="light"] .tweak-row.changed-back .tweak-status { color:#9a5a00; 
 html[data-theme="light"] .guide-progress, html[data-theme="light"] .about-hero, html[data-theme="light"] .about-fact, html[data-theme="light"] .about-toolbox, html[data-theme="light"] .about-credits { background:#f7f9fb; border-color:#dce3ea; }
 html[data-theme="light"] .guide-progress-bar { background:#e2e8ee; }
 html[data-theme="light"] .about-hero-copy p { color:#4b5a69; }
+
+/* ===== 1.7.1 — cleanup rows that deserve a second look (same red / amber as the other tabs' risk pills) ===== */
+.cleanup-item.caution-medium { border-color: rgba(255,183,121,.4); background: rgba(255,183,121,.05); box-shadow: inset 3px 0 0 var(--orange); }
+.cleanup-item.caution-high { border-color: rgba(250,119,124,.45); background: rgba(250,119,124,.06); box-shadow: inset 3px 0 0 var(--red); }
+.cleanup-item.caution-medium.selected { background: rgba(255,183,121,.1); }
+.cleanup-item.caution-high.selected { background: rgba(250,119,124,.11); }
+.cleanup-caution { margin: 5px 0 0; padding: 5px 9px; border-radius: 8px; font-size: 10.5px; line-height: 1.5; border: 1px solid currentColor; }
+.cleanup-caution.is-medium { color: var(--orange); background: rgba(255,183,121,.08); }
+.cleanup-caution.is-high { color: var(--red); background: rgba(250,119,124,.09); }
+.cleanup-caution b { font-weight: 800; }
+html[data-theme="light"] .cleanup-caution.is-medium { color: #9a5a12; background: #fff4e6; }
+html[data-theme="light"] .cleanup-caution.is-high { color: #b3261e; background: #fdecea; }

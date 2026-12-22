@@ -1,7 +1,7 @@
 'use strict';
 // Tune-up: system monitor, startup apps and services, repairs, cleanup, preferences, system controls and tweaks.
 // ---------------------------------------------------------------- Linux: system monitor
-const MON_POINTS = 60; // two minutes at one sample every two seconds
+const MON_POINTS = 120; // two minutes at one sample every second (1.7.1: twice as often as before)
 const mon = { timer: null, procTimer: null, busy: false, paused: false, specs: null, last: null, hist: { cpu: [], mem: [], swap: [], rx: [], tx: [], rd: [], wr: [], cpuT: [], gpuT: [], gpu: [] }, procs: [], procSort: 'cpu' };
 const pushHist = (key, v) => { const a = mon.hist[key]; a.push(Number.isFinite(v) ? v : null); if (a.length > MON_POINTS) a.shift(); };
 function formatRate(bps) { return Number.isFinite(bps) ? `${formatBytes(bps)}/s` : '—'; }
@@ -144,14 +144,15 @@ async function startMonitor() {
   if (!api.getSystemSample) return;
   if (isSimpleMode() && !mon.timer) $('#monitor-specs')?.removeAttribute('open');
   if (!mon.specs) { api.getSystemSpecs().then((sp) => { mon.specs = sp; renderSpecs(sp); }).catch(() => renderSpecs(null)); }
+  else if (!$('#monitor-specs-body')?.children.length) renderSpecs(mon.specs);
   if (mon.timer) return;
   await monitorTick(); window.setTimeout(monitorTick, 700);
-  mon.timer = window.setInterval(monitorTick, 2000);
+  mon.timer = window.setInterval(monitorTick, 1000);
   // Simple mode keeps the process list tucked away until it is opened (with a warning).
   syncSimpleProcs();
   if (!isSimpleMode() || mon.procsOpen) startProcessPolling();
 }
-function startProcessPolling() { if (mon.procTimer) return; loadProcesses(); mon.procTimer = window.setInterval(loadProcesses, 4000); }
+function startProcessPolling() { if (mon.procTimer) return; loadProcesses(); mon.procTimer = window.setInterval(loadProcesses, 2000); }
 function syncSimpleProcs() {
   const open = !isSimpleMode() || mon.procsOpen;
   $('#monitor-procs')?.classList.toggle('expanded', Boolean(mon.procsOpen));
@@ -273,7 +274,7 @@ function cleanupRow(t, focus = false) {
       : size ? `<span class="cleanup-size${(size.bytes > 0 || size.freed > 0) ? ' has' : ''}">${size.emptied ? 'emptied' : size.unknown ? 'ready' : formatBytes(size.bytes)}${size.freed > 0 ? ` · freed ${formatBytes(size.freed)}` : ''}</span>`
       : '<span class="cleanup-size">—</span>';
     const open = focus === true;
-    return `<div class="cleanup-item tweak-row${checked ? ' selected' : ''}${open ? ' open' : ''}"><input type="checkbox" class="tweak-check" data-cleanup-check="${escapeHtml(t.id)}" ${checked ? 'checked' : ''} aria-label="${escapeHtml(t.label)}"><div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(t.label)}</strong>${t.elevated ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}</div><p class="tweak-desc">${escapeHtml(eli5Text('cleanup', t.id, t.description))}</p>${open ? `<div class="tweak-more"><span>${escapeHtml(t.benefit)}</span>${t.elevated ? '<span>Needs administrator approval</span>' : ''}</div>` : ''}</div><div class="tweak-actions">${sizeText}<button type="button" class="eye-button" data-cleanup-details="${escapeHtml(t.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(open ? `Hide details: ${t.label}` : `More details: ${t.label}`)}">${EYE_ICON}</button></div></div>`;
+    return `<div class="cleanup-item tweak-row${t.risk === 'High' ? ' caution-high' : t.risk === 'Medium' ? ' caution-medium' : ''}${checked ? ' selected' : ''}${open ? ' open' : ''}"><input type="checkbox" class="tweak-check" data-cleanup-check="${escapeHtml(t.id)}" ${checked ? 'checked' : ''} aria-label="${escapeHtml(t.label)}"><div class="tweak-main"><div class="tweak-title"><strong>${escapeHtml(t.label)}</strong>${t.elevated ? '<span class="tweak-icon" title="Needs administrator approval">🛡</span>' : ''}${t.risk === 'High' || t.risk === 'Medium' ? `<span class="risk-pill ${t.risk === 'High' ? 'risk-high' : 'risk-medium'}">${t.risk === 'High' ? 'Permanent' : 'Check first'}</span>` : ''}</div><p class="tweak-desc">${escapeHtml(eli5Text('cleanup', t.id, t.description))}</p>${t.caution ? `<p class="cleanup-caution ${t.risk === 'High' ? 'is-high' : 'is-medium'}"><b>${t.risk === 'High' ? '⚠ Cannot be undone.' : '⚠ Be careful.'}</b> ${escapeHtml(t.caution)}</p>` : ''}${open ? `<div class="tweak-more"><span>${escapeHtml(t.benefit)}</span>${t.elevated ? '<span>Needs administrator approval</span>' : ''}</div>` : ''}</div><div class="tweak-actions">${sizeText}<button type="button" class="eye-button" data-cleanup-details="${escapeHtml(t.id)}" aria-expanded="${open}" title="${open ? 'Hide details' : 'More details'}" aria-label="${escapeHtml(open ? `Hide details: ${t.label}` : `More details: ${t.label}`)}">${EYE_ICON}</button></div></div>`;
 }
 async function scanCleanup() {
   if (state.cleanupScanning || state.cleanupRunning) return;
@@ -485,7 +486,12 @@ function renderDebloat() {
   $('#debloat-apply').disabled = !state.debloatSelection.size;
   $('#debloat-apply').textContent = state.debloatSelection.size ? `Apply selected changes (${state.debloatSelection.size})` : 'Apply selected changes';
   const q = state.debloatSearch.trim().toLowerCase();
-  const visible = state.debloat.filter((item) => [item.title, item.description, item.category, item.risk].join(' ').toLowerCase().includes(q));
+  // Battery options mean nothing on a desktop PC: hide them once the system info says there is no battery.
+  if (state.hasBattery === undefined) {
+    if (mon && mon.specs) state.hasBattery = Boolean(mon.specs.batteries && mon.specs.batteries.length);
+    else if (!state.batteryProbe && typeof api.getSystemSpecs === 'function') { state.batteryProbe = true; api.getSystemSpecs().then((sp) => { if (mon && !mon.specs && sp && sp.ok) mon.specs = sp; state.hasBattery = Boolean(sp && sp.batteries && sp.batteries.length); renderDebloat(); }).catch(() => {}); }
+  }
+  const visible = state.debloat.filter((item) => !(state.hasBattery === false && /battery/i.test(item.id)) && [item.title, item.description, item.category, item.risk].join(' ').toLowerCase().includes(q));
   const essential = visible.filter((x) => x.tier !== 'advanced'); const advanced = visible.filter((x) => x.tier === 'advanced');
   const box = (title, sub, items, cls, extra = '') => `<section class="debloat-tier tweak-box ${cls}"><div class="debloat-tier-head"><h3>${title}</h3><span>${sub}</span></div>${extra}<div class="tweak-rows">${items.map(debloatCard).join('')}</div></section>`;
   const simple = isSimpleMode();
